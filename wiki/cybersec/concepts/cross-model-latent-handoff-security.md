@@ -54,6 +54,12 @@ HANDOFFGUARD applies a low-rank correction to the mapped cache at the target. It
 
 A mapped cache leaks the prompt. A mapper can be backdoored. Chains of handoffs erode the target model's capability.
 
+### Enforced in `/route` since 2026-11-29
+
+The cheap-routing kit now blocks this class of handoff. Trust classes: `none` may use a free model; `unknown` and `untrusted_input` cannot and stay on the lane baseline with a fresh prompt encoding; `action_binding` escalates to the hard lane. Verified at `agent-toolkit` commit `46a7719` — 111 checks passing, free branch unreachable when blocked. `[CONFIRMED]`
+
+See @ccc-wiki/concepts/budget-aware-multi-agent-routing.md for the full four-tier table.
+
 ### Defensive design rules
 
 1. Treat the source model and the mapper as part of the safety perimeter. Do not assume the hardening of the answering model covers them.

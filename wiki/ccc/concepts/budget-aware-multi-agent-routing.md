@@ -54,3 +54,22 @@ MeterRouter measures accuracy and dollars. It does not measure whether the cheap
 **Practical rule.** Route on cost only where the delegated work is not itself a trust boundary — summarising, extracting, re-ranking. Do not route untrusted content, or any step whose output binds an action, through a latent handoff to a model that never saw the original prompt.
 
 This is `[TENTATIVE]`: the two papers study different systems, and nobody has measured attack success across a MeterRouter-style hop. The combination is a hypothesis worth testing, not a measured result.
+
+### The four-tier rule as implemented
+
+The `/route` kit now enforces this. Behaviour verified independently at `agent-toolkit` commit `46a7719` on 2026-11-29. `[CONFIRMED]`
+
+| Trust class | Lane | Free tier | Model |
+|---|---|---|---|
+| `none` | `easy` | allowed | OpenRouter free → OpenCode Zen free → claude-ds Flash |
+| `unknown` — no classification supplied | `easy` | **blocked** | claude-ds Flash baseline |
+| `untrusted_input` | `easy` | **blocked** | claude-ds Flash, fresh prompt encoding, no cross-model KV-cache sharing, unless paired with an external action |
+| `action_binding` | **`hard`** | blocked | escalates out of the easy lane |
+
+Only `none` may reach a free model. `Test-RouteFreeModelAllowed` returns true for that class alone, so a missing or unrecognised classification fails closed.
+
+**The asymmetry is deliberate.** Untrusted input keeps the easy lane and loses only the free tier; action binding escalates to the hard lane. Escalating *every* unclassified task would send every draft and rewrite to a premium model and the easy lane would stop existing. Blocking the free tier closes the money risk in both cases.
+
+`untrusted_input` staying on the easy lane is consistent with CHASM only because the easy-lane baseline still encodes the prompt itself. A KV cache from a cheaper model must never stand in for that encoding — the model that acts must have read the untrusted content.
+
+**Verification:** five test files pass, 111 reported checks with 0 failures, including 37 in `test-route-trust-tiers.ps1`. The free branch is structurally unreachable when blocked — the easy path is `if ($NoFreeTier) { … } elseif (free path)`, so no free call site is reachable with the flag set.
