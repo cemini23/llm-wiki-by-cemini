@@ -7,6 +7,7 @@ related:
   - "@cybersecurity-wiki/concepts/indirect-prompt-injection-boundary.md"
   - concepts/agent-verification-patterns.md
 updated: 2026-11-26
+maturity: draft
 ---
 
 ## Raw Concept

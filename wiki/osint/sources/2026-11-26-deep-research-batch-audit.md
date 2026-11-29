@@ -11,6 +11,8 @@ related:
   - "@cybersecurity-wiki/concepts/indirect-prompt-injection-boundary.md"
   - "@cybersecurity-wiki/concepts/open-weight-abliterated-models-2026-11.md"
 updated: 2026-11-26
+maturity: draft
+read_status: skimmed
 ---
 
 ## Raw Concept

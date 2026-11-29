@@ -6,6 +6,7 @@ related:
   - "@osint-wiki/concepts/agent-link-evaluation-gates-v1013.md"
   - entities/benchmarks/minimax-h3-reason.md
 updated: 2026-11-26
+maturity: draft
 ---
 
 ## Raw Concept

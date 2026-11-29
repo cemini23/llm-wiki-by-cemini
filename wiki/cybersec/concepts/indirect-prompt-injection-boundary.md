@@ -8,6 +8,7 @@ related:
   - concepts/cross-model-latent-handoff-security.md
   - sources/arxiv-cross-model-latent-handoff-chasm-2611.34278.md
 updated: 2026-11-29
+maturity: draft
 ---
 
 ## Raw Concept
