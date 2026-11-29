@@ -100,7 +100,7 @@ related:
   - sources/arxiv-2610.36956-mining-the-nineteenth-century-for-the-thirteenth-2026-11-01.md
 maturity: core
 created: 2026-06-17
-updated: 2026-10-05
+updated: 2026-11-29
 ---
 
 ## Relations
@@ -238,26 +238,30 @@ Operator pivot (2026-06-17): research discovery and ingest briefs should serve *
 | Rank | Project | Code / brief home | Prod `scp`? |
 |------|---------|-------------------|-------------|
 | **#1** | **Atto** (genealogy product) | `../atto/briefs/` · GitHub `cemini23/atto` · vault `~/AttoVault/` | No — laptop kit; never Barone PII |
-| **#2** | **GuruWatcher** (newsletter watches → Discord) | `../GuruWatcher/briefs/` · GitHub `cemini23/GuruWatcher` · prod `/opt/guru-watcher/` | No — deploy via `GuruWatcher/scripts/deploy_prod.sh` |
-| **#2** | **Basgiath** (Minecraft Bedrock fan map + add-on; Empyrean/dragon-rider; non-monetized) | `../dragon-rider-map/briefs/` · GitHub `cemini23/basgiath` | No — free fan project; never Marketplace |
-| **#3** | **CeminiDFS** (NFL DIY + BBM) | `../CeminiDFS/briefs/` + `@gambling-wiki` | No — laptop pipeline repo |
-| **#4** | **CeminiParlays** (sportsbook parlay / SGP + pick'em) | `../CeminiParlays/briefs/` + `@gambling-wiki` | No — laptop CLI; operator types ticket |
+| **#1** | **Collectibles** (card valuation, grading EV, liquidation) | `../collectibles/briefs/` | No — laptop pipeline |
+| **#1** | **FlavorOrigins / terroirkit** (culinary and beverage atlases) | `../Atlas101/briefs/` · GitHub `cemini23/flavororigins` | No — Cloudflare build |
+| **#1** | **seo-pulse** (multi-site SEO telemetry and tickets) | `../seo-pulse/briefs/` | No — read-only telemetry |
+| **#2** | **CeminiDFS** (NFL DIY + BBM) | `../CeminiDFS/briefs/` + `@gambling-wiki` | No — laptop pipeline repo |
+| **#2** | **CeminiParlays** (sportsbook parlay / SGP + pick'em) | `../CeminiParlays/briefs/` + `@gambling-wiki` | No — laptop CLI; operator types ticket |
 
-### Active behind #1–#4 (route when source matches)
+### Active behind #1–#2 (route when source matches)
 
 | Project | Code / brief home | Prod `scp`? |
 |---------|-------------------|-------------|
-| **XSP killer bot** | `briefs/xsp-*` → `cemini-prod:/opt/cemini/briefs/` | Yes — Lane A/B monitors only |
+| **Game-Time** | `../game-time/briefs/` + `@game-dev-wiki` | No — single-player offline-first |
+| **GuruWatcher** (newsletter watches → Discord) | `../GuruWatcher/briefs/` · GitHub `cemini23/GuruWatcher` · prod `/opt/guru-watcher/` | No — deploy via `GuruWatcher/scripts/deploy_prod.sh` |
 | **Family-tree / Barone dogfood** | `~/Desktop/family/research/` (private) + `@osint-wiki` K153/K154 | No — never scp; no pedigree names on wiki or Atto fixtures |
 | **Local abliterated AI lab** | `../Cybersecurity wiki/briefs/` + `@cybersec-wiki` | No — operator/friend lab; authorized assist only |
 
-### Secondary (route when source matches)
+### Retired — never score, never brief (v10.14, 2026-11-29)
 
-| Project | Code / brief home | Prod `scp`? |
-|---------|-------------------|-------------|
-| **wc-ticket-monitor** | `../projects/wc-ticket-monitor/briefs/` | No — Discord alert cron |
-| **PM / Kalshi bot** | `briefs/pm-*` → prod when bot-touching | Yes — exploratory retail bot |
-| **castle-sim** (legacy) | `../projects/castle-sim/briefs/` + `@game-dev-wiki` | No — deprioritized Jul 2026 |
+| Project | Why |
+|---------|-----|
+| **Basgiath** | Retired 2026-11-29. Minecraft Bedrock / MCPEDL / CurseForge material is not scored or briefed. |
+| **xsp-killer** | Retired. No Robinhood lane, no prod scp. |
+| **wc-ticket-monitor** | Retired. FIFA WC26 window closed. |
+| **PM / Kalshi bot** | Retired (PM LP canary retired). |
+| **world-cup-bot** · **poker-arena** · **TipDrop** | Retired 2026-09-13, 2026-09-13, 2026-08-05 respectively. |
 
 ### Default ingest rule
 

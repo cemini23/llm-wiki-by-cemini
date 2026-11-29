@@ -4,11 +4,19 @@
 # maps to an active project below. Default = wiki-only unless a row says scp.
 #
 # Sync with ROADMAP.md "Active workstreams" and scripts/daily_research_config.yaml
-# Eval: CCC prompts/deep-research-multi-wiki-eval-v10-2026-07-06.md (v10.6)
+# Eval: Cemini Multi-Wiki Link & Image Evaluation v10.14 (2026-11-29)
 #
-# Operator priority (2026-10-05): Atto = #1 · GuruWatcher + Basgiath = #2 (co-primary) · CeminiDFS = #3 · CeminiParlays = #4 · then wikis.
-# Basgiath registered 2026-10-04: Minecraft Bedrock add-on, fan project, MCPEDL + CurseForge.
-# Poker arena retired 2026-09-13. TipDrop / David kit briefs retired 2026-08-05.
+# Operator priority (v10.14, 2026-11-29):
+#   #1 Atto · Collectibles · FlavorOrigins · seo-pulse  (co-equal)
+#   #2 CeminiDFS · CeminiParlays                        (peers)
+#   #3 and behind: Game-Time · GuruWatcher · local-abliterated-lab · family-tree
+#
+# RETIRED — never score, never stage a brief, never invent a fit:
+#   Basgiath (2026-11-29) · xsp-killer · world-cup-bot · wc-ticket-monitor ·
+#   TipDrop / David kit (2026-08-05) · poker-arena (2026-09-13) · PM LP canary
+#
+# Gate #2 from v10.14: never stage a per-URL brief. Append winners to one
+# rollup per project: briefs/<project>-upgrade-queue.md, ranked by ROI.
 
 default_posture: wiki-only
 
@@ -38,14 +46,69 @@ projects:
       - "Minecraft / Bedrock content (→ basgiath briefs)"
       - "Godot/RTS/game-dev content unless castle-sim explicitly reopened"
 
+  collectibles:
+    label: "Collectibles — trading card valuation, grading EV and liquidation"
+    code_root: "../collectibles"
+    wiki: "@osint-wiki/concepts/collectibles-liquidation-pipeline.md"
+    brief_dir: "../collectibles/briefs"
+    scp_target: null
+    co_primary: true
+    priority_rank: 1
+    primary_goal: "2027 NJ collection liquidation net proceeds + grading EV (PSA/BGS/CGC bulk ROI, raw-vs-graded spread) with vision/OCR bulk cataloging"
+    steal_from:
+      - "Card OCR and vision identification; condition and centering pre-grade scoring"
+      - "eBay / 130point / CardLadder / TCGplayer sold-comp ingestion"
+      - "Pop report analytics and raw-vs-graded spread modelling"
+      - "Bulk inventory manifest and consignment routing"
+    skip_brief_if:
+      - "Blind-comp auto-listing without verification (human gate on high-value routing)"
+      - "Any dependency outside Python 3.12 stdlib for the shipped core"
+
+  flavororigins:
+    label: "FlavorOrigins / terroirkit — static-first culinary and beverage terroir atlases"
+    code_root: "../Atlas101"
+    wiki: "@osint-wiki/concepts/atlas-engine.md"
+    brief_dir: "../Atlas101/briefs"
+    scp_target: null
+    co_primary: true
+    priority_rank: 1
+    primary_goal: "Ship cartridges on flavororigins.com — #1 Spirits live, #2 Spices 8 Dec 2026, #3 Coffee and Tea 15 Dec 2026 — with ad-free monetization and high-Information-Gain programmatic publishing"
+    steal_from:
+      - "Astro SSG, MapLibre GL JS + PMTiles vector cartography, Cloudflare build-tiles"
+      - "Permissive GIS/agronomy/chemistry datasets only (CC0 / CC BY 4.0 / MIT / Apache-2.0)"
+      - "FSRS spaced-repetition study engines; sensory and flavour-wheel visualization"
+      - "Prodigi print-on-demand map prints; curated book and equipment affiliate conversion"
+      - "Zod depth gates and IndexNow for programmatic publishing"
+    skip_brief_if:
+      - "Any GPL / AGPL / ODbL / CC BY-SA code, tile, or boundary dataset (zero-copyleft is absolute)"
+      - "Thin or templated AI slop that fails the Information Gain and Zod depth gates"
+
+  seo-pulse:
+    label: "seo-pulse — automated multi-site SEO telemetry and action-ticket pipeline"
+    code_root: "../seo-pulse"
+    wiki: "@seo-wiki/concepts/seo-pulse-telemetry-pipeline.md"
+    brief_dir: "../seo-pulse/briefs"
+    scp_target: null
+    co_primary: true
+    priority_rank: 1
+    primary_goal: "Organic search traffic and conversion uplift plus automated weekly SEO triage across youratto.com, guruwatcher.com, outlierweekly.com and flavororigins.com"
+    steal_from:
+      - "GSC / Bing Webmaster / PageSpeed Insights / Cloudflare GraphQL / IndexNow collectors"
+      - "SQLite long-term search history beyond GSC retention; deterministic SEO diffs"
+      - "Technical SEO, GEO and AEO auditing; Core Web Vitals automation"
+      - "Structured data and schema validation; anti-spam programmatic SEO gates"
+    skip_brief_if:
+      - "Any auto-mutation of live DNS, Cloudflare rules, sitemaps or published copy without a human gate"
+      - "Anything that moves API keys or tokens off the laptop"
+
   guruwatcher:
     label: "GuruWatcher — alert-only newsletter parameter watches → Discord"
     code_root: "../GuruWatcher"
     wiki: null
     brief_dir: "../GuruWatcher/briefs"
     scp_target: null
-    co_primary: true
-    priority_rank: 2
+    co_primary: false
+    priority_rank: 3
     primary_goal: "Arm Macro Charts (etc.) price/level watches, reconcile most-recent-wins claims, Discord alert-only on cemini-prod (no orders)"
     steal_from:
       - "Newsletter / Macro Charts claim extract → armed watches (fluid mind, most-recent-wins)"
@@ -60,24 +123,19 @@ projects:
       - "Minecraft / Bedrock content (→ basgiath briefs)"
 
   basgiath:
-    label: "Basgiath — Minecraft Bedrock add-on, Empyrean/dragon-rider theme (fan project)"
+    label: "Basgiath — RETIRED. Do not score or stage briefs."
+    retired: true
+    retired_on: "2026-11-29"
     code_root: "../dragon-rider-map"
-    wiki: "@osint-wiki/concepts/k281-basgiath-wave.md"
-    brief_dir: "../dragon-rider-map/briefs"
+    wiki: null
+    brief_dir: null
     scp_target: null
-    co_primary: true
-    priority_rank: 2
-    primary_goal: "Ship the Basgiath world and add-on to MCPEDL and CurseForge; build an unattended test bench so a release validates without a human clicking through Minecraft"
-    steal_from:
-      - "Bedrock LevelDB NBT read/write for offline inventory and player-state assertions"
-      - "Headless container lifecycle for world-gen, behavior-pack load, and spawn assertions"
-      - "MCP automation over a running Bedrock client for checks a container cannot make"
-      - "Bedrock XUID and Java UUID player-identity rendering for scoreboards and Discord embeds"
-      - "Blockbench 3D typography and isometric tile pipelines for promotional art"
+    co_primary: false
+    priority_rank: 99
+    primary_goal: "Retired under eval v10.14. Minecraft Bedrock / MCPEDL / CurseForge material is never scored or briefed."
+    steal_from: []
     skip_brief_if:
-      - "Monetization of the add-on (this is a non-monetized fan project)"
-      - "Client-modification code, anticheat evasion, or hacked-client tooling — out of scope at every priority"
-      - "Generic Bedrock or Mojang platform news with no test-bench, distribution, or content hook"
+      - "Everything — this project is retired"
 
   ceminidfs:
     label: "CeminiDFS — DIY NFL projection pipeline (FanDuel-primary)"
@@ -86,7 +144,7 @@ projects:
     brief_dir: "../CeminiDFS/briefs"
     scp_target: null
     co_primary: true
-    priority_rank: 3
+    priority_rank: 2
     primary_goal: "NFL DFS contest ROI + BBM draft copilot — projection/lineup/sim only"
     steal_from:
       - "nflverse PBP → volume/usage/stat projection layers"
@@ -107,7 +165,7 @@ projects:
     brief_dir: "../CeminiParlays/briefs"
     scp_target: null
     co_primary: true
-    priority_rank: 4
+    priority_rank: 2
     primary_goal: "Rank operator-typed Hard Rock (etc.) parlay / SGP tickets vs displayed American; pick'em second profile; no scrape / no auto-submit"
     steal_from:
       - "Same-game parlay / SGP EV vs displayed American"
@@ -120,7 +178,9 @@ projects:
       - "Poker arena / GTO solver (product retired 2026-09-13)"
 
   xsp-killer:
-    label: "XSP killer bot — Robinhood long-call lanes A/B"
+    label: "XSP killer bot — RETIRED 2026-11-29. Do not score or stage briefs."
+    retired: true
+    retired_on: "2026-11-29"
     code_root: null
     wiki: "@osint-wiki/concepts/xsp-lane-trading-framework.md"
     brief_dir: "briefs"
@@ -143,7 +203,7 @@ projects:
     brief_dir: null
     scp_target: null
     co_primary: false
-    priority_rank: 13
+    priority_rank: 4
     primary_goal: "Archival depth 1500s–present; jure sanguinis document chains; brick-wall breakthroughs (private — no prod scp; no Atto fixtures)"
     steal_from:
       - "Private town sprints, pedigree digs, living-person vitals (Desktop/family only)"
@@ -156,7 +216,9 @@ projects:
       - "Godot/RTS/game-dev content unless castle-sim explicitly reopened"
 
   wc-ticket-monitor:
-    label: "wc-ticket-monitor — FIFA WC26 knockout ticket price alerts"
+    label: "wc-ticket-monitor — RETIRED 2026-11-29. Do not score or stage briefs."
+    retired: true
+    retired_on: "2026-11-29"
     code_root: "../projects/wc-ticket-monitor"
     wiki: "@osint-wiki/entities/tools/wc-ticket-monitor.md"
     brief_dir: "../projects/wc-ticket-monitor/briefs"
@@ -171,7 +233,9 @@ projects:
       - "Sportsbook wagering lines without physical-ticket resale hook"
 
   pm-kalshi-bot:
-    label: "PM / Kalshi retail bot (exploratory)"
+    label: "PM / Kalshi retail bot — RETIRED 2026-11-29 (PM LP canary retired). Do not score."
+    retired: true
+    retired_on: "2026-11-29"
     code_root: null
     wiki: "@osint-wiki/concepts/polymarket-bot-architecture.md"
     brief_dir: "briefs"
@@ -184,6 +248,25 @@ projects:
     skip_brief_if:
       - "Institutional CeminiSuite Lane A executor unless WC/PM module explicit"
 
+  game-time:
+    label: "Game-Time — single-player Travian / Civ Rev browser strategy game"
+    code_root: "../game-time"
+    wiki: "@game-dev-wiki/concepts/agent-harness-castle-project.md"
+    brief_dir: "../game-time/briefs"
+    scp_target: null
+    co_primary: false
+    priority_rank: 3
+    primary_goal: "Commercial single-player browser/Steam SKU — deterministic tick simulation, hex/tile procgen, AI faction opponents"
+    steal_from:
+      - "Browser/TS game engines and deterministic tick/sim cores"
+      - "4X and grand-strategy AI (utility AI, GOAP, MCTS)"
+      - "Hex/tilemap procgen (noise, WFC, Voronoi); economy and combat balancing harnesses"
+      - "Pixel/sprite tooling and web-to-desktop packaging"
+    skip_brief_if:
+      - "Any GPL / AGPL code or viral asset licence in the shipped build"
+      - "Travian Games GmbH or Firaxis trademarked names, logos, or ripped assets"
+      - "Server-multiplayer scope — this is single-player offline-first"
+
   local-abliterated-lab:
     label: "Local abliterated AI lab — authorized pentest assist / operator lab"
     code_root: "../Cybersecurity wiki"
@@ -191,7 +274,7 @@ projects:
     brief_dir: "../Cybersecurity wiki/briefs"
     scp_target: null
     co_primary: false
-    priority_rank: 14
+    priority_rank: 4
     primary_goal: "Local low-refusal / abliterated LLM stack + owned whitehat lab + harness wiring — friend/operator lab playbook; never TipDrop kit"
     steal_from:
       - "Abliterated / low-refusal open-weight LLMs for authorized pentest assist (Ollama/vLLM/llama.cpp/MLX)"

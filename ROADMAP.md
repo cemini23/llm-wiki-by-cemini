@@ -11,7 +11,8 @@ History before 2026-11-16 is in `docs/archive/ROADMAP_ARCHIVE_2026-11-16.md`.
 - **Uncapped discovery, one queue file per project.** Any number of `Integrate`/`Extract` winners per batch. Never a per-URL brief; append to `briefs/<project>-upgrade-queue.md`, ranked by ROI.
 - **Harness is frozen during link evaluations.** No harness edits while an eval batch runs.
 - **Boundary:** no install, no clone, no scrape, no trade, no xsp/pm scp, no route swap, never auto-arm.
-- **Priority stack:** #1 Atto · Collectibles · Game-Time (co-equal). #2 CeminiDFS · CeminiParlays. #3 GuruWatcher · Basgiath.
+- **Priority stack (v10.14, 2026-11-29):** #1 Atto · Collectibles · FlavorOrigins · seo-pulse (co-equal). #2 CeminiDFS · CeminiParlays (peers). #3 and behind: Game-Time · GuruWatcher · local-abliterated-lab · family-tree.
+- **Retired, never score:** Basgiath · xsp-killer · world-cup-bot · wc-ticket-monitor · TipDrop · poker-arena · PM LP canary.
 
 Last updated: 2026-11-29.
 
@@ -35,14 +36,22 @@ Last updated: 2026-11-29.
 1. Build the labelled set before evaluating a ninth crawler.
 2. Keep AGPL tools out of the shipped bundle.
 
-### Game-Time
+### FlavorOrigins / terroirkit
 
-**Current:** `~/Projects/game-time` does not exist. Three Travian documents are the whole project: design brief, architecture spec, deep research. The design brief calls the spec "a two-year scope presented as four phases". A first milestone must contain an AI opponent.
+**Current:** Production, not specification. Three cartridges on `flavororigins.com` under `terroirkit.dev`: Astro SSG, MapLibre GL JS plus PMTiles, Python GIS compiler, Cloudflare build-tiles, Zod depth gates, IndexNow. Cartridge #1 Spirits is **live**. See the Atlas Engine detail under Priority #3 infrastructure.
 
 **Next:**
-1. Pick one milestone with an AI warlord in it, and scope only that.
-2. Create the repo and the milestone spec.
-3. Scaffold the slice harness.
+1. Ship Cartridge #2 Spices on 8 December 2026.
+2. Ship Cartridge #3 Coffee and Tea on 15 December 2026.
+3. Resolve the 305-versus-300 expression gap before the Spices build is tagged.
+
+### seo-pulse
+
+**Current:** Automated multi-site SEO telemetry and a deterministic action-ticket pipeline across `youratto.com`, `guruwatcher.com`, `outlierweekly.com` and `flavororigins.com`. Python 3.12, SQLite search history that outlives GSC retention, GSC/Bing/PSI/Cloudflare/IndexNow collectors, macOS launchd weekly scheduler, Markdown tickets into each project's upgrade queue.
+
+**Next:**
+1. Point the ticket output at the four v10.14 upgrade queues.
+2. Keep it read-only: no DNS, Cloudflare rule, sitemap or page-copy mutation without a human gate.
 
 ## 3. Priority #2
 
@@ -68,7 +77,7 @@ Last updated: 2026-11-29.
 ## 4. Priority #3 and infrastructure
 
 - **GuruWatcher** — Alert-only, 15-minute timer on egress-fi. GW-06 (HTML cleaning turns `VIX < 20` into `VIX 20`) is data corruption and is still unfixed. A silent 2-hour outage on 2026-11-05 means "enabled" is not "ran". CPI-surprise direction is regime-dependent: the equity reaction to a positive surprise flipped sign after 2020 because shocks became supply-driven. Equity vol also rose while FX vol stayed flat. The Wu Blockchain October TradFi perps report is the first data series on stock and commodity perpetuals on crypto venues, with cross-venue funding gaps up to 2.9 points.
-- **Basgiath** — Waiting on `/seo geo` and `/seo agentic` passes. No code lane active.
+- **Game-Time** — `~/Projects/game-time` does not exist. Three Travian documents are the whole project. The design brief calls the spec "a two-year scope presented as four phases". A first milestone must contain an AI opponent. **Demoted from co-equal #1 to behind #1–#2 under v10.14.**
 - **OSINT Wiki** — Eight domains in one public repo since 2026-10-14. Inbox empty after the 2026-11-29 ingest of 36 sources. Lint reads 0 hard errors as of 2026-11-29. Four consecutive waves have run with zero duplicates since the index fix.
 - **Atlas Engine** — `terroirkit.dev`: one engine (Astro SSG + MapLibre + PMTiles, 15 MiB cap per cartridge) with three cartridges on `flavororigins.com`. **Production, not specification.** Verified counts, each from its own document:
   - **#1 Spirits `/spirits/` — live.** Cocktail canon **242** verified recipes including all **102** IBA official (34/34/34), 149 ingredient slugs, 27 countries. European regulatory archive **115** (51 Italian, 17 French, 14 Iberian, 33 Alpine/Central/Eastern/Aegean). Fortified-wine bridge 65 plus 24 clauses. Global traditional 60 over 45 territories. Expansion pack 120 (46 whisky, 74 digestifs).
