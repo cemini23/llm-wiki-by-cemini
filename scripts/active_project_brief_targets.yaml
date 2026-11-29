@@ -49,7 +49,7 @@ projects:
   collectibles:
     label: "Collectibles — trading card valuation, grading EV and liquidation"
     code_root: "../collectibles"
-    wiki: "@osint-wiki/concepts/collectibles-liquidation-pipeline.md"
+    wiki: "@osint-wiki/concepts/card-comps-and-grading-option-value.md"
     brief_dir: "../collectibles/briefs"
     scp_target: null
     co_primary: true

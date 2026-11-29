@@ -206,20 +206,9 @@ queries:
     query: 'DFS ownership projection calibration Stokastic OR FantasyLabs OR pydfs lineup optimizer MME'
     category: news
 
-  - cluster: wc-ticket-resale
-    wikis: [gambling]
-    query: '"World Cup 2026" knockout ticket resale OR StubHub OR Viagogo OR FIFA official resale price'
-    category: news
-
-  - cluster: wc-ticket-monitor-sources
-    wikis: [gambling]
-    query: 'TicketWave OR "The Great Reviewer" FIFA World Cup ticket tracker secondary market API'
-    category: news
-
-  - cluster: wc-fifa-ticket-policy
-    wikis: [gambling]
-    query: 'FIFA World Cup 2026 ticket resale policy official exchange knockout round pricing'
-    category: news
+  # wc-ticket-resale / wc-ticket-monitor-sources / wc-fifa-ticket-policy removed
+  # 2026-11-29: wc-ticket-monitor is retired under eval v10.14. The FIFA WC26
+  # window closed and nothing scored these clusters.
 
 monokern_pipeline:
   enabled: true
