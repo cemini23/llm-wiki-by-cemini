@@ -41,16 +41,16 @@ related:
   - @ccc-wiki/entities/tools/inference-optimisation-skill.md
   - @image-gen-wiki/entities/models/minimax-h3-pose-transfer-lora.md
   - @cybersecurity-wiki/concepts/indirect-prompt-injection-boundary.md
+  - entities/tools/geo-sleuth.md
+  - entities/tools/xerj.md
+  - sources/2026-11-29-deep-research-multi-wiki-batch-link-eval.md
+  - @ccc-wiki/concepts/agent-harness-patterns-2026-11.md
+  - @cybersecurity-wiki/concepts/automotive-can-bus-toolchain.md
+  - @image-gen-wiki/entities/tools/video-explainer.md
+  - @game-dev-wiki/entities/tools/daisy.md
 updated: 2026-11-24
 maturity: draft
 ---
-Raised by the two 2026-11-16 Deep Research batches, which together graded 16 winners
-out of 40 URLs. Extended by the 2026-11-17 batch, where the freeze produced zero
-winners and a dead-link verdict proved to be wrong, and by the 2026-11-24 batch, where
-the same false-UNAVAILABLE error repeated.
-
-## Narrative
-
 The evaluation report is evidence. It is not an approval. Four gates stand between a
 tier and a queued item.
 

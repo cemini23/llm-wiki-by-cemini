@@ -10,11 +10,11 @@ related:
   - "@image-gen-wiki/entities/models/minimax-h3-pose-transfer-lora.md"
   - "@cybersecurity-wiki/concepts/indirect-prompt-injection-boundary.md"
   - "@cybersecurity-wiki/concepts/open-weight-abliterated-models-2026-11.md"
+  - sources/2026-11-29-deep-research-multi-wiki-batch-link-eval.md
 updated: 2026-11-26
 maturity: draft
 read_status: skimmed
 ---
-
 ## Raw Concept
 
 - **Title:** Cemini Multi-Wiki Batch Audit (batch F)

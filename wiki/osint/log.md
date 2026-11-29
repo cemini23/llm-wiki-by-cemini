@@ -1,3 +1,9 @@
+## [2026-11-29] ingest | Ingest Deep Research batch G under rubric v10.14 (20 URLs, 3 Extract, 0 Integrate)
+
+- @entities/tools/geo-sleuth.md
+- @entities/tools/xerj.md
+- @sources/2026-11-29-deep-research-multi-wiki-batch-link-eval.md
+
 ## [2026-11-26] ingest | Ingest Deep Research batch audit F (20 items: 12 URLs + 8 prompt screenshots; 3 winners)
 
 - @sources/2026-11-26-deep-research-batch-audit.md

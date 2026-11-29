@@ -1,3 +1,7 @@
+## [2026-11-29] ingest | Ingest Deep Research batch G under v10.14 routed to cybersec (2026-11-29)
+
+- @concepts/automotive-can-bus-toolchain.md
+
 ## [2026-11-29] ingest | Latent-in-the-Middle — security of cross-model latent handoff (arXiv:2611.34278)
 
 - New source: @sources/arxiv-cross-model-latent-handoff-chasm-2611.34278.md

@@ -1,3 +1,7 @@
+## [2026-11-29] ingest | Ingest Deep Research batch G under v10.14 routed to ccc (2026-11-29)
+
+- @concepts/agent-harness-patterns-2026-11.md
+
 ## [2026-11-26] ingest | Ingest Deep Research batch audit F routed to ccc (2026-11-26)
 
 - @concepts/multi-agent-framework-landscape-2026-11.md

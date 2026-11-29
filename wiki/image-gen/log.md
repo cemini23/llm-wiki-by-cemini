@@ -1,3 +1,7 @@
+## [2026-11-29] ingest | Ingest Deep Research batch G under v10.14 routed to image-gen (2026-11-29)
+
+- @entities/tools/video-explainer.md
+
 ## [2026-11-26] ingest | Ingest Deep Research batch audit F routed to image-gen (2026-11-26)
 
 - @entities/models/minimax-h3-pose-transfer-lora.md

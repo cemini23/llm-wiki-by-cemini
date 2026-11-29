@@ -1,3 +1,7 @@
+## [2026-11-29] ingest | Ingest Deep Research batch G under v10.14 routed to game-dev (2026-11-29)
+
+- @entities/tools/daisy.md
+
 ## [2026-11-24] ingest | Ingest Deep Research link evaluation batch E routed to game-dev (2026-11-24)
 
 - @entities/tools/autoclip.md

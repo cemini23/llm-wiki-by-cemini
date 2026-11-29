@@ -1478,6 +1478,7 @@ Content-oriented catalog of every page in this wiki. Update on every new page or
 | [Agent runtime tooling, November 2026 — SRE, tenant isolation, and prompt-enforced boundaries](concepts/agent-runtime-tooling-2026-11.md) | (added by wiki_finalize_batch) | draft |
 | [Multi-agent framework landscape, November 2026 — why none of them fit](concepts/multi-agent-framework-landscape-2026-11.md) | (added by wiki_finalize_batch) | draft |
 | [Evidence discipline in agent prompts — what six teardowns actually contain](concepts/prompt-engineering-evidence-discipline.md) | (added by wiki_finalize_batch) | draft |
+| [Agent harness patterns, November 2026 — port discipline, policy layers, and CPU inference](concepts/agent-harness-patterns-2026-11.md) | (added by wiki_finalize_batch) | draft |
 
 ## Sources
 
