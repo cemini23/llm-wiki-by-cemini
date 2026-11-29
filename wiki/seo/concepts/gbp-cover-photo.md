@@ -30,13 +30,30 @@ The article gives only this short list. It does not describe the save or confirm
 
 | Rule | Detail |
 |------|--------|
-| Dimensions | 1332 x 750 px (figure credited in a comment to Ben Fisher) |
+| Dimensions | 1332 x 750 px (figure credited in a comment to Ben Fisher) — **third-party figure, not Google-documented** |
 | Layout | Must look good in both landscape and a square layout |
 | Subject position | Keep most of the image in the top half, not the bottom half |
 | Framing | A close-up with little background detail |
 | Content | An exterior image is generally better for the algorithm |
 
-The article states no file format and no file-size limit. `[OPEN QUESTION 2026-11-29]`: confirm the current accepted formats and any size cap in the GBP help center before publishing a checklist.
+### Documented Google specifications
+
+Checked against Google's own help pages on 2026-11-29. `[CONFIRMED]`
+
+| Field | Value |
+|-------|-------|
+| Formats | JPG or PNG |
+| File size | 10 KB minimum, 5 MB maximum |
+| Recommended resolution | 720 x 720 px |
+| Minimum resolution | 250 x 250 px |
+| Quality | In focus, well lit, no excessive filters or AI alteration |
+| Source | `[Source: https://support.google.com/business/answer/6123536?hl=en (retrieved 2026-11-29)]` |
+
+**There is no documented cover-photo size.** Google's page describes business photos in general and does not mention cover photos at all. The 1332 x 750 figure above comes from the article, and no Google document states it.
+
+`[TENTATIVE]` Third-party guides converge on **1024 x 576 (16:9)** for cover photos, sometimes 1200 x 675 or 1920 x 1080. Several of those pages say themselves that this is convention rather than documentation. Treat any specific cover aspect ratio as convention, not as a requirement.
+
+The practical rule: meet the documented general specs, and design for a square crop because Google displays the image in more than one shape.
 
 **Why Google may not show your photo.** Google picks the image that appears in the 3-pack and on the listing. The picks are not fully under owner control:
 

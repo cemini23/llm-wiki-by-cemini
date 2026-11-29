@@ -133,7 +133,7 @@ It is a clean example of a domain-agnostic product with typed primitives and lic
 
 Seven operator documents landed on 2026-11-29. They are production build artefacts for the three cartridges, not new specifications. Each count below is taken from its own document.
 
-| Artefact | Cartridge | Verified count | Launch | Source |
+| Artefact | Cartridge | Dataset count | Launch | Source |
 |---|---|---|---|---|
 | Verified Global Cocktail Canon | #1 Spirits | 242 recipes, incl. all 102 official IBA (34/34/34) | — | Cocktail Canon.docx |
 | European regional spirits regulatory archive | #1 Spirits | 115 expressions: 51 Italian, 17 French, 14 Iberian, 33 Alpine/Central/Eastern/Aegean | — | European Regulatory.docx |
@@ -143,9 +143,13 @@ Seven operator documents landed on 2026-11-29. They are production build artefac
 | Spice primary-source backfill | #2 Spice | 35 PENDING_SOURCING closed, 10 PARTIAL_VERIFIED closed, 32 of 35 arcs geocoded, 35 blend profiles, 4 comparison pairs | 8 December 2026 | Spice Primary Backfill.docx |
 | Coffee and tea schema backfill | #3 Coffee and Tea | 60 v1 expressions closed, 30 milestones geocoded, 30 compositions calibrated, 40 net-new (60 to 100) | 15 December 2026 | Coffee & Tea Atlas Backfill.docx |
 
-The cocktail canon supersedes the earlier 112-cocktail figure; the current count is 242. The spice cartridge launches 8 December 2026; the coffee-tea cartridge launches 15 December 2026. [Sources: the seven documents above]
+The spice cartridge launches 8 December 2026; the coffee-tea cartridge launches 15 December 2026. [Sources: the seven documents above]
 
-**One unresolved count.** The 2026-11-29 expansion pack is written against the 185-expression baseline, so 185 + 120 predicts 305 expressions, but the verified 2026-11-26 build reports 300. The 5-expression difference is not explained. `[OPEN QUESTION 2026-11-29]`
+**Dataset count is not build count.** The column above records what each document *delivers*, which is not what the site currently *serves*. The verified 2026-11-26 build reports **300 expressions and 112 cocktails** (see the verified build state above). The canon delivers 242 recipes; that does not mean 242 are live. The same distinction applies to every row.
+
+**One count corrected (2026-11-29).** An earlier revision of this page compared the 11-29 expansion pack against a 185-expression baseline and reported an unexplained 305-vs-300 gap. **The baseline was two sources stale.** 185 was the 11-25 proposal. The build is 300 = 65 base + 120 (11-26 pack) + 115 (European archive), so the 11-29 pack projects **300 + 120 = 420**, less duplicates.
+
+Seven of the 120 collide with the 115-entry European archive — IGP/GI name variants and renames — giving a likely **413**. Confirming that needs the 300-expression build export, which is not in the wiki. `[OPEN QUESTION 2026-11-29]` See @sources/atlas-spirits-expansion-research-2026-11-29.md.
 
 ### Open questions
 

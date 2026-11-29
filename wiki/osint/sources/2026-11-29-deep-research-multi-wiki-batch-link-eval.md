@@ -11,6 +11,8 @@ related:
   - "@ccc-wiki/concepts/agent-harness-patterns-2026-11.md"
   - "@game-dev-wiki/entities/tools/daisy.md"
 updated: 2026-11-29
+maturity: draft
+read_status: read
 ---
 
 ## Raw Concept

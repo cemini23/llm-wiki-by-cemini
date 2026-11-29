@@ -41,9 +41,21 @@ The two tracks split 46 (whisky sub-styles) and 74 (digestifs and local spirits)
 
 ### Relationship to the earlier 2026-11-26 pack, and a count discrepancy
 
-A separate 2026-11-26 operator document (`World Spirits Atlas Expansion.docx`) also claimed 120 net-new expressions, but split them across six broad families (whisk(e)y, agave, cane and rum, botanicals, brandies, Asian and grain). This 2026-11-29 pack splits the same total by a different axis: granular whisky sub-styles plus hyper-regional digestifs. The two documents are not the same file.
+A separate 2026-11-26 operator document (`World Spirits Atlas Expansion.docx`) also claimed 120 net-new expressions, but split them across six broad families (whisk(e)y, agave, cane and rum, botanicals, brandies, Asian and grain). The two documents are not the same file.
 
-Both are written against the 185-expression baseline, so 185 + 120 predicts 305 expressions. The verified 2026-11-26 build reports 300. The 5-expression difference is not explained by either document. `[OPEN QUESTION 2026-11-29]` [Sources: World Spirits Atlas Expansion Research.docx; atlas-spirits-expansion-2026-11-26.md; verified build 2026-11-26]
+**They are also not the same set.** An audit on 2026-11-29 compared the two 120-entry lists by identifier and by name and found **no overlap at all**. The packs are therefore additive, not two views of one total. `[TENTATIVE]` — the comparison used the document text; the build export would confirm it.
+
+### Corrected arithmetic (2026-11-29)
+
+An earlier revision of this page said both packs were written against a 185-expression baseline, so 185 + 120 predicts 305 against a build of 300. **That baseline was two sources stale.**
+
+- 185 was the **11-25 proposal**, not the build.
+- The verified 2026-11-26 build is **300 = 65 base + 120 (11-26 pack) + 115 (European regulatory archive)**.
+- The 11-29 pack therefore projects **300 + 120 = 420** expressions, before de-duplication.
+
+Seven of the 120 appear to collide with the 115-entry European archive: IGP/GI name variants of the same product (Pacharán Navarro, Orujo de Galicia, Hierbas Ibicencas, Crème de Cassis de Dijon), and renames (Basque Herbal Liqueur / Izarra, Medronho do Algarve / Aguardente de Medronho, Ginjinha Lisbon / Ginja de Óbidos). That gives a likely **413**.
+
+**What would settle it:** the 300-expression build export from `flavororigins`. Without it the seven cannot be confirmed as the complete overlap set. `[OPEN QUESTION 2026-11-29]` [Sources: World Spirits Atlas Expansion Research.docx; atlas-spirits-expansion-2026-11-26.md; European Regional Spirits Regulatory Dataset.docx; verified build 2026-11-26]
 
 ### Regulatory inflection points that govern Track 1
 

@@ -74,24 +74,6 @@ brief_routing_note: |
 # arXiv / research-paper lane — deduped against wiki; PDFs → inbox when NEW
 # Use `arxiv_query` (Atom syntax) for reliable free discovery; `query` stays human-readable.
 paper_queries:
-  - cluster: poker-agent-paper
-    wikis: [gambling]
-    query: "research paper poker reinforcement learning opponent modeling imperfect information game"
-    arxiv_query: '((all:poker OR all:holdem OR all:"texas hold") AND (all:reinforcement OR all:CFR OR all:"opponent modeling" OR all:"imperfect information")) AND (cat:cs.AI OR cat:cs.LG OR cat:cs.GT OR cat:cs.MA OR cat:econ.GN)'
-    category: research paper
-
-  - cluster: poker-mafp-fictitious-play-paper
-    wikis: [gambling]
-    query: "research paper multi-agent fictitious play poker game theory equilibrium learning"
-    arxiv_query: '((all:"fictitious play" OR all:MAFP) AND (all:poker OR all:game OR all:equilibrium OR all:"multi-agent")) AND (cat:cs.AI OR cat:cs.LG OR cat:cs.GT OR cat:cs.MA OR cat:econ.GN)'
-    category: research paper
-
-  - cluster: options-index-paper
-    wikis: [osint]
-    query: "research paper index options LEAPS volatility surface mini-SPX XSP hedging"
-    arxiv_query: '((all:option OR all:options) AND (all:volatility OR all:hedging OR all:LEAPS OR all:"implied volatility")) AND (cat:q-fin.PR OR cat:q-fin.MF OR cat:q-fin.TR OR cat:q-fin.CP OR cat:cs.LG)'
-    category: research paper
-
   - cluster: genealogy-archive-paper
     wikis: [osint]
     query: "research paper genealogy archival handwriting recognition IIIF GEDCOM entity resolution historical records"
@@ -159,31 +141,6 @@ queries:
   - cluster: guruwatcher-newsletter-alerts
     wikis: [osint]
     query: 'newsletter price level watch Discord alert Macro Charts VIX DXY Unusual Whales parameter watch 2026'
-    category: news
-
-  - cluster: poker-arena
-    wikis: [gambling]
-    query: '"dev.fun" OR "arena pokerkit" OR poker agent challenge researcher track heads-up sandbox 2026'
-    category: news
-
-  - cluster: poker-hu-exploit
-    wikis: [gambling]
-    query: 'poker heads-up NLHE opponent modeling exploit LLM agent sandbox benchmark MAFP fictitious play 2026'
-    category: news
-
-  - cluster: poker-verifier-eval
-    wikis: [gambling]
-    query: 'poker AI verifier generator steering multi-axis evaluation imperfect information agent 2026'
-    category: news
-
-  - cluster: pm-kalshi-retail-bot
-    wikis: [osint]
-    query: '"Polymarket" OR "Kalshi" retail bot OR CLOB OR market making OR API trading tutorial'
-    category: news
-
-  - cluster: xsp-options
-    wikis: [osint]
-    query: 'XSP OR "Mini SPX" options LEAPS OR index call hedge Robinhood OR Cboe mini options'
     category: news
 
   - cluster: family-tree-genealogy

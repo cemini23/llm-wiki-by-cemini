@@ -5,6 +5,7 @@ related:
   - "@osint-wiki/sources/2026-11-29-deep-research-multi-wiki-batch-link-eval.md"
   - "@osint-wiki/concepts/agent-link-evaluation-gates-v1013.md"
 updated: 2026-11-29
+maturity: draft
 ---
 ## Raw Concept
 
