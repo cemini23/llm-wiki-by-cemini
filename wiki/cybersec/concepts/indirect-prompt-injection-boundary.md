@@ -5,7 +5,9 @@ related:
   - "@osint-wiki/sources/2026-11-26-deep-research-batch-audit.md"
   - "@osint-wiki/concepts/agent-link-evaluation-gates-v1013.md"
   - "@ccc-wiki/concepts/prompt-engineering-evidence-discipline.md"
-updated: 2026-11-26
+  - concepts/cross-model-latent-handoff-security.md
+  - sources/arxiv-cross-model-latent-handoff-chasm-2611.34278.md
+updated: 2026-11-29
 ---
 
 ## Raw Concept

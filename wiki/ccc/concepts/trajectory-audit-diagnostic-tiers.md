@@ -7,7 +7,8 @@ related:
   - concepts/trajectory-driven-safety-harness-evolution.md
   - concepts/agent-trace-tampering-audit-gap.md
   - concepts/tracekit-tamper-evident-agent-audit.md
-updated: 2026-11-14
+  - concepts/agent-trace-debugging-gap.md
+updated: 2026-11-29
 ---
 
 ## Raw Concept

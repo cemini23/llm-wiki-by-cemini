@@ -4,6 +4,10 @@ type: concept
 tags: [llm-security, jailbreak, safety-training, evaluation]
 keywords: [AttackSHAP, A-MESS, ASR vs utility, red-team data selection]
 related:
+  - sources/arxiv-cross-model-latent-handoff-chasm-2611.34278.md
+  - concepts/cross-model-latent-handoff-security.md
+  - sources/arxiv-vulnsafe-relational-safety-2611.34819.md
+  - concepts/vulnerability-aware-relational-safety.md
   - concepts/llm-adversarial-fuzzing.md
   - concepts/quantized-llm-jailbreak-defense-atlas.md
   - sources/arxiv-2610-01058-momat-quantized-llm-jailbreak-defense.md
@@ -14,7 +18,7 @@ related:
   - concepts/ai-for-cybersecurity.md
 maturity: draft
 created: 2026-07-21
-updated: 2026-10-09
+updated: 2026-11-29
 ---
 
 ## Relations

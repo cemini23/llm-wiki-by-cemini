@@ -53,13 +53,14 @@ related:
   - sources/arxiv-2611-26617-one-prior-two-dynamics-latent-action.md
   - concepts/audio-grounded-dialogue-recinematography.md
   - sources/arxiv-2611-33147-one-take-many-cameras-recinematography.md
+  - sources/arxiv-2611-34944-anycam-anchor-camera-video-generation.md
 title: Camera-Controlled Video Generation
 type: concept
 tags: [concept, video-generation, camera-control, 6-dof, conditioning]
 keywords: [camera control, 6-DoF camera trajectory, Plucker coordinates, Plucker mixing, UCPE, dual-branch camera control, metric-scale camera pose, camera conditioning, temporal VAE stride, revisit trajectory]
 maturity: draft
 created: 2026-05-16
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 
 ## Relations
@@ -77,3 +78,5 @@ Stub created during the cross-wiki ingest of NVIDIA's SANA-WM paper (@sources/sa
 **2026-07-02 additions:** **RayPE** (@concepts/ray-space-positional-encoding-video.md) injects Plücker rays directly into Wan2.2 self-attention Q/K (zero-init). **UCM** (@concepts/ucm-time-aware-pe-warping-world-models.md) warps 3D PEs of memory frames for world-model revisit consistency.
 
 **2026-07-04 addition:** **QWERTY** (@concepts/query-warped-video-motion-control.md) is the inference-time branch of the same camera-control story: derive optical flow from depth + camera pose, then warp semantic query channels during early denoising instead of training a camera-control module.
+
+**2026-11-29 addition — AnyCam: the anchor object as camera.** AnyCam (@sources/arxiv-2611-34944-anycam-anchor-camera-video-generation.md) replaces both camera parameters and warped geometry with a reconstructed anchor object. The user picks an object; SAM 3D reconstructs it; the mesh is rendered along the target trajectory. That rendering is the camera signal. It is scale-aware (the anchor sets scale), view-complete (the mesh has a back side), and object-relative (orbits are specified against the object). The H-Concat layout keeps source and target as separate tokens at the same time index, so the model streams. This is a third camera representation alongside the parameter and depth-warp families. It suits object-centric moves, not head motion, because the anchor cannot be a person.

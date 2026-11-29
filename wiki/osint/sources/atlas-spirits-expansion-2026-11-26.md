@@ -3,7 +3,8 @@ title: "World Spirits Atlas expansion — 120 net-new expressions and 85 cocktai
 type: source
 related:
   - concepts/atlas-engine.md
-updated: 2026-11-26
+  - sources/atlas-spirits-expansion-research-2026-11-29.md
+updated: 2026-11-29
 read_status: skimmed
 maturity: draft
 ---

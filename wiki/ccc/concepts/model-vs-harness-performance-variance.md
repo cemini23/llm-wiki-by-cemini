@@ -9,7 +9,10 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-25-ainews-math-proofs-are-landing-faster-than-we-ca.md
   - concepts/agent-harness-operational-definition.md
   - concepts/model-harness-six-responsibilities.md
-updated: 2026-11-26
+  - sources/arxiv-coding-agents-over-edit-2611.34875.md
+  - concepts/coding-agent-over-edit-necessity.md
+  - sources/newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market.md
+updated: 2026-11-29
 maturity: draft
 ---
 

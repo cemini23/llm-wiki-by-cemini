@@ -4,6 +4,12 @@ type: entity
 tags: [entity, platform, sportsbook, dfs, us-legal, nfl]
 keywords: [fanduel, fd, sportsbook, dfs, nfl-gpp, half-ppr, showdown]
 related:
+  - sources/operator-dfs-salaries-2026-11-29.md
+  - sources/operator-fd-lineups-2026-11-26.md
+  - sources/operator-fd-lineups-2026-11-29.md
+  - sources/operator-blank-template-2026-11-26.md
+  - sources/operator-blank-template-2026-11-29.md
+  - concepts/dfs-lineup-portfolio-recap.md
   - entities/platforms/draftkings.md
   - entities/platforms/hard-rock-bet.md
   - concepts/sports-betting-fundamentals.md
@@ -40,7 +46,7 @@ related:
   - sources/web-sportsbookreview-hard-rock-bet-2026-06-20.md
 maturity: validated
 created: 2026-05-31
-updated: 2026-10-25
+updated: 2026-11-29
 ---
 
 ## Relations

@@ -5200,3 +5200,52 @@ New entities:
 | [fanduel](entities/platforms/fanduel.md) | Contest export shape, 51-rows-per-game slate check, injury token is a third read not a status feed. | draft |
 
 Updated concepts: [atlas-engine](concepts/atlas-engine.md) (three cartridges, per-cartridge scale, licence corroboration), [operator-nfl-slate-packet-workflow](concepts/operator-nfl-slate-packet-workflow.md) (two new transferable rules), [asia-tokenisation-and-exchange-policy-2026-11](concepts/asia-tokenisation-and-exchange-policy-2026-11.md) (operator voice), [ai-industry-trends-2026](concepts/ai-industry-trends-2026.md), [rough-log-normal-volatility](concepts/rough-log-normal-volatility.md), [local-stochastic-volatility-calibration](concepts/local-stochastic-volatility-calibration.md), [tokenized-us-equities-onchain-basis-trade](concepts/tokenized-us-equities-onchain-basis-trade.md).
+
+## Ingest 2026-11-29 (Atlas backfill wave, special-situations method note, 4 newsletters)
+
+Twelve sources: seven Atlas build artefacts, one live special-situations note (method only), and four newsletters. The Atlas material fills the content shelves for the 8 December spice and 15 December coffee-tea launches.
+
+New sources — Atlas build artefacts:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [cocktail canon](sources/atlas-spirits-cocktail-canon-2026-11-29.md) | 242 verified recipes, all 102 official IBA (34/34/34), 149 ingredient slugs; supersedes the 112 figure. | draft |
+| [European spirits regulatory](sources/atlas-spirits-european-regulatory-2026-11-29.md) | 115 expressions: 51 IT, 17 FR, 14 Iberian, 33 Alpine/Central/E/E-Aegean; four regulatory distinctions. | draft |
+| [fortified and aromatized wine](sources/atlas-spirits-fortified-wine-2026-11-29.md) | 65 expressions, 24 clauses; three-way legal split; four 2022–2026 overhauls. | draft |
+| [global traditional spirits](sources/atlas-spirits-global-traditional-2026-11-29.md) | 60 expressions over 45 territories; ABV variance as a proxy for formalisation. | draft |
+| [spirits expansion research](sources/atlas-spirits-expansion-research-2026-11-29.md) | 120 net-new: 46 whisky sub-styles + 74 digestifs; 185+120 vs 300 build gap noted. | draft |
+| [spice primary backfill](sources/atlas-spice-primary-backfill-2026-11-29.md) | 35 PENDING + 10 PARTIAL closed; 32 arcs, 35 blends, 4 pairs; 8 Dec launch; ASTA 21.3. | draft |
+| [coffee-tea backfill](sources/atlas-coffee-tea-backfill-2026-11-29.md) | 60 v1 closed, 30 milestones, 30 compositions, 40 net-new to 100; 15 Dec launch. | draft |
+
+New sources — special situations:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Pale Capital ACCH method note](sources/pale-capital-acch-thesis-update-2026-11-27.md) | Method only: forced seller vs recovery, evidence standard, confirmation vs tape noise; trade specifics withheld. | draft |
+
+New sources — newsletters:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [klement family 2026-11-27](sources/substack-rss-klement-2026-11-27-family-what-is-it-good-for.md) | Children lower economic/leisure, raise health/friendship satisfaction; religion lifts only friendship. | draft |
+| [wublock weekly 2026-11-27](sources/substack-rss-wublock-2026-11-27-wublockchain-weekly-uk-plans-to-bar-cex-executed.md) | UK FCA DeFi line, BTC reserve bill, ECB tokenized collateral, CFTC rule to OIRA (44 AGs), HK CARF. | draft |
+| [wublock projects 2026-11-28](sources/substack-rss-wublock-2026-11-28-weekly-project-updates-layerzero-launches-mainne.md) | L2 fees $150m→$630k; post-quantum track; OKXICE day-one 93% one wallet. | draft |
+| [wublock Asia 2026-11-29](sources/substack-rss-wublock-2026-11-29-asias-weekly-top10-crypto-news-japans-fsa-propos.md) | Japan FSA DeFi responsibility, Korea FSC disclosure, HK SFC 18 tokenized products at $1.3bn. | draft |
+
+New concepts:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [life-satisfaction-decomposition](concepts/life-satisfaction-decomposition.md) | Split a single happiness number into domains; offsets become visible. | draft |
+| [post-quantum-crypto-migration-2026](concepts/post-quantum-crypto-migration-2026.md) | Base, Stellar and Ethereum Foundation move on post-quantum; AI risk ranked above quantum. | draft |
+| [l2-fee-collapse-eth-value-capture-2026](concepts/l2-fee-collapse-eth-value-capture-2026.md) | L2 volume up 8x, mainnet settlement fees down ~240x; usage decoupled from revenue. | draft |
+| [special-situations-dislocation-thesis](concepts/special-situations-dislocation-thesis.md) | Forced seller vs recovery; write the scorecard before the chart; noise vs confirmation. | draft |
+| [defi-access-regulation-2026-11](concepts/defi-access-regulation-2026-11.md) | UK restricts the venue, Japan locates the responsible party, EU widens tokenized collateral. | draft |
+
+New entities:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [accendra-health](entities/companies/accendra-health.md) | ACCH listing history and structure; no price, share or position data. | draft |
+
+Updated concepts: [atlas-engine](concepts/atlas-engine.md) (2026-11-29 backfill wave and counts table), [asia-tokenisation-and-exchange-policy-2026-11](concepts/asia-tokenisation-and-exchange-policy-2026-11.md) (Japan/Korea/Hong Kong late-November), [prediction-market-regulation-2026](concepts/prediction-market-regulation-2026.md) (rule to OIRA, 44 state AGs), [tokenized-us-equities-onchain-basis-trade](concepts/tokenized-us-equities-onchain-basis-trade.md) (OKXICE one-wallet concentration).

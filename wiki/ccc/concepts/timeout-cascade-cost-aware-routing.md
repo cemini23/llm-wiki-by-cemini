@@ -13,7 +13,9 @@ related:
   - concepts/frontier-led-slm-delegation.md
   - sources/arxiv-delegent-multi-agent-harness-cost-2611.33098.md
   - sources/arxiv-control-flow-tax-decision-routing-2611.32365.md
-updated: 2026-11-25
+  - concepts/budget-aware-multi-agent-routing.md
+  - sources/arxiv-meterrouter-budget-aware-routing-2611.34327.md
+updated: 2026-11-29
 maturity: draft
 ---
 

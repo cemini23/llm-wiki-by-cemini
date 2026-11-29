@@ -11,6 +11,8 @@ related:
   - concepts/bounded-self-refinement-vs-rsi-taxonomy.md
   - concepts/phase1-adopt-wire.md
   - briefs/2026-09-03_ccc-k337-k341-sip-ready.md
+  - concepts/harness-repair-skill-consolidation.md
+  - sources/arxiv-roboevo2-harness-policy-co-evolution-2611.34675.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"

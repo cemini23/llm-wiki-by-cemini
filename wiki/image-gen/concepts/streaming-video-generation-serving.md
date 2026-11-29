@@ -19,9 +19,11 @@ related:
   - concepts/framewise-pixel-space-video-generation.md
   - sources/arxiv-2611-23226-fastframes-interactive-latency-video.md
   - concepts/interactive-latency-autoregressive-video.md
+  - sources/arxiv-2611-34912-livevae-streaming-video-vae.md
+  - concepts/streaming-vae-causal-window-attention.md
 maturity: draft
 created: 2026-06-20
-updated: 2026-11-22
+updated: 2026-11-29
 ---
 
 ## Relations
@@ -54,6 +56,8 @@ Ingest 2026-06-20 from TurboServe (arXiv:2606.19271) — cluster serving for sta
 Reference architecture for **hosted** interactive video products. Single-operator laptop ComfyUI workflows bypass this layer unless scaling a streaming Wan API.
 
 **Latency floor (2026-11-14).** PixVid shows that a serving stack cannot remove one latency source: the model's block size. A four-frame latent forces a control to wait up to three frames before generation starts. With one-frame pixel blocks, the same base model reports 495 ms → 34 ms median control-to-screen latency. Serving optimizes throughput and placement; block size is a model-side choice. See @concepts/framewise-pixel-space-video-generation.md.
+
+**Compute floor on the VAE (2026-11-29).** LiveVAE shows a second model-side cost that serving cannot remove: the video VAE. A streaming decoder with a bounded KV cache makes the encoder 5.2–6.2× and the decoder 3.0–3.3× faster at equal PSNR, with no DiT change. For a streaming session, that raises the achievable chunk rate before any cluster tuning. See @concepts/streaming-vae-causal-window-attention.md.
 
 ## Snippets
 

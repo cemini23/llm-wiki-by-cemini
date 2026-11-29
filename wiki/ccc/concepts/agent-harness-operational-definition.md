@@ -24,9 +24,10 @@ related:
   - sources/arxiv-shellbench-model-vs-harness-2611.32946.md
   - sources/arxiv-lesionagent-training-free-tumor-tracking-2611.27876.md
   - sources/arxiv-ruibench-robot-use-interface-2611.31115.md
+  - sources/arxiv-autorsp-radar-pipeline-agent-2611.34754.md
 maturity: draft
 created: 2026-06-10
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 
 ## Relations

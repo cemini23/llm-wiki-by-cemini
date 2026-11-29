@@ -13,7 +13,14 @@ related:
   - sources/atlas-coffee-specification-2026-11-26.md
   - sources/atlas-coffee-geospatial-inventory-2026-11-26.md
   - sources/atlas-coffee-seo-blueprint-2026-11-26.md
-updated: 2026-11-26
+  - sources/atlas-spirits-cocktail-canon-2026-11-29.md
+  - sources/atlas-spirits-european-regulatory-2026-11-29.md
+  - sources/atlas-spirits-fortified-wine-2026-11-29.md
+  - sources/atlas-spirits-global-traditional-2026-11-29.md
+  - sources/atlas-spirits-expansion-research-2026-11-29.md
+  - sources/atlas-spice-primary-backfill-2026-11-29.md
+  - sources/atlas-coffee-tea-backfill-2026-11-29.md
+updated: 2026-11-29
 ---
 
 ## Raw Concept
@@ -122,6 +129,24 @@ It is a clean example of a domain-agnostic product with typed primitives and lic
 - Code is MIT. Curated data is CC BY 4.0 (`LICENSE`, `DATA_LICENSE`).
 - Mexico: 181 Tequila, 35 Bacanora and 17 Raicilla municipalities, dissolved from HDX ADM2 with INEGI upstream.
 
+### Build artefacts, 2026-11-29 backfill wave
+
+Seven operator documents landed on 2026-11-29. They are production build artefacts for the three cartridges, not new specifications. Each count below is taken from its own document.
+
+| Artefact | Cartridge | Verified count | Launch | Source |
+|---|---|---|---|---|
+| Verified Global Cocktail Canon | #1 Spirits | 242 recipes, incl. all 102 official IBA (34/34/34) | — | Cocktail Canon.docx |
+| European regional spirits regulatory archive | #1 Spirits | 115 expressions: 51 Italian, 17 French, 14 Iberian, 33 Alpine/Central/Eastern/Aegean | — | European Regulatory.docx |
+| Fortified and aromatized wine bridge | #1 Spirits | 65 expressions; 24 legal clauses | — | Fortified Wine.docx |
+| Global traditional and indigenous spirits | #1 Spirits | 60 expressions across 45 territories | — | Global Traditional Spirits.docx |
+| Granular whisky and digestif expansion | #1 Spirits | 120 net-new: 46 whisky sub-styles + 74 digestifs | — | Expansion Research.docx |
+| Spice primary-source backfill | #2 Spice | 35 PENDING_SOURCING closed, 10 PARTIAL_VERIFIED closed, 32 of 35 arcs geocoded, 35 blend profiles, 4 comparison pairs | 8 December 2026 | Spice Primary Backfill.docx |
+| Coffee and tea schema backfill | #3 Coffee and Tea | 60 v1 expressions closed, 30 milestones geocoded, 30 compositions calibrated, 40 net-new (60 to 100) | 15 December 2026 | Coffee & Tea Atlas Backfill.docx |
+
+The cocktail canon supersedes the earlier 112-cocktail figure; the current count is 242. The spice cartridge launches 8 December 2026; the coffee-tea cartridge launches 15 December 2026. [Sources: the seven documents above]
+
+**One unresolved count.** The 2026-11-29 expansion pack is written against the 185-expression baseline, so 185 + 120 predicts 305 expressions, but the verified 2026-11-26 build reports 300. The 5-expression difference is not explained. `[OPEN QUESTION 2026-11-29]`
+
 ### Open questions
 
 - [OPEN QUESTION 2026-11-25] Whether the operator wants this on `ROADMAP.md`.
@@ -150,4 +175,4 @@ This is `[OPEN QUESTION 2026-11-25]`, not a verified fact: no build exists, so t
 
 Roadmap candidate, filed as "Atlas Engine (candidate)" in `ROADMAP.md`. Not routed to Atto, GuruWatcher, Basgiath, CeminiDFS or CeminiParlays. No trading or betting link.
 
-The scope grew on 2026-11-26 from one cartridge to three, plus a 120-expression spirits expansion. The engine and its licence gate are still the transferable part. The spice, coffee and spirits content is still outside the trading and genealogy lanes.
+The scope grew on 2026-11-26 from one cartridge to three, plus a 120-expression spirits expansion. The engine and its licence gate are still the transferable part. The spice, coffee and spirits content is still outside the trading and genealogy lanes. The 2026-11-29 backfill wave fills the content shelves for the 8 December and 15 December launches; it does not change the route.

@@ -45,10 +45,12 @@ related:
   - sources/newsletter-rss-sterling-sky-2026-11-24-how-to-report-a-business-for-fake-google-reviews.md
   - concepts/gbp-business-hours.md
   - concepts/google-review-reporting.md
+  - sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md
+  - concepts/gbp-cover-photo.md
 
 maturity: draft
 created: 2026-05-07
-updated: 2026-11-26
+updated: 2026-11-29
 
 ---
 
@@ -156,6 +158,8 @@ Each shop must have its own GBP listing with its own NAP, its own photos, and it
 **Hours editing (K-new, 2026-11-26).** The hours field has several layers: main hours, category hours, extra hours, and special hours. Only the **main hours** set the open or closed label, and only the main hours change rankings in Sterling Sky's test. Extra hours such as online service hours did not move rankings. Fix the main hours first; the extra layers do not repair a stale main hours field. Full path and the "hours may be incorrect" user-edit risk are at @concepts/gbp-business-hours.md [Source: @sources/newsletter-rss-sterling-sky-2026-11-24-how-to-change-business-hours-on-google-a-step-by.md] `[TENTATIVE]`.
 
 **Review reporting (K-new, 2026-11-26).** A shop can report a review that breaks Google's policy, such as a competitor attack or a review from a person who never visited. The report flow is per review in Maps: three-dot menu, report, pick the reason, submit. The "Business Redressal Complaint Form" does **not** cover reviews. A report is a signal, not a decision, and removals can come in waves. Full policy list and channels are at @concepts/google-review-reporting.md [Source: @sources/newsletter-rss-sterling-sky-2026-11-24-how-to-report-a-business-for-fake-google-reviews.md] `[TENTATIVE]`.
+
+**Cover photo (K-new, 2026-11-29).** The cover photo is the image a listing shows at the top, and Google may use it in the 3-pack. The owner changes it in three steps: open the Business Profile, click the current Cover photo or Logo, then choose a photo. The article's image spec is 1332 x 750 px, must survive a square crop, subject in the top half, and an exterior close-up. Google may still swap in a recent upload or skip a logo. The source claims only a **display** effect ("increase the chances"), **not** a ranking effect, and gives examples rather than a controlled test. Full path and caveats at @concepts/gbp-cover-photo.md [Source: @sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md] `[TENTATIVE]`.
 
 ## Snippets
 

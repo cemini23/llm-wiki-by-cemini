@@ -4308,3 +4308,33 @@ Skipped: `2611.05258`.
 - **Limit.** Target frames come from GPT-Image 2 in the reported setup, and no code release is stated.
 - Files created: `sources/arxiv-2611-33147-one-take-many-cameras-recinematography.md`, `concepts/audio-grounded-dialogue-recinematography.md`. Updated `concepts/multi-shot-audio-video-evaluation.md`, `concepts/camera-controlled-video-generation.md`, `concepts/sync-audio-video-customization.md`, `concepts/seam-stitching-strategies.md`, `entities/models/ltx-2.md`.
 - Routing: wiki-only; no distribution. Brief candidate: one-take dialogue coverage for persona video and film post-production.
+
+## [2026-11-29] ingest | LiveVAE: causal window attention makes an efficient streaming video VAE (arXiv:2611.34912)
+
+- **On-topic.** Efficient video VAE inference for Wan2.2 and MiniMax-H3. Drop-in replacement; no DiT change. Meituan, Great Bay University, HKUST, University of Macau.
+- **Finding.** The VAE decoder, not the sampler, is often the latency floor: 64.6% of inference time at 720p on Wan2.2. An effective receptive-field analysis shows a 7×7 spatial window and two temporal frames carry 95–100% and 71–99% of the influence.
+- **Method.** Causal window attention over a local window across T latent frames, with a bounded rolling KV cache. Three-stage distillation (encoder, decoder, joint) keeps the teacher latent space, so it is a drop-in VAE.
+- **Numbers.** MiniMax-H3: encoder 5.2–6.2×, decoder 3.0–3.3×, end-to-end 13.4× with infra, at equal or higher PSNR. Wan2.2: decoder 4.7–6.5×, encoder 1.4–1.6×, peak memory at 2160p 55.9 to 15.7 GB. VBench-2.0 total 0.581 against 0.582.
+- **Limit.** A small perceptual gap on dense texture, small text, small faces, and fast motion. Code promised, not released at retrieval.
+- Files created: `sources/arxiv-2611-34912-livevae-streaming-video-vae.md`, `concepts/streaming-vae-causal-window-attention.md`. Updated `concepts/vae-latent-space-downstream-diffusion.md`, `concepts/interactive-latency-autoregressive-video.md`, `concepts/streaming-video-generation-serving.md`, `concepts/framewise-pixel-space-video-generation.md`, `concepts/pixel-space-video-diffusion.md`, `entities/models/wan-2-2.md`.
+- Routing: wiki-only; no distribution. Brief candidate: cheapest latency win for a Wan2.2 persona video stack.
+
+## [2026-11-29] ingest | PixelMatte: high-fidelity image matting with pixel-space diffusion transformers (arXiv:2611.34929)
+
+- **Partial fit.** Image matting, not generation. No video, no persona training. The only production use is the compositing cutout stage. UC San Diego, Princeton, UC Irvine, NTU.
+- **Why pixel space.** Matting needs high-frequency alpha; a latent codec compresses it away. Pixel-space DiT predicts alpha with no VAE in the path.
+- **Method.** Reuse the backbone's native patch embedding to pair image, trimap, and noisy alpha as aligned tokens. One-step inference. Two small calibration modules, LayerShift and High-Pass Refiner, on a frozen backbone.
+- **Numbers.** SAD and Grad down 30–44% against RenderMatte on P3M-500-NP and AM-2K; Grad down 24–31% on AIM-500. PRX-7B 0.46 s at 1024², HiDream-8B 0.64 s at 2048², against RenderMatte 0.91 s at 1024² on one H200.
+- **Limit.** Matting only; no code stated at retrieval. Backbones are 7B and 8B, so local adoption costs real GPU hours for a compositing-only gain.
+- Files created: `sources/arxiv-2611-34929-pixelmatte-pixel-space-image-matting.md`, `concepts/pixel-space-image-matting.md`. Updated `concepts/pixel-space-video-diffusion.md`, `concepts/vae-latent-space-downstream-diffusion.md`, `concepts/video-try-on-anything.md`.
+- Routing: wiki-only; no distribution. Low brief priority: compositing-only, no generation contribution.
+
+## [2026-11-29] ingest | AnyCam: an anchor object represents the camera for video generation (arXiv:2611.34944)
+
+- **On-topic.** Camera-controlled video generation with object-centric trajectories. UC Merced, Adobe Research, UPenn.
+- **Idea.** Represent the camera with a reconstructed anchor object, not camera parameters (scale-ambiguous) or a depth warp (view-incomplete). Track with SAM 2, reconstruct with SAM 3D, render along the target trajectory.
+- **Streaming.** The H-Concat layout keeps source and target as separate tokens at the same time index, offset in height. This is streamable, so it distils to AnyCam-AR at 3.63 FPS.
+- **Numbers.** CO3D anchor IoU 0.814 against under 0.40; DAVIS translation error 0.028 against 0.046; RealEstate10K 165-frame rotation error 4.84 against 13.92; single-image Mip-NeRF 360 FID 80.1 against 94.3.
+- **Limit.** The anchor must be rigid, stationary, visible in all frames, and clearly oriented. A person cannot be the anchor, so this is not a head-motion tool.
+- Files created: `sources/arxiv-2611-34944-anycam-anchor-camera-video-generation.md`. Updated `concepts/camera-controlled-video-generation.md`, `concepts/world-models-video-generation.md`.
+- Routing: wiki-only; no distribution. Brief candidate: object-centric camera moves for product and set-reveal persona clips.

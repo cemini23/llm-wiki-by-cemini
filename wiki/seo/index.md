@@ -208,6 +208,7 @@ If you're new to this wiki:
 - [newsletter-rss-sparktoro-2026-11-25-the-best-damn-fashion-gift-guide-2026](sources/newsletter-rss-sparktoro-2026-11-25-the-best-damn-fashion-gift-guide-2026.md) — no SEO content: editorial fashion gift list; record-only (2026-11-25 ingest)
 - [newsletter-rss-sterling-sky-2026-11-24-how-to-change-business-hours-on-google-a-step-by](sources/newsletter-rss-sterling-sky-2026-11-24-how-to-change-business-hours-on-google-a-step-by.md) — on-topic GBP: hours edit path, four hour layers, only main hours affect ranking (2026-11-26 ingest)
 - [newsletter-rss-sterling-sky-2026-11-24-how-to-report-a-business-for-fake-google-reviews](sources/newsletter-rss-sterling-sky-2026-11-24-how-to-report-a-business-for-fake-google-reviews.md) — on-topic: six banned review practices, per-review report flow, channel rules (2026-11-26 ingest)
+- [newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph](sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md) — on-topic GBP: cover photo steps, 1332x750 spec, display-only (no ranking) claim; empty RSS body, page fetched (2026-11-29 ingest)
 
 - [searchengineland-2026-google-llm-patent-entity-characterization-480625](sources/searchengineland-2026-google-llm-patent-entity-characterization-480625.md) — Google LLM patent entity characterization; webpages as evidence (2026-06-27 digest)
 - [techwyse-2026-google-good-seo-is-good-geo-kraham-2026-06](sources/techwyse-2026-google-good-seo-is-good-geo-kraham-2026-06.md) — Google “Good SEO is good GEO”; llms.txt skip; GSC AI reports (2026-06-27 digest)
@@ -303,6 +304,7 @@ If you're new to this wiki:
 - [ai-agent-traffic-identification](concepts/ai-agent-traffic-identification.md) — CAPTA model fingerprinting behind agents; measurement use vs cloaking risk (2026-11-25)
 - [gbp-business-hours](concepts/gbp-business-hours.md) — the edit path, the four hour layers, and why only main hours affect ranking (2026-11-26)
 - [google-review-reporting](concepts/google-review-reporting.md) — six banned review practices, the per-review report flow, and what can follow (2026-11-26)
+- [gbp-cover-photo](concepts/gbp-cover-photo.md) — the cover photo change path, the 1332x750 spec, and why display is not ranking (2026-11-29)
 
 ### Tier-2 deep-dives
 

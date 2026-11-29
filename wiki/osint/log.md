@@ -11705,3 +11705,108 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - Active payload stays 15,013,255 bytes. The spirits PMTiles spans zoom 0-10; the basemap spans zoom 0-6; the root directory is 96 bytes and the archive is clustered.
 - Outlier article retitled "Zero Tile Bills at Global Scale: Zoom-Stratified PMTiles Over HTTP 206 Range Requests". Subtitle is the 106-character GI, myths and GIS-defaults line. Drop 2026-12-01 09:00 ET.
 - Routing: wiki-only.
+
+## [2026-11-29] ingest | Atlas — Verified Global Cocktail Canon
+
+- `sources/atlas-spirits-cocktail-canon-2026-11-29.md` — **new**. 242 verified, duplicate-free recipes for direct JSON ingestion into `/spirits/`.
+- All 102 official IBA cocktails under the Nov 2024–2026 revision, split 34 Unforgettables / 34 Contemporary Classics / 34 New Era. Plus 54 pre-Prohibition, 16 Tiki, and 70 modern fine-dining classics.
+- 149 canonical ingredient slugs: 90 permanent shelf bottles and 59 perishable or pantry modifiers. 27 countries, 5 continents, 24 contested histories flagged.
+- Supersedes the 112-cocktail figure from the 2026-11-26 build state.
+- `concepts/atlas-engine.md` — **updated** with a build-artefact counts table.
+- Routing: Atlas Engine (candidate). No trading lane.
+
+## [2026-11-29] ingest | Atlas — European regional spirits regulatory archive
+
+- `sources/atlas-spirits-european-regulatory-2026-11-29.md` — **new**. 115 regional and statutory expressions.
+- Split: 51 Italian, 17 French, 14 Iberian, 33 Alpine/Central/Eastern/Aegean.
+- Four regulatory distinctions set out: one GI tier for spirit drinks; Grappa della Valle d'Aosta is not a separate GI; two 8 June 2016 Italian decrees set Mirto and Nocino envelopes; Swiss Absinthe du Val-de-Travers is not yet a final IGP.
+- Regional overrides not excerpted are tagged `[UNVERIFIED]` in place.
+- `concepts/atlas-engine.md` — **updated** (counts table).
+- Routing: Atlas Engine (candidate). No trading lane.
+
+## [2026-11-29] ingest | Atlas — fortified and aromatized wine bridge
+
+- `sources/atlas-spirits-fortified-wine-2026-11-29.md` — **new**. 65 expressions and 24 extracted legal clauses, bridging `/spirits/` to a future Wine Atlas.
+- Three-way legal split: fortified or liqueur wine (Reg 1308/2013), mistelle or vin de liqueur, aromatized wine (Reg 251/2014).
+- Four 2022–2026 overhauls: Jerez unfortified vinos generosos and 14 percent floor, Port 50-Year and 80-Year tiers, Pineau des Charentes ageing, Pantelleria and Commandaria (UNESCO).
+- Three ingestion guardrails: dual-parent mistelles, `is_unfortified_permitted` flag, isolated Japanese crossover.
+- `concepts/atlas-engine.md` — **updated** (counts table).
+- Routing: Atlas Engine (candidate). No trading lane.
+
+## [2026-11-29] ingest | Atlas — global traditional and indigenous spirits
+
+- `sources/atlas-spirits-global-traditional-2026-11-29.md` — **new**. 60 distilled spirits and distilled-base liqueurs across 45 ISO territories.
+- Blocks: Africa 18, Middle East/Caucasus/Central Asia 12, Southeast Asia 14, South Asia/Himalaya 6, South/Central America 6, Oceania 4.
+- Two transferable claims: ABV variance is a proxy for legal formalisation; formalisation rarely preserves the incumbent small producer (Cabo Verde 6 percent compliance, Bali artisan restriction).
+- Substrate and still-geometry findings (Mahua, marula, starter cakes, `tama ko taulo`, ger still).
+- `concepts/atlas-engine.md` — **updated** (counts table).
+- Routing: Atlas Engine (candidate). No trading lane.
+
+## [2026-11-29] ingest | Atlas — granular whisky sub-styles and hyper-regional digestifs
+
+- `sources/atlas-spirits-expansion-research-2026-11-29.md` — **new**. 120 net-new expressions.
+- Split: Track 1 is 46 whisky sub-styles (21 American, 25 global); Track 2 is 74 digestifs (49 European, 25 global).
+- Distinct from the 2026-11-26 pack, which also claimed 120 net-new but by a different family axis. Both build on the 185 baseline, so 185 + 120 predicts 305 against the verified 300 build. Gap logged `[OPEN QUESTION 2026-11-29]`.
+- Regulatory anchors: TTB ASMW rule (19 Jan 2025), JSLMA voluntary code, EU 2019/787 sweetening ladder, Pisco and Singani DOs.
+- `concepts/atlas-engine.md` — **updated** (counts table and open question).
+- Routing: Atlas Engine (candidate). No trading lane.
+
+## [2026-11-29] ingest | Atlas — spice primary-source backfill
+
+- `sources/atlas-spice-primary-backfill-2026-11-29.md` — **new**. Pre-launch closure for the **8 December 2026** spice cartridge.
+- Closes 35 `PENDING_SOURCING` expressions and 10 `PARTIAL_VERIFIED` records (Penja White and Black split into two). Also 32 of 35 timeline arcs geocoded, 35 blend profiles, 4 comparison pairs.
+- Three standards drive schema fields: ASTA Method 21.3 (2026) at ×0.9431 with 5.69 percent lower SHU, ISO 3632-1:2025 Extra Class, and corrected Codex bindings CXS 351/352/353.
+- Ingestion guardrails: `shu_method_version` attribute, `[UNVERIFIED]` to null, EU 2023/915 mycotoxin caps.
+- `concepts/atlas-engine.md` — **updated** (counts table).
+- Routing: Atlas Engine (candidate). No trading lane.
+
+## [2026-11-29] ingest | Atlas — coffee and tea schema backfill
+
+- `sources/atlas-coffee-tea-backfill-2026-11-29.md` — **new**. Release-ready closure for the **15 December 2026** coffee-tea cartridge.
+- Closes every `PENDING_*` field across the 60 v1 expressions, geocodes 30 milestones (HIS-01..30), calibrates 30 compositions (CMP-01..30), adds 40 net-new (20 coffee, 20 tea) for a 60-to-100 catalog.
+- The task framing grouped this with the 8 December spice launch; the document states 15 December. Recorded as 15 December, the document wins.
+- Embedded updates: Japanese Tea GI No. 179, Nishio no Matcha withdrawal, Wuyi Rock Tea GB/T 18745-2026, Darjeeling coordinate correction, C. liberica/dewevrei/klainei split, SCA CVA.
+- `concepts/atlas-engine.md` — **updated** (counts table and launch dates).
+- Routing: Atlas Engine (candidate). No trading lane.
+
+## [2026-11-29] ingest | Pale Capital — ACCH thesis update (method note)
+
+- `sources/pale-capital-acch-thesis-update-2026-11-27.md` — **new**. Two-page live special-situations note on microcap ACCH, dated 2026-11-27.
+- **Method only.** Price levels, share counts, position sizes, targets and the actionable call are deliberately withheld because `wiki/` is public and the thesis is live. `[TENTATIVE]`.
+- Captured: forced-seller event versus recovery; the note's own "operating confirmation remains outstanding"; the underwriting scorecard of required proof; confirmation versus tape noise; four invalidation categories.
+- `concepts/special-situations-dislocation-thesis.md` — **new**. `entities/companies/accendra-health.md` — **new** (listing history only, no financial figures).
+- Routing: wiki-only method note. Not a recommendation. No CeminiSuite action.
+
+## [2026-11-29] ingest | Klement — Family, what is it good for?
+
+- `sources/substack-rss-klement-2026-11-27-family-what-is-it-good-for.md` — **new**. Short commentary on a de Rosa et al. (2026) paper on Italian life satisfaction, 1993–2023.
+- Children lower economic and leisure satisfaction, raise health and friendship satisfaction. Religion lifts only friendship satisfaction.
+- Commentary, not the paper; no sample size, magnitudes or domain definitions. `[TENTATIVE]`.
+- `concepts/life-satisfaction-decomposition.md` — **new**.
+- Routing: wiki-only. No trading, betting or product lane.
+
+## [2026-11-29] ingest | Wu Blockchain — Weekly, UK DeFi rules, BTC reserve, ECB collateral
+
+- `sources/substack-rss-wublock-2026-11-27-wublockchain-weekly-uk-plans-to-bar-cex-executed.md` — **new**. Ten-item policy and market roundup.
+- Highest-signal items: UK FCA plans to bar regulated CEXs from executing retail DeFi trades; H.R. 8957 Strategic Bitcoin Reserve with 20-year lockup; ECB admits tokenized securities as collateral from June 2027.
+- CFTC prediction-market rule to OIRA review, 44 state AGs opposed, New Jersey to SCOTUS. HK CARF from 1 January 2027. DOJ seeks $1 billion from the Binance hack.
+- `concepts/defi-access-regulation-2026-11.md` — **new**. `concepts/prediction-market-regulation-2026.md` and `concepts/asia-tokenisation-and-exchange-policy-2026-11.md` — **updated**.
+- Routing: PM/Kalshi retail bot and GuruWatcher candidates on the regulatory items. Wiki-only otherwise.
+
+## [2026-11-29] ingest | Wu Blockchain — Weekly project updates, post-quantum push
+
+- `sources/substack-rss-wublock-2026-11-28-weekly-project-updates-layerzero-launches-mainne.md` — **new**. Ten-item protocol roundup.
+- L2 transactions about 900m (2023) to 7.4bn (2026 YTD), while mainnet settlement fees fell from about $150m to about $630,000. Blob mechanism decoupled usage from fee capture.
+- Post-quantum: Base 2027 priority, Stellar Protocol 30 ML-DSA, Ethereum Foundation ranks AI risk above quantum.
+- OKXICE tokenized stocks: about $1.64m day-one volume, 93 percent from one suspected LP wallet.
+- `concepts/l2-fee-collapse-eth-value-capture-2026.md` and `concepts/post-quantum-crypto-migration-2026.md` — **new**. `concepts/tokenized-us-equities-onchain-basis-trade.md` — **updated**.
+- Routing: GuruWatcher candidate on crypto-infrastructure risk. Wiki-only otherwise.
+
+## [2026-11-29] ingest | Wu Blockchain — Asia weekly top 10
+
+- `sources/substack-rss-wublock-2026-11-29-asias-weekly-top10-crypto-news-japans-fsa-propos.md` — **new**. Ten-item Asia roundup to 29 November.
+- Japan FSA: identify responsible parties for "decentralised in name only" DeFi, channel duties through access points, do not license non-custodial wallets directly.
+- South Korea FSC immediate-disclosure regime with fines to KRW 100 million; 28 VASPs filed supplementary reports. Hong Kong SFC: 18 tokenized retail products at about $1.3bn AUM.
+- Other items: SBI Solana Global JV, India ED hotel seizure, Vietnam USDT laundering ring, Auros shutdown, Coinbase North Korea workshop.
+- `concepts/asia-tokenisation-and-exchange-policy-2026-11.md` and `concepts/defi-access-regulation-2026-11.md` — **updated**.
+- Routing: PM/Kalshi retail bot and GuruWatcher candidates on the Japan and Korea policy items. Wiki-only otherwise.

@@ -4,6 +4,8 @@ type: concept
 tags: [concept, bankroll, risk-management, discipline]
 keywords: [bankroll, unit-sizing, stop-loss, session-limits, responsible-gambling]
 related:
+  - entities/tools/ceminiparlays.md
+  - sources/operator-thanksgiving-parlays-grade-2026-11-27.md
   - concepts/bbm7-portfolio-construction.md
   - concepts/best-ball-strategy.md
   - entities/tournaments/best-ball-mania-vii.md
@@ -47,7 +49,7 @@ related:
   - sources/web-tech-insider-nfl-betting-strategy-2026-06-20.md
 maturity: validated
 created: 2026-05-31
-updated: 2026-10-25
+updated: 2026-11-29
 ---
 
 ## Relations

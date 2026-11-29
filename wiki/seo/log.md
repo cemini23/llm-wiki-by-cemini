@@ -2219,3 +2219,13 @@ Cross-wiki stub routed from `@osint-wiki/sources/newsletter-rss-sparktoro-2026-0
 - `sources/arxiv-zerohero-small-language-agents-2611.34635.md` — **new**. Sub-50M-parameter agents distilled from a large expert, then PPO post-trained. Not SEO; relevant to `/route` and the agent-toolkit lanes.
 - Backlinks: `concepts/search-query-data-supply.md`, `concepts/process-verified-agentic-search-geo.md`. Index section added.
 - Routing: wiki-only for OneQuery and PatternMiner. ZeroHero → agent-toolkit as a cost argument for narrow lanes.
+
+## [2026-11-29] ingest | Sterling Sky: how to change a Google Business Profile cover photo
+
+- `sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md` — **new**. On-topic GBP. RSS body was **empty** (title, date, URL only); the published page was fetched 2026-11-29 to get the content.
+- **Change path.** Open the Business Profile → click the current Cover photo or Logo → choose a photo. The article gives no save or confirm step.
+- **Image spec.** 1332 x 750 px (credited in a comment to Ben Fisher), must survive a square crop, subject in the top half, exterior close-up. No stated file format or size limit.
+- **Display, not ranking.** The photo can show in the 3-pack. Google may swap in a recent upload or skip a logo or pixelated image. The article claims only that the tips "increase the chances" of display; it makes **no ranking claim**. Evidence is examples (tire query, mosquito photo, Roberts RV resort), no controlled test. `[TENTATIVE]`.
+- **New concept page** `concepts/gbp-cover-photo.md`.
+- Backlinks: `concepts/google-business-profile.md`, `entities/platforms/google-business-profile.md`, `concepts/local-pack-rankings.md`. Index rows added.
+- Routing: wiki-only; brief candidate (photo spec + display caveat).

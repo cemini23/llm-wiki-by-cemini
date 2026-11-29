@@ -71,6 +71,7 @@ Catalog of all wiki pages. Updated on each ingest.
 | [pickem-operator-workflow](concepts/pickem-operator-workflow.md) | draft | W-WORKFLOW — pre-slate batch rank |
 | [pickem-pipeline-integration-spec](concepts/pickem-pipeline-integration-spec.md) | draft | W-INTEG — prop-fair CLI + edges.csv |
 | [NFL matchup projection feeds — what a public player record proves](concepts/nfl-matchup-projection-feeds.md) | (added by wiki_finalize_batch) | draft |
+| [dfs-lineup-portfolio-recap](concepts/dfs-lineup-portfolio-recap.md) | draft | How to grade a 150-lineup FD portfolio; cash-line inference and limits |
 
 ## Sources — Best ball (BBM7)
 
@@ -176,6 +177,7 @@ Catalog of all wiki pages. Updated on each ingest.
 | [adversarial-coevolution](entities/tools/adversarial-coevolution.md) | draft | K152 expert-yardstick pipeline (no LICENSE) |
 | [mppo](entities/tools/mppo.md) | draft | K153 style-preserving opponent RL (no LICENSE) |
 | [devfun-poker-arena-starter-kit](entities/tools/devfun-poker-arena-starter-kit.md) | validated |
+| [ceminiparlays](entities/tools/ceminiparlays.md) | draft | Parlay/SGP desk — weekend packets + graded ledgers (Hard Rock) |
 
 ## Entities — Bots
 
@@ -570,3 +572,19 @@ Both papers arrived in the gambling inbox by keyword. Neither reaches a market r
 |------|----------|---------|
 | [monotone-meshfree-particle-method-mean-field-games](sources/arxiv-monotone-meshfree-particle-method-mean-field-games-2611.15132.md) | draft | Wang and Peng (Keio), arXiv:2611.15132. Numerical solver for mean field games on a scattered point cloud: monotone GFDM rows, M-matrix property, particle transport. Evacuation geometry only. **No gambling link.** |
 | [fictitious-play-non-expected-utility-geometric](sources/arxiv-fictitious-play-non-expected-utility-geometric-2611.17286.md) | draft | Liang, Mohammadi, Zhang (UMD), arXiv:2611.17286. Nonlinear fictitious play: actions scored by a risk measure, not the mean. Convergence under single and finite crossing in 2×2; CVaR counterexample cycles in 2×3. **Shelf only, no adopt.** |
+
+## Ingest 2026-11-29 — Week 12 operator desk files
+
+Nine operator working files for NFL Week 12 (26 to 29 November 2026). Two stacks stay separate: CeminiDFS for DFS projections and lineups, CeminiParlays for sportsbook parlays and SGP.
+
+| Page | Read | Summary |
+|------|------|---------|
+| [operator-parlays-slate-2026-11-29](sources/operator-parlays-slate-2026-11-29.md) | skimmed | CeminiParlays Week 12 packet, Fri 11/27 + Sun 11/29; weather rule, QB tiers, Q4 RB checkdown |
+| [operator-dfs-slate-2026-11-29](sources/operator-dfs-slate-2026-11-29.md) | skimmed | FanDuel Sunday Million packet; 9 games, 192 injury rows, roster exports, T-90 checklist |
+| [operator-dfs-salaries-2026-11-29](sources/operator-dfs-salaries-2026-11-29.md) | read | FD player list, contest 137125; 471 players, 9 games, salary 3,000–9,300 |
+| [operator-thanksgiving-dfs-grade-2026-11-27](sources/operator-thanksgiving-dfs-grade-2026-11-27.md) | read | 150-lineup FD recap; median 139.85; 96/52/2 cash inferred; 7 tool gaps |
+| [operator-thanksgiving-parlays-grade-2026-11-27](sources/operator-thanksgiving-parlays-grade-2026-11-27.md) | read | Hard Rock 5 tickets, 3–2, +$21.94 paper; SGP lost; season −$128.03 |
+| [operator-fd-lineups-2026-11-26](sources/operator-fd-lineups-2026-11-26.md) | read | 150 lineups, contest 137123, 44 players, 6 teams |
+| [operator-fd-lineups-2026-11-29](sources/operator-fd-lineups-2026-11-29.md) | read | 150 lineups, contest 137125, 107 players, 18 teams |
+| [operator-blank-template-2026-11-26](sources/operator-blank-template-2026-11-26.md) | read | Blank FD sheet, contest 137123; 153-row pool |
+| [operator-blank-template-2026-11-29](sources/operator-blank-template-2026-11-29.md) | read | Blank FD sheet, contest 137125; 471-row pool |

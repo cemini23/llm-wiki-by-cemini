@@ -16,7 +16,8 @@ related:
   - concepts/control-flow-tax-agent-routing.md
   - sources/arxiv-delegent-multi-agent-harness-cost-2611.33098.md
   - concepts/frontier-led-slm-delegation.md
-updated: 2026-11-25
+  - concepts/budget-aware-multi-agent-routing.md
+updated: 2026-11-29
 ---
 
 ## Raw Concept

@@ -16,9 +16,10 @@ related:
   - sources/arxiv-trajdebug-error-lifecycle-2608.06346.md
   - concepts/recoverable-agent-execution-checkpoints.md
   - sources/arxiv-agentrewind-recoverable-execution-2608.14380.md
+  - concepts/agent-trace-debugging-gap.md
 maturity: draft
 created: 2026-08-04
-updated: 2026-08-17
+updated: 2026-11-29
 ---
 
 ## Relations

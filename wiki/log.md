@@ -3,13 +3,25 @@ title: Federation wiki — operations log
 type: concept
 related:
   - index.md
-updated: 2026-11-26
+updated: 2026-11-29
 ---
 
 # Operations log
 
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
+
+## [2026-11-29] ingest | 36 sources — routing gains a cost curve and a safety caveat
+
+- **Scope.** 36 files: osint 12, gambling 9, ccc 7, cybersec 4, image-gen 3, seo 1. No duplicates, fourth consecutive clean wave.
+- **The wave's two halves contradict each other, and that is the finding.** MeterRouter shows a learned router cutting cost **82%** (2.56 vs 14.15 ×10⁻³ $ per query) at 66.72% against 66.80% accuracy. CHASM, ingested the same day, shows that a model answering from another model's **KV cache** never encodes the prompt, so alignment does not transfer: indirect-injection ASR rises **0.4% → 44.2%**. A router that optimises only accuracy and dollars can look better while being worse. Both pages now carry the cross-link and a practical rule: route on cost only where the delegated work is not itself a trust boundary.
+- **Coding agents over-edit, measured.** Patches are **2.33×** developer lines but only **0.86×** code units — so the diff looks large and the logic change is small. 11% of agent code units are unneeded, and 89% of those change behaviour. Necessity does not track resolve rate (Spearman −0.10 on SWE-bench Verified, −0.59 on DeepSWE).
+- **The VAE is the latency bottleneck, not the DiT.** LiveVAE measures the VAE decoder at **64.6%** of inference at 720p on Wan2.2, and is a drop-in giving 4.7–6.5× decoder speedup at equal PSNR with no retraining. This reframes earlier work that routed around decode cost.
+- **Atlas moved from specification to production.** Cocktail canon at **242** verified recipes including all 102 IBA; European spirits regulatory archive at **115**; spice primary-source backfill closing 35 PENDING_SOURCING and 10 PARTIAL_VERIFIED. Launch dates differ by cartridge: spice **8 December**, coffee and tea **15 December**.
+- **My brief was wrong twice and the documents won.** Coffee launches 15 December, not 8; the coffee backfill also adds 40 net-new expressions. The expansion pack implies 305 expressions against a verified build of 300 — a five-expression gap logged as an open question, not reconciled.
+- **A live thesis was recorded as method only.** The Pale Capital ACCH note is public-wiki sensitive: no price, share count, position, target or call is reproduced. The transferable content — forced-seller versus recovery, and the note's own "operating confirmation remains outstanding" standard — is kept.
+- **Control failures found in operator files.** The Thanksgiving DFS grade omits the blocked-kick rule, moving the cash count from 96 to 102 of 150. The two blank lineup templates are not duplicates: different contests and pools, byte-identical instructions.
+- **gate:** `wiki_lint.py` clean — 0 hard errors, 0 bidirectional gaps, 0 dangling links. One missing backlink from the concurrent writes was repaired before the commit. `ingest_session_gate.py` WARN acknowledged: `cybersec/concepts/soc-operations.md` carries a `[NEEDS VERIFICATION]` tag exactly 7 days old. It predates this wave, which only added a backlink. It needs an Exa pass, not a guess.
 
 ## [2026-11-26] ingest | 19 sources — the Atlas becomes a three-cartridge family
 

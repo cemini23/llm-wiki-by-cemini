@@ -269,6 +269,12 @@ Content-oriented catalog of every page in this wiki. Update on every new page or
 
 | Page | Maturity | Summary |
 |------|----------|---------|
+| [`budget-aware-multi-agent-routing`](concepts/budget-aware-multi-agent-routing.md) | draft | Money as an explicit constraint — MeterRouter's stopping rule, affordable set and priced token cap |
+| [`coding-agent-over-edit-necessity`](concepts/coding-agent-over-edit-necessity.md) | draft | Patch size is not the measure — 11% of agent code units unneeded, and how to prune them |
+| [`harness-repair-skill-consolidation`](concepts/harness-repair-skill-consolidation.md) | draft | Three-route repair of a failing harness; only verified repairs become skills |
+| [`harness-agnostic-agent-distribution`](concepts/harness-agnostic-agent-distribution.md) | draft | Build for the user's harness — CLI/MCP parity, 50/50 usage split (Clay) |
+| [`agent-trace-debugging-gap`](concepts/agent-trace-debugging-gap.md) | draft | Models flag the slow step, not the wrong step; use deterministic checks |
+| [`coding-data-market`](concepts/coding-data-market.md) | draft | Verifier-first coding tasks sold to frontier labs; ~$100M/yr vendors (unverified) |
 | [`context-engineering`](concepts/context-engineering.md) | validated | The four levers Cemini pulls to manage the model's window |
 | [`token-economics-and-prompt-caching`](concepts/token-economics-and-prompt-caching.md) | validated | 5-min cache TTL governs pacing; never sleep 300 s; MCP overhead numbers |
 | [`subagent-orchestration`](concepts/subagent-orchestration.md) | validated | When to dispatch via the `Agent` tool; Tier 1/Tier 2 split |
@@ -778,6 +784,13 @@ Content-oriented catalog of every page in this wiki. Update on every new page or
 
 | Page | Maturity | Summary |
 |------|----------|---------|
+| [`arxiv-meterrouter-budget-aware-routing-2611.34327`](sources/arxiv-meterrouter-budget-aware-routing-2611.34327.md) | draft | Budget-aware multi-agent router — 66.72% accuracy at 2.56e-3 $/query, 82% cheaper (2611.34327) |
+| [`arxiv-coding-agents-over-edit-2611.34875`](sources/arxiv-coding-agents-over-edit-2611.34875.md) | draft | Delta Residue Attribution — 11% of agent code units unneeded, 89% change behaviour (2611.34875) |
+| [`arxiv-roboevo2-harness-policy-co-evolution-2611.34675`](sources/arxiv-roboevo2-harness-policy-co-evolution-2611.34675.md) | draft | RoboEvo2 harness–policy co-evolution; harness work substitutes for teleop data (robotics) (2611.34675) |
+| [`arxiv-autorsp-radar-pipeline-agent-2611.34754`](sources/arxiv-autorsp-radar-pipeline-agent-2611.34754.md) | draft | Radar-pipeline agent — simulator verifier, code over JSON at 600× fewer tokens (weak ccc fit) |
+| [`newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai`](sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md) | draft | Clay — harness-agnostic agent, 50/50 usage split, $1,500 to score 40M companies |
+| [`newsletter-rss-latent-space-2026-11-27-inside-the-ai-training-data-market-gabe-greenber`](sources/newsletter-rss-latent-space-2026-11-27-inside-the-ai-training-data-market-gabe-greenber.md) | draft | G2i — verifier-first task design; thin RSS body, no transcript |
+| [`newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market`](sources/newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market.md) | draft | AINews 11-25..27 — coding-data market ~$100M/yr, Neon 0.934 coding eval, pi harness adapter |
 | [`arxiv-harness-leverage-across-model-size-2611.21407`](sources/arxiv-harness-leverage-across-model-size-2611.21407.md) | draft | Five local harnesses × five models — harness effect is a progress effect (2611.21407) |
 | [`arxiv-agentic-harness-engineering-beta-2611.24924`](sources/arxiv-agentic-harness-engineering-beta-2611.24924.md) | draft | AHE-Beta requirement-centered harness evolution — 21.9% to 33.3% pass@1 (2611.24924) |
 | [`arxiv-beyond-weight-updates-evolving-agent-harnesses-2611.25380`](sources/arxiv-beyond-weight-updates-evolving-agent-harnesses-2611.25380.md) | draft | Harvo/GEPA harness adapters with a frozen policy (2611.25380) |

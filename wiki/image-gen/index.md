@@ -1322,3 +1322,16 @@ Concepts:
 - [Latent-space composition of hypernetwork LoRAs](concepts/latent-space-lora-composition.md) — Generated adapters cluster in a few directions, so rank concatenation loses. Merge at the generator latent, not in weight space. — `concept, lora, merging, adapter-geometry, reference`
 - [Generative event-stream simulation](concepts/event-stream-diffusion-simulation.md) — Sample counts, allocate them to pixels, then sample timestamps. CEFS over EQS. Research horizon for high-frame-rate capture. — `concept, event-camera, neuromorphic, simulation, dataset, reference`
 - [Audio-grounded dialogue re-cinematography](concepts/audio-grounded-dialogue-recinematography.md) — Speech is view-invariant. Condition a video diffusion model on source tokens, a target frame, and clean audio; gate per speaker. — `concept, video-generation, audio-visual, multi-shot, cinematic, lipsync, lora`
+
+## Ingest 2026-11-29 — three arXiv papers (streaming VAE, pixel-space matting, anchor camera)
+
+Sources:
+
+- [LiveVAE streaming video VAE](sources/arxiv-2611-34912-livevae-streaming-video-vae.md) — A 7×7 spatial and 2-frame temporal window holds 95–100% and 71–99% of a pretrained VAE's influence. Causal window attention plus a bounded KV cache gives a drop-in VAE: 5.2–6.2× encoder and 3.0–3.3× decoder speedup on MiniMax-H3, 4.7–6.5× decoder on Wan2.2 at equal PSNR. — `paper, video-vae, streaming, efficient-inference, causal-attention, wan, minimax, ingest-2026-11-29`
+- [PixelMatte pixel-space image matting](sources/arxiv-2611-34929-pixelmatte-pixel-space-image-matting.md) — Pixel-space DiT matting with no VAE and no adapter; the backbone's patch embedding pairs image, trimap, and noisy alpha. SAD and Grad down 30–44% against RenderMatte. Matting only; compositing relevance. — `paper, image-matting, pixel-space, compositing, trimap, partial-fit, ingest-2026-11-29`
+- [AnyCam anchor-object camera](sources/arxiv-2611-34944-anycam-anchor-camera-video-generation.md) — Represent the camera with a reconstructed anchor object instead of camera parameters or a depth warp. Scale-aware, view-complete, object-relative; H-Concat layout stays streamable. AnyCam-AR streams at 3.63 FPS. — `paper, video-generation, camera-control, single-image-to-video, streaming, adobe, ingest-2026-11-29`
+
+Concepts:
+
+- [Streaming video VAE with causal window attention](concepts/streaming-vae-causal-window-attention.md) — The VAE, not the sampler, is often the latency floor. Local windows suffice; distill a streaming VAE that keeps the teacher latent. The lowest-risk latency swap. — `concept, video-vae, streaming, efficient-inference, causal-attention, latent-diffusion`
+- [Pixel-space image matting for compositing](concepts/pixel-space-image-matting.md) — Matting is a high-frequency task a latent codec blurs. Pixel-space diffusion predicts alpha directly with no decoder in the path. Image-only; compositing use. — `concept, image-matting, pixel-space, compositing, alpha`

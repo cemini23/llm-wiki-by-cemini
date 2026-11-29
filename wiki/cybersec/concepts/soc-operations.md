@@ -4,6 +4,10 @@ type: concept
 tags: [soc, blue-team, siem, detection]
 keywords: [soc, siem, monitoring, wazuh, elk, splunk]
 related:
+  - sources/substack-rss-secpro-2026-11-27-dwp-is-offline-why-does-the-next-failure-keep-ar.md
+  - concepts/cascading-disruption-shared-dependencies.md
+  - sources/arxiv-clueprobe-video-llm-partial-evidence-2611.34126.md
+  - concepts/graded-evidence-sufficiency-video-review.md
   - sources/substack-rss-secpro-2026-08-21-ai-ready-soc.md
   - concepts/ai-for-cybersecurity.md
   - concepts/incident-response.md
@@ -79,7 +83,7 @@ related:
   - concepts/supply-chain-credential-hygiene.md
 maturity: validated
 created: 2026-05-12
-updated: 2026-11-22
+updated: 2026-11-29
 ---
 
 ## Relations

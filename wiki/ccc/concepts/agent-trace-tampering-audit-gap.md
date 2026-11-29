@@ -12,11 +12,12 @@ related:
   - sources/arxiv-where-llm-agents-get-stuck-debugging-databases-2611.17304.md
   - concepts/trajectory-audit-diagnostic-tiers.md
   - concepts/eval-integrity-minimum-standards.md
+  - concepts/agent-trace-debugging-gap.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-11-29
 ---
 
 ## Relations

@@ -9,9 +9,10 @@ related:
   - concepts/subagent-orchestration.md
   - concepts/operator-model-selection.md
   - sources/newsletter-rss-latent-space-2026-11-14-ainews-the-no-ai-slop-manifesto.md
+  - concepts/harness-agnostic-agent-distribution.md
 maturity: validated
 created: 2026-07-29
-updated: 2026-11-14
+updated: 2026-11-29
 ---
 
 ## Relations

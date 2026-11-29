@@ -5,7 +5,9 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-19-why-linear-says-issue-tracking-is-dead-cristina.md
   - sources/newsletter-rss-latent-space-2026-11-19-scaling-linears-gtm-to-100m-arr-cristina-cordova.md
   - concepts/agent-pr-volume-exceeds-human.md
-updated: 2026-11-26
+  - concepts/harness-agnostic-agent-distribution.md
+  - sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md
+updated: 2026-11-29
 maturity: draft
 ---
 

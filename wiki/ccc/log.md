@@ -3453,3 +3453,51 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - `concepts/progressive-autonomy-incident-resolution.md` — **updated** with the on-call promotion case.
 - `concepts/claude-code-software-factory.md` — **updated** with Anthropic's own factory and the unchanged team shape.
 - Routing: Codex/Grok implementer lanes — the review classifier and on-call agent are harness designs the lanes could copy. Market-cap figure is `[NEEDS VERIFICATION 2026-11-26]`. No brief staged.
+
+## [2026-11-29] ingest | MeterRouter — budget-aware dynamic routing for multi-agent systems (2611.34327)
+
+- `sources/arxiv-meterrouter-budget-aware-routing-2611.34327.md` — **new**. A router that builds a multi-agent DAG per query under a dollar budget: terminate, then role, then backbone, then edges. Utility `S − γ·C/B`; SFT then Dr. GRPO. 66.72% average accuracy against 66.80% for MasRouter, at 2.56 against 14.15 ×10⁻³ $ per query (82% lower cost). At least 99.98% of queries stay in budget.
+- `concepts/budget-aware-multi-agent-routing.md` — **new**. Money as an explicit constraint: a learned stop, an affordable model set, and a priced completion cap. Compares with the rule-based timeout cascade.
+- `concepts/timeout-cascade-cost-aware-routing.md`, `concepts/llm-routing-deepseek-openrouter-failover.md`, `concepts/agent-toolkit-routing-research-backlog.md`, `concepts/decision-model-hybrid-agent-routing.md`, `entities/skills/route.md` — **updated** backlinks.
+- Routing: `/route` lane failover — MeterRouter is the closest published analogue to the manual easy/mid/hard lane. The three mechanisms (learned stop, affordable set, priced cap) are the gap the lane fills by hand. Candidate for the agent-toolkit upgrade queue. No brief staged yet.
+
+## [2026-11-29] ingest | How much do coding agents over-edit, and why? (2611.34875)
+
+- `sources/arxiv-coding-agents-over-edit-2611.34875.md` — **new**. Delta Residue Attribution on 7,660 resolved trajectories from 18 models on SWE-bench Verified and DeepSWE. Median patch 2.33× the developer's lines, but code units only 0.86× and mean code necessity 0.887 against 0.864. 11% of agent code units unneeded; 89% of those change behaviour; fix steps write 83% of the residue.
+- `concepts/coding-agent-over-edit-necessity.md` — **new**. Patch size is a bad measure; necessity per block is the measure. Self-audit is precise but shallow (65.7% precision, 35.5% recall); test-based pruning finds two thirds at lower precision (67.3% recall, 46.3% precision, 89.1% still resolve). Early stopping barely helps.
+- `concepts/agent-pr-volume-exceeds-human.md`, `concepts/agent-completion-verification-gates.md`, `concepts/model-vs-harness-performance-variance.md` — **updated** backlinks.
+- Routing: `/route` lane failover and implementer review — necessity is unrelated to resolve rate (Spearman −0.10 on SWE-bench, −0.59 on DeepSWE). Answers the diff-size question for the review-depth decision: measure necessity, prune at the harness, and do not trust line count or minimality prompts. No brief staged.
+
+## [2026-11-29] ingest | RoboEvo2 — recursive robot self-improvement via harness–policy co-evolution (2611.34675)
+
+- `sources/arxiv-roboevo2-harness-policy-co-evolution-2611.34675.md` — **new**. Robotics-domain paper, weak fit. The transferable loop: failed rollouts go to a coding agent that tries Code, Code+ICL and Code+Policy repairs in parallel; verified repairs become skills, memory and routing rules; verified trajectories then train the policy.
+- `concepts/harness-repair-skill-consolidation.md` — **new**. Three-route repair plus a verification gate on consolidation. Harness work substitutes for human teleop data on the real robot (85.0% auto-data vs 80.0% with 200 teleop demos).
+- `concepts/continual-harness-online-self-improvement.md`, `concepts/harness-policy-co-evolution-safety.md`, `concepts/curated-vs-self-generated-skills.md` — **updated** backlinks.
+- Routing: harness evolution — the three-route repair search is a pattern the implementer lanes could adopt. Robot numbers are `[TENTATIVE]` and are not imported. No brief staged.
+
+## [2026-11-29] ingest | AutoRSP — an AI agent for radar sensing pipeline design (2611.34754)
+
+- `sources/arxiv-autorsp-radar-pipeline-agent-2611.34754.md` — **new**. **Weak ccc fit.** A radar-pipeline design agent with sub-agents mapped to five stack layers. Two transferable details: feedback comes from RF simulation, emulation and real edge devices rather than an LLM judge; and code as the configuration representation uses about 600× fewer tokens than JSON.
+- `concepts/programmatic-vs-json-tool-calling.md`, `concepts/agent-harness-operational-definition.md` — **updated** backlinks.
+- Routing: wiki-only. Domain paper; nothing to brief. The simulator-verifier pattern is already covered.
+
+## [2026-11-29] ingest | Latent Space — How Clay builds GTM agents (Jeff Barg)
+
+- `sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md` — **new**. Clay targets parity between its own agent and Claude Code, with usage already near 50/50. Rebuilt its agent as a coding agent on the Pi harness. Automatic model router launching because customers hate the selector. Post-training threshold $10M–$100M inference spend. About $1,500 to score 40M companies.
+- `concepts/harness-agnostic-agent-distribution.md` — **new**. Build for the user's harness; CLI/API as the product surface.
+- `concepts/agent-trace-debugging-gap.md` — **new**. Models flag the slowest step, not the wrong step; deterministic checks first.
+- `concepts/agent-usage-vs-app-usage.md`, `concepts/operator-model-selection.md`, `entities/tools/agent-toolkit.md` — **updated** backlinks.
+- Routing: agent-toolkit — the harness-agnostic CLI surface is the pattern the toolkit should keep. Vendor claims are `[TENTATIVE]`. No brief staged.
+
+## [2026-11-29] ingest | Latent Space — Inside the AI training data market (Gabe Greenberg, G2i)
+
+- `sources/newsletter-rss-latent-space-2026-11-27-inside-the-ai-training-data-market-gabe-greenber.md` — **new**. RSS body is intro plus show notes, with no transcript. Thesis recorded: a good task sits just ahead of model capability, and a senior engineer designs the task, seed data and verifier.
+- `concepts/coding-data-market.md` — **new**. Verifier-first tasks sold to frontier labs, shared versus exclusive pricing, in-house option.
+- `concepts/expert-data-rl-environments.md`, `concepts/benchmark-maintenance-debt.md` — **updated** backlinks.
+- Routing: wiki-only. No numbers in the body, so none recorded. No brief staged.
+
+## [2026-11-29] ingest | Latent Space AINews — Inside the exploding coding data market
+
+- `sources/newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market.md` — **new**. Several ~1-year-old coding-data startups each at ~$100M/year (one X post, unverified). Gemini 4 Neon 0.934 vs Opus 5.5 0.910 on a private coding-agent benchmark. pi harness adapter with AsyncGRPOTrainer matches base accuracy at ~40% fewer output tokens. HyperHarness uses 90.32% fewer answer-time tokens. Codex cut Responses API payload ~80%. Claude "sabotage" claims rest on model-audits-model and are unverified.
+- `concepts/coding-data-market.md`, `concepts/harness-adapter-frozen-policy-specialization.md`, `concepts/model-vs-harness-performance-variance.md`, `concepts/agent-trace-debugging-gap.md`, `concepts/agent-completion-verification-gates.md` — **updated** backlinks.
+- Routing: Grok/Codex implementer lanes — the pi harness adapter is a trained-harness datapoint for the lane-swap question; the Codex payload cut is a token-cost win. No brief staged.

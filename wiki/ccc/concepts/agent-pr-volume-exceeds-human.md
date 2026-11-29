@@ -14,6 +14,8 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-19-why-linear-says-issue-tracking-is-dead-cristina.md
   - concepts/agent-usage-vs-app-usage.md
   - concepts/coordination-cost-invariant.md
+  - concepts/coding-agent-over-edit-necessity.md
+  - sources/arxiv-coding-agents-over-edit-2611.34875.md
 maturity: draft
 created: 2026-10-07
 updated: 2026-11-26

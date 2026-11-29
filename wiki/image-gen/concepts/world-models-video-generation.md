@@ -5,7 +5,7 @@ tags: [concept, world-model, video-generation, interactive, action-controllable,
 keywords: [world model, world simulator, interactive video generation, action-controllable, camera-controllable, minute-scale, autoregressive rollout, explorable environment, LingBot-World, HY-WorldPlay, scene identity preservation, dual-branch camera control, hybrid linear attention]
 maturity: draft
 created: 2026-05-16
-updated: 2026-11-22
+updated: 2026-11-29
 related:
   - concepts/activation-steering-video-generation.md
   - concepts/camera-controlled-video-generation.md
@@ -78,6 +78,7 @@ related:
   - sources/arxiv-2602-22960-ucm-camera-control-memory-world-models.md
   - sources/arxiv-2603-18639-orthophys-physics-video.md
   - sources/arxiv-2605-31336-decmem-world-generation.md
+  - sources/arxiv-2611-34944-anycam-anchor-camera-video-generation.md
   - sources/arxiv-2606-02553-longlive-rag-long-video-generation.md
   - sources/arxiv-2606-04811-dream-exe-robot-executability.md
   - sources/arxiv-2606-07508-streamforce-streaming-force-video.md

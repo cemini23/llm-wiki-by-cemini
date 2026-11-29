@@ -27,7 +27,9 @@ related:
   - concepts/task-efficient-eval-cached-traces.md
   - concepts/eval-integrity-minimum-standards.md
   - sources/newsletter-rss-latent-space-2026-11-25-ainews-math-proofs-are-landing-faster-than-we-ca.md
-updated: 2026-11-26
+  - concepts/coding-data-market.md
+  - sources/newsletter-rss-latent-space-2026-11-27-inside-the-ai-training-data-market-gabe-greenber.md
+updated: 2026-11-29
 ---
 
 ## Raw Concept

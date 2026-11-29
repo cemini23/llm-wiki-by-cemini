@@ -1489,3 +1489,77 @@ Cross-wiki stub routed from `@image-gen-wiki/sources/arxiv-2607-28520-cs-rnr-opp
 - **Index** — new 2026-11-14 section.
 - Not archived: the raw file stays in `research to be indexed/gambling/` because the archive host is offline.
 - Routing: wiki-only; no distribution. `wont_wire` — FP theory shelf.
+
+## [2026-11-29] ingest | CeminiParlays weekend slate packet — NFL Week 12, 27 and 29 November 2026
+
+- `sources/operator-parlays-slate-2026-11-29.md` — **new**. Read-only packet bundle, 21 files. Friday DEN@PIT plus nine Sunday daytime games. Two-source kick check, NWS plus Open-Meteo weather rule, three-tier injury hierarchy, QB confirmation tiers (19 CONFIRMED of 20, 1 CLAIMED), Q4 RB checkdown tables and quarter-script estimates. Every edge is `[TENTATIVE]`; coverage identities are `NO_EVIDENCE`.
+- **New** `entities/tools/ceminiparlays.md` — the parlay/SGP desk stub; records packet outputs, grading outputs and three known gaps.
+- **Updated** `concepts/parlay-and-correlated-bets.md`, `concepts/nfl-weekly-slate-hub-workflow.md` (packet link), `sources/operator-dfs-slate-2026-11-29.md` — reciprocal links.
+- **Index** — new 2026-11-29 section.
+- Not archived: the raw file stays in `research to be indexed/gambling/`.
+- Routing: CeminiParlays. Parlay and SGP EV work. Not DFS.
+
+## [2026-11-29] ingest | FanDuel Sunday Million packet — NFL Week 12, Sunday 29 November 2026
+
+- `sources/operator-dfs-slate-2026-11-29.md` — **new**. Read-only injury, reserve and weather packet for nine Sunday games. 192 injury rows, 185 unique hard excludes, roster exports of 179 active and 282 excluded, QB 17/18 CONFIRMED plus 1 CLAIMED. Week-label conflict flagged (task said Week 13; the real week is 12). Salary CSV was NOT RECEIVED at compile.
+- **Updated** `concepts/dfs-strategy-overview.md`, `concepts/nfl-weekly-slate-hub-workflow.md`, `entities/tools/ceminidfs.md` — reciprocal links.
+- **Index** — 2026-11-29 section row.
+- Not archived.
+- Routing: CeminiDFS.
+
+## [2026-11-29] ingest | FanDuel player list — 29 November 2026 (contest 137125)
+
+- `sources/operator-dfs-salaries-2026-11-29.md` — **new**. 471 players, 17 columns, nine games, salary 3,000–9,300. Positions WR 179, TE 110, RB 102, QB 62, D 18. FPPG is a season average. IDs match the Nov 29 blank template exactly.
+- **Updated** `entities/platforms/fanduel.md`, `concepts/dfs-strategy-overview.md` — reciprocal links.
+- **Index** — 2026-11-29 section row.
+- Not archived.
+- Routing: CeminiDFS. Direct optimizer input.
+
+## [2026-11-29] ingest | FanDuel Week 12 recap — Thanksgiving 150 lineups (graded 27 November 2026)
+
+- `sources/operator-thanksgiving-dfs-grade-2026-11-27.md` — **new**. 150 of 150 scored; min 62.54, median 139.85, max 192.64. Cash set INFERRED from a $16.63 operator statement: 96 cashed, 52 not, 2 UNKNOWN. Missing blocked-kick rule (G1) changes the count to 102. Gibbs (48.70) was in zero lineups. Seven tool gaps logged.
+- **New** `concepts/dfs-lineup-portfolio-recap.md` — the grading method, its inputs, and its limits.
+- **Updated** `entities/tools/ceminidfs.md`, `concepts/dfs-strategy-overview.md`, `entities/platforms/fanduel.md` — reciprocal links.
+- **Index** — concept row plus 2026-11-29 section row.
+- Not archived.
+- Routing: CeminiDFS.
+
+## [2026-11-29] ingest | Hard Rock parlay recap — Thanksgiving 5 tickets (graded 27 November 2026)
+
+- `sources/operator-thanksgiving-parlays-grade-2026-11-27.md` — **new**. 3–2 record, 5 tickets, 16 legs, $20 staked, paper PnL +$21.94, ROI 109.7%. Four 2-leg tickets and one 8-leg SGPMAX that lost. Season paper −$128.03. Settle UNCONFIRMED; cash set not observed.
+- **Updated** `concepts/parlay-and-correlated-bets.md`, `concepts/bankroll-management.md`, `entities/tools/ceminiparlays.md` — reciprocal links.
+- **Index** — 2026-11-29 section row.
+- Not archived.
+- Routing: CeminiParlays. Ledger example only; 5 tickets carry no statistical weight.
+
+## [2026-11-29] ingest | FanDuel lineup upload — Thanksgiving 150 lineups (contest 137123)
+
+- `sources/operator-fd-lineups-2026-11-26.md` — **new**. 150 lineups, 9 slots, 44 unique players, 6 teams. The exact portfolio graded by the Thanksgiving DFS recap.
+- **Updated** `entities/platforms/fanduel.md`, `entities/tools/ceminidfs.md`, `sources/operator-blank-template-2026-11-26.md` — reciprocal links.
+- **Index** — 2026-11-29 section row.
+- Not archived.
+- Routing: CeminiDFS.
+
+## [2026-11-29] ingest | FanDuel lineup upload — Sunday 150 lineups (contest 137125)
+
+- `sources/operator-fd-lineups-2026-11-29.md` — **new**. 150 lineups, 9 slots, 107 unique players, 18 teams. All IDs resolve in the Nov 29 salary pool. No recap exists yet.
+- **Updated** `entities/platforms/fanduel.md`, `entities/tools/ceminidfs.md` — reciprocal links.
+- **Index** — 2026-11-29 section row.
+- Not archived.
+- Routing: CeminiDFS.
+
+## [2026-11-29] ingest | FanDuel blank lineup template — contest 137123
+
+- `sources/operator-blank-template-2026-11-26.md` — **new**. Nine-column shell, identical FanDuel instruction block, 153-row player pool for the Thanksgiving slate. Not a duplicate of the Nov 29 template: same shell, different pool.
+- **Updated** `entities/platforms/fanduel.md` — reciprocal link.
+- **Index** — 2026-11-29 section row.
+- Not archived.
+- Routing: CeminiDFS.
+
+## [2026-11-29] ingest | FanDuel blank lineup template — contest 137125
+
+- `sources/operator-blank-template-2026-11-29.md` — **new**. Nine-column shell, identical instruction block, 471-row pool for the Sunday slate; IDs match `31nov.csv`. The two templates differ only in contest and player pool.
+- **Updated** `entities/platforms/fanduel.md` — reciprocal link.
+- **Index** — 2026-11-29 section row.
+- Not archived.
+- Routing: CeminiDFS.

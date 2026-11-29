@@ -4,6 +4,12 @@ type: entity
 tags: [tool, dfs, nfl, open-source, cemini23, w9, k125]
 keywords: [ceminidfs, nflverse, pydfs, fanduel, projection-pipeline, ownership, backtest]
 related:
+  - sources/operator-dfs-slate-2026-11-29.md
+  - sources/operator-thanksgiving-dfs-grade-2026-11-27.md
+  - sources/operator-fd-lineups-2026-11-26.md
+  - sources/operator-fd-lineups-2026-11-29.md
+  - concepts/dfs-lineup-portfolio-recap.md
+  - entities/tools/ceminiparlays.md
   - concepts/pickem-stat-type-mapping.md
   - concepts/pickem-pipeline-integration-spec.md
   - concepts/diy-nfl-dfs-model-architecture.md
@@ -34,7 +40,7 @@ related:
   - sources/arxiv-joint-distribution-box-score-gaussian-copula-2611.10152.md
 maturity: validated
 created: 2026-06-20
-updated: 2026-11-10
+updated: 2026-11-29
 ---
 
 ## Relations

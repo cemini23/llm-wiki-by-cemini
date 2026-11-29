@@ -15,9 +15,11 @@ related:
   - sources/arxiv-canary-tools-mcp-tool-selection-2608.04719.md
   - concepts/canary-tools-mcp-selection-diagnosis.md
   - entities/tools/canary-tools-mcp.md
+  - concepts/harness-agnostic-agent-distribution.md
+  - sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md
 maturity: draft
 created: 2026-07-03
-updated: 2026-08-06
+updated: 2026-11-29
 ---
 
 ## Relations

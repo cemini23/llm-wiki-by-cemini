@@ -4,6 +4,7 @@ type: concept
 tags: [concept, nfl, w8, workflow, slate-prep, orchestration, operator]
 keywords: [weekly-slate, hub-brief, research-once, distribute, fanduel, hard-rock, pickem]
 related:
+  - sources/operator-dfs-slate-2026-11-29.md
   - entities/sports/nfl-betting.md
   - concepts/dfs-injury-and-news-workflow.md
   - concepts/dfs-model-orchestration.md
@@ -29,7 +30,7 @@ related:
   - sources/nfl-week3-saturday-deltas-2026-09-26.md
 maturity: draft
 created: 2026-07-05
-updated: 2026-10-25
+updated: 2026-11-29
 ---
 
 ## Relations

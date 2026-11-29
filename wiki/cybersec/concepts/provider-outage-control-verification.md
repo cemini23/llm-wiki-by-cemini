@@ -3,12 +3,14 @@ title: "Provider-outage control verification"
 type: concept
 maturity: validated
 related:
+  - sources/substack-rss-secpro-2026-11-27-dwp-is-offline-why-does-the-next-failure-keep-ar.md
+  - concepts/cascading-disruption-shared-dependencies.md
   - sources/substack-rss-secpro-2026-11-13-the-microsoft-outrage-bumper-issue.md
   - concepts/soc-operations.md
   - concepts/incident-response.md
   - concepts/software-maintenance-institutional-insecurity.md
   - concepts/siem.md
-updated: 2026-11-14
+updated: 2026-11-29
 ---
 
 ## Raw Concept

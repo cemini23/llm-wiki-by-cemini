@@ -22,10 +22,12 @@ related:
   - sources/newsletter-rss-sterling-sky-2026-11-24-how-to-report-a-business-for-fake-google-reviews.md
   - concepts/gbp-business-hours.md
   - concepts/google-review-reporting.md
+  - sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md
+  - concepts/gbp-cover-photo.md
 
 maturity: draft
 created: 2026-05-07
-updated: 2026-11-26
+updated: 2026-11-29
 
 ---
 
@@ -111,6 +113,17 @@ The GBP hours field is not one field. It holds four layers, and each has a diffe
 | Special hours | Holiday and one-off days | Not a ranking claim; keeps the label correct |
 
 The listing also has three opening modes: open with main hours (default), open with no main hours (no hours shown, listing stays live), and 24 hours. They are separate and do not convert. Details at @concepts/gbp-business-hours.md.
+
+### Photos and the cover photo
+
+The **Photos** field is owner-controlled, but display is not. The **cover photo** is the image at the top of the listing, and Google may also use it in the local 3-pack [Source: @sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md] `[TENTATIVE]`.
+
+- **Change path.** Open the Business Profile, click the current Cover photo or Logo, then choose a photo.
+- **Spec.** The article gives 1332 x 750 px, must survive a square crop, subject in the top half, and an exterior close-up.
+- **Display, not ranking.** Google may swap in a recent upload, or skip a logo or a pixelated image. The source claims only a display effect, not a ranking effect.
+- **No stated limits.** The article states no file format and no file-size limit.
+
+Full detail is at @concepts/gbp-cover-photo.md.
 
 ### Verification mechanisms
 

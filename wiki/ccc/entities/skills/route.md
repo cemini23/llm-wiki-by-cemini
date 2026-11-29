@@ -24,9 +24,11 @@ related:
   - concepts/control-flow-tax-agent-routing.md
   - sources/arxiv-control-flow-tax-decision-routing-2611.32365.md
   - sources/arxiv-shellbench-model-vs-harness-2611.32946.md
+  - concepts/budget-aware-multi-agent-routing.md
+  - sources/arxiv-meterrouter-budget-aware-routing-2611.34327.md
 maturity: validated
 created: 2026-07-01
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 
 ## Relations

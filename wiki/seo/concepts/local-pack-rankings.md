@@ -29,9 +29,11 @@ related:
   - sources/newsletter-rss-sterling-sky-2026-11-22-google-business-profile-verification-9-easy-step.md
   - sources/newsletter-rss-sterling-sky-2026-11-24-how-to-change-business-hours-on-google-a-step-by.md
   - concepts/gbp-business-hours.md
+  - sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md
+  - concepts/gbp-cover-photo.md
 maturity: draft
 created: 2026-05-07
-updated: 2026-11-26
+updated: 2026-11-29
 ---
 
 ## Relations
@@ -76,6 +78,8 @@ For a multi-shop operator, ranking is per-listing: each shop's local-pack positi
 **Rank tracking should be grid-based**, not single-point. See @concepts/near-me-search.md and @entities/tools/local-falcon.md.
 
 **Hours are a GBP signal, but only one layer counts.** Sterling Sky tested "Online service hours" on service-area and storefront listings and saw no rank change. Only the **main hours** change rankings, because they set the open or closed label. Extra hours do not repair a stale main hours field. See @concepts/gbp-business-hours.md [Source: @sources/newsletter-rss-sterling-sky-2026-11-24-how-to-change-business-hours-on-google-a-step-by.md] `[TENTATIVE]`.
+
+**The cover photo can show in the pack, but it is a display signal, not a ranking signal.** The 3-pack sometimes shows images that match the query, and sometimes the listing's cover photo. Google may swap in a recent upload or skip a logo. Sterling Sky claims only that a good photo "increases the chances" of display; it makes no ranking claim. See @concepts/gbp-cover-photo.md [Source: @sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md] `[TENTATIVE]`.
 
 **What ranking changes look like**: typically gradual (weeks-to-months for big shifts) unless triggered by a specific event (a Google algorithm update, a GBP suspension/reinstatement, a competitor's loss of a verified listing, a sudden review-velocity spike). Don't expect day-after results from a single optimization tweak.
 

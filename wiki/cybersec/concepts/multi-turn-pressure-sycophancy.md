@@ -4,6 +4,8 @@ type: concept
 tags: [concept, llm-safety, multi-turn, social-engineering]
 keywords: [MedPRESS, sycophancy, pressure ladder, Crescendo, 2608.02520]
 related:
+  - sources/arxiv-vulnsafe-relational-safety-2611.34819.md
+  - concepts/vulnerability-aware-relational-safety.md
   - concepts/llm-adversarial-fuzzing.md
   - sources/arxiv-2608-02520-medpress-patient-pressure-sycophancy.md
   - concepts/crescendo-multi-turn-jailbreak.md
@@ -11,7 +13,7 @@ related:
   - concepts/ai-for-cybersecurity.md
 maturity: draft
 created: 2026-08-04
-updated: 2026-10-09
+updated: 2026-11-29
 ---
 
 ## Relations

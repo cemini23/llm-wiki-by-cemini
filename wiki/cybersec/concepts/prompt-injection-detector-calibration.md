@@ -4,6 +4,8 @@ type: concept
 tags: [llm-security, prompt-injection, guard-model, calibration, mcp]
 keywords: [2606.22659, severity metric, confident false negatives, protectai, prompt-guard, content-keying, bipia]
 related:
+  - sources/arxiv-cross-model-latent-handoff-chasm-2611.34278.md
+  - concepts/cross-model-latent-handoff-security.md
   - sources/arxiv-2610-09240-adversarial-images-hijack-web-agents.md
   - concepts/adversarial-images-hijack-web-agents.md
   - concepts/speculative-decoding-safety-asymmetry.md
@@ -31,7 +33,7 @@ related:
   - concepts/compliance-detector-rule-blindness.md
 maturity: draft
 created: 2026-06-23
-updated: 2026-10-09
+updated: 2026-11-29
 ---
 
 ## Relations

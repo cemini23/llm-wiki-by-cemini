@@ -20,9 +20,11 @@ related:
   - "@osint-wiki/entities/infrastructure/deepseek-api.md"
   - "@gambling-wiki/concepts/poker-hl-analyst-loop.md"
   - "@osint-wiki/concepts/llm-routing-deepseek-openrouter-failover.md"
+  - concepts/budget-aware-multi-agent-routing.md
+  - sources/arxiv-meterrouter-budget-aware-routing-2611.34327.md
 maturity: draft
 created: 2026-06-04
-updated: 2026-09-11
+updated: 2026-11-29
 ---
 
 ## Relations

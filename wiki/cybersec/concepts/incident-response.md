@@ -4,6 +4,8 @@ type: concept
 tags: [dfir, blue-team, response]
 keywords: [incident response, ir, dfir, ecir]
 related:
+  - sources/substack-rss-secpro-2026-11-27-dwp-is-offline-why-does-the-next-failure-keep-ar.md
+  - concepts/cascading-disruption-shared-dependencies.md
   - concepts/malware-analysis.md
   - concepts/soc-operations.md
   - concepts/threat-hunting.md
@@ -52,7 +54,7 @@ related:
   - concepts/defensive-ai-trust-calibration.md
 maturity: validated
 created: 2026-05-12
-updated: 2026-11-22
+updated: 2026-11-29
 ---
 
 ## Relations

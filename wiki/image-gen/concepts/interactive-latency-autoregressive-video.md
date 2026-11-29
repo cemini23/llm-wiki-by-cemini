@@ -8,7 +8,9 @@ related:
   - concepts/budget-aware-diffusion-caching.md
   - concepts/cascaded-streaming-high-resolution-video.md
   - entities/models/wan-2-2.md
-updated: 2026-11-22
+  - sources/arxiv-2611-34912-livevae-streaming-video-vae.md
+  - concepts/streaming-vae-causal-window-attention.md
+updated: 2026-11-29
 maturity: draft
 ---
 
@@ -41,6 +43,8 @@ Few-step distillation shortens diffusion sampling. It does not touch these two s
 ### Three levers
 
 **Replace the VAE decoder with a pixel readout.** The DiT already produces rich low-resolution features. Three causal 3D ConvNeXt blocks read the token grid, and one linear layer unpatchifies each token into an RGB patch. The head has about the same parameter count as the VAE but runs about 147× faster. It must be refit per checkpoint, because it is tied to one model's feature space.
+
+An alternative keeps the VAE and rebuilds it on causal window attention. LiveVAE delivers a 4.7–6.5× decoder speedup on Wan2.2 and a 3.0–3.3× decoder speedup on MiniMax-H3 at equal PSNR, as a drop-in replacement with no DiT change and no per-checkpoint refit. The trade is a small perceptual gap on fine detail. See @concepts/streaming-vae-causal-window-attention.md.
 
 **Replace the KV-refinement pass with a small network.** The baselines spend a full DiT pass on the clean latent to repair noisy cache entries. A frozen patch embedding plus four trainable blocks plus per-layer repair heads predicts the correction. This costs about 2 ms instead of about 40 ms.
 

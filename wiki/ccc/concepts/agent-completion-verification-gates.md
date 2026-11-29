@@ -113,9 +113,13 @@ related:
   - sources/arxiv-knowing-when-to-intervene-2611.09792.md
   - sources/newsletter-rss-pragmatic-engineer-2026-11-25-how-anthropic-builds-software-in-2026-with-katel.md
   - concepts/coordination-cost-invariant.md
+  - sources/arxiv-coding-agents-over-edit-2611.34875.md
+  - concepts/coding-agent-over-edit-necessity.md
+  - concepts/harness-repair-skill-consolidation.md
+  - sources/newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market.md
 maturity: draft
 created: 2026-05-27
-updated: 2026-11-26
+updated: 2026-11-29
 cross-wiki-source: "@osint-wiki/sources/trading-posts-compilation-25-2026-05-27.md"
 ---
 

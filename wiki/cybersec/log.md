@@ -1,3 +1,40 @@
+## [2026-11-29] ingest | Latent-in-the-Middle — security of cross-model latent handoff (arXiv:2611.34278)
+
+- New source: @sources/arxiv-cross-model-latent-handoff-chasm-2611.34278.md
+- New concept: @concepts/cross-model-latent-handoff-security.md
+- New entity: @entities/tools/chasm.md (REFERENCE, wont_wire)
+- Updated: @concepts/prompt-injection-detector-calibration.md, @concepts/indirect-prompt-injection-boundary.md, @concepts/defender-centric-jailbreak-utility.md
+- Key result: cross-model KV-cache transfer breaks alignment transfer; native IPI ASR 0.4% to 44.2%.
+
+Routing: local abliterated / whitehat lab (deployment audit of multi-model routing) and defensive SOC/IR tradecraft (untrusted-content reading delegation).
+
+## [2026-11-29] ingest | VULNSAFE — vulnerability-aware relational safety in LLMs (arXiv:2611.34819)
+
+- New source: @sources/arxiv-vulnsafe-relational-safety-2611.34819.md
+- New concept: @concepts/vulnerability-aware-relational-safety.md
+- Updated: @concepts/multi-turn-pressure-sycophancy.md, @concepts/defender-centric-jailbreak-utility.md, @concepts/local-abliterated-llm-pentest-stack.md
+- Note: "vulnerability-aware" means a vulnerable user, not a software vulnerability. Not a vuln-discovery paper.
+
+Routing: local abliterated / whitehat lab (safety re-scoring after abliteration for any companion or advisory role).
+
+## [2026-11-29] ingest | ClueProbe — video LLMs under partial evidence (arXiv:2611.34126)
+
+- New source: @sources/arxiv-clueprobe-video-llm-partial-evidence-2611.34126.md
+- New concept: @concepts/graded-evidence-sufficiency-video-review.md
+- Updated: @concepts/soc-operations.md
+- Honest fit: vision-language benchmark; defensive link is video-review calibration only. Skimmed.
+
+Routing: defensive SOC/IR tradecraft (video evidence triage). Primary topic belongs to vision/image-gen; kept here as a calibration reference.
+
+## [2026-11-29] ingest | Packt SecPro 2026-11-27 — DWP offline, and why failures arrive in sequence
+
+- New source: @sources/substack-rss-secpro-2026-11-27-dwp-is-offline-why-does-the-next-failure-keep-ar.md
+- New concept: @concepts/cascading-disruption-shared-dependencies.md
+- Updated: @concepts/incident-response.md, @concepts/soc-operations.md, @concepts/provider-outage-control-verification.md
+- Incident details tagged [TENTATIVE] + [NEEDS VERIFICATION 2026-11-29].
+
+Routing: defensive SOC/IR tradecraft (essential-service continuity, controlled remediation, demonstrated recovery).
+
 ## [2026-11-26] ingest | Ingest Deep Research batch audit F routed to cybersec (2026-11-26)
 
 - @concepts/indirect-prompt-injection-boundary.md

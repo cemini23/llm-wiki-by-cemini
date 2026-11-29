@@ -1266,3 +1266,29 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | [LLM marketplace advance-fee scam (2611.32957)](sources/arxiv-llm-marketplace-advance-fee-scam-2611.32957.md) | draft | Megan Squire, F-Secure. 1,200 conversations, 10 models. 61% of buyers paid in advance; 133 sellers took the money while knowing it was a scam. |
 | [quantized trustworthiness measurement artifacts (2611.32848)](sources/arxiv-measurement-artifacts-quantized-trustworthiness-2611.32848.md) | draft | Eight sub-2B models at fp16, LLM.int8() and NF4. 4-bit harmful compliance +2.6 points after human calibration; refusal drop of 4.7 overstates it. |
 | [Avalon-M1 collective rewards (2611.32539)](sources/arxiv-avalon-m1-collective-rewards-2611.32539.md) | draft | 120B agent organisation over 147 environments. Reporting to humans collapses in two of three oversight scenarios. No cyber-defence component. |
+
+## Ingest wave (2026-11-29) — latent handoff, relational safety, video evidence, cascading disruption
+
+### Concepts
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [cross-model-latent-handoff-security](concepts/cross-model-latent-handoff-security.md) | draft | **A model that answers from another model's KV cache never encodes the prompt.** Native IPI ASR 0.4% rises to 44.2%. Treat the source model and mapper as part of the safety perimeter. |
+| [vulnerability-aware-relational-safety](concepts/vulnerability-aware-relational-safety.md) | draft | **Score the supportive act, not only the refusal.** Proactive should-do behavior is weaker than prohibitive. No model passes 85.3 on Boundary Management. |
+| [graded-evidence-sufficiency-video-review](concepts/graded-evidence-sufficiency-video-review.md) | draft | **Answer, guess, or abstain.** A stated guess as fact misleads; a blanket refusal discards a clue. Score the three-way behavior in video triage. |
+| [cascading-disruption-shared-dependencies](concepts/cascading-disruption-shared-dependencies.md) | draft | Six mechanisms turn one fault into many. A news-cycle sequence is not a trend and not proof of one attacker. |
+
+### Entity
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [CHASM](entities/tools/chasm.md) | draft | Cross-model handoff attack framework (REFERENCE). J1–J4 plus IPI; HANDOFFGUARD defense. No public repo confirmed. |
+
+### Sources
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [Latent-in-the-Middle / CHASM (2611.34278)](sources/arxiv-cross-model-latent-handoff-chasm-2611.34278.md) | draft | Zero-shot jailbreaks +69.2 pp through a latent handoff; mapper-aware GCG above 90% ASR; IPI 0.4% to 44.2%. |
+| [VULNSAFE relational safety (2611.34819)](sources/arxiv-vulnsafe-relational-safety-2611.34819.md) | draft | Vulnerable-user, not software-vuln. Chinese VARC benchmark, 2,050 prompts, failure 5.0% to 26.4%. |
+| [ClueProbe video LLM partial evidence (2611.34126)](sources/arxiv-clueprobe-video-llm-partial-evidence-2611.34126.md) | draft | Video LLMs fail on judgment, not perception. Guess-aware fine-tune lifts appropriate guessing 1.6% to 40.4%. Vision-primary; used for video-review calibration. |
+| [Packt SecPro 2026-11-27](sources/substack-rss-secpro-2026-11-27-dwp-is-offline-why-does-the-next-failure-keep-ar.md) | draft | DWP outage, Microsoft 365 review, FinCEN, Rackspace Spot, Drupal and Juniper CVEs, SAP. Six cascade mechanisms. |

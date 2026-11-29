@@ -9,9 +9,10 @@ related:
   - entities/tools/opencode.md
   - entities/tools/reasonix.md
   - entities/tools/deepseek-harness.md
+  - sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md
 maturity: validated
 created: 2026-08-08
-updated: 2026-09-11
+updated: 2026-11-29
 ---
 
 ## Relations

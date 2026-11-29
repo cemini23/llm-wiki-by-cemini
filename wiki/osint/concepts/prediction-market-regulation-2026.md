@@ -53,9 +53,10 @@ related:
   - sources/substack-rss-event-horizon-2026-11-12-house-subcommittee-jabs-at-prediction-markets-du.md
   - sources/substack-rss-event-horizon-2026-11-13-will-dustin-come-back-from-bandon-dunes-yes-trad.md
   - sources/substack-rss-wublock-2026-11-14-weekly-project-updates-cftc-weighs-charges-again.md
+  - sources/substack-rss-wublock-2026-11-27-wublockchain-weekly-uk-plans-to-bar-cex-executed.md
 maturity: draft
 created: 2026-08-12
-updated: 2026-11-14
+updated: 2026-11-29
 ---
 
 ## Relations
@@ -133,3 +134,7 @@ In parallel, the CFTC is investigating whether Polymarket breached the US-access
 The fine is the smaller risk. A mandatory review window removes the speed advantage that self-certification creates, which is the operational core of the Kalshi listing model.
 
 [Sources: @sources/substack-rss-event-horizon-2026-11-12-house-subcommittee-jabs-at-prediction-markets-du.md, @sources/substack-rss-event-horizon-2026-11-13-will-dustin-come-back-from-bandon-dunes-yes-trad.md, @sources/substack-rss-wublock-2026-11-14-weekly-project-updates-cftc-weighs-charges-again.md]
+
+**Nov 2026 — the rule reaches OIRA, and 44 states push back (2026-11-27).** The CFTC sent its rule "Prediction Markets; Public Interest Determinations" to the Office of Information and Regulatory Affairs in the White House OMB for review. Chairman Michael Selig argues that event contracts fall under federal jurisdiction and that the agency holds exclusive authority. Several states counter that sports-event contracts are gambling in substance and must follow state gaming law and taxation. 44 state attorneys general jointly oppose the rulemaking, and New Jersey asked the Supreme Court to intervene. The June proposal, which would restrict contracts tied to gambling, war, terrorism and assassination, drew more than 1,300 public comments.
+
+The move from proposal to OIRA review is the procedural step before a final rule. It does not settle the preemption question; the courts still hold that. A final rule would strengthen the agency's litigation position but does not bind a district court. [Source: @sources/substack-rss-wublock-2026-11-27-wublockchain-weekly-uk-plans-to-bar-cex-executed.md]

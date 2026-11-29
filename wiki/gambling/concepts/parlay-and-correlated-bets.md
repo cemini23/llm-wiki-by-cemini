@@ -4,6 +4,9 @@ type: concept
 tags: [concept, parlay, correlation, same-game-parlay, nfl]
 keywords: [parlay, sgp, correlation, lottery, hold, sgp-max]
 related:
+  - sources/operator-parlays-slate-2026-11-29.md
+  - sources/operator-thanksgiving-parlays-grade-2026-11-27.md
+  - entities/tools/ceminiparlays.md
   - concepts/sports-betting-fundamentals.md
   - concepts/vig-and-hold.md
   - concepts/favorite-longshot-bias.md
@@ -39,7 +42,7 @@ related:
   - sources/arxiv-joint-distribution-box-score-gaussian-copula-2611.10152.md
 maturity: validated
 created: 2026-05-31
-updated: 2026-11-10
+updated: 2026-11-29
 ---
 
 ## Relations

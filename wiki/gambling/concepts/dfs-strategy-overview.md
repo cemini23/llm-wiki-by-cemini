@@ -4,6 +4,9 @@ type: concept
 tags: [concept, dfs, daily-fantasy, roster-construction]
 keywords: [dfs, gpp, cash, ownership, stacking, correlation]
 related:
+  - sources/operator-dfs-slate-2026-11-29.md
+  - sources/operator-dfs-salaries-2026-11-29.md
+  - concepts/dfs-lineup-portfolio-recap.md
   - concepts/best-ball-strategy.md
   - concepts/bankroll-management.md
   - concepts/dfs-correlation-stacking.md
@@ -30,7 +33,7 @@ related:
   - sources/research-diy-dfs-model-master-plan-2026-06-20.md
 maturity: validated
 created: 2026-05-31
-updated: 2026-10-25
+updated: 2026-11-29
 ---
 
 ## Relations

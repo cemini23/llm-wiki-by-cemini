@@ -7,7 +7,8 @@ related:
   - concepts/continual-harness-online-self-improvement.md
   - concepts/harness-evolution-vs-test-time-scaling-baseline.md
   - concepts/curated-vs-self-generated-skills.md
-updated: 2026-11-22
+  - sources/newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market.md
+updated: 2026-11-29
 maturity: draft
 ---
 

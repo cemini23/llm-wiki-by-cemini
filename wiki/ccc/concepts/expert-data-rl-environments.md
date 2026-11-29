@@ -7,7 +7,9 @@ related:
   - concepts/baseline-and-metric-calibration.md
   - concepts/harness-fingerprinting-telemetry.md
   - concepts/benchmark-maintenance-debt.md
-updated: 2026-11-10
+  - concepts/coding-data-market.md
+  - sources/newsletter-rss-latent-space-2026-11-27-inside-the-ai-training-data-market-gabe-greenber.md
+updated: 2026-11-29
 ---
 
 ## Raw Concept

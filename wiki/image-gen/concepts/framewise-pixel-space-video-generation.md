@@ -12,7 +12,9 @@ related:
   - concepts/bidirectional-autoregressive-video-generation.md
   - entities/models/wan-2-2.md
   - sources/arxiv-2610.40647-read-allocate-route-role-coupled-tokenization-fo-2026-11-01.md
-updated: 2026-11-14
+  - sources/arxiv-2611-34912-livevae-streaming-video-vae.md
+  - concepts/streaming-vae-causal-window-attention.md
+updated: 2026-11-29
 ---
 
 ## Raw Concept
@@ -66,6 +68,8 @@ The x-prediction result is the important general lesson. Under flow matching, a 
 This is the reverse of the usual direction of travel. Most wiki pages accept the VAE as fixed and work inside the latent. See @concepts/vae-latent-space-downstream-diffusion.md for latent-design work. PixVid argues the VAE is an interface that can be replaced when it blocks resolution, control alignment, or latency.
 
 For the high-resolution goal by a different route, see @concepts/cascaded-streaming-high-resolution-video.md (super-resolution cascade). For the serving side of latency, see @concepts/streaming-video-generation-serving.md.
+
+There is a middle route. LiveVAE keeps the VAE but rebuilds it on causal window attention, so the latent interface survives and the DiT is unchanged. It trades a small degree of fine-detail sharpness for full latent compatibility. See @concepts/streaming-vae-causal-window-attention.md.
 
 ## Snippets
 

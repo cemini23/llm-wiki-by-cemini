@@ -11,9 +11,11 @@ related:
   - concepts/adaptive-validation-task-selection-harness-optimization.md
   - sources/newsletter-rss-latent-space-2026-08-20-wayfinder.md
   - sources/substack-rss-addy-osmani-2026-08-21-software-factory.md
+  - sources/arxiv-meterrouter-budget-aware-routing-2611.34327.md
+  - concepts/budget-aware-multi-agent-routing.md
 maturity: draft
 created: 2026-08-21
-updated: 2026-08-21
+updated: 2026-11-29
 ---
 
 ## Relations
