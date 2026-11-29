@@ -19,7 +19,7 @@ maturity: draft
 | Title | 31nov.csv — FanDuel player list and salaries, Sunday 29 November 2026 |
 | Author | FanDuel contest export, no named author |
 | Type | Operator working file, .csv |
-| Location | `research to be indexed/gambling/31nov.csv` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/31nov.csv` |
 | Retrieved | 2026-11-29 (file timestamp 2026-11-27 08:09) |
 | Slate date | 2026-11-29 |
 | Read status | read (schema, counts, salaries, injury column) |

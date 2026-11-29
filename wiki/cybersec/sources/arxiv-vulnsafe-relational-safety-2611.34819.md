@@ -19,7 +19,7 @@ maturity: draft
 | Authors | Jiaming Luo, Jiacheng Ji, Haoan Jin, Xiaoning Sun, Qiuzhi Xiong, Yuxin Zhang, Hanhui Xu, Mengyue Wu (SJTU X-LANCE Lab, Fudan, Ant Group, Chang'an U., et al.) |
 | Type | arXiv preprint, cs.CL |
 | arXiv ID | 2611.34819v1 |
-| Location | `research to be indexed/cybersec/arxiv-2611.34819-vulnsafe-measuring-vulnerability-aware-relationa.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2611.34819-vulnsafe-measuring-vulnerability-aware-relationa.pdf` |
 | Retrieved | 2026-11-26 |
 | Pages | 23 |
 | Read status | read — full text, results pages 2026-11-29 |

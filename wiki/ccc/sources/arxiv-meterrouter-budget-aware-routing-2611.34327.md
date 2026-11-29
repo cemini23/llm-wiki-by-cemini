@@ -21,7 +21,7 @@ maturity: draft
 | Affiliations | University of Minnesota, Databricks, Mila, University of Montreal |
 | arXiv | 2611.34327 (cs.AI) |
 | File | `arxiv-2611.34327-meterrouter-budget-aware-dynamic-routing-for-mul.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2611.34327-meterrouter-budget-aware-dynamic-routing-for-mul.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2611.34327-meterrouter-budget-aware-dynamic-routing-for-mul.pdf` |
 | Retrieved | 2026-11-26 |
 | Pages | 31 |
 | URL | https://arxiv.org/abs/2611.34327 |

@@ -17,7 +17,7 @@ maturity: draft
 | Title | Parlays Recap, Week 12 Thanksgiving 2026-11-26 (Hard Rock) |
 | Author | Cemini23 |
 | Type | Operator document, .docx, graded ticket recap |
-| Location | `research to be indexed/gambling/parlaysthanksgivinggrade.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/parlaysthanksgivinggrade.docx` |
 | Retrieved | 2026-11-29 |
 | Slate date | 2026-11-26 (graded 2026-11-27) |
 | Read status | read |

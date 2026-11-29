@@ -21,7 +21,7 @@ read_status: read
 | Authors | Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen (UC San Diego, Princeton, UC Irvine, Nanyang Technological University) |
 | Type | arXiv preprint, cs.CV |
 | arXiv | 2611.34929v1, 25 Nov 2026 |
-| Location | `research to be indexed/image-gen/arxiv-2611.34929-high-fidelity-image-matting-with-pixel-space-dif.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2611.34929-high-fidelity-image-matting-with-pixel-space-dif.pdf` |
 | URL | https://arxiv.org/abs/2611.34929 |
 | Project page | https://white-yc.github.io/pixelmatte/ |
 | Pages | 11 |

@@ -18,7 +18,7 @@ maturity: draft
 | Publisher | Latent Space, recorded at AI Engineer CODE |
 | Published | 2026-11-27 |
 | File | `newsletter-rss-latent-space-2026-11-27-inside-the-ai-training-data-market-gabe-greenber.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-11-27-inside-the-ai-training-data-market-gabe-greenber.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-11-27-inside-the-ai-training-data-market-gabe-greenber.md` |
 | URL | https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/ |
 | Read status | read (full body; show notes plus chapter list, no transcript) |
 

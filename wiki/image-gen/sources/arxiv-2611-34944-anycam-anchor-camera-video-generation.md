@@ -19,7 +19,7 @@ read_status: read
 | Authors | Weijie Lyu (UC Merced), Zhixin Shu (Adobe Research), Yuntian Ke (UPenn), Ming-Hsuan Yang (UC Merced) |
 | Type | arXiv preprint, cs.CV |
 | arXiv | 2611.34944v1, 25 Nov 2026 |
-| Location | `research to be indexed/image-gen/arxiv-2611.34944-anycam-anything-can-represent-camera-for-video-g.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2611.34944-anycam-anything-can-represent-camera-for-video-g.pdf` |
 | URL | https://arxiv.org/abs/2611.34944 |
 | Project page | https://weijielyu.github.io/AnyCam |
 | Pages | 27 |

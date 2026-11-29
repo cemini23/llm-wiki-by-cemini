@@ -19,7 +19,7 @@ maturity: draft
 | Authors | Aakash Goel, Benjamin Steenhoek, Yu Hu (Microsoft) |
 | arXiv | 2611.34875 (cs.SE) |
 | File | `arxiv-2611.34875-how-much-do-coding-agents-over-edit-and-why-an-e.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2611.34875-how-much-do-coding-agents-over-edit-and-why-an-e.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2611.34875-how-much-do-coding-agents-over-edit-and-why-an-e.pdf` |
 | Retrieved | 2026-11-26 |
 | Pages | 30 |
 | URL | https://arxiv.org/abs/2611.34875 |

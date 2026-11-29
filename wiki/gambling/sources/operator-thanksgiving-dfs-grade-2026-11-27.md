@@ -18,7 +18,7 @@ maturity: draft
 | Title | FanDuel NFL Week 12 recap: Thursday 2026-11-26 Thanksgiving (contest 137123), 150 lineups |
 | Author | Cemini23 |
 | Type | Operator document, .docx, portfolio recap |
-| Location | `research to be indexed/gambling/dfsthanksgivinggrade.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/dfsthanksgivinggrade.docx` |
 | Retrieved | 2026-11-29 |
 | Slate date | 2026-11-26 (graded 2026-11-27) |
 | Read status | read |

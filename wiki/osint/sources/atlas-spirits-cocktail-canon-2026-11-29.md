@@ -15,7 +15,7 @@ maturity: draft
 | Title | FlavorOrigins Verified Cocktail Canon: 242 Ratio-Accurate Recipes for Provenance Mapping and Shelf-Unlock Computation |
 | Author | Operator document, no named author |
 | Type | Operator document, .docx, ingestion dataset (2 tables) |
-| Location | `research to be indexed/osint/Verified Global Cocktail Canon.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/Verified Global Cocktail Canon.docx` |
 | Retrieved | 2026-11-29 |
 | Pages | 278 blocks, 2 tables |
 | Read status | read (accounting, schema rules, ingredient dictionary summary, disputed-history list) |

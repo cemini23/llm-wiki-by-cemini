@@ -17,7 +17,7 @@ maturity: draft
 | Title | Weekly Project Updates: LayerZero Launches Mainnet Pre-Staking, Base Prioritizes Post-Quantum Security, Jito Proposes Revenue Split Overhaul, etc |
 | Author | Wu Blockchain |
 | Type | Newsletter post, Substack RSS |
-| Location | `research to be indexed/substack-rss-wublock-2026-11-28-weekly-project-updates-layerzero-launches-mainne.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-11-28-weekly-project-updates-layerzero-launches-mainne.md` |
 | Retrieved | 2026-11-28 |
 | URL | https://wublock.substack.com/p/weekly-project-updates-layerzero-607 |
 | Read status | read |

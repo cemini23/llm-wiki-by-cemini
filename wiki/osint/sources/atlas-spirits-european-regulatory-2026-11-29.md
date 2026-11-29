@@ -15,7 +15,7 @@ maturity: draft
 | Title | World Spirits Atlas Regulatory Archive: Italian and European Regional Digestifs, Amari, Grappas, and Botanicals |
 | Author | Operator document, no named author |
 | Type | Operator document, .docx, ingestion dataset (2 tables) |
-| Location | `research to be indexed/osint/European Regional Spirits Regulatory Dataset.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/European Regional Spirits Regulatory Dataset.docx` |
 | Retrieved | 2026-11-29 |
 | Pages | 189 blocks, 2 tables |
 | Read status | read (counts, regional split, four regulatory findings, threshold architecture) |

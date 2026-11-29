@@ -19,7 +19,7 @@ maturity: draft
 | Title | FanDuel Sunday Million packet: NFL 2026 Week 12, Sunday Nov 29, 2026 (all Sunday daytime kicks) |
 | Author | Cemini23 |
 | Type | Operator document, .docx, read-only slate packet |
-| Location | `research to be indexed/gambling/2026-11-29.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/2026-11-29.docx` |
 | Retrieved | 2026-11-29 |
 | Slate date | 2026-11-29 |
 | Read status | skimmed (slate, injury table, roster exports, weather, T-90 checklist) |

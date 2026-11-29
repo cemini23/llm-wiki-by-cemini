@@ -24,7 +24,7 @@ read_status: read
 | Authors | Jiachen An, Sijie Zhao, Le Li, Hongyu Liu, Zhiyuan Li, Tianyu Yang, Xiaoyu Kong, Xunliang Cai, Yong Zhang, Chi-Man Pun, Xiaoming Wei, Xiaodong Cun (Great Bay University, Meituan, HKUST, University of Macau) |
 | Type | arXiv preprint, cs.CV |
 | arXiv | 2611.34912v1, 25 Nov 2026 |
-| Location | `research to be indexed/image-gen/arxiv-2611.34912-livevae-causal-window-attention-makes-efficient.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2611.34912-livevae-causal-window-attention-makes-efficient.pdf` |
 | URL | https://arxiv.org/abs/2611.34912 |
 | Project page | https://livevae.github.io |
 | Code | MeiGen-AI/LiveVAE — "code and models will be released" |

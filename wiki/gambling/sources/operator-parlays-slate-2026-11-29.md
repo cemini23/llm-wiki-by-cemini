@@ -17,7 +17,7 @@ maturity: draft
 | Title | CeminiParlays Week 12 weekend slate packet 2026-11-29 (includes Friday DEN at PIT) |
 | Author | Operator working file (CeminiParlays desk) |
 | Type | Operator document, .docx, read-only packet bundle |
-| Location | `research to be indexed/gambling/1131parlaysslate.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/1131parlaysslate.docx` |
 | Retrieved | 2026-11-29 |
 | Slate date | 2026-11-27 (Friday) and 2026-11-29 (Sunday daytime) |
 | Read status | skimmed (packet, weather, injury, QB tiers, scheme card, gaps) |

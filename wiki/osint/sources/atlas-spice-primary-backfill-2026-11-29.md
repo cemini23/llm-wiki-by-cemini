@@ -15,7 +15,7 @@ maturity: draft
 | Title | World Spice and Chili Atlas Primary-Source Backfill for December 2026 Launch |
 | Author | Operator document, no named author |
 | Type | Operator document, .docx, ingestion dataset (4 tables) |
-| Location | `research to be indexed/osint/World Spice Atlas Primary Backfill.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/World Spice Atlas Primary Backfill.docx` |
 | Retrieved | 2026-11-29 |
 | Pages | 356 blocks, 4 tables |
 | Read status | read (scope, ASTA/ISO/Codex updates, backfill table summary, QA checklist) |

@@ -16,7 +16,7 @@ maturity: draft
 | Title | Asia's weekly TOP10 crypto news: Japan's FSA Proposes Identifying Responsible Parties, South Korea's Financial Services Commission Seeks Mandatory Disclosure and Top10 News |
 | Author | Wu Blockchain |
 | Type | Newsletter post, Substack RSS |
-| Location | `research to be indexed/substack-rss-wublock-2026-11-29-asias-weekly-top10-crypto-news-japans-fsa-propos.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-11-29-asias-weekly-top10-crypto-news-japans-fsa-propos.md` |
 | Retrieved | 2026-11-29 |
 | URL | https://wublock.substack.com/p/asias-weekly-top10-crypto-news-japans |
 | Read status | read |

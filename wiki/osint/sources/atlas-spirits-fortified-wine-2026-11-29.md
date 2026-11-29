@@ -15,7 +15,7 @@ maturity: draft
 | Title | Fortified Wines, Aromatized Wines, and Mistelles: Primary-Source Appellation Bridge Dataset for Back-Bar and Cocktail Mapping |
 | Author | Operator document, no named author |
 | Type | Operator document, .docx, ingestion dataset (2 tables) |
-| Location | `research to be indexed/osint/Fortified & Aromatized Wine Dataset.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/Fortified & Aromatized Wine Dataset.docx` |
 | Retrieved | 2026-11-29 |
 | Pages | 238 blocks, 2 tables |
 | Read status | read (counts, three-way legal split, 2022–2026 overhauls, ingestion guardrails) |

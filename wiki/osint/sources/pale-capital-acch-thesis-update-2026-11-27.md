@@ -16,7 +16,7 @@ maturity: draft
 | Title | Research Update / ACCH — The Dislocation Is Repricing |
 | Author | Pale Capital (special-situations research) |
 | Type | PDF, 2 pages, live research note |
-| Location | `research to be indexed/osint/Pale_Capital_ACCH_Thesis_Update_2026-11-27.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/Pale_Capital_ACCH_Thesis_Update_2026-11-27.pdf` |
 | Retrieved | 2026-11-29 |
 | Pages | 2 |
 | Read status | read (method only) |

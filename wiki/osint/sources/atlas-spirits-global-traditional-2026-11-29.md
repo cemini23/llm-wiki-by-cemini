@@ -15,7 +15,7 @@ maturity: draft
 | Title | Global Ethnobotanical Expansion Dataset for the World Spirits Atlas |
 | Author | Operator document, no named author |
 | Type | Operator document, .docx, ingestion dataset (1 table) |
-| Location | `research to be indexed/osint/Global Traditional Spirits Atlas Compilation.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/Global Traditional Spirits Atlas Compilation.docx` |
 | Retrieved | 2026-11-29 |
 | Pages | 288 blocks, 1 table |
 | Read status | read (counts, regional blocks, formalisation findings, evidence gaps) |

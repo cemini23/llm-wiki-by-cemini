@@ -16,7 +16,7 @@ maturity: draft
 | Title | World Spirits Atlas Expansion Pack: 120 Net-New Granular Whisky Sub-Styles and Hyper-Regional Digestifs |
 | Author | Operator document, no named author |
 | Type | Operator document, .docx, ingestion dataset (4 tables) |
-| Location | `research to be indexed/osint/World Spirits Atlas Expansion Research.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/World Spirits Atlas Expansion Research.docx` |
 | Retrieved | 2026-11-29 |
 | Pages | 256 blocks, 4 tables |
 | Read status | read (split, regulatory inflection points, two tracks, schema) |

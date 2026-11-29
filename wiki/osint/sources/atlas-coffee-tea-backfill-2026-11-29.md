@@ -15,7 +15,7 @@ maturity: draft
 | Title | World Coffee and Tea Atlas Schema Backfill, Polygon Completion, and Food-Chemistry Reference Dataset |
 | Author | Operator document, no named author |
 | Type | Operator document, .docx, ingestion dataset (8 tables) |
-| Location | `research to be indexed/osint/Coffee & Tea Atlas Backfill.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/Coffee & Tea Atlas Backfill.docx` |
 | Retrieved | 2026-11-29 |
 | Pages | 415 blocks, 8 tables |
 | Read status | read (scope, counts, regulatory and taxonomic updates, five tables, chemistry matrices) |

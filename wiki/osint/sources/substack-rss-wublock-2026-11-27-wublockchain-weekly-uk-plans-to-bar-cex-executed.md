@@ -18,7 +18,7 @@ maturity: draft
 | Title | WuBlockchain Weekly: UK Plans to Bar CEX-Executed DeFi Retail Trading, US Strategic Bitcoin Reserve Bill Advances, ECB Backs Tokenized Securities as Collateral, etc |
 | Author | Wu Blockchain |
 | Type | Newsletter post, Substack RSS |
-| Location | `research to be indexed/substack-rss-wublock-2026-11-27-wublockchain-weekly-uk-plans-to-bar-cex-executed.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-11-27-wublockchain-weekly-uk-plans-to-bar-cex-executed.md` |
 | Retrieved | 2026-11-27 |
 | URL | https://wublock.substack.com/p/wublockchain-weekly-uk-plans-to-bar |
 | Read status | read |

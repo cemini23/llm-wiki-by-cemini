@@ -20,7 +20,7 @@ maturity: draft
 | Publisher | Latent Space (podcast + show notes) |
 | Published | 2026-11-26 |
 | File | `newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md` |
 | URL | https://latent.space/p/how_clay_builds_gtm_agents_jeff_barg_head_of_ai/ |
 | Read status | read (full show notes; no transcript) |
 

@@ -18,7 +18,7 @@ maturity: draft
 | Title | DWP is offline. Why does the next failure keep arriving? |
 | Author | Packt SecPro |
 | Type | Newsletter (Substack, free RSS tier) |
-| Location | `research to be indexed/substack-rss-secpro-2026-11-27-dwp-is-offline-why-does-the-next-failure-keep-ar.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/substack-rss-secpro-2026-11-27-dwp-is-offline-why-does-the-next-failure-keep-ar.md` |
 | URL | https://secpro.substack.com/p/dwp-is-offline-why-does-the-next |
 | Publisher feed | https://secpro.substack.com/feed |
 | Retrieved | 2026-11-27 |

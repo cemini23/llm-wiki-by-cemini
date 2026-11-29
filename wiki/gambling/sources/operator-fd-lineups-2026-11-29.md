@@ -19,7 +19,7 @@ maturity: draft
 | Title | fd_lineups_2026-11-29_150.csv — 150 FanDuel lineups |
 | Author | CeminiDFS generator, operator-held file |
 | Type | Operator working file, .csv |
-| Location | `research to be indexed/gambling/fd_lineups_2026-11-29_150.csv` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/fd_lineups_2026-11-29_150.csv` |
 | Retrieved | 2026-11-29 (file timestamp 2026-11-27 17:36) |
 | Slate date | 2026-11-29 |
 | Read status | read (schema, counts) |

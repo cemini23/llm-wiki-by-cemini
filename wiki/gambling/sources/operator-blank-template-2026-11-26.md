@@ -18,7 +18,7 @@ maturity: draft
 | Title | templatte.csv — FanDuel blank lineup template |
 | Author | FanDuel export, operator-held file |
 | Type | Operator working file, .csv |
-| Location | `research to be indexed/gambling/templatte.csv` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/templatte.csv` |
 | Retrieved | 2026-11-29 (file timestamp 2026-11-25 20:28) |
 | Slate date | 2026-11-26 |
 | Read status | read |

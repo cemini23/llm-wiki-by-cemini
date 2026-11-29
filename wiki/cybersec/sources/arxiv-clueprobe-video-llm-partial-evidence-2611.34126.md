@@ -17,7 +17,7 @@ maturity: draft
 | Authors | Luoxi Zhang, Jiawei Liu, Yanlin Luo, Peiyang He, Junlin Zhu, Chun To Choi, Yang Xiong, Jiang Wu, Xingyu Zeng, Min Yang, Shiwen Ni (Shenzhen Univ. of Advanced Technology, CityU HK, EdUHK, HK PolyU, et al.) |
 | Type | arXiv preprint, cs.CV |
 | arXiv ID | 2611.34126v1 |
-| Location | `research to be indexed/cybersec/arxiv-2611.34126-out-of-sight-not-out-of-clues-can-video-llms-gue.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2611.34126-out-of-sight-not-out-of-clues-can-video-llms-gue.pdf` |
 | Retrieved | 2026-11-26 |
 | Pages | 27 |
 | Read status | skimmed — abstract, intro, Figure 1, Table 1 2026-11-29 |

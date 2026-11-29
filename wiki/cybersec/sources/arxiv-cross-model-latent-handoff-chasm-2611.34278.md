@@ -20,7 +20,7 @@ maturity: draft
 | Authors | Manit Baser, Vyoman Jain, Rachel Yeo Hui Min, Xianglin Yang, Meenatchi Sundaram Muthu Selva Annamalai, Dinil Mon Divakaran (NUS, SUTD, U. Toronto, A*STAR IAIC) |
 | Type | arXiv preprint, cs.CR |
 | arXiv ID | 2611.34278v1 |
-| Location | `research to be indexed/cybersec/arxiv-2611.34278-latent-in-the-middle-on-the-security-of-cross-mo.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2611.34278-latent-in-the-middle-on-the-security-of-cross-mo.pdf` |
 | Retrieved | 2026-11-26 |
 | Pages | 18 |
 | Read status | read — full text, key results 2026-11-29 |

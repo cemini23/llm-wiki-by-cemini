@@ -20,7 +20,7 @@ maturity: draft
 | Publisher | Latent Space / AINews, covering 11/25/2026–11/27/2026 |
 | Published | 2026-11-28 |
 | File | `newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market.md` |
 | URL | https://latent.space/p/ainews-inside-the-exploding-coding-data-market/ |
 | Read status | skimmed (lead story, Twitter recap, open-model and research sections) |
 

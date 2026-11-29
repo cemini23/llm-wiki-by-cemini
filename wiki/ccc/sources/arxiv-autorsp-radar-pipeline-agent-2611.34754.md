@@ -16,7 +16,7 @@ maturity: draft
 | Title | AutoRSP: An AI Agent for Radar Sensing Pipeline Design |
 | Authors | Zhi Zheng, Xincheng Xie, Avery Gump, Sacha Jungerman, Hongyang Li, Yin Li, Mohit Gupta, Akarsh Prabhakara (University of Wisconsin-Madison) |
 | File | `arxiv-2611.34754-autorsp-an-ai-agent-for-radar-sensing-pipeline-d.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2611.34754-autorsp-an-ai-agent-for-radar-sensing-pipeline-d.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2611.34754-autorsp-an-ai-agent-for-radar-sensing-pipeline-d.pdf` |
 | Retrieved | 2026-11-26 |
 | Pages | 14 |
 | Read status | skimmed (abstract, architecture figure, representation section) |

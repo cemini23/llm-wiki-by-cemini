@@ -20,7 +20,7 @@ maturity: draft
 | Affiliations | HKU, Zhejiang University, SUSTech, CUHK-Shenzhen, City University of Hong Kong |
 | arXiv | 2611.34675 |
 | File | `arxiv-2611.34675-roboevo-2-recursive-robot-self-improvement-via-h.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2611.34675-roboevo-2-recursive-robot-self-improvement-via-h.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2611.34675-roboevo-2-recursive-robot-self-improvement-via-h.pdf` |
 | Retrieved | 2026-11-26 |
 | Pages | 19 |
 | URL | https://arxiv.org/abs/2611.34675 |

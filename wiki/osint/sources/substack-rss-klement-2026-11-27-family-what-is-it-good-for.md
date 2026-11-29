@@ -15,7 +15,7 @@ maturity: draft
 | Title | Family, what is it good for? |
 | Author | Joachim Klement (Klement on Investing) |
 | Type | Newsletter post, Substack RSS |
-| Location | `research to be indexed/substack-rss-klement-2026-11-27-family-what-is-it-good-for.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-11-27-family-what-is-it-good-for.md` |
 | Retrieved | 2026-11-27 |
 | URL | https://klementoninvesting.substack.com/p/family-what-is-it-good-for |
 | Read status | read |
