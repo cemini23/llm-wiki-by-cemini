@@ -86,6 +86,8 @@ The tool therefore prices CSA and BCCG 9 slabs at PSA 8 and PSA 9 levels. A slab
 
 The spend gate answers one question: may this row go to a human? It holds no dollar threshold and no grade cutoff, so it cannot approve on its own. It blocked 226 of 1,068 rows, mostly on a question mark in the year field or an unresolved photo citation.
 
+**The dollar floor sits elsewhere, and Collectibles keeps it.** `YES_MIN_GAIN = Decimal("35.00")` in `grade_calc.py`, and the yes threshold is `max(35.00, tier_fee + ship_share)`. So a submission is never approved below $35 net regardless of the probability, and the fee term lifts the bar further on expensive tiers. `[CONFIRMED]` — verified in the Collectibles repo at commit `78fc8d9` on 2026-11-29.
+
 ### The cost-basis failure
 
 Cost basis is known for **zero** cards. There is a note on every row and no purchase price on any of them. The author therefore refuses to say whether the collection is up or down.

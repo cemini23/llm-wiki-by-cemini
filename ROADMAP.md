@@ -24,7 +24,7 @@ Last updated: 2026-11-29.
 
 **Next:**
 1. Scope the gazetteer source for suppressed comuni and pre-unification provinces.
-2. Wire the firecrawl gov-index citation check into `atto-mcp`.
+2. ~~Wire the firecrawl gov-index citation check into `atto-mcp`.~~ **Done** — `packages/atto_mcp/gov_index.py` and `server.py` carry it. Next: confirm the five-field citation check still gates every statute lookup.
 3. Slice eras for lazy-loading (issue #158 lesson).
 4. Apply the PIEQ witness-counting rule to any action that mutates the vault.
 

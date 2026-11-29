@@ -86,6 +86,24 @@ paper_queries:
     arxiv_query: '((all:agent AND (all:harness OR all:playtest OR all:verification)) OR (all:LLM AND all:agent AND (all:game OR all:poker))) AND (cat:cs.AI OR cat:cs.SE OR cat:cs.CL OR cat:cs.MA OR cat:cs.LG)'
     category: research paper
 
+  # Restored 2026-11-29 after query pruning. These two fetch published research,
+  # not product information. `poker-mafp` is fictitious-play and multi-agent
+  # equilibrium literature — general game theory, not the retired poker product.
+  # `options-index` is options pricing and volatility-surface literature — general
+  # q-fin, not the retired XSP bot. `poker-agent-paper` stays removed: its query
+  # is poker-specific and served only the retired poker-arena product.
+  - cluster: poker-mafp-fictitious-play-paper
+    wikis: [gambling]
+    query: "research paper multi-agent fictitious play poker game theory equilibrium learning"
+    arxiv_query: '((all:"fictitious play" OR all:MAFP) AND (all:poker OR all:game OR all:equilibrium OR all:"multi-agent")) AND (cat:cs.AI OR cat:cs.LG OR cat:cs.GT OR cat:cs.MA OR cat:econ.GN)'
+    category: research paper
+
+  - cluster: options-index-paper
+    wikis: [osint]
+    query: "research paper index options LEAPS volatility surface mini-SPX XSP hedging"
+    arxiv_query: '((all:option OR all:options) AND (all:volatility OR all:hedging OR all:LEAPS OR all:"implied volatility")) AND (cat:q-fin.PR OR cat:q-fin.MF OR cat:q-fin.TR OR cat:q-fin.CP OR cat:cs.LG)'
+    category: research paper
+
   # Standing steal for federation /route + agent-toolkit (K232 SHE / failover ops)
   - cluster: cursor-route-harness
     wikis: [ccc]

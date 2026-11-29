@@ -93,3 +93,19 @@ wires:
     wiki_page: entities/tools/rapid-mlx.md
     since: 2026-10-09
     verify: "wiki-only laptop CLI ~/.local/bin/rapid-mlx 0.16.0"
+  - id: xerj-vault-index
+    verb: WIRE
+    kind: script
+    repo: home
+    path: Projects/atto/.local/adopts/xerj
+    wiki_page: entities/tools/xerj.md
+    since: 2026-11-29
+    verify: "test -d .local/adopts/xerj && git -C .local/adopts/xerj rev-parse --short HEAD | grep -q 6c5f08f && git -C /Users/claudiobarone/Projects/atto log --oneline -1 1db4e03"
+  - id: firecrawl-gov-index
+    verb: WIRE
+    kind: mcp
+    repo: home
+    path: Projects/atto/packages/atto_mcp
+    wiki_page: entities/tools/firecrawl-gov-index.md
+    since: 2026-11-29
+    verify: "test -f packages/atto_mcp/gov_index.py && grep -q firecrawl packages/atto_mcp/server.py"
