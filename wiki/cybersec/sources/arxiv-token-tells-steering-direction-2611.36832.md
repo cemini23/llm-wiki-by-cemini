@@ -22,7 +22,7 @@ updated: 2026-12-03
 | Type | Preprint, cs.LG (mechanistic interpretability) |
 | ArXiv | 2611.36832v1 (27 November 2026) |
 | URL | https://arxiv.org/abs/2611.36832 |
-| Location | `research to be indexed/cybersec/arxiv-2611.36832-token-tells-prompt-tokens-that-copy-a-steering-v.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2611.36832-token-tells-prompt-tokens-that-copy-a-steering-v.pdf` |
 | Pages | 23 |
 | Retrieved | 2026-12-03 |
 | Read status | read |

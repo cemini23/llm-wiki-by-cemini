@@ -16,7 +16,7 @@ maturity: draft
 | Title | happy thanksgiving |
 | Author | Kris Abdelmessih (Moontower) |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-moontower-2026-11-25-happy-thanksgiving.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-moontower-2026-11-25-happy-thanksgiving.md` |
 | Retrieved | 2026-11-25 |
 | Published | 2026-11-25 |
 | Read status | skimmed (short holiday post) |

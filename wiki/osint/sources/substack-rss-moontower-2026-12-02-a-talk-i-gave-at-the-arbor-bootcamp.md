@@ -16,7 +16,7 @@ maturity: draft
 | Title | a talk I gave at the Arbor Bootcamp |
 | Author | Kris Abdelmessih (Moontower) |
 | Type | Substack, RSS (unpaywalled transcript) |
-| Location | `research to be indexed/substack-rss-moontower-2026-12-02-a-talk-i-gave-at-the-arbor-bootcamp.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-moontower-2026-12-02-a-talk-i-gave-at-the-arbor-bootcamp.md` |
 | Retrieved | 2026-12-02 |
 | Published | 2026-12-02 |
 | Read status | read (talk plus Q&A) |

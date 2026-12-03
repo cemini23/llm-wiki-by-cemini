@@ -18,7 +18,7 @@ maturity: draft
 | Title | Kalshi Is Preparing To Offer 'Flex' Parlays That Allow Losing Legs |
 | Author | Event Horizon (Next Event Horizon) |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-event-horizon-2026-12-02-kalshi-is-preparing-to-offer-flex-parlays-that-a.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-event-horizon-2026-12-02-kalshi-is-preparing-to-offer-flex-parlays-that-a.md` |
 | Retrieved | 2026-12-02 |
 | Published | 2026-12-02 |
 | Read status | read |

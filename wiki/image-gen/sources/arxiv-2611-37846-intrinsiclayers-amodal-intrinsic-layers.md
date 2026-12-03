@@ -20,7 +20,7 @@ updated: 2026-12-03
 | Authors | Rui Chen, Yue Gong (equal contribution), Xiang Li, Dongliang Shao, Le Zhang, Jun Huang, Xiaochao Qu, Luoqi Liu, Junlin Hu (corresponding), Ting Liu (corresponding) |
 | Affiliations | Beihang University; MT Lab, Meitu Inc. |
 | Type | arXiv:2611.37846v1 [cs.CV] |
-| Location | `research to be indexed/image-gen/arxiv-2611.37846-intrinsic-layers-unifying-amodal-layering-and-in.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2611.37846-intrinsic-layers-unifying-amodal-layering-and-in.pdf` |
 | URL | https://arxiv.org/abs/2611.37846 · https://cr-1201.github.io/IntrinsicLayers/ |
 | Retrieved | 2026-11-30 |
 | Pages | 36 |

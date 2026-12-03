@@ -15,7 +15,7 @@ updated: 2026-12-03
 | Authors | Xinyue Liang, Yue Zhou, Dianye Huang, Zhongliang Jiang (corresponding) |
 | Affiliations | The University of Hong Kong; Technical University of Munich |
 | Type | arXiv:2611.37877v1 [cs.CV] |
-| Location | `research to be indexed/image-gen/arxiv-2611-37877-echomerit-unifying-clinical-experience-tool-corr.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2611.37877-echomerit-unifying-clinical-experience-tool-corr.pdf` |
 | URL | https://arxiv.org/abs/2611.37877 · https://github.com/xy-liang22/EchoMERIT |
 | Retrieved | 2026-11-30 |
 | Pages | 19 |

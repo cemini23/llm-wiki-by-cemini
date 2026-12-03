@@ -16,7 +16,7 @@ maturity: draft
 | Publisher | Latent Space (AI for Science) |
 | Published | 2026-11-30 |
 | File | `newsletter-rss-latent-space-2026-11-30-your-brain-is-not-ram-your-personality-is-in-the.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-11-30-your-brain-is-not-ram-your-personality-is-in-the.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-11-30-your-brain-is-not-ram-your-personality-is-in-the.md` |
 | URL | https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/ |
 | Read status | skimmed (show notes only, no transcript) |
 

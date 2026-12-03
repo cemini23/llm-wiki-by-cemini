@@ -21,7 +21,7 @@ updated: 2026-12-03
 | Type | NeurIPS 2026 Datasets and Benchmarks track preprint, cs.AI |
 | ArXiv | 2611.35886v1 (26 November 2026) |
 | URL | https://arxiv.org/abs/2611.35886 |
-| Location | `research to be indexed/cybersec/arxiv-2611.35886-sudobench-a-contextual-authorization-benchmark-f.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2611.35886-sudobench-a-contextual-authorization-benchmark-f.pdf` |
 | Pages | 38 |
 | Retrieved | 2026-12-03 |
 | Read status | read |

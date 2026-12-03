@@ -16,7 +16,7 @@ maturity: draft
 | Publisher | Latent Space (AI for Science) |
 | Published | 2026-12-03 |
 | File | `newsletter-rss-latent-space-2026-12-03-why-you-cant-simulate-depression-in-a-dish-sri-k.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-03-why-you-cant-simulate-depression-in-a-dish-sri-k.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-03-why-you-cant-simulate-depression-in-a-dish-sri-k.md` |
 | URL | https://latent.space/p/why_you_can_t_simulate_depression_in_a_dish_sri_kosuri_octant/ |
 | Read status | skimmed (show notes only, no transcript) |
 

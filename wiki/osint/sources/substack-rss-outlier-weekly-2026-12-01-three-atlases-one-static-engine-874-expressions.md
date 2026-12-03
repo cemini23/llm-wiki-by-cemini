@@ -16,7 +16,7 @@ maturity: draft
 | Title | Three Atlases, One Static Engine: 874 Expressions and Zero Tile Bills |
 | Author | Outlier Weekly (Flavor Origins publication) |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-outlier-weekly-2026-12-01-three-atlases-one-static-engine-874-expressions.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-outlier-weekly-2026-12-01-three-atlases-one-static-engine-874-expressions.md` |
 | Retrieved | 2026-12-01 |
 | Published | 2026-12-01 |
 | Read status | read |

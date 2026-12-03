@@ -16,7 +16,7 @@ maturity: draft
 | Title | The Great Monetary Reset: Structurally Higher Rates |
 | Author | Capital Flows Research |
 | Type | Substack, RSS teaser (likely paywalled) |
-| Location | `research to be indexed/substack-rss-capital-flows-2026-12-02-the-great-monetary-reset-structurally-higher-rat.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-capital-flows-2026-12-02-the-great-monetary-reset-structurally-higher-rat.md` |
 | Retrieved | 2026-12-02 |
 | Published | 2026-12-02 |
 | Read status | skimmed (teaser only, no rate forecasts) |

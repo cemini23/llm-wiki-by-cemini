@@ -21,7 +21,7 @@ maturity: draft
 | Posted | 2026-11-27 |
 | Pages | 55 (preprint) |
 | File | `arxiv-2611.37528-coding-agents-are-zero-shot-coordinators.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2611.37528-coding-agents-are-zero-shot-coordinators.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2611.37528-coding-agents-are-zero-shot-coordinators.pdf` |
 | Code | https://shshnkreddy.github.io/coding-agent-zsc |
 | Read status | read (first 8 pages) |
 

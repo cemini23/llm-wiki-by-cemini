@@ -16,7 +16,7 @@ maturity: draft
 | Title | AI – friend or foe? |
 | Author | Joachim Klement |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-klement-2026-12-03-ai-friend-or-foe.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-12-03-ai-friend-or-foe.md` |
 | Retrieved | 2026-12-03 |
 | Published | 2026-12-03 |
 | Read status | read |

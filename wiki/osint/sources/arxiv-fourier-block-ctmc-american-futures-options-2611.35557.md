@@ -16,7 +16,7 @@ maturity: draft
 | Title | Fourier-Block CTMC Pricing of American Futures Options under Jump-Diffusion Models |
 | Author | Shunyi Wang, Junyi Zhou, Qiang Niu, Yi Hong |
 | Type | arXiv preprint, q-fin.CP |
-| Location | `research to be indexed/osint/arxiv-2611.35557-fourier-block-ctmc-pricing-of-american-futures-o.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2611.35557-fourier-block-ctmc-pricing-of-american-futures-o.pdf` |
 | Retrieved | 2026-12-03 |
 | Pages | 71 |
 | Read status | read (abstract, introduction, method frames) |

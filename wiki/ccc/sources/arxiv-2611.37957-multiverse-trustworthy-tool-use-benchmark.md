@@ -22,7 +22,7 @@ maturity: draft
 | Posted | 2026-11-27 |
 | Pages | 76 |
 | File | `arxiv-2611.37957-multiverse-a-trustworthy-tool-use-benchmark-for.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2611.37957-multiverse-a-trustworthy-tool-use-benchmark-for.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2611.37957-multiverse-a-trustworthy-tool-use-benchmark-for.pdf` |
 | Site | https://multiverse-benchmark.com |
 | Read status | read (first 8 pages) |
 

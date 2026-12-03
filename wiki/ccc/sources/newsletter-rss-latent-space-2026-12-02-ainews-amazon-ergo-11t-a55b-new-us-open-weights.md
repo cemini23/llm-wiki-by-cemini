@@ -21,7 +21,7 @@ maturity: draft
 | Publisher | Latent Space (AINews roundup) |
 | Published | 2026-12-02 |
 | File | `newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights.md` |
 | URL | https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/ |
 | Read status | skimmed (lead items plus harness section) |
 

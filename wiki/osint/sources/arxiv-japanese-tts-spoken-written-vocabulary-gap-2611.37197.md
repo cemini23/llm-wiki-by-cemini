@@ -15,7 +15,7 @@ maturity: draft
 | Title | Quantifying and Bridging the Spoken–Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis |
 | Author | Hikaru Asano, Yotaro Kubo, So Kuroki (University of Tokyo, Sakana AI) |
 | Type | arXiv preprint, cs.CL |
-| Location | `research to be indexed/osint/arxiv-2611.37197-quantifying-and-bridging-the-spoken-written-voca.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2611.37197-quantifying-and-bridging-the-spoken-written-voca.pdf` |
 | Retrieved | 2026-12-03 |
 | Pages | 16 |
 | Read status | read (abstract, figures, intro) |

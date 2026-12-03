@@ -17,7 +17,7 @@ maturity: draft
 | Title | Episode 43: The Good, The Bad And The Ugly For Prediction Markets In New York |
 | Author | Event Horizon (Next Event Horizon), with Daniel O'Boyle of InGame |
 | Type | Substack, RSS teaser (likely paywalled) |
-| Location | `research to be indexed/substack-rss-event-horizon-2026-12-01-episode-43-the-good-the-bad-and-the-ugly-for-pre.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-event-horizon-2026-12-01-episode-43-the-good-the-bad-and-the-ugly-for-pre.md` |
 | Retrieved | 2026-12-01 |
 | Published | 2026-12-01 |
 | Read status | read |

@@ -16,7 +16,7 @@ maturity: draft
 | Publisher | Latent Space (AI for Science) |
 | Published | 2026-12-03 |
 | File | `newsletter-rss-latent-space-2026-12-03-why-llms-may-get-the-scientific-method-before-th.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-03-why-llms-may-get-the-scientific-method-before-th.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-03-why-llms-may-get-the-scientific-method-before-th.md` |
 | URL | https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/ |
 | Read status | skimmed (show notes only, no transcript) |
 

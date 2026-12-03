@@ -19,7 +19,7 @@ maturity: draft
 | Title | Kalshi Quietly Enters The Consumer 'Insurance' Business With Kalshi Cover |
 | Author | Event Horizon (Next Event Horizon) |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-event-horizon-2026-11-30-kalshi-quietly-enters-the-consumer-insurance-bus.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-event-horizon-2026-11-30-kalshi-quietly-enters-the-consumer-insurance-bus.md` |
 | Retrieved | 2026-11-30 |
 | Published | 2026-11-30 |
 | Read status | read |

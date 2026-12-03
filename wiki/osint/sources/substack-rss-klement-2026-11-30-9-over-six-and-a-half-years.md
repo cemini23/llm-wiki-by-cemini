@@ -15,7 +15,7 @@ maturity: draft
 | Title | 9% over six and a half years |
 | Author | Joachim Klement |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-klement-2026-11-30-9-over-six-and-a-half-years.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-11-30-9-over-six-and-a-half-years.md` |
 | Retrieved | 2026-11-30 |
 | Published | 2026-11-30 |
 | Read status | read |

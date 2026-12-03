@@ -17,7 +17,7 @@ maturity: draft
 | Publisher | Latent Space |
 | Published | 2026-12-01 |
 | File | `newsletter-rss-latent-space-2026-12-01-how-google-deepmind-post-trains-gemini-4-melvin.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-01-how-google-deepmind-post-trains-gemini-4-melvin.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-01-how-google-deepmind-post-trains-gemini-4-melvin.md` |
 | URL | https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/ |
 | Read status | skimmed (show notes only) |
 

@@ -17,7 +17,7 @@ maturity: draft
 | Title | vol affects the strike, not the payoff |
 | Author | Kris Abdelmessih (Moontower) |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-moontower-2026-11-29-vol-affects-the-strike-not-the-payoff.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-moontower-2026-11-29-vol-affects-the-strike-not-the-payoff.md` |
 | Retrieved | 2026-11-29 |
 | Published | 2026-11-29 |
 | Read status | read |

@@ -21,7 +21,7 @@ maturity: draft
 | Posted | 2026-11-27 |
 | Pages | 27 |
 | File | `arxiv-2611.37936-bench-the-weights-can-ai-agents-debug-neural-net.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2611.37936-bench-the-weights-can-ai-agents-debug-neural-net.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2611.37936-bench-the-weights-can-ai-agents-debug-neural-net.pdf` |
 | Code | https://github.com/Rhine-AI-Lab/BenchTheWeights |
 | Read status | read (first 8 pages) |
 

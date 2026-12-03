@@ -19,7 +19,7 @@ maturity: draft
 | Publisher | Latent Space (AINews roundup) |
 | Published | 2026-11-30 |
 | File | `newsletter-rss-latent-space-2026-11-30-ainews-situational-awareness-2-years-in-to-the-d.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-11-30-ainews-situational-awareness-2-years-in-to-the-d.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-11-30-ainews-situational-awareness-2-years-in-to-the-d.md` |
 | URL | https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/ |
 | Read status | skimmed (lead essay plus harness and model items) |
 

@@ -18,7 +18,7 @@ maturity: draft
 | Publisher | Latent Space (recorded at AI Engineer CODE) |
 | Published | 2026-12-01 |
 | File | `newsletter-rss-latent-space-2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-fro.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-fro.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-fro.md` |
 | URL | https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/ |
 | Read status | skimmed (show notes plus chapter map, no transcript) |
 

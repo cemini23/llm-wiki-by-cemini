@@ -17,7 +17,7 @@ maturity: draft
 | Title | CZ and Yi He in Bangkok: How Can Crypto Rebuild Confidence as the Wealth Effect Fades and Talent Moves to AI? |
 | Author | Wu Blockchain (edited transcript) |
 | Type | Substack, RSS (AI transcript, may contain errors) |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-01-cz-and-yi-he-in-bangkok-how-can-crypto-rebuild-c.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-01-cz-and-yi-he-in-bangkok-how-can-crypto-rebuild-c.md` |
 | Retrieved | 2026-12-01 |
 | Published | 2026-12-01 |
 | Read status | read |

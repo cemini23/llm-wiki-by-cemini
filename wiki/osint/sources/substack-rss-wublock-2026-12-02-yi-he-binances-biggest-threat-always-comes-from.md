@@ -17,7 +17,7 @@ maturity: draft
 | Title | Yi He: Binance's Biggest Threat Always Comes From Within |
 | Author | Wu Blockchain |
 | Type | Substack, RSS (media roundtable) |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-02-yi-he-binances-biggest-threat-always-comes-from.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-02-yi-he-binances-biggest-threat-always-comes-from.md` |
 | Retrieved | 2026-12-02 |
 | Published | 2026-12-02 |
 | Read status | read |

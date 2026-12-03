@@ -21,7 +21,7 @@ maturity: draft
 | Publisher | The Pragmatic Engineer (Gergely Orosz) |
 | Published | 2026-12-01 |
 | File | `newsletter-rss-pragmatic-engineer-2026-12-01-inside-ramps-ai-transformation.md` |
-| Location | `research to be indexed/newsletter-rss-pragmatic-engineer-2026-12-01-inside-ramps-ai-transformation.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-pragmatic-engineer-2026-12-01-inside-ramps-ai-transformation.md` |
 | URL | https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation |
 | Read status | read (RSS body; the last decision is truncated) |
 

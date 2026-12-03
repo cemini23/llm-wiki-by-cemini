@@ -22,7 +22,7 @@ maturity: draft
 | Publisher | The Pragmatic Engineer (podcast) |
 | Published | 2026-12-02 |
 | File | `newsletter-rss-pragmatic-engineer-2026-12-02-how-ramp-builds-with-ai.md` |
-| Location | `research to be indexed/newsletter-rss-pragmatic-engineer-2026-12-02-how-ramp-builds-with-ai.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-pragmatic-engineer-2026-12-02-how-ramp-builds-with-ai.md` |
 | URL | https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai |
 | Read status | read (12 written takeaways plus show notes) |
 

@@ -21,7 +21,7 @@ maturity: draft
 | Posted | 2026-11-27 |
 | Pages | 7 |
 | File | `arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation-rep.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation-rep.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation-rep.pdf` |
 | Read status | read (first 8 pages) |
 
 ## Narrative

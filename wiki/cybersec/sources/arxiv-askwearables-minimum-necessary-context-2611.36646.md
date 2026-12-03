@@ -21,7 +21,7 @@ updated: 2026-12-03
 | Type | Preprint, cs.AI |
 | ArXiv | 2611.36646v1 (26 November 2026) |
 | URL | https://arxiv.org/abs/2611.36646 |
-| Location | `research to be indexed/cybersec/arxiv-2611.36646-askwearables-computed-minimum-necessary-context.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2611.36646-askwearables-computed-minimum-necessary-context.pdf` |
 | Pages | 41 |
 | Retrieved | 2026-12-03 |
 | Read status | read |

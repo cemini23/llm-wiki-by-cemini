@@ -16,7 +16,7 @@ maturity: draft
 | Title | CZ Reflects in Bangkok on Binance's $6.3 Billion Hack: Years Without Incidents Led to Team Complacency |
 | Author | Wu Blockchain (The Block interview transcript) |
 | Type | Substack, RSS (AI transcript, may contain errors) |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-03-cz-reflects-in-bangkok-on-binances-63-billion-ha.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-03-cz-reflects-in-bangkok-on-binances-63-billion-ha.md` |
 | Retrieved | 2026-12-03 |
 | Published | 2026-12-03 |
 | Read status | read |

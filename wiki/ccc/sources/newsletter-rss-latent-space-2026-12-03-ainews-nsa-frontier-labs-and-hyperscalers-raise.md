@@ -20,7 +20,7 @@ maturity: draft
 | Publisher | Latent Space (AINews roundup) |
 | Published | 2026-12-03 |
 | File | `newsletter-rss-latent-space-2026-12-03-ainews-nsa-frontier-labs-and-hyperscalers-raise.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-03-ainews-nsa-frontier-labs-and-hyperscalers-raise.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-03-ainews-nsa-frontier-labs-and-hyperscalers-raise.md` |
 | URL | https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/ |
 | Read status | skimmed (lead items plus harness section) |
 

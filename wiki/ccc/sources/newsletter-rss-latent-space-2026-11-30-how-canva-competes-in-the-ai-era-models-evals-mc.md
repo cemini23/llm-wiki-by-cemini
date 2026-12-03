@@ -18,7 +18,7 @@ maturity: draft
 | Publisher | Latent Space |
 | Published | 2026-11-30 |
 | File | `newsletter-rss-latent-space-2026-11-30-how-canva-competes-in-the-ai-era-models-evals-mc.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-11-30-how-canva-competes-in-the-ai-era-models-evals-mc.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-11-30-how-canva-competes-in-the-ai-era-models-evals-mc.md` |
 | URL | https://latent.space/p/canva/ |
 | Read status | skimmed (full RSS body) |
 

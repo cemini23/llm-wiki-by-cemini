@@ -21,7 +21,7 @@ maturity: draft
 | Posted | 2026-11-27 |
 | Pages | 30 |
 | File | `arxiv-2611.37759-human-steered-recursive-improvement-in-a-month-l.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2611.37759-human-steered-recursive-improvement-in-a-month-l.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2611.37759-human-steered-recursive-improvement-in-a-month-l.pdf` |
 | Code | https://github.com/sapientinc/praxist |
 | Read status | read (first 8 pages) |
 

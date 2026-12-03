@@ -16,7 +16,7 @@ maturity: draft
 | Title | Kalshi Needs SCOTUS To Take Its Case Like Yesterday |
 | Author | Event Horizon (Next Event Horizon) |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-event-horizon-2026-12-03-kalshi-needs-scotus-to-take-its-case-like-yester.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-event-horizon-2026-12-03-kalshi-needs-scotus-to-take-its-case-like-yester.md` |
 | Retrieved | 2026-12-03 |
 | Published | 2026-12-03 |
 | Read status | read |

@@ -16,7 +16,7 @@ maturity: draft
 | Title | Macro Trades: Alpha Generation |
 | Author | Capital Flows Research |
 | Type | Substack, RSS teaser (likely paywalled) |
-| Location | `research to be indexed/substack-rss-capital-flows-2026-11-29-macro-trades-alpha-generation.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-capital-flows-2026-11-29-macro-trades-alpha-generation.md` |
 | Retrieved | 2026-11-29 |
 | Published | 2026-11-29 |
 | Read status | skimmed (teaser only, no trade list) |

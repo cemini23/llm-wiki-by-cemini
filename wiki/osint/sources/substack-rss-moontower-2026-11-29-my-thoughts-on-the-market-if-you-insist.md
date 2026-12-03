@@ -16,7 +16,7 @@ maturity: draft
 | Title | my thoughts on the market if you insist |
 | Author | Kris Abdelmessih (Moontower) |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-moontower-2026-11-29-my-thoughts-on-the-market-if-you-insist.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-moontower-2026-11-29-my-thoughts-on-the-market-if-you-insist.md` |
 | Retrieved | 2026-11-29 |
 | Published | 2026-11-29 |
 | Read status | read |

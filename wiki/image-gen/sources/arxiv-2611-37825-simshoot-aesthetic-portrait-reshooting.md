@@ -19,7 +19,7 @@ updated: 2026-12-03
 | Authors | Shen Ou-Yang, Dong Chen, Xianhui Lin, Xiaoming Li (corresponding) |
 | Affiliations | Tsinghua University, Vivo, Nanjing University |
 | Type | arXiv:2611.37825v1 [cs.CV] |
-| Location | `research to be indexed/image-gen/arxiv-2611.37825-edit-the-shoot-not-the-shot-aesthetic-portrait-r.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2611.37825-edit-the-shoot-not-the-shot-aesthetic-portrait-r.pdf` |
 | URL | https://arxiv.org/abs/2611.37825 · https://shenouy03.github.io/simshoot |
 | Retrieved | 2026-11-30 |
 | Pages | 18 |

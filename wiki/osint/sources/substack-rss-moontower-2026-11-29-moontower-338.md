@@ -20,7 +20,7 @@ maturity: draft
 | Title | Moontower #338 |
 | Author | Kris Abdelmessih (Moontower) |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-moontower-2026-11-29-moontower-338.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-moontower-2026-11-29-moontower-338.md` |
 | Retrieved | 2026-11-29 |
 | Published | 2026-11-29 |
 | Read status | read |

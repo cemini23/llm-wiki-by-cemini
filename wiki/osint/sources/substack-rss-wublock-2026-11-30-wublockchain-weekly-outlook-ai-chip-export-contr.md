@@ -16,7 +16,7 @@ maturity: draft
 | Title | WuBlockchain Weekly Outlook: AI Chip Export Controls Face Senate Scrutiny as U.S. Payrolls Shape Fed Bets |
 | Author | Wu Blockchain |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-wublock-2026-11-30-wublockchain-weekly-outlook-ai-chip-export-contr.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-11-30-wublockchain-weekly-outlook-ai-chip-export-contr.md` |
 | Retrieved | 2026-11-30 |
 | Published | 2026-11-30 |
 | Read status | read |

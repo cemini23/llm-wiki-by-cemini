@@ -16,7 +16,7 @@ maturity: draft
 | Title | knowledge you rent versus own |
 | Author | Kris Abdelmessih (Moontower) |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-moontower-2026-11-29-knowledge-you-rent-versus-own.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-moontower-2026-11-29-knowledge-you-rent-versus-own.md` |
 | Retrieved | 2026-11-29 |
 | Published | 2026-11-29 |
 | Read status | read |

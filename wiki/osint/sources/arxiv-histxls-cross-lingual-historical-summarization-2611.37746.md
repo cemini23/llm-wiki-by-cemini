@@ -15,7 +15,7 @@ maturity: draft
 | Title | HistXLS: Cross-Lingual Text Summarization of Historical Documents |
 | Author | Matthias Schöffel, Marco Zeulner, Matthias Aßenmacher, Esteban Garcés Arias |
 | Type | arXiv preprint, cs.CL |
-| Location | `research to be indexed/osint/arxiv-2611.37746-histxls-cross-lingual-text-summarization-of-hist.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2611.37746-histxls-cross-lingual-text-summarization-of-hist.pdf` |
 | Retrieved | 2026-12-03 |
 | Pages | 21 |
 | Read status | read (abstract, intro, research questions) |

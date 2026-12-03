@@ -15,7 +15,7 @@ maturity: draft
 | Title | Five books that impressed me this year |
 | Author | Joachim Klement |
 | Type | Substack, RSS teaser (likely paywalled) |
-| Location | `research to be indexed/substack-rss-klement-2026-12-01-five-books-that-impressed-me-this-year.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-12-01-five-books-that-impressed-me-this-year.md` |
 | Retrieved | 2026-12-01 |
 | Published | 2026-12-01 |
 | Read status | read |

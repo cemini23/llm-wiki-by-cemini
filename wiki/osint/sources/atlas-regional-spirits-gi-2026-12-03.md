@@ -16,7 +16,7 @@ maturity: draft
 | Title | Global Spirits Regional Completeness Pack for FlavorOrigins |
 | Author | Operator production build artifact, no named author |
 | Type | .docx, data artefact (unified ingestion table plus regulatory notes) |
-| Location | `research to be indexed/osint/Global Regional Spirits GI Dataset.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/Global Regional Spirits GI Dataset.docx` |
 | Retrieved | 2026-12-03 |
 | Pages | 52 paragraphs, 1 table with 171 rows (170 data rows), 17 columns |
 | Read status | read (intro, regulatory architecture, table schema, 170-row count) |

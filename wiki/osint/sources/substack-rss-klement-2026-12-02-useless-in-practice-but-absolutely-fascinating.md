@@ -15,7 +15,7 @@ maturity: draft
 | Title | Useless in practice, but absolutely fascinating |
 | Author | Joachim Klement |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-klement-2026-12-02-useless-in-practice-but-absolutely-fascinating.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-12-02-useless-in-practice-but-absolutely-fascinating.md` |
 | Retrieved | 2026-12-02 |
 | Published | 2026-12-02 |
 | Read status | read |
