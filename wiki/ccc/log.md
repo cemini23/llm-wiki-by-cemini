@@ -3733,3 +3733,10 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - State: `~/.caveman/` (`ccr.db`, `browse-profile/`). One large page costs 1.14 MB in the store.
 - Cap: `CAVEMAN_CCR_MAX_BYTES`, default 512 MiB. No eviction; at the cap a snapshot fails closed. Recommended 128 MiB. Clear with `rm -f ~/.caveman/ccr.db*`.
 - Reason: `/about/` refuses, so Playwright stays as fallback and the CLI is net-additive. Zero baseline MCP token cost, −97.9% query win on large pages on demand.
+
+## [2026-12-03] adopt | caveman-browse wrapper sets the CCR cap
+
+- `briefs/workstation-harness-queue.md` — **updated**. Install path and clear steps corrected.
+- Real binary moved to `~/.local/libexec/caveman-browse`. `~/.local/bin/caveman-browse` is now a 3-line wrapper that exports `CAVEMAN_CCR_MAX_BYTES=134217728` and execs the real binary. No subcommand and no flag added; CLI stays 1:1 with upstream.
+- Verified: default 128 MiB returned a 429–431 token snapshot; 1 MiB cap failed closed (`cave_browser_snapshot_failed`); 1-byte cap refused to open the store.
+- Clear procedure: `caveman-browse close`, then `rm -f ~/.caveman/ccr.db*`.

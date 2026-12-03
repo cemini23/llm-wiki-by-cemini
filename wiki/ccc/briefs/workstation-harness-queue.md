@@ -146,8 +146,17 @@ checkout and form loops.
 The operator accepted all three verdicts. `caveman-browse` stays a standalone CLI binary. It is
 not an MCP server, not a hook and not a skill.
 
-- **Installed:** `~/.local/bin/caveman-browse`, 38 MB, from `JuliusBrussee/caveman-browse` at
-  `b78c50f`. `~/.local/bin` is already on PATH.
+- **Installed:** a wrapper at `~/.local/bin/caveman-browse` (on PATH) and the real binary at
+  `~/.local/libexec/caveman-browse` (38 MB, `JuliusBrussee/caveman-browse` at `b78c50f`).
+  The wrapper sets the CCR cap, so every shell inherits it, agent shells included:
+
+```bash
+#!/usr/bin/env bash
+export CAVEMAN_CCR_MAX_BYTES="${CAVEMAN_CCR_MAX_BYTES:-134217728}"
+exec "$HOME/.local/libexec/caveman-browse" "$@"
+```
+
+  It adds no subcommand and no flag, so CLI behaviour stays 1:1 with upstream.
 - **Why it is net-additive:** the `/about/` page refuses, so Playwright stays as the fallback. The
   CLI costs 0 baseline MCP tokens, and it gives the −97.9% large-page query win on demand.
 - **Out:** Playwright MCP stays for small pages and action loops. No `caveman` MCP entry, no
@@ -169,24 +178,21 @@ caveman-browse close
 `browse-profile/` (Chrome profile) and `browse-session.json`. One large page cost 1.14 MB in the
 store.
 
-**Cap and clear.** `CAVEMAN_CCR_MAX_BYTES` sets the budget in bytes. The default is 512 MiB. The
+**Cap and clear.** `CAVEMAN_CCR_MAX_BYTES` sets the budget in bytes. Upstream default is 512 MiB;
+the wrapper sets 128 MiB, about 110 large pages. An explicit value overrides the wrapper. The
 store has no eviction: at the cap a snapshot fails closed with `cave_browser_snapshot_failed`
-("snapshot recovery unavailable"). Disk therefore never grows past the budget. Recommended cap is
-128 MiB, about 110 large pages:
+("snapshot recovery unavailable"). Disk therefore never grows past the budget.
+
+Close the browser first, then clear the store. The next snapshot recreates it:
 
 ```bash
-export CAVEMAN_CCR_MAX_BYTES=134217728
-```
-
-Clear the store with a delete. The next snapshot recreates it:
-
-```bash
+caveman-browse close
 rm -f ~/.caveman/ccr.db ~/.caveman/ccr.db-wal ~/.caveman/ccr.db-shm
 ```
 
-Clear `~/.caveman/browse-profile/` when it grows; it holds the Chrome cache (6.5 MB after four
-pages). Tested 2026-12-03: a cleared store with a 128 MiB cap returned a 428-token snapshot on the
-same page.
+Clear `~/.caveman/browse-profile/` the same way, after `close`; it holds the Chrome cache (6.5 MB
+after four pages). Verified 2026-12-03: default 128 MiB returned a 429–431 token snapshot, a 1 MiB
+cap failed closed, and a 1-byte cap refused to open the store.
 
 ## Track B — watched, no brief staged
 
