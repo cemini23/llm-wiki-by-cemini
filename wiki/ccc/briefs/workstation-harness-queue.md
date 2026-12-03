@@ -18,7 +18,7 @@ updated: 2026-12-03
 |---|---|
 | Scope | Local workstation coding harness — hooks, skills, plugins, routers, rules |
 | Batch | Eval v10.14 batch of 2026-12-03, re-graded under v10.15 Track B |
-| Cap | **2 HARNESS_PILOT or HARNESS_EXTRACT per batch.** This batch spends both. Slot 1 (`caveman`) closed 2026-12-03. |
+| Cap | **2 HARNESS_PILOT or HARNESS_EXTRACT per batch.** This batch spends both. Both slots closed 2026-12-03. |
 
 ## Summary
 
@@ -50,7 +50,7 @@ Track A verdicts are unchanged and live on the source pages. This file adds only
 
 **Cross-link and the warning that governs it.** MultiVerse, ingested 2026-12-03, found **29.5% of agent attempts never ask the user**. Cost compression does not address that. A tool that makes runs cheaper can make a larger number of unguarded runs affordable, which is the opposite of the goal. Pilot `caveman` for retrieval cost only; do not let it near the trust path. See @sources/arxiv-2611.37957-multiverse-trustworthy-tool-use-benchmark.md.
 
-### 2. `design.md` — HARNESS_EXTRACT (2/2)
+### 2. `design.md` — HARNESS_EXTRACT (2/2) — **DONE 2026-12-03**
 
 **Repo:** `google-labs-code/design.md` · Apache-2.0 · URL 2 in the batch.
 
@@ -61,6 +61,8 @@ Track A verdicts are unchanged and live on the source pages. This file adds only
 **What it fixes.** Frontend agent drift on the Atlas101, atto and game-time surfaces: an agent restyles a page by guessing at intent because the design rules exist nowhere except in a person's head. A committed design convention gives the agent something to read.
 
 **What must happen before adoption.** None required. Extract the convention's structure into each of the three repos as plain Markdown, and keep it out of any hook.
+
+**Result (2026-12-03).** Shipped `DESIGN.md` at the Atlas101 root from an audit of the live CSS (`apps/web/src/styles/global.css`, `islands.css`, the map palette) plus a one-line `AGENTS.md` pointer. Lint: `npx @google/design.md lint DESIGN.md` returned 0 errors, 0 warnings, 1 info. Commit `e2cdb09`. No hook, plugin, daemon or package dependency was installed; `npx` ran statelessly.
 
 ## Bake-off result — `caveman` (2026-12-03)
 
