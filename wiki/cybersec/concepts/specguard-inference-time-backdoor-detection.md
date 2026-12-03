@@ -8,9 +8,11 @@ related:
   - concepts/rtl-codegen-poison-defense.md
   - concepts/gradient-immunity-malicious-finetune.md
   - concepts/measurement-integrity-mcp-security-eval.md
+  - sources/arxiv-token-tells-steering-direction-2611.36832.md
+  - concepts/steering-direction-dependence-prompt-slots.md
 maturity: draft
 created: 2026-09-11
-updated: 2026-09-11
+updated: 2026-12-03
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K329)"
 ---
@@ -18,6 +20,7 @@ wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K329)"
 ## Relations
 
 - @sources/arxiv-2609-11799-specguard-backdoor-detection.md — SpecGuard: Inference-Time Backdoor Detection For Free (2609.11799)
+- @concepts/steering-direction-dependence-prompt-slots.md — offline complement: recover a trigger word from firing examples (8 of 12 public backdoors)
 
 ## Raw Concept
 

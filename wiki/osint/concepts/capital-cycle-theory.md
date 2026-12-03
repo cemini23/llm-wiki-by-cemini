@@ -10,9 +10,13 @@ related:
   - concepts/real-assets-investing-framework.md
   - concepts/rare-earth-supply-deficit-thesis.md
   - concepts/critical-minerals-thesis.md
+  - sources/substack-rss-capital-flows-2026-11-29-macro-trades-alpha-generation.md
+  - sources/substack-rss-capital-flows-2026-12-02-the-great-monetary-reset-structurally-higher-rat.md
+  - sources/substack-rss-wublock-2026-11-30-wublockchain-weekly-outlook-ai-chip-export-contr.md
+  - concepts/ai-capex-financing-cycle-2026.md
 maturity: draft
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-03
 ---
 
 ## Relations

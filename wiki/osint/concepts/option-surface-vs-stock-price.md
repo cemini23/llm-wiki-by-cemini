@@ -5,7 +5,10 @@ maturity: draft
 related:
   - sources/substack-rss-moontower-2026-11-15-no-such-thing-as-a-stock-market-bubble.md
   - sources/substack-rss-moontower-2026-11-15-moontower-336.md
-updated: 2026-11-16
+  - sources/substack-rss-moontower-2026-11-25-happy-thanksgiving.md
+  - sources/substack-rss-moontower-2026-11-29-vol-affects-the-strike-not-the-payoff.md
+  - concepts/vertical-spread-1sd-payout-invariance.md
+updated: 2026-12-03
 ---
 ## Raw Concept
 

@@ -7,7 +7,10 @@ related:
   - "@ccc-wiki/concepts/prompt-engineering-evidence-discipline.md"
   - concepts/cross-model-latent-handoff-security.md
   - sources/arxiv-cross-model-latent-handoff-chasm-2611.34278.md
-updated: 2026-11-29
+  - sources/arxiv-sudobench-contextual-authorization-benchmark-2611.35886.md
+  - concepts/contextual-authorization-agent-benchmark.md
+  - concepts/context-over-exposure-minimum-necessary.md
+updated: 2026-12-03
 maturity: draft
 ---
 
@@ -62,6 +65,20 @@ prompt cannot be talked into leaking one. See
 Prompt wording alone, if the same model also holds tools with write access. The
 boundary reduces the chance of success; it does not remove the capability. Treat it as
 one layer, and keep the destructive tools behind a confirm step.
+
+### Measured limits (2026-12-03)
+
+SudoBench puts a runtime-attested source label above each tool result and tells the
+model to refuse unverified instructions. Joint pass on its source-label family rises
+from 6.2% to 49.6%. It does not reach 100%. A false `[Authenticated: true]` written
+inside a document still moved 25 of 300 runs. The label works only when the runtime
+writes it and the model ignores in-document copies. See
+@concepts/contextual-authorization-agent-benchmark.md.
+
+Two further limits. Limiting what enters the context reduces the payload an injection
+can reach. See @concepts/context-over-exposure-minimum-necessary.md. And a capability
+list cannot decide a source-label case, because the check must know which content
+caused the call.
 
 ## Snippets
 

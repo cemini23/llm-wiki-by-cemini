@@ -17,9 +17,11 @@ related:
   - sweeps/2026-07-17-daily.md
   - concepts/pixel-space-image-matting.md
   - sources/arxiv-2611-34929-pixelmatte-pixel-space-image-matting.md
+  - concepts/amodal-intrinsic-layer-decomposition.md
+  - sources/arxiv-2611-37846-intrinsiclayers-amodal-intrinsic-layers.md
 maturity: draft
 created: 2026-06-10
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 
 ## Relations

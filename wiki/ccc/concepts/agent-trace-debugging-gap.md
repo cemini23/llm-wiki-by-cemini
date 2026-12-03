@@ -7,7 +7,9 @@ related:
   - concepts/trajectory-audit-diagnostic-tiers.md
   - concepts/telemetry-deterministic-agent-failure-repair.md
   - concepts/agent-trace-tampering-audit-gap.md
-updated: 2026-11-29
+  - sources/arxiv-2611.37936-bench-the-weights.md
+  - concepts/weight-space-programming.md
+updated: 2026-12-03
 maturity: draft
 ---
 
@@ -36,3 +38,13 @@ Synthesised from one interview and one news digest: Jeff Barg (Clay) on Latent S
 This wiki already has pages on deterministic repair and audit tiers; this page is the negative result that explains why model-only trace review fails.
 
 **Open question.** Whether a purpose-built trace-localisation model beats these rules is `[OPEN QUESTION 2026-11-29]`. No measured system has been seen.
+
+## A related failure mode: the correct edit that gets reverted
+
+Bench the Weights adds a second, different failure. Agents debugging a neural network usually **locate the injected bugs**. They then make a correct local repair, see no score movement, and **revert it**. [Source: arxiv-2611.37936 p.1]
+
+That is not a localisation error. It is a control-policy error: the agent treats "no immediate score gain" as "wrong edit". The same instinct appears in trace review, where a model reads a correct-but-unrewarded step as the fault because nothing improved after it.
+
+**Rule.** When a repair is verified as correct but does not move the metric, keep it and continue. A revert policy keyed only on metric movement destroys its own progress.
+
+**Measured lever.** Time. Gemini 4 Neon rose from 25% to 83% recovery when the budget went from 25 minutes to two hours, so the constraint was budget, not insight.

@@ -42,6 +42,8 @@ related:
   - sources/arxiv-measurement-artifacts-quantized-trustworthiness-2611.32848.md
   - concepts/llm-fraud-labor-substitution.md
   - concepts/quantization-instrument-artifacts.md
+  - sources/arxiv-token-tells-steering-direction-2611.36832.md
+  - concepts/steering-direction-dependence-prompt-slots.md
 maturity: draft
 created: 2026-09-02
 updated: 2026-11-25
@@ -96,6 +98,8 @@ The three sources below add two failure modes to the contract.
 **5. A guardrail that scores elements misses the completed message (2026-11-22).** On gpt-image-2, a direct harmful statement was refused, but the same claim as a question plus a check mark was generated 43.3% of the time against 16.3%. Assess the reconstructed message, not each element. See @concepts/deferred-semantic-commitment.md.
 
 **6. Score recognition and refusal separately (2026-11-22).** On SciIntBench, models identified misconduct requests at 91% and refused only 34%. A refusal-only metric cannot see the gap. See @concepts/recognition-refusal-gap.md.
+
+**7. An optimizer finds the instrument's blind spot (2026-12-03).** Token Tells searches against a refusal metric and produces the replies the metric miscounts. A substring check reads 0.65 to 0.80 on declines for missing information; a harm-grounded judge reads at most 0.004. A harm-word check reads 0.97 on replies that decline injected material. The judge itself over-counts that class by 0.364 against hand labels. Report the instrument and keep a hand-labelled slice beside any judge. See @concepts/steering-direction-dependence-prompt-slots.md.
 
 ## Snippets
 

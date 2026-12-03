@@ -11816,3 +11816,180 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - Other items: SBI Solana Global JV, India ED hotel seizure, Vietnam USDT laundering ring, Auros shutdown, Coinbase North Korea workshop.
 - `concepts/asia-tokenisation-and-exchange-policy-2026-11.md` and `concepts/defi-access-regulation-2026-11.md` — **updated**.
 - Routing: PM/Kalshi retail bot and GuruWatcher candidates on the Japan and Korea policy items. Wiki-only otherwise.
+
+## [2026-12-03] ingest | Atlas Engine — Global Regional Spirits GI Dataset
+
+- `sources/atlas-regional-spirits-gi-2026-12-03.md` — **new**. 170 net-new regional expressions in one 17-column table.
+- Counts from the document: 170 data rows, 48 countries, 163 of 170 rows carry an `[UNVERIFIED: ...]` flag. Regional split sums to 170 (Europe 90, LatAm 26, APAC 18, EE/Balkans/Nordics 14, MEA 11, non-KY/TN US 11).
+- Dataset count, not build count. Not added to the live total.
+- `concepts/atlas-engine.md` — **updated** with a new section for the artefact.
+- Routing: Atlas Engine in ROADMAP. Not routed to Atto, GuruWatcher, Basgiath, CeminiDFS or CeminiParlays.
+
+## [2026-12-03] ingest | Outlier Weekly — three atlases, 874 expressions
+
+- `sources/substack-rss-outlier-weekly-2026-12-01-three-atlases-one-static-engine-874-expressions.md` — **new**. First public statement that all three cartridges are live.
+- **874 is a combined total: 709 spirits + 65 spices + 100 coffee and tea.** Recorded as a total only.
+- Conflict with the recorded build: spirits 709 versus 300; cocktails 252 versus 112; sitemap 300 URLs versus 588 routes. The 300/413/709 gap is `[OPEN QUESTION 2026-12-03]`, most likely the internal Extended Registry versus the live sitemap. Not resolved.
+- `concepts/atlas-engine.md` — **updated**: per-cartridge numbers kept; the 874 total and the conflict recorded on both pages.
+- Routing: Atlas Engine in ROADMAP. Not routed to the trading or betting lanes.
+
+## [2026-12-03] ingest | Fourier-block CTMC pricing of American futures options (arXiv 2611.35557)
+
+- `sources/arxiv-fourier-block-ctmc-american-futures-options-2611.35557.md` — **new**. Method paper, 71 pages.
+- Exact DFT reduction of one `(Nx*Nv)` matrix exponential to `Nx` blocks of size `Nv`, keeping variance coupling, so no directional splitting. Verified against direct propagation to machine precision; tested against endpoint-CTMC, operator splitting and PROJ.
+- `concepts/fourier-block-ctmc-american-option-pricing.md` — **new**. `concepts/options-derivatives.md` — **updated**.
+- Routing: wiki-only. Candidate for a pricing-engine note if option valuation is built; no shipped project needs it now.
+
+## [2026-12-03] ingest | Spoken-written vocabulary gap in Japanese TTS (arXiv 2611.37197)
+
+- `sources/arxiv-japanese-tts-spoken-written-vocabulary-gap-2611.37197.md` — **new**.
+- Written text has 1.9x the distinct kanji words of 247k hours of podcast speech at equal size; podcast-only fine-tuning leaves absent-word accuracy near 50 percent. Ruby-guided teacher plus 139k-hour HTR dataset lifts targeted-sentence accuracy from 52.9 to 92.3 percent.
+- `concepts/spoken-written-vocabulary-gap-tts.md` — **new**. The teacher-student loop transfers to any long-tail case.
+- Routing: wiki-only. No Atto, GuruWatcher or CeminiSuite link.
+
+## [2026-12-03] ingest | HistXLS — cross-lingual summarization of medieval charters (arXiv 2611.37746)
+
+- `sources/arxiv-histxls-cross-lingual-historical-summarization-2611.37746.md` — **new**.
+- Finetuned Qwen2.5-72B best; a finetuned 8B beats the strongest 70B few-shot; modular translate-then-summarize pipelines fail because the first-stage error propagates.
+- `concepts/cross-lingual-summarization-historical-documents.md` — **new**.
+- Routing: wiki-only.
+
+## [2026-12-03] ingest | Capital Flows — Macro Trades: Alpha Generation
+
+- `sources/substack-rss-capital-flows-2026-11-29-macro-trades-alpha-generation.md` — **new**. Teaser only, no trade list.
+- Framework: know why a risk pays, or you cannot time profit or size. Strategy stayed neutral into the drawdown, sold puts at peak premium, bought uncorrelated alpha. `[TENTATIVE]`
+- `concepts/capital-flows-sofr-conviction-framework.md` — **updated**.
+- Routing: wiki-only. No actionable trade data in the free tier.
+
+## [2026-12-03] ingest | Capital Flows — The Great Monetary Reset: Structurally Higher Rates
+
+- `sources/substack-rss-capital-flows-2026-12-02-the-great-monetary-reset-structurally-higher-rat.md` — **new**. Teaser only, no rate forecast.
+- Framework: rates and currency are one coin; a stock is a pair trade against its currency. `[TENTATIVE]`
+- `concepts/capital-flows-sofr-conviction-framework.md` and `concepts/capital-cycle-theory.md` — **updated**.
+- Routing: wiki-only. GuruWatcher macro watch if a rate view follows the paywall.
+
+## [2026-12-03] ingest | Event Horizon — Kalshi Cover enters consumer insurance
+
+- `sources/substack-rss-event-horizon-2026-11-30-kalshi-quietly-enters-the-consumer-insurance-bus.md` — **new**.
+- Kalshi Cover offers concert and rainfall protection at kalshi.com/cover with no announcement. Also: Polymarket US Utah liquidation-only emergency rule; Cboe KPI binary options on 23 companies.
+- `concepts/kalshi-cover-consumer-insurance.md` — **new**. `entities/platforms/kalshi.md` and `entities/platforms/polymarket.md` — **updated**.
+- Routing: PM/Kalshi retail bot candidate on the Cover market mechanics once observability exists. CeminiParlays no change.
+
+## [2026-12-03] ingest | Event Horizon — Episode 43, New York
+
+- `sources/substack-rss-event-horizon-2026-12-01-episode-43-the-good-the-bad-and-the-ugly-for-pre.md` — **new**.
+- California amicus briefs (12th and 13th) and two CFTC comment letters; Coinbase self-certifies first event contracts; Crow PROTECT Act; CME basketball futures from 15 December; 50 bills in 14 states.
+- `concepts/prediction-market-regulation-2026.md` — **updated**.
+- Routing: PM/Kalshi retail bot on the regulatory read. GuruWatcher macro-watch unchanged.
+
+## [2026-12-03] ingest | Event Horizon — Kalshi flex parlays
+
+- `sources/substack-rss-event-horizon-2026-12-02-kalshi-is-preparing-to-offer-flex-parlays-that-a.md` — **new**.
+- CFTC filing for combos that pay with losing legs; combos about 70 percent of notional volume. Kalshi 21+ in New York by court order; Sixth Circuit denies rehearing; Selig signals a Supreme Court path.
+- `concepts/prediction-market-flex-parlays.md` — **new**. `concepts/parlay-market-making.md` — **updated**.
+- Routing: CeminiParlays and PM/Kalshi retail bot — flex pricing needs the joint distribution across legs. Candidate item for the CeminiParlays queue.
+
+## [2026-12-03] ingest | Event Horizon — Kalshi needs SCOTUS
+
+- `sources/substack-rss-event-horizon-2026-12-03-kalshi-needs-scotus-to-take-its-case-like-yester.md` — **new**.
+- California AG sues KalshiEX in Sacramento for illegal sports gambling, seeking penalties and disgorgement. New York's 21+ order signed. Newsletter argues Kalshi now needs the Supreme Court to take preemption soon.
+- `concepts/prediction-market-regulation-2026.md` and `entities/platforms/kalshi.md` — **updated**.
+- Routing: PM/Kalshi retail bot — addressable-market risk. GuruWatcher macro-watch on a possible venue shutout.
+
+## [2026-12-03] ingest | Klement — 9 percent over six and a half years
+
+- `sources/substack-rss-klement-2026-11-30-9-over-six-and-a-half-years.md` — **new**.
+- Populist governments raise greenhouse gas emissions 9 percent after 6.4 years versus centrist. Right-wing effect is immediate; left-wing effect arrives after re-election. `[TENTATIVE]`
+- `concepts/populist-government-emissions-effect.md` — **new**.
+- Routing: wiki-only. Slow structural input for energy-transition theses.
+
+## [2026-12-03] ingest | Klement — five books that impressed me this year
+
+- `sources/substack-rss-klement-2026-12-01-five-books-that-impressed-me-this-year.md` — **new**.
+- Five non-finance books. Two usable ideas: Japan as a demographics template; laundering without bank accounts through goods trade.
+- `concepts/rented-versus-owned-knowledge.md` — linked.
+- Routing: wiki-only.
+
+## [2026-12-03] ingest | Klement — useless in practice, but absolutely fascinating
+
+- `sources/substack-rss-klement-2026-12-02-useless-in-practice-but-absolutely-fascinating.md` — **new**.
+- BIS survey: 163 of 568 currencies issued since 1850 survive, about 29 percent. Eurozone joins explain the early-2000s disappearance wave. Sterling is oldest when the decimal split is summed.
+- `concepts/currency-survival-bis-1850-2026.md` — **new**.
+- Routing: wiki-only. A base rate for long-horizon currency assumptions.
+
+## [2026-12-03] ingest | Klement — AI, friend or foe?
+
+- `sources/substack-rss-klement-2026-12-03-ai-friend-or-foe.md` — **new**.
+- Survey of about 64,000 people in 32 countries: finance sees AI as a threat; healthcare, construction and IT see a facilitator; less productive countries and high government trust see a facilitator. `[TENTATIVE]`
+- `concepts/ai-attitudes-by-profession-and-country.md` — **new**. `concepts/ai-industry-trends-2026.md` — **updated**.
+- Routing: wiki-only. Adoption-risk input.
+
+## [2026-12-03] ingest | Moontower — happy thanksgiving
+
+- `sources/substack-rss-moontower-2026-11-25-happy-thanksgiving.md` — **new**.
+- NVDA take: far left-tail puts expected to steepen versus 0.25-delta puts after the political floor became visible. `[TENTATIVE]`
+- `concepts/option-surface-vs-stock-price.md` — **updated**.
+- Routing: wiki-only. XSP lane note only; no live order.
+
+## [2026-12-03] ingest | Moontower — knowledge you rent versus own
+
+- `sources/substack-rss-moontower-2026-11-29-knowledge-you-rent-versus-own.md` — **new**.
+- Rule: rent knowledge for a pressing need, own what you reason with. Maps to retrieval versus baked-in skills for agents.
+- `concepts/rented-versus-owned-knowledge.md` — **new**.
+- Routing: wiki-only; ccc-wiki adjacent on agent context design.
+
+## [2026-12-03] ingest | Moontower #338
+
+- `sources/substack-rss-moontower-2026-11-29-moontower-338.md` — **new**. Compendium of the three same-day posts.
+- Key figures: hyperscaler 2026 capex about $735B; Oracle RPO about $664B; global data-center capex about $2.9T for 2025-2028; about 94 percent odds of a 25bp December hike.
+- `concepts/ai-capex-financing-cycle-2026.md` and `concepts/vertical-spread-1sd-payout-invariance.md` — linked.
+- Routing: wiki-only.
+
+## [2026-12-03] ingest | Moontower — my thoughts on the market if you insist
+
+- `sources/substack-rss-moontower-2026-11-29-my-thoughts-on-the-market-if-you-insist.md` — **new**.
+- Six-part AI capex argument: spending, backlog as receivable, midterm pushback, borrowed build-out, rising cost of capital, tech heat check. Valuation point: Zoom and Cisco show being right is not enough if you overpay.
+- `concepts/ai-capex-financing-cycle-2026.md` — **new**.
+- Routing: wiki-only. GuruWatcher macro-watch candidate on the private-credit share.
+
+## [2026-12-03] ingest | Moontower — vol affects the strike, not the payoff
+
+- `sources/substack-rss-moontower-2026-11-29-vol-affects-the-strike-not-the-payoff.md` — **new**.
+- A 1-SD vertical pays `84.1/15.9 = 5.3 to 1` at any vol with no skew. Payout moves only through skew; low-vol indexes carry the steepest put skew.
+- `concepts/vertical-spread-1sd-payout-invariance.md` — **new**. `concepts/option-surface-vs-stock-price.md` — **updated**.
+- Routing: wiki-only. Corrects an intuition in the XSP/kalshi-retail-lp vertical workflows.
+
+## [2026-12-03] ingest | Moontower — Arbor Bootcamp talk
+
+- `sources/substack-rss-moontower-2026-12-02-a-talk-i-gave-at-the-arbor-bootcamp.md` — **new**.
+- Options then-and-now (four exchanges to about 19, fractions to decimals, volumes up 20x); three transferable concepts (value over replacement, optimal stopping, distributions); complete markets via Arrow; pushback on option-hoarding.
+- `concepts/options-theory-as-reasoning-pons-asinorum.md` — **new**. `concepts/options-derivatives.md` — **updated**.
+- Routing: wiki-only.
+
+## [2026-12-03] ingest | Wu Blockchain — weekly outlook, AI chip export controls
+
+- `sources/substack-rss-wublock-2026-11-30-wublockchain-weekly-outlook-ai-chip-export-contr.md` — **new**.
+- Calendar: ISM, ADP, payrolls and consumer sentiment before the 8-9 December Fed; Jensen Huang testifies to the Senate Banking Committee on 3 December.
+- `entities/tickers/nvda.md` and `concepts/capital-cycle-theory.md` — **updated**.
+- Routing: wiki-only. NVDA lane note on the hearing date.
+
+## [2026-12-03] ingest | Wu Blockchain — CZ and Yi He in Bangkok
+
+- `sources/substack-rss-wublock-2026-12-01-cz-and-yi-he-in-bangkok-how-can-crypto-rebuild-c.md` — **new**. AI transcript.
+- CZ: prediction markets will get big and are tied to attention, not hedging; three security defences with outbound-connection filtering cutting 70-90 percent of Trojans; AI firms do not need crypto yet.
+- `concepts/prediction-market-venue-competition-2026.md`, `concepts/post-quantum-crypto-migration-2026.md` and `entities/data-sources/binance.md` — **updated**.
+- Routing: PM/Kalshi retail bot on the attention-versus-hedging framing. GuruWatcher on the security items.
+
+## [2026-12-03] ingest | Wu Blockchain — Yi He, Binance's biggest threat comes from within
+
+- `sources/substack-rss-wublock-2026-12-02-yi-he-binances-biggest-threat-always-comes-from.md` — **new**.
+- Excessive AI permissions caused the incident; seven employees failed simulated attacks in one month. Stock-related perps about 40-50 percent of the perp book. Binance earns from trading fees, not listing fees.
+- `entities/data-sources/binance.md`, `concepts/crypto-incident-disclosure-and-security-alliance.md` and `concepts/tokenized-us-equities-onchain-basis-trade.md` — **updated**.
+- Routing: GuruWatcher candidate on the stock-perp share; PM/Kalshi retail bot on the venue mix.
+
+## [2026-12-03] ingest | Wu Blockchain — CZ reflects on the $6.3 billion hack
+
+- `sources/substack-rss-wublock-2026-12-03-cz-reflects-in-bangkok-on-binances-63-billion-ha.md` — **new**.
+- Attack path: fake recruiter interviews, Zoom-update Trojan, lateral movement, AI-assisted source review, falsified signing via EIP-7702. Roughly half of SAFU and half of the futures insurance fund used. Proposal for an aviation-style disclosure and security alliance.
+- `concepts/crypto-incident-disclosure-and-security-alliance.md` and `entities/data-sources/binance.md` — **updated**.
+- Routing: GuruWatcher candidate on crypto-infrastructure risk and the alliance proposal. Wiki-only otherwise.

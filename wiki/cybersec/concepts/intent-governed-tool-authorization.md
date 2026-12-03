@@ -25,9 +25,11 @@ related:
   - concepts/intent-contract-planner-tool-separation.md
   - sources/arxiv-intent-contracts-tools-away-2611.24025.md
   - concepts/aws-abac-authorization-traps.md
+  - sources/arxiv-sudobench-contextual-authorization-benchmark-2611.35886.md
+  - concepts/contextual-authorization-agent-benchmark.md
 maturity: draft
 created: 2026-06-24
-updated: 2026-11-22
+updated: 2026-12-03
 wire_status: wont_wire
 wire_target: "REFERENCE — IGAC artifact pending"
 ---
@@ -40,6 +42,7 @@ wire_target: "REFERENCE — IGAC artifact pending"
 - @sources/arxiv-2610-13886-x-agentred-cross-service-redteam.md — K418-K424 ingest / 2026-10-12
 - @sources/arxiv-2606-22916-intent-governed-tool-authorization-igac.md — IGAC paper (2606.22916)
 - @concepts/mcp-security-posture.md — admission layer complement
+- @sources/arxiv-sudobench-contextual-authorization-benchmark-2611.35886.md — tests whether a model uses session scopes at all; 49.3% joint pass under full context
 
 ## Raw Concept
 

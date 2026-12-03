@@ -10,11 +10,13 @@ related:
   - entities/people/michael-burry.md
   - sources/youtube-macro-podcasts-batch-2026-05-29.md
   - sources/substack-rss-capital-flows-2026-11-24-a-word-of-caution-for-sentiment-and-nvda-flows.md
+  - sources/substack-rss-wublock-2026-11-30-wublockchain-weekly-outlook-ai-chip-export-contr.md
+  - sources/substack-rss-moontower-2026-11-25-happy-thanksgiving.md
 maturity: validated
 report_source: gemini-deep-research
 report_date: 2026-04-23
 created: 2026-04-23
-updated: 2026-11-25
+updated: 2026-12-03
 ---
 
 ## Relations

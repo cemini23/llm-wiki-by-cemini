@@ -16,9 +16,11 @@ related:
   - concepts/asleval-privacy-exposure-displacement.md
   - concepts/inference-time-covert-agentic-communication.md
   - sources/arxiv-2609-24994-feedback-coding-covert-agentic-communication.md
+  - sources/arxiv-askwearables-minimum-necessary-context-2611.36646.md
+  - concepts/context-over-exposure-minimum-necessary.md
 maturity: draft
 created: 2026-08-21
-updated: 2026-10-09
+updated: 2026-12-03
 wire_status: runtime_wired
 wire_target: ".cursor/hooks.json + scripts/k303_k298_policy.py + scripts/secret_grant.py (K298/K303)"
 ---
@@ -36,6 +38,7 @@ wire_target: ".cursor/hooks.json + scripts/k303_k298_policy.py + scripts/secret_
 - @concepts/agent-safety-executable-evaluation.md — benign-output predicate tests belong in the eval
 - @concepts/mcp-security-posture.md — tool descriptions / grants vs secret material
 - @concepts/agent-runtime-guardrails.md — enforcement layer for "never return the secret to the model"
+- @concepts/context-over-exposure-minimum-necessary.md — the input-side complement: limit what enters context, not only what leaves it
 
 ## Raw Concept
 

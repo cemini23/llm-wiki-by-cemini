@@ -54,9 +54,13 @@ related:
   - sources/substack-rss-event-horizon-2026-11-13-will-dustin-come-back-from-bandon-dunes-yes-trad.md
   - sources/substack-rss-wublock-2026-11-14-weekly-project-updates-cftc-weighs-charges-again.md
   - sources/substack-rss-wublock-2026-11-27-wublockchain-weekly-uk-plans-to-bar-cex-executed.md
+  - sources/substack-rss-event-horizon-2026-11-30-kalshi-quietly-enters-the-consumer-insurance-bus.md
+  - sources/substack-rss-event-horizon-2026-12-01-episode-43-the-good-the-bad-and-the-ugly-for-pre.md
+  - sources/substack-rss-event-horizon-2026-12-02-kalshi-is-preparing-to-offer-flex-parlays-that-a.md
+  - sources/substack-rss-event-horizon-2026-12-03-kalshi-needs-scotus-to-take-its-case-like-yester.md
 maturity: draft
 created: 2026-08-12
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 
 ## Relations

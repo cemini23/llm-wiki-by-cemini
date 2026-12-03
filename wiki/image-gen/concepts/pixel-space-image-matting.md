@@ -9,7 +9,9 @@ related:
   - concepts/pixel-space-video-diffusion.md
   - concepts/vae-latent-space-downstream-diffusion.md
   - concepts/video-try-on-anything.md
-updated: 2026-11-29
+  - concepts/amodal-intrinsic-layer-decomposition.md
+  - sources/arxiv-2611-37846-intrinsiclayers-amodal-intrinsic-layers.md
+updated: 2026-12-03
 ---
 
 ## Raw Concept

@@ -574,3 +574,18 @@ These landed in the `seo/` inbox after the main wave. None is SEO work, and each
 | [sources/arxiv-onequery-multilingual-ecommerce-query-2611.33653.md](sources/arxiv-onequery-multilingual-ecommerce-query-2611.33653.md) | source | Poor fit. Marketplace query parsing at Alibaba. Shared subject with GEO, not a shared method. `[TENTATIVE]` |
 | [sources/arxiv-patternminer-automated-math-discovery-2611.33966.md](sources/arxiv-patternminer-automated-math-discovery-2611.33966.md) | source | No SEO link. Mathematical discovery. Deliberate orphan. `[TENTATIVE]` |
 | [sources/arxiv-zerohero-small-language-agents-2611.34635.md](sources/arxiv-zerohero-small-language-agents-2611.34635.md) | source | Not SEO, but real for `/route`: sub-50M-parameter agents distilled from a large expert. `[TENTATIVE]` |
+
+## Ingest 2026-12-03 — SEO arXiv batch (6)
+
+Five of the six are out of scope. One has a narrow, honest retrieval-stage link. Every page says which.
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/arxiv-jev-reranking-reproducibility-study-2611.37664.md](sources/arxiv-jev-reranking-reproducibility-study-2611.37664.md) | source | Thin, honest GEO link. Document reranker benchmark; pointwise graded scoring is cheap and robust, listwise breaks on long tails. Retrieval-stage evidence, not a content tactic. `[TENTATIVE]` |
+| [sources/arxiv-hpd-hierarchy-preserving-diffusion-generative-recommendation-2611.37093.md](sources/arxiv-hpd-hierarchy-preserving-diffusion-generative-recommendation-2611.37093.md) | source | No SEO link. Product recommender with hierarchical semantic IDs. Overflow. |
+| [sources/arxiv-antenna-design-ai-agents-choose-tools-2611.37276.md](sources/arxiv-antenna-design-ai-agents-choose-tools-2611.37276.md) | source | No SEO link. Antenna design by an agent that picks MCP tools. Overflow. |
+| [sources/arxiv-flashevolve-token-fair-llm-program-search-2611.40326.md](sources/arxiv-flashevolve-token-fair-llm-program-search-2611.40326.md) | source | No SEO link. Token-budget study of LLM program search. Overflow. |
+| [sources/arxiv-jev-gr-autoregressive-semantic-id-prediction-2611.41084.md](sources/arxiv-jev-gr-autoregressive-semantic-id-prediction-2611.41084.md) | source | No SEO link. Recommender with semantic IDs. **"Jev" here is OpenJev, not the workspace `jev` tool.** Overflow. |
+| [sources/arxiv-machine-normativity-llm-collectives-2611.41836.md](sources/arxiv-machine-normativity-llm-collectives-2611.41836.md) | source | No SEO link. Behavioural definition of norms in LLM collectives. Overflow. |
+| [concepts/corpus-overflow-out-of-scope.md](concepts/corpus-overflow-out-of-scope.md) | concept | Updated. Five new contents rows with the reason each is out of scope. |
+| [concepts/retrieval-vs-citation-visibility-geo.md](concepts/retrieval-vs-citation-visibility-geo.md) | concept | Updated. Backlink to the Jev reranker paper as retrieval-stage evidence. |

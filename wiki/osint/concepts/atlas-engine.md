@@ -20,7 +20,9 @@ related:
   - sources/atlas-spirits-expansion-research-2026-11-29.md
   - sources/atlas-spice-primary-backfill-2026-11-29.md
   - sources/atlas-coffee-tea-backfill-2026-11-29.md
-updated: 2026-11-29
+  - sources/atlas-regional-spirits-gi-2026-12-03.md
+  - sources/substack-rss-outlier-weekly-2026-12-01-three-atlases-one-static-engine-874-expressions.md
+updated: 2026-12-03
 ---
 
 ## Raw Concept
@@ -151,6 +153,40 @@ The spice cartridge launches 8 December 2026; the coffee-tea cartridge launches 
 
 Seven of the 120 collide with the 115-entry European archive — IGP/GI name variants and renames — giving a likely **413**. Confirming that needs the 300-expression build export, which is not in the wiki. `[OPEN QUESTION 2026-11-29]` See @sources/atlas-spirits-expansion-research-2026-11-29.md.
 
+### Spirits GI completeness pack (2026-12-03 artefact)
+
+A production artefact for cartridge #1 landed on 2026-12-03. It delivers **170 net-new regional expressions** in one JSON-ready table, built to remove blank admin1 polygons. The row count is verified: 170 data rows, one header. [Source: Global Regional Spirits GI Dataset.docx]
+
+| Item | Count | Source |
+|---|---|---|
+| Net-new regional expressions | 170 | Table row count |
+| Countries covered | 48 | `country_iso3` column |
+| Rows with an `[UNVERIFIED: ...]` flag | 163 of 170 | Table scan |
+
+The document's regional split sums to 170: Europe 90 (Italy 39, Spain 21, France 30), Latin America and the Caribbean 26, Asia-Pacific 18, Eastern Europe, the Balkans and the Nordics 14, the Middle East and Africa 11, non-Kentucky/Tennessee North America 11. [Source: Global Regional Spirits GI Dataset.docx]
+
+Like the earlier artefacts, this is a **dataset count, not a build count**. Adding 170 to the 11-29 projection of about 413 would give about 583, which is still below the 709 the 2026-12-01 article states. See the next section.
+
+### The 874 count and a live conflict (2026-12-01)
+
+The Flavor Origins publication Outlier Weekly stated on 2026-12-01 that the three cartridges hold **874 expressions: 709 spirits, 65 spices, and 100 coffee and tea**. [Source: substack-rss-outlier-weekly-2026-12-01-three-atlases-one-static-engine-874-expressions.md]
+
+**874 is a combined three-cartridge total, not a per-cartridge figure.** Record it as a total only.
+
+The article conflicts with numbers already on this page. Both are recorded here; neither is deleted.
+
+| Item | This page records | Outlier Weekly states | Status |
+|---|---|---|---|
+| Spirits expressions | 300 (verified 2026-11-26 build) | 709 | Conflict |
+| Spirits cocktails | 112 (verified build); canon 242 | 252 | Conflict |
+| Spirits sitemap URLs | 588 routes, 429 noindex | 300 URLs across 7 sitemaps | Conflict |
+| Spice expressions | 65; 30 verified, 35 PENDING_SOURCING | 65; 26 CORPUS_VERIFIED, 39 PARTIAL_VERIFIED | Partial conflict |
+| Coffee and tea expressions | 60, rising to 100 after the 40 net-new backfill | 100 | Consistent with backfill |
+
+The spirits gap is the largest. The wiki records 300 in the verified build, a projection of about 413 from the 11-29 pack, and the 12-03 pack adds 170 more. None of those pathways reaches 709. The article does not show what the 709 contains. The most likely reading is that 709 counts the internal "Extended Registry" rather than the live, indexable catalogue, because the same article says "the sitemap stays at 300 URLs across 7 sitemaps while the Extended Registry grows". That reading is a hypothesis, not a verified fact. `[NEEDS VERIFICATION 2026-12-03]`
+
+**Do not overwrite the per-cartridge numbers with 874 or 709.** The reconciliation needs the 300-expression build export and the Extended Registry count, neither of which is in the wiki. `[OPEN QUESTION 2026-12-03]`
+
 ### Open questions
 
 - [OPEN QUESTION 2026-11-25] Whether the operator wants this on `ROADMAP.md`.
@@ -179,4 +215,4 @@ This is `[OPEN QUESTION 2026-11-25]`, not a verified fact: no build exists, so t
 
 Roadmap candidate, filed as "Atlas Engine (candidate)" in `ROADMAP.md`. Not routed to Atto, GuruWatcher, Basgiath, CeminiDFS or CeminiParlays. No trading or betting link.
 
-The scope grew on 2026-11-26 from one cartridge to three, plus a 120-expression spirits expansion. The engine and its licence gate are still the transferable part. The spice, coffee and spirits content is still outside the trading and genealogy lanes. The 2026-11-29 backfill wave fills the content shelves for the 8 December and 15 December launches; it does not change the route.
+The scope grew on 2026-11-26 from one cartridge to three, plus a 120-expression spirits expansion. The engine and its licence gate are still the transferable part. The spice, coffee and spirits content is still outside the trading and genealogy lanes. The 2026-11-29 backfill wave fills the content shelves for the 8 December and 15 December launches; it does not change the route. The 2026-12-01 public launch statement and the 2026-12-03 spirits GI pack are content additions; they also leave the route unchanged.

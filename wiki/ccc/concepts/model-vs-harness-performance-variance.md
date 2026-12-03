@@ -12,7 +12,20 @@ related:
   - sources/arxiv-coding-agents-over-edit-2611.34875.md
   - concepts/coding-agent-over-edit-necessity.md
   - sources/newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market.md
-updated: 2026-11-29
+  - sources/arxiv-2611.37936-bench-the-weights.md
+  - sources/arxiv-2611.37957-multiverse-trustworthy-tool-use-benchmark.md
+  - sources/arxiv-2611.37528-coding-agents-are-zero-shot-coordinators.md
+  - sources/newsletter-rss-latent-space-2026-12-03-ainews-nsa-frontier-labs-and-hyperscalers-raise.md
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-01-inside-ramps-ai-transformation.md
+  - concepts/cross-harness-tool-use-evaluation.md
+  - concepts/minimal-single-tool-agent-harness.md
+  - concepts/coding-agent-policy-synthesis.md
+  - concepts/agent-code-review-economics.md
+  - sources/newsletter-rss-latent-space-2026-11-30-ainews-situational-awareness-2-years-in-to-the-d.md
+  - sources/newsletter-rss-latent-space-2026-11-30-how-canva-competes-in-the-ai-era-models-evals-mc.md
+  - sources/newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights.md
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-02-how-ramp-builds-with-ai.md
+updated: 2026-12-03
 maturity: draft
 ---
 
@@ -41,6 +54,18 @@ workspace's own verdict on OpenCode: rejected for a `/route` mid-lane swap.
 **Reading rule.** Ask which task class before trusting either extreme. For everyday assistant work, pick the model. For long tool loops, the harness and the model-harness pair decide the result. Report the pair, not the model alone.
 
 **Status.** ShellBench is one paper by an author group that also ships one of the harnesses under test. The Artificial Analysis and CoEvoBench items are newsletter reports, not papers read here. [TENTATIVE]
+
+## Four 2026-12-03 additions
+
+**A tool-use benchmark that made the harness a factor, and found it flat on average.** MultiVerse ran 12 models under one bare loop and four end-user harnesses. No harness was consistently best, and end-user harnesses averaged **nearly identically** to the bare loop, despite large per-combination gains and losses. The 13-point coding gaps above are consistent with this: the gaps are real per pair, and the mean is not a ranking. See @concepts/cross-harness-tool-use-evaluation.md.
+
+**A minimal harness that beat the big ones, with a tier caveat.** Freehand reports a ~200-word prompt, one bash tool and a cost meter beating Codex, Claude Code and Gemini CLI in all 11 settings with frontier models, at +5.1 points and 49% lower cost — with the caveat that **first-party harnesses win again with lower-tier models**. That converts a general claim into a ratio: minimal wins when the model is strong. See @concepts/minimal-single-tool-agent-harness.md.
+
+**Provider harnesses confound the ranking.** Bench the Weights ran 19 models each in its vendor's harness. GPT-6.2 Astra in Codex recovered 80%; most models recovered 10% to 38%. The spread is a model-plus-harness spread, and the paper does not separate the two.
+
+**A coding harness that beat research algorithms.** A zero-shot coordination paper reached state of the art on two MARL benchmarks with an off-the-shelf coding harness plus self-play feedback, where the previous generation of single-pass LLM policies failed. The harness supplied iteration the model did not.
+
+**Reading rule, unchanged.** Report the pair. The new evidence is that the pair's mean over tasks is often unremarkable even when individual pairs differ by 20 points, so the mean is the honest summary and the pair is the decision unit.
 
 ## Snippets
 

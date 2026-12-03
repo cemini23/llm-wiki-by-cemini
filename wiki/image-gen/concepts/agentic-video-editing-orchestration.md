@@ -14,9 +14,11 @@ related:
   - sources/video-generation-survey-2026.md
   - concepts/confidence-aware-tool-orchestration.md
   - concepts/staged-composition-agent.md
+  - concepts/aesthetic-portrait-reshooting.md
+  - sources/arxiv-2611-37825-simshoot-aesthetic-portrait-reshooting.md
 maturity: draft
 created: 2026-06-26
-updated: 2026-06-29
+updated: 2026-12-03
 ---
 
 ## Relations

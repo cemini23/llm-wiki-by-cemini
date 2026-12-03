@@ -53,9 +53,13 @@ related:
   - sources/arxiv-convergence-rates-truncated-discretised-signature-expansions-2611.16087.md
   - concepts/signature-expansion-truncation-rates.md
   - concepts/compounding-through-risk-not-return.md
+  - sources/arxiv-fourier-block-ctmc-american-futures-options-2611.35557.md
+  - concepts/fourier-block-ctmc-american-option-pricing.md
+  - sources/substack-rss-moontower-2026-12-02-a-talk-i-gave-at-the-arbor-bootcamp.md
+  - concepts/options-theory-as-reasoning-pons-asinorum.md
 maturity: draft
 created: 2026-04-27
-updated: 2026-11-14
+updated: 2026-12-03
 ---
 
 ## Relations

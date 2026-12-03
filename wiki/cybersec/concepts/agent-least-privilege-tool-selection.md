@@ -35,9 +35,14 @@ related:
   - concepts/skill-control-flow-integrity.md
   - sources/arxiv-intent-contracts-tools-away-2611.24025.md
   - sources/arxiv-skillcfi-control-flow-integrity-2611.24185.md
+  - sources/arxiv-sudobench-contextual-authorization-benchmark-2611.35886.md
+  - concepts/contextual-authorization-agent-benchmark.md
+  - entities/tools/sudobench.md
+  - concepts/context-over-exposure-minimum-necessary.md
+  - sources/arxiv-askwearables-minimum-necessary-context-2611.36646.md
 maturity: draft
 created: 2026-06-19
-updated: 2026-11-22
+updated: 2026-12-03
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-mcp-tool-control.mdc"
 ---
@@ -50,6 +55,8 @@ wire_target: ".cursor/rules/cemini-cybersec-mcp-tool-control.mdc"
 - @concepts/mcp-security-posture.md — external MCP trust stack (admission, DCI, SPI)
 - @entities/tools/airguard.md — runtime authority narrowing (complements internal OPUR mitigation)
 - @sources/arxiv-2606-03024-skillguard-permission-framework.md — skill permission metadata (external boundary)
+- @concepts/contextual-authorization-agent-benchmark.md — SudoBench: the capability list is least privilege stated to the model, and the model still fails 37–39% of authorized requests
+- @concepts/context-over-exposure-minimum-necessary.md — least privilege applied to a data release, not only to a tool call
 
 ## Narrative
 

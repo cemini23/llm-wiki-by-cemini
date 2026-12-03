@@ -8,6 +8,7 @@ related:
   - sources/arxiv-continual-harness-self-improving-agents-2605.09998.md
   - concepts/thin-harness-fat-skills-garrytan.md
   - concepts/continual-harness-online-self-improvement.md
+  - concepts/human-steered-recursive-improvement.md
   - entities/tools/revfactory-harness.md
   - concepts/subagent-orchestration.md
   - concepts/system-scaling-harness-agentic-ai.md
@@ -24,9 +25,10 @@ related:
   - concepts/seagym-self-evolving-harness-evaluation.md
   - sources/arxiv-seagym-self-evolving-harness-eval-2606.17546.md
   - concepts/harness-evolution-vs-test-time-scaling-baseline.md
+  - sources/arxiv-2611.37759-human-steered-recursive-improvement.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-07-15
+updated: 2026-12-03
 cross-wiki-source: "@osint-wiki/concepts/harness-updating-vs-benefit-nonmonotonic.md"
 ---
 

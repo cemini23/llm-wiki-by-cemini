@@ -17,8 +17,10 @@ related:
   - concepts/llm-fraud-labor-substitution.md
   - sources/arxiv-measurement-artifacts-quantized-trustworthiness-2611.32848.md
   - concepts/quantization-instrument-artifacts.md
+  - sources/arxiv-token-tells-steering-direction-2611.36832.md
+  - concepts/steering-direction-dependence-prompt-slots.md
 maturity: draft
-updated: 2026-11-25
+updated: 2026-12-03
 ---
 
 ## Raw Concept
@@ -50,3 +52,5 @@ A refusal-only metric also hides whether the model understood the request. On Sc
 The abstention work adds a caution about attribution. Steering one abstention direction moves the other two, so a drop in refusals may come with a rise in confident answers to unknown questions. Report the cause you tested. See @concepts/refusal-and-abstention-direction-geometry.md.
 
 A third caution comes from the head-attribution audit. A degraded model that stops refusing is scored as fair in some pipelines. Count refusal loss and unclassifiable output as separate events. See @concepts/head-attribution-non-identifiability.md.
+
+A fourth caution comes from Token Tells. A search rewarded by a refusal metric finds the replies the metric miscounts. A substring check reads 0.65 to 0.80 on declines for missing information, while a harm-grounded judge reads at most 0.004. The judge itself over-counts declines of injected material by 0.364. Every instrument has a blind spot that an optimizer can find. See @concepts/steering-direction-dependence-prompt-slots.md.

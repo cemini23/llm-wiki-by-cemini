@@ -12,9 +12,11 @@ related:
   - concepts/tripwire-safety-neuron-clamp.md
   - concepts/ai-redteam-evidential-ceiling.md
   - entities/tools/abliterated-out-of-the-box.md
+  - sources/arxiv-token-tells-steering-direction-2611.36832.md
+  - concepts/steering-direction-dependence-prompt-slots.md
 maturity: draft
 created: 2026-08-20
-updated: 2026-11-14
+updated: 2026-12-03
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-lab-redteam.mdc (K295)"
 ---
@@ -25,6 +27,7 @@ wire_target: ".cursor/rules/cemini-cybersec-lab-redteam.mdc (K295)"
 - @sources/arxiv-2608-17202-fools-gold-defensive-deception.md
 - @concepts/tripwire-safety-neuron-clamp.md
 - @concepts/ai-redteam-evidential-ceiling.md
+- @concepts/steering-direction-dependence-prompt-slots.md — a prompt-level "refuse" that copies a steered state runs through the same direction abliteration removes
 
 ## Raw Concept
 

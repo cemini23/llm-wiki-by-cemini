@@ -15,9 +15,11 @@ related:
   - concepts/operator-nfl-slate-packet-workflow.md
   - sources/operator-parlays-slate-2026-11-22.md
   - sources/operator-parlays-recap-week9-2026-11-08.md
+  - sources/substack-rss-event-horizon-2026-12-02-kalshi-is-preparing-to-offer-flex-parlays-that-a.md
+  - concepts/prediction-market-flex-parlays.md
 maturity: validated
 created: 2026-05-01
-updated: 2026-11-10
+updated: 2026-12-03
 ---
 
 ## Relations

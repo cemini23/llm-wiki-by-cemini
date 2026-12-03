@@ -18,6 +18,8 @@ related:
   - sources/arxiv-vabar-variational-automation-benchmark-2611.06881.md
   - concepts/harness-as-eval-artifact.md
   - concepts/baseline-and-metric-calibration.md
+  - sources/newsletter-rss-latent-space-2026-12-03-ainews-nsa-frontier-labs-and-hyperscalers-raise.md
+  - concepts/cross-harness-tool-use-evaluation.md
   - concepts/terminal-state-eval-discovery-reliability-gap.md
   - concepts/expert-data-rl-environments.md
   - concepts/agentic-robotics-harness.md

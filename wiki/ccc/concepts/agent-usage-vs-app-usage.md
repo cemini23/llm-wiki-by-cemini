@@ -7,7 +7,8 @@ related:
   - concepts/agent-pr-volume-exceeds-human.md
   - concepts/harness-agnostic-agent-distribution.md
   - sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md
-updated: 2026-11-29
+  - concepts/agent-session-multiplayer.md
+updated: 2026-12-03
 maturity: draft
 ---
 

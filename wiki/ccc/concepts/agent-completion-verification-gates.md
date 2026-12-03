@@ -117,9 +117,17 @@ related:
   - concepts/coding-agent-over-edit-necessity.md
   - concepts/harness-repair-skill-consolidation.md
   - sources/newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market.md
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-01-inside-ramps-ai-transformation.md
+  - sources/arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation.md
+  - sources/newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights.md
+  - concepts/agent-code-review-economics.md
+  - concepts/verifier-gated-shared-agent-memory.md
+  - entities/tools/ramp-ai-infra.md
+  - sources/newsletter-rss-latent-space-2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-fro.md
+  - sources/newsletter-rss-latent-space-2026-12-01-how-google-deepmind-post-trains-gemini-4-melvin.md
 maturity: draft
 created: 2026-05-27
-updated: 2026-11-29
+updated: 2026-12-03
 cross-wiki-source: "@osint-wiki/sources/trading-posts-compilation-25-2026-05-27.md"
 ---
 
@@ -213,6 +221,36 @@ closely about 20% of the generated code.
 The pattern is the same one this page already states, at migration scale. **Make the thing
 verifiable, then stop reading it line by line.** The gate was a differential comparison against a
 running oracle, not a human review.
+
+### K458 Merge-readiness gate — passing is not mergeable (2026-12-03)
+
+A passing gate and a merge gate measure different things. An agent-eval-loop plugin found **57% of
+passing agent fixes were not merge-ready**; tuning raised Claude Code's merge-ready rate on Vue from
+23% to 49%. `@sources/newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights.md`
+
+So a completion gate needs a merge step: clean merge onto the target branch, the full suite still
+green after merge, no unrelated file churn. Behaviour alone is not enough.
+
+### K459 Ramp — the gate stack and the human click (2026-12-03)
+
+`@sources/newsletter-rss-pragmatic-engineer-2026-12-01-inside-ramps-ai-transformation.md` gives a
+working stack: static analysis, unit tests, 3,500 end-to-end tests in about five minutes at ~0.1%
+flakiness, then a nondeterministic AI testing agent whose tests are **thrown away** after each PR.
+Feature flags guard every production change.
+
+The accountability rule is the part worth copying. Stamp Buddy can approve a PR with no human
+review, but **a human clicks deploy**, and the postmortem asks which guardrail was missing.
+Autonomy moves into the gate; the irreversible action keeps a named owner.
+
+### K460 Verifier-gated admission, not verifier-gated output (2026-12-03)
+
+ChipArc goes one step past completion. A deterministic controller promotes a candidate only when the
+verifier-measured result strictly improves, and records every decision for offline replay without
+the model. See `@concepts/verifier-gated-shared-agent-memory.md`.
+
+The caution it adds: the gate is only as good as the verifier. A passing test suite and a 24-test
+regression both missed a protocol bug that a bounded formal check found. Choose the gate by the
+question asked, not by convenience.
 
 ## Snippets
 

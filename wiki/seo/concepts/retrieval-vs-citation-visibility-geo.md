@@ -15,9 +15,10 @@ related:
   - sources/arxiv-verifier-guided-self-consistency-2611.06606.md
   - sources/arxiv-larf-learning-aligned-reasoning-search-relevance-2611.32125.md
   - concepts/ai-agent-traffic-identification.md
+  - sources/arxiv-jev-reranking-reproducibility-study-2611.37664.md
 maturity: validated
 created: 2026-10-14
-updated: 2026-11-25
+updated: 2026-12-03
 ---
 
 ## Relations
@@ -27,6 +28,7 @@ updated: 2026-11-25
 - @concepts/competitive-geo-citation-factors.md — the gatekeeper factors that decide ranking inside the retrieved set
 - @concepts/geo-visibility-measurement.md — how to measure any of this
 - @concepts/ai-citation-sourcing-geo.md
+- @sources/arxiv-jev-reranking-reproducibility-study-2611.37664.md — reranker benchmark; pointwise graded scoring is cheap and robust, listwise selection breaks on long-tail passage sets. Retrieval-stage evidence, not a content tactic
 
 ## Raw Concept
 

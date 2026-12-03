@@ -5,7 +5,9 @@ related:
   - "@osint-wiki/sources/2026-11-26-deep-research-batch-audit.md"
   - "@osint-wiki/concepts/agent-link-evaluation-gates-v1013.md"
   - entities/benchmarks/minimax-h3-reason.md
-updated: 2026-11-26
+  - entities/models/simshoot.md
+  - sources/arxiv-2611-37825-simshoot-aesthetic-portrait-reshooting.md
+updated: 2026-12-03
 maturity: draft
 ---
 

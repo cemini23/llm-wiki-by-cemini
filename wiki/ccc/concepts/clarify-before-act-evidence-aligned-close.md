@@ -11,9 +11,11 @@ related:
   - briefs/2026-08-05_ccc-handoff-k244-k248-ingest.md
   - concepts/epistemic-humility-identify-solve-escalate.md
   - sources/arxiv-epistemic-humility-knowledge-conflict-2610.12360.md
+  - sources/arxiv-2611.37957-multiverse-trustworthy-tool-use-benchmark.md
+  - concepts/cross-harness-tool-use-evaluation.md
 maturity: draft
 created: 2026-08-05
-updated: 2026-10-09
+updated: 2026-12-03
 ---
 
 ## Relations
@@ -52,3 +54,20 @@ multi-step trajectory — conflict is recognised early (first 10% of steps) but 
 the final answer — and a system prompt alone does not fix it. The fix the paper names is a **harness
 affordance**: a first-class abstain-or-escalate action, so the clarification cannot be overwritten by
 the next tool call. That is the mechanism behind this page's "ask before acting" rule.
+
+## K461 Baseline rate for the clarify failure (2026-12-03)
+
+MultiVerse gives the missing number. Its multi-turn tasks use a **reticent user** who holds
+information no connected service stores. In **29.5% of attempts**, the agent ends without ever asking
+for it. `@sources/arxiv-2611.37957-multiverse-trustworthy-tool-use-benchmark.md`
+
+Three properties make this the right kind of measurement:
+
+- The missing information is **unavailable anywhere**, so guessing is the only alternative to asking.
+- The verifier checks the final database state, so a guessed value that looks plausible still fails.
+- The failure is silent: the agent reports success, and the wrong value sits in the record.
+
+The operational rule follows: count the ask-rate as a first-class metric, next to success. An agent
+that always acts will look faster and score lower.
+
+Caveat: one benchmark, models under test harnesses, single source. `[TENTATIVE]`

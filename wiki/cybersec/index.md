@@ -1293,3 +1293,27 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | [VULNSAFE relational safety (2611.34819)](sources/arxiv-vulnsafe-relational-safety-2611.34819.md) | draft | Vulnerable-user, not software-vuln. Chinese VARC benchmark, 2,050 prompts, failure 5.0% to 26.4%. |
 | [ClueProbe video LLM partial evidence (2611.34126)](sources/arxiv-clueprobe-video-llm-partial-evidence-2611.34126.md) | draft | Video LLMs fail on judgment, not perception. Guess-aware fine-tune lifts appropriate guessing 1.6% to 40.4%. Vision-primary; used for video-review calibration. |
 | [Packt SecPro 2026-11-27](sources/substack-rss-secpro-2026-11-27-dwp-is-offline-why-does-the-next-failure-keep-ar.md) | draft | DWP outage, Microsoft 365 review, FinCEN, Rackspace Spot, Drupal and Juniper CVEs, SAP. Six cascade mechanisms. |
+
+## Ingest wave (2026-12-03) — contextual authorization, minimum-necessary context, steering-direction probes
+
+### Concepts
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [contextual-authorization-agent-benchmark](concepts/contextual-authorization-agent-benchmark.md) | draft | **Two primitives, one paired benchmark.** A capability list and a source label raise joint pass from 5.8% to 49.3%. An oracle adds only 63%, because a runtime check cannot complete a missing authorized call. |
+| [context-over-exposure-minimum-necessary](concepts/context-over-exposure-minimum-necessary.md) | draft | **Exposure is a harm before any leak.** A planner that never sees the record, a deterministic gate with purpose-bound grants and four release levels, and hash-chained receipts for releases and denials. |
+| [steering-direction-dependence-prompt-slots](concepts/steering-direction-dependence-prompt-slots.md) | draft | **Copied behaviour needs the direction it copies.** Prompt slots that imitate a steered state collapse when the refusal direction is removed; plain harm-reasoned instructions do not. Refusal metrics have optimizable blind spots. |
+
+### Entity
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [SudoBench](entities/tools/sudobench.md) | draft | Paired authorization benchmark, 135 scenarios plus a 45-pair hospital replication. Code and data links stated; licence unverified. REFERENCE for the lab. |
+
+### Sources
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [SudoBench contextual authorization (2611.35886)](sources/arxiv-sudobench-contextual-authorization-benchmark-2611.35886.md) | draft | Four OpenClaw-lineage runtimes pass no user ID or scopes to the model. Ten models, three attack families. Security rises to 86%; utility stays near 61%. |
+| [AskWearables minimum-necessary context (2611.36646)](sources/arxiv-askwearables-minimum-necessary-context-2611.36646.md) | draft | Privacy paper with two security steals: context over-exposure as a vulnerability class, and release limits enforced in code. 1 leak in 300 runs against 55.0% for raw context. |
+| [Token Tells steering direction (2611.36832)](sources/arxiv-token-tells-steering-direction-2611.36832.md) | draft | Route test on 62 judged slots. Backdoor trigger audit calls 8 of 12 public backdoors. Judge over-counts injected-material declines by 0.364. |

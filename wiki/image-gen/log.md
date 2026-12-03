@@ -4342,3 +4342,35 @@ Skipped: `2611.05258`.
 - **Limit.** The anchor must be rigid, stationary, visible in all frames, and clearly oriented. A person cannot be the anchor, so this is not a head-motion tool.
 - Files created: `sources/arxiv-2611-34944-anycam-anchor-camera-video-generation.md`. Updated `concepts/camera-controlled-video-generation.md`, `concepts/world-models-video-generation.md`.
 - Routing: wiki-only; no distribution. Brief candidate: object-centric camera moves for product and set-reveal persona clips.
+
+## [2026-12-03] ingest | SimShoot: aesthetic portrait reshooting with video action simulators (arXiv:2611.37825)
+
+- **On-topic.** Portrait reshooting on a video-diffusion action simulator. Tsinghua University, Vivo, Nanjing University.
+- **Correction to the inbox label.** The inbox name says "aesthetic portrait retouching". The paper excludes beauty retouching, colour grading, cropping, aspect-ratio change, and object insertion. It simulates photoshoot actions only: camera, pose, expression, lighting.
+- **Idea.** Split "which adjustment" from "how far". A VLM planner proposes one action. A video model simulates it as a 39-frame transition. A VLM selector keeps the best frame or rejects the action and feeds back. Coarse-to-fine interval refinement finds the balanced extent at zero extra video cost.
+- **Data.** 65 primitives and 98 variants from three routes: BlenderSynth 3D camera renders, RealSynth endpoint-conditioned portrait pairs, and linear-light relighting. Endpoint conditioning is offline only.
+- **Numbers.** Targeted instruction completion 83.71% against 75.40% for FLUX 3 Klein. Targeted PortraitAes-Structure +10.16% against +5.85% for Nano Banana 2.1. Open-ended PortraitAes-Structure +15.47% and Q-Align +10.15%. Crowd preference 54.9–60.8% over four baselines, 49.7% against Nano Banana 2.1.
+- **Ablation.** Without the H3 action LoRAs, edit acceptance falls from 82.3% to 59.4% and background PSNR from 27.08 to 24.02 dB. An image editor as simulator drops monotonic actions from 92.9% to 16.7%. A frozen plan lifts exhausted open-ended runs from 0% to 30%.
+- **Limit.** Seven rank-16 LoRAs on a frozen MiniMax H3, so the MiniMax H3 territorial licence restriction applies. 3.29 video-generation calls per portrait. Code promised, no repository link in the text.
+- Files created: `sources/arxiv-2611-37825-simshoot-aesthetic-portrait-reshooting.md`, `concepts/aesthetic-portrait-reshooting.md`, `entities/models/simshoot.md`. Updated `concepts/agentic-video-editing-orchestration.md`, `entities/models/minimax-h3-pose-transfer-lora.md`, `concepts/persona-consistency-methods.md`, `concepts/two-pass-generation-workflow.md`.
+- Routing: wiki-only; no distribution. Brief candidate: the frame-selection method for edit extent, and the closed-loop supervisor pattern for persona portrait QC.
+
+## [2026-12-03] ingest | IntrinsicLayers: amodal layering plus intrinsic decomposition (arXiv:2611.37846)
+
+- **On-topic.** Image layer extraction for object editing and cross-scene reinsertion. Beihang University and MT Lab, Meitu Inc.
+- **Idea.** One pass returns four things: a complete amodal foreground, an object-free background, intrinsic maps (albedo, normal, metalness, roughness, transmission, emission), and the inputs for reinsertion. Layering alone keeps the source light; inverse rendering alone cannot fill occlusions.
+- **Data.** IntrinsicPairs renders each Blender scene with and without the target from one viewpoint. The absent render is the clean-plate ground truth, and the pair difference is the object's full scene effect.
+- **Method.** Six denoised streams at a shared noise level. Learned material queries read scene features. Stage II matches a frozen IntrinsicInsert model's single-step scene velocity under predicted and ground-truth attributes.
+- **Numbers.** IntrinsicPairs-Test albedo PSNR 21.56 against 15.05 for DiffusionRenderer; SSIM 0.774 against 0.671; LPIPS 0.145 against 0.335. Normal mean angle 15.07° against 15.88° for Marigold V2. Metalness MSE 0.053 against 0.097 for SuperMat. Emission PSNR rises 55.00 to 59.50 from the insertion term.
+- **Limit.** Qwen-Image-2.1 base with a rank-64 LoRA at 1024², 40-step Euler. Still images only. Quality depends on the separate inserter.
+- Files created: `sources/arxiv-2611-37846-intrinsiclayers-amodal-intrinsic-layers.md`, `concepts/amodal-intrinsic-layer-decomposition.md`, `entities/models/intrinsiclayers.md`. Updated `concepts/albedo-guided-instance-video-editing.md`, `concepts/pixel-space-image-matting.md`, `concepts/video-try-on-anything.md`, `concepts/two-pass-generation-workflow.md`.
+- Routing: wiki-only; no distribution. Brief candidate: nothing yet; the 20B-class cost is above the current persona stack.
+
+## [2026-12-03] ingest | EchoMERIT: clinical echocardiography agent (arXiv:2611.37877) — skip
+
+- **Off-topic.** A closed-loop echocardiography agent: deterministic verification harness, attribution-conditioned error calibration, and a read-only clinical experience memory. University of Hong Kong and TU Munich.
+- **Relevance.** None for image generation. It generates no images, trains no image model, and edits no images. The `cs.CV` match is a false positive from the daily arXiv lane.
+- **One transferable idea.** Prefer a deterministic program check to a second LLM critic when the domain has standard procedures. That belongs to agent engineering, not this wiki.
+- **Numbers, recorded for the audit trail.** 8B planner rises from 56.6% to 70.3% concept-grounded Study accuracy; invalid tool calls fall from 0.56 to 0.01 per query.
+- Files created: `sources/arxiv-2611-37877-echomerit-clinical-echo-agent.md` only. No concept page, no entity page, no cross-wiki route.
+- Routing: none. Skip.

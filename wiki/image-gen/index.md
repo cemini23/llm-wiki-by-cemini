@@ -1336,3 +1336,21 @@ Concepts:
 
 - [Streaming video VAE with causal window attention](concepts/streaming-vae-causal-window-attention.md) — The VAE, not the sampler, is often the latency floor. Local windows suffice; distill a streaming VAE that keeps the teacher latent. The lowest-risk latency swap. — `concept, video-vae, streaming, efficient-inference, causal-attention, latent-diffusion`
 - [Pixel-space image matting for compositing](concepts/pixel-space-image-matting.md) — Matting is a high-frequency task a latent codec blurs. Pixel-space diffusion predicts alpha directly with no decoder in the path. Image-only; compositing use. — `concept, image-matting, pixel-space, compositing, alpha`
+
+## Ingest 2026-12-03 — three arXiv papers (portrait reshooting, amodal intrinsic layers, one off-topic skip)
+
+Sources:
+
+- [SimShoot aesthetic portrait reshooting](sources/arxiv-2611-37825-simshoot-aesthetic-portrait-reshooting.md) — Edit the shoot, not the shot. A VLM planner, a video-diffusion action simulator, and a VLM selector run a closed loop. Coarse-to-fine frame selection turns "how far" into a visual choice. 83.71% targeted instruction completion against 75.40% for FLUX 3 Klein; +15.47% open-ended PortraitAes-Structure. Seven rank-16 LoRAs on a frozen MiniMax H3. — `paper, portrait, image-editing, pose, expression, camera-control, relighting, agent, video-simulator, lora, minimax, ingest-2026-12-03`
+- [IntrinsicLayers amodal intrinsic layers](sources/arxiv-2611-37846-intrinsiclayers-amodal-intrinsic-layers.md) — One forward pass returns a complete amodal foreground, an object-free background, and albedo, normal, metalness, roughness, transmission, and emission maps. A frozen inserter supervises through the scene's response to the attributes. Albedo PSNR 21.56 against 15.05 for DiffusionRenderer. Qwen-Image-2.1 with rank-64 LoRA. — `paper, image-editing, amodal-completion, intrinsic-decomposition, layer-decomposition, object-removal, compositing, reinsertion, qwen, ingest-2026-12-03`
+- [EchoMERIT clinical echo agent](sources/arxiv-2611-37877-echomerit-clinical-echo-agent.md) — Clinical echocardiography verification agent. No image generation and no image editing. Recorded and skipped. — `paper, medical-imaging, agent, peripheral, skip, ingest-2026-12-03`
+
+Concepts:
+
+- [Aesthetic portrait reshooting with a video action simulator](concepts/aesthetic-portrait-reshooting.md) — Split "which adjustment" from "how far". Simulate one action as a transition clip, then pick the frame. Isolation inside each clip is what lets the closed loop keep prior edits. Excludes retouching and grading by design. — `concept, portrait, image-editing, pose, expression, camera-control, agent, frame-selection, video-simulator`
+- [Amodal intrinsic layer decomposition for object reinsertion](concepts/amodal-intrinsic-layer-decomposition.md) — A reusable asset needs completeness, decoupling, and a clean plate. Render each scene with and without the object to manufacture the removal ground truth. When an attribute's effect is diffuse, supervise the rendered effect, not the map. — `concept, image-editing, amodal-completion, intrinsic-decomposition, layer-decomposition, object-removal, compositing, reinsertion`
+
+Entities:
+
+- [SimShoot](entities/models/simshoot.md) — Closed-loop portrait reshooting system. Seven rank-16 LoRAs on frozen MiniMax H3, 39-frame clips at 24 fps, 3.29 video-generation calls per portrait. Inherits the MiniMax H3 territorial licence restriction. — `entity, model, portrait, image-editing, agent, video-simulator, lora, minimax`
+- [IntrinsicLayers](entities/models/intrinsiclayers.md) — Six-stream joint denoiser plus a frozen IntrinsicInsert companion and the IntrinsicPairs dataset. Qwen-Image-2.1 base, 40-step Euler at 1024². Workstation class. — `entity, model, image-editing, amodal-completion, intrinsic-decomposition, object-removal, compositing, qwen`

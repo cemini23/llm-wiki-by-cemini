@@ -4,7 +4,9 @@ type: concept
 maturity: draft
 related:
   - sources/substack-rss-wublock-2026-11-28-weekly-project-updates-layerzero-launches-mainne.md
-updated: 2026-11-29
+  - sources/substack-rss-wublock-2026-12-01-cz-and-yi-he-in-bangkok-how-can-crypto-rebuild-c.md
+  - concepts/crypto-incident-disclosure-and-security-alliance.md
+updated: 2026-12-03
 ---
 
 ## Raw Concept

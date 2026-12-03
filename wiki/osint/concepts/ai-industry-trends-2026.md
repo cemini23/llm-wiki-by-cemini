@@ -31,9 +31,11 @@ related:
   - sources/substack-rss-capital-flows-2026-11-24-a-word-of-caution-for-sentiment-and-nvda-flows.md
   - sources/substack-rss-wublock-2026-11-23-wublockchain-weekly-outlook-dell-earnings-spotli.md
   - sources/substack-rss-klement-2026-11-26-klement-on-master-investor-podcast.md
+  - sources/substack-rss-klement-2026-12-03-ai-friend-or-foe.md
+  - concepts/ai-attitudes-by-profession-and-country.md
 maturity: draft
 created: 2026-08-12
-updated: 2026-11-26
+updated: 2026-12-03
 ---
 
 ## Relations

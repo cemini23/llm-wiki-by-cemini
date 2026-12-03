@@ -12,9 +12,11 @@ related:
   - concepts/inadvertent-context-leakage.md
   - concepts/measurement-integrity-mcp-security-eval.md
   - concepts/inference-time-covert-agentic-communication.md
+  - sources/arxiv-askwearables-minimum-necessary-context-2611.36646.md
+  - concepts/context-over-exposure-minimum-necessary.md
 maturity: draft
 created: 2026-09-17
-updated: 2026-10-06
+updated: 2026-12-03
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K347)"
 ---
@@ -24,6 +26,7 @@ wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K347)"
 - @sources/arxiv-2610-06848-transcope-hardware-membership-inference.md — K398-K402 ingest source page
 - @concepts/hardware-membership-inference-microarchitecture.md — K402 hardware membership inference defeats constant-time software
 - @sources/arxiv-2609-18864-asleval-privacy-exposure-displacement.md — ASLEval: Measuring Privacy Exposure Displacement in LLM Agent Sessions (2609.18864)
+- @concepts/context-over-exposure-minimum-necessary.md — the upstream question: measure what enters the context, not only what exits (AskWearables)
 
 ## Raw Concept
 

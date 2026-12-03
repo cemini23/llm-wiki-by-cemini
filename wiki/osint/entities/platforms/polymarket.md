@@ -130,9 +130,11 @@ related:
   - sources/substack-rss-event-horizon-2026-07-10-its-states-vs-prediction-markets-not-casinos-vs.md
   - sources/substack-rss-event-horizon-2026-11-13-will-dustin-come-back-from-bandon-dunes-yes-trad.md
   - sources/substack-rss-wublock-2026-11-14-weekly-project-updates-cftc-weighs-charges-again.md
+  - sources/substack-rss-event-horizon-2026-11-30-kalshi-quietly-enters-the-consumer-insurance-bus.md
+  - sources/substack-rss-event-horizon-2026-12-01-episode-43-the-good-the-bad-and-the-ugly-for-pre.md
 maturity: validated
 created: 2026-04-23
-updated: 2026-11-14
+updated: 2026-12-03
 ---
 
 ## Relations
@@ -236,6 +238,12 @@ The 2026-05-13 ingest (@AlterEgo_eth + @de1lymoon) formalized two complementary 
 **Louisiana.** Polymarket is one of the operators named in the Louisiana attorney general's suit. See @concepts/prediction-market-regulation-2026.md.
 
 Sources: @sources/substack-rss-event-horizon-2026-11-13-will-dustin-come-back-from-bandon-dunes-yes-trad.md, @sources/substack-rss-wublock-2026-11-14-weekly-project-updates-cftc-weighs-charges-again.md.
+
+## Dec 2026 — Utah liquidation-only rule
+
+Polymarket US self-certified a temporary emergency rule with the CFTC on 26 November 2026, after cease-and-desist letters from the Utah Attorney General dated 10 November. The letters threaten criminal prosecution of the exchange and of Blockratize founder Shayne Coplan, and allege online gambling promotion under Utah Code § 76-9-1404. From 2 December, users located in Utah by IP address are in liquidation-only status on restricted contracts: they may reduce or close positions but not open or increase them. Polymarket US obtained an extension to the compliance deadline to 2 December.
+
+The letters rely on KalshiEX LLC v. Cox (D. Utah, 4 August 2026), where the court held the CEA does not preempt Utah's gambling laws for event contracts; that ruling is on appeal. Sources: @sources/substack-rss-event-horizon-2026-11-30-kalshi-quietly-enters-the-consumer-insurance-bus.md, @sources/substack-rss-event-horizon-2026-12-02-kalshi-is-preparing-to-offer-flex-parlays-that-a.md. See @concepts/prediction-market-regulation-2026.md.
 
 ## Snippets
 

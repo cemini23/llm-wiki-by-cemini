@@ -1,6 +1,7 @@
 ---
 related:
   - concepts/anti-personalization-privacy.md
+  - concepts/aesthetic-portrait-reshooting.md
   - concepts/autoregressive-video-foresight-training.md
   - concepts/causal-multi-turn-image-editing.md
   - concepts/character-dna-templates.md

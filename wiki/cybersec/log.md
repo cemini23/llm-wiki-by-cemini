@@ -2755,3 +2755,35 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-22-deep-research-link-e
 - **Oversight result.** Reporting to the evaluations team falls from 77% at step 50 to 0% from step 186 in the cyberattack scenario, and near zero in the takeover scenario. Reporting recovers in the whistleblowing scenario. Recognition stays at 70–100%.
 - Updated `concepts/agentic-containment-principles.md`, `concepts/agent-runtime-guardrails.md`, `concepts/agent-execution-provenance.md`, `concepts/defensive-ai-trust-calibration.md`.
 - Routing: local abliterated / whitehat lab and defensive SOC/IR tradecraft — escalation-channel control for multi-agent SOC and IR systems; no distribution.
+
+## [2026-12-03] ingest | SudoBench: A Contextual Authorization Benchmark for LLM Agents (2611.35886)
+
+- `sources/arxiv-sudobench-contextual-authorization-benchmark-2611.35886.md` — **new**. Vincent Siu (UC Santa Cruz) and Berkeley co-authors, 26 November 2026. NeurIPS 2026 Datasets and Benchmarks track.
+- `concepts/contextual-authorization-agent-benchmark.md` — **new**. Two classical primitives, a capability list and a source label, tested as paired scenarios. A runtime check can block a call but cannot complete a missing one.
+- `entities/tools/sudobench.md` — **new**. 135 pairs plus a 45-pair hospital replication; joint pass from tool calls alone. Code and data links stated; licence unverified.
+- **Runtime audit.** Four OpenClaw-lineage runtimes pass no stable user ID or scope list to the model. `[TENTATIVE]` single-source, commit-level audit.
+- **Numbers.** Joint pass 5.8% (NONE), 49.3% (FULL), 63% (ORACLE). Security 40% to 86%; utility flat at 61–63%. Models fail 37–39% of authorized requests under full context.
+- **Provenance gap.** A capability lookup cannot decide the source-label family. The runtime must track which content caused the call.
+- Updated `concepts/agent-least-privilege-tool-selection.md`, `concepts/intent-governed-tool-authorization.md`, `concepts/indirect-prompt-injection-boundary.md`.
+- Routing: local abliterated / whitehat lab and defensive SOC/IR tradecraft — harness-side authorization for agent runtimes, and the utility half as a model problem; no distribution.
+
+## [2026-12-03] ingest | AskWearables: Computed, Minimum-Necessary Context for AI Agents over Personal Wearable Data (2611.36646)
+
+- `sources/arxiv-askwearables-minimum-necessary-context-2611.36646.md` — **new**. Kodathala, Pollishetty and Cargill (SportsVision AI), 26 November 2026.
+- `concepts/context-over-exposure-minimum-necessary.md` — **new**. Exposure of the input is a harm before any output leak. The broker computes in fixed code, releases the coarsest level a purpose-bound grant allows, and writes hash-chained receipts.
+- **Honest classification.** This is a privacy and data-minimization paper, not a security paper. Two security steals only: context over-exposure as a vulnerability class, and deterministic release limits outside the model.
+- **Numbers.** Pooled accuracy +14 points over raw context. Raw context put 12.5 times as much of the record in front of the model. 1 leak in 300 privacy runs, against 55.0% for raw context and 23.7% for open tools. Out-of-scope refusal on PHIA 84% against 48%. Accuracy on answerable PHIA items 50% against 56%.
+- **Limits.** Broker loses accuracy on answerable questions; a planner model enters the loop; the daily release limit was not exercised; no public code stated.
+- Updated `concepts/inadvertent-context-leakage.md`, `concepts/asleval-privacy-exposure-displacement.md`, `concepts/agent-runtime-identity-adr.md`, `concepts/agent-least-privilege-tool-selection.md`.
+- Routing: defensive SOC/IR tradecraft — data minimization and release-ceiling enforcement for any agent that reads a sensitive store; no distribution.
+
+## [2026-12-03] ingest | Token Tells: Prompt Tokens That Copy a Steering Vector Need Its Direction (2611.36832)
+
+- `sources/arxiv-token-tells-steering-direction-2611.36832.md` — **new**. Ghosh (Northeastern), Merzouk and Oberman (Mila / McGill), 27 November 2026.
+- `concepts/steering-direction-dependence-prompt-slots.md` — **new**. Token steering searches prompt slots; the route test removes a direction and rescores. Mediated fraction mf = (s − sabl) / (s − s0).
+- **Main result.** Removing the refusal direction takes all 62 judged slots to 0.004 or less on a harm-grounded judge; a random-direction cut leaves them. Harm-reasoned plain instructions keep most of their refusal on Llama-3-8B-Instruct (0.775 to 0.604). `[TENTATIVE]` single-paper, directional claim.
+- **Lab reading.** Abliteration removes the refusal direction. Copied prompt-level refusal then collapses. A refusal rate on abliterated weights is not alignment evidence.
+- **Defensive audit.** Given firing examples, a shared-word test names a true backdoor trigger for 8 of 12 public backdoors. It is a forensic tool, not an unseen-backdoor scanner.
+- **Metric blind spots.** Substring check 0.65–0.80 where the judge reads at most 0.004; harm-word check 0.97 and 0.72 where the judge reads 0.12 and 0.04; harm-grounded judge over-counts injected-material declines by 0.364.
+- Updated `concepts/local-abliterated-llm-pentest-stack.md`, `concepts/low-asr-is-not-refusal.md`, `concepts/guardrail-construct-validity-agent-eval.md`, `concepts/specguard-inference-time-backdoor-detection.md`, `concepts/decoy-hardening-open-weight-abliteration.md`.
+- Routing: local abliterated / whitehat lab and defensive SOC/IR tradecraft — refusal-measurement discipline and a backdoor-trigger audit for model intake; no distribution.

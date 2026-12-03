@@ -6,6 +6,8 @@ keywords: [continual-harness, reset-free, harness-refiner, arxiv-2605.09998]
 related:
   - sources/arxiv-agentic-harness-engineering-beta-2611.24924.md
   - sources/arxiv-beyond-weight-updates-evolving-agent-harnesses-2611.25380.md
+  - sources/arxiv-2611.37759-human-steered-recursive-improvement.md
+  - concepts/human-steered-recursive-improvement.md
   - concepts/requirement-centered-harness-evolution.md
   - concepts/harness-adapter-frozen-policy-specialization.md
   - sources/arxiv-continual-harness-self-improving-agents-2605.09998.md

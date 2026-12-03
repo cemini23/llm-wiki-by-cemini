@@ -173,9 +173,14 @@ related:
   - sources/arxiv-fol-proof-verifying-llm-text-to-logic-2611.33078.md
   - sources/newsletter-rss-sparktoro-2026-11-25-the-best-damn-fashion-gift-guide-2026.md
   - sources/arxiv-patternminer-automated-math-discovery-2611.33966.md
+  - sources/arxiv-hpd-hierarchy-preserving-diffusion-generative-recommendation-2611.37093.md
+  - sources/arxiv-antenna-design-ai-agents-choose-tools-2611.37276.md
+  - sources/arxiv-flashevolve-token-fair-llm-program-search-2611.40326.md
+  - sources/arxiv-jev-gr-autoregressive-semantic-id-prediction-2611.41084.md
+  - sources/arxiv-machine-normativity-llm-collectives-2611.41836.md
 maturity: draft
 created: 2026-05-16
-updated: 2026-11-26
+updated: 2026-12-03
 ---
 
 ## Relations
@@ -487,6 +492,19 @@ The daily digest's `local-seo-paper` query contained a bare `all:GBP` clause. Th
 | @sources/newsletter-rss-sparktoro-2026-11-25-the-best-damn-fashion-gift-guide-2026.md | SparkToro fashion gift guide, 2026-11-25 | Editorial listicle; no SEO, GEO, or audience-research content |
 
 **Four related entries are in-scope, not overflow.** They appear in `related:` for context and deliberately have no row above: @sources/arxiv-finder-2026-ax-is-the-new-aeo-2609.34951-2026-09-30.md (AX as the successor to AEO), @sources/arxiv-lee-2026-filter-bubble-generative-search-2609.38946-2026-10-01.md (generative search and attention diversity), @sources/arxiv-yu-2026-conversational-capture-geo-2609.40069-2026-10-01.md (trajectory-level GEO evaluation), and @sources/newsletter-rss-latent-space-2026-09-07-aeo-tracker-2026-09-08.md (frontier AEO tracker). If a future lint run treats every `related:` edge here as an overflow claim, this paragraph is the correction.
+
+**Added 2026-12-03 — five more arXiv arrivals, none SEO work.**
+
+| Stub | Topic | Why out-of-scope |
+|---|---|---|
+| @sources/arxiv-hpd-hierarchy-preserving-diffusion-generative-recommendation-2611.37093.md | HPD, hierarchy-preserving masked diffusion for generative recommendation (arXiv 2611.37093) | Product recommender (Amazon next-item); ranks items for one user, not pages for a query. Meta + UIUC |
+| @sources/arxiv-antenna-design-ai-agents-choose-tools-2611.37276.md | Antenna design with a general-purpose agent that chooses MCP tools (arXiv 2611.37276) | Antenna geometry and full-wave simulation. The MCP tool-choice lesson is agent tooling, not search |
+| @sources/arxiv-flashevolve-token-fair-llm-program-search-2611.40326.md | FlashEvolve, token-fair study of LLM program search (arXiv 2611.40326) | Code-optimization benchmark search. "Search" here is program search, not web search |
+| @sources/arxiv-jev-gr-autoregressive-semantic-id-prediction-2611.41084.md | Jev-GR, semantic-ID prediction with a decision LLM for recommendation (arXiv 2611.41084) | Product recommender on Amazon 5-core. **"Jev" is OpenJev here, not the workspace `jev` tool** — name collision |
+| @sources/arxiv-machine-normativity-llm-collectives-2611.41836.md | A behavioural definition of machine normativity in LLM collectives (arXiv 2611.41836) | Social norms and AI alignment. Recommendation algorithms appear only as an example |
+
+The one paper in this batch with a real, if narrow, SEO edge is not here:
+@sources/arxiv-jev-reranking-reproducibility-study-2611.37664.md (document reranking; retrieval-stage evidence).
 
 ## Snippets
 

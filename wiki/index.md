@@ -10,7 +10,7 @@ related:
   - gambling/index.md
   - game-dev/index.md
   - 3d-printing/index.md
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 
 # Federation wiki — catalog index
@@ -24,14 +24,14 @@ and `@<alias>/<path>` resolves to `wiki/<domain>/<path>`.
 
 | Domain | Alias | Pages | Sources | Entities | Concepts | Sweeps | Catalog |
 |---|---|---|---|---|---|---|---|
-| osint | `osint-wiki` | 4,377 | 2,223 | 1,105 | 784 | 191 | [catalog](osint/index.md) |
-| ccc | `ccc-wiki` | 1,785 | 679 | 326 | 512 | 175 | [catalog](ccc/index.md) |
-| cybersec | `cybersecurity-wiki` | 1,543 | 771 | 197 | 392 | 180 | [catalog](cybersec/index.md) |
-| image-gen | `image-gen-wiki` | 1,362 | 658 | 313 | 200 | 181 | [catalog](image-gen/index.md) |
-| gambling | `gambling-wiki` | 673 | 337 | 58 | 86 | 183 | [catalog](gambling/index.md) |
-| seo | `seo-wiki` | 622 | 265 | 69 | 104 | 181 | [catalog](seo/index.md) |
-| game-dev | `game-dev-wiki` | 495 | 218 | 43 | 59 | 170 | [catalog](game-dev/index.md) |
-| 3d-printing | `3d-printing-wiki` | 365 | 124 | 24 | 35 | 179 | [catalog](3d-printing/index.md) |
+| osint | `osint-wiki` | 4,421 | 2,249 | 1,106 | 797 | 195 | [catalog](osint/index.md) |
+| ccc | `ccc-wiki` | 1,815 | 695 | 327 | 521 | 179 | [catalog](ccc/index.md) |
+| cybersec | `cybersecurity-wiki` | 1,555 | 774 | 198 | 396 | 184 | [catalog](cybersec/index.md) |
+| image-gen | `image-gen-wiki` | 1,374 | 661 | 316 | 202 | 185 | [catalog](image-gen/index.md) |
+| gambling | `gambling-wiki` | 677 | 337 | 58 | 86 | 187 | [catalog](gambling/index.md) |
+| seo | `seo-wiki` | 633 | 271 | 69 | 104 | 186 | [catalog](seo/index.md) |
+| game-dev | `game-dev-wiki` | 500 | 218 | 44 | 59 | 174 | [catalog](game-dev/index.md) |
+| 3d-printing | `3d-printing-wiki` | 369 | 124 | 24 | 35 | 183 | [catalog](3d-printing/index.md) |
 
 ## Which domain holds what
 

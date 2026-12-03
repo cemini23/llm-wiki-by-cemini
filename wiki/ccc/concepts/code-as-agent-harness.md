@@ -6,6 +6,9 @@ keywords: [code-as-agent-harness, harness-interface, harness-mechanisms, executa
 related:
   - concepts/self-healing-agent-sessions.md
   - concepts/continual-harness-online-self-improvement.md
+  - sources/arxiv-2611.37528-coding-agents-are-zero-shot-coordinators.md
+  - concepts/coding-agent-policy-synthesis.md
+  - concepts/minimal-single-tool-agent-harness.md
   - entities/tools/claude-code.md
   - entities/tools/conductor-mcp.md
   - concepts/subagent-orchestration.md

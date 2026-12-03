@@ -14,7 +14,7 @@ History before 2026-11-16 is in `docs/archive/ROADMAP_ARCHIVE_2026-11-16.md`.
 - **Priority stack (v10.14, 2026-11-29):** #1 Atto · Collectibles · FlavorOrigins · seo-pulse (co-equal). #2 CeminiDFS · CeminiParlays (peers). #3 and behind: Game-Time · GuruWatcher · local-abliterated-lab · family-tree.
 - **Retired, never score:** Basgiath · xsp-killer · world-cup-bot · wc-ticket-monitor · TipDrop · poker-arena · PM LP canary.
 
-Last updated: 2026-11-29.
+Last updated: 2026-12-03.
 
 ## 2. Priority #1
 
@@ -84,6 +84,7 @@ Last updated: 2026-11-29.
   - **#2 Spice and Chili `/spices/` — backfill complete, launch 8 December 2026.** 35 PENDING_SOURCING and 10 PARTIAL_VERIFIED closed; 32 of 35 arcs geocoded; 35 blends.
   - **#3 Coffee and Tea `/coffee-tea/` — backfill complete, launch 15 December 2026.** All PENDING_* closed across 60 v1 expressions; 30 milestones geocoded; 30 compositions calibrated; plus 40 net-new to a 100 catalogue.
   - **Count corrected 2026-11-29.** The earlier "305 vs 300" note used a stale 185 baseline. The build is 300 = 65 + 120 + 115, and the 11-29 pack is a different set, so it projects **420**, with seven collisions against the European archive giving a likely **413**. Needs the build export to confirm. `[OPEN QUESTION 2026-11-29]`
+  - **A public total now contradicts the build (2026-12-03).** The launch post says **874 expressions: 709 spirits, 65 spices, 100 coffee and tea**. That is a combined total, and it conflicts with the verified per-cartridge numbers — 709 against a 300 build, 252 cocktails against a 242 canon and a 112 build. The article keeps the sitemap at 300, which points to **709 counting the internal Extended Registry rather than the published catalogue**. Reconciliation needs the build export. `[NEEDS VERIFICATION 2026-12-03]` Do not quote 874 or 709 as a published figure until then.
   - **Licence: CC BY 4.0 for curated data, confirmed twice.** The coffee inventory states "MIT code, CC BY 4.0 curated data", independently corroborating the 2026-11-25 decision against the growth document's CC BY-SA label.
   - **Open:** map tiles may carry an ODbL share-alike obligation through Overture and geoBoundaries geometry. The inventory states the build licence; it does not audit upstream layers. Check tile provenance before release.
   - **Open:** both SEO plans say `flavororigins.com` looked unregistered on 21 November, yet v1 is verified live there on 25 November. `[OPEN QUESTION 2026-11-26]`

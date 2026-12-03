@@ -12,6 +12,8 @@ related:
   - sources/brief-k202-k205-agents-langgraph-biosec-2026-07-22.md
   - "@cybersecurity-wiki/concepts/biosecbench-surveillance-verifiable-agent-eval.md"
   - concepts/agent-completion-verification-gates.md
+  - concepts/simulation-oracle-test.md
+  - concepts/cross-harness-tool-use-evaluation.md
   - concepts/traceable-scholarship-citation-first-generation.md
   - concepts/standing-policy-instruction-following-benchmark.md
   - sources/arxiv-handbook-md-long-context-agentic-policy-2607.25398.md

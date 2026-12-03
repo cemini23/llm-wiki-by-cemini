@@ -5,8 +5,9 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md
   - concepts/agent-usage-vs-app-usage.md
   - concepts/operator-model-selection.md
+  - sources/newsletter-rss-latent-space-2026-11-30-how-canva-competes-in-the-ai-era-models-evals-mc.md
   - entities/tools/openai-codex-cli.md
-updated: 2026-11-29
+updated: 2026-12-03
 maturity: draft
 ---
 
@@ -35,3 +36,13 @@ Synthesised from one vendor interview: Jeff Barg, Head of AI at Clay, on Latent 
 **What it implies for the operator.** A tool that only works inside its own agent is harder to adopt. A CLI or MCP surface that Codex, Claude Code and Grok can all drive fits the multi-lane setup better. Prefer tools with a documented headless surface.
 
 **Caveat.** One vendor's account. The 50/50 figure is not audited. Clay has an incentive to present harness-agnostic access as a strength.
+
+## A second case with a parity claim, 2026-12-03
+
+Canva made its MCP generally available and states that **MCP and API expose the same functionality as the user-facing product**: "there's no difference in terms of functionality". [Source: newsletter-rss-latent-space-2026-11-30-how-canva-competes-in-the-ai-era-models-evals-mc.md]
+
+The strategic move is the same as Clay's, from a much larger base: accept that an agent may reach the product without the user opening it. Canva also pairs with external video models through MCP instead of building a video model, which is the same doctrine applied to its own supply side.
+
+**Two different parity claims.** Clay claims parity of *result* between its agent and an outside harness. Canva claims parity of *function* between MCP/API and its UI. The first is a benchmark claim and needs measurement; the second is a feature claim and can be checked. `[TENTATIVE]`
+
+**Practical test for a tool here.** Ask two questions: does the MCP surface expose the same operations as the UI, and does an outside harness get the same result as the first-party agent. Most products answer the second question with marketing.

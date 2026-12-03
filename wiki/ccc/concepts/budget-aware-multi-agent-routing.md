@@ -3,13 +3,22 @@ title: "Budget-aware multi-agent routing — money as an explicit constraint"
 type: concept
 related:
   - sources/arxiv-meterrouter-budget-aware-routing-2611.34327.md
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-01-inside-ramps-ai-transformation.md
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-02-how-ramp-builds-with-ai.md
+  - sources/newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights.md
+  - sources/arxiv-2611.37957-multiverse-trustworthy-tool-use-benchmark.md
   - concepts/timeout-cascade-cost-aware-routing.md
   - concepts/llm-routing-deepseek-openrouter-failover.md
+  - concepts/agent-code-review-economics.md
+  - concepts/cross-harness-tool-use-evaluation.md
   - entities/skills/route.md
   - concepts/agent-toolkit-routing-research-backlog.md
   - concepts/decision-model-hybrid-agent-routing.md
   - "@cybersecurity-wiki/concepts/cross-model-latent-handoff-security.md"
-updated: 2026-11-29
+  - entities/tools/ramp-ai-infra.md
+  - sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md
+  - sources/newsletter-rss-latent-space-2026-11-30-ainews-situational-awareness-2-years-in-to-the-d.md
+updated: 2026-12-03
 maturity: draft
 ---
 
@@ -73,3 +82,32 @@ Only `none` may reach a free model. `Test-RouteFreeModelAllowed` returns true fo
 `untrusted_input` staying on the easy lane is consistent with CHASM only because the easy-lane baseline still encodes the prompt itself. A KV cache from a cheaper model must never stand in for that encoding — the model that acts must have read the untrusted content.
 
 **Verification:** five test files pass, 111 reported checks with 0 failures, including 37 in `test-route-trust-tiers.ps1`. The free branch is structurally unreachable when blocked — the easy path is `if ($NoFreeTier) { … } elseif (free path)`, so no free call site is reachable with the flag set.
+
+## What production routers did with the same idea
+
+Three 2026-12-03 sources supply field evidence for a policy router.
+
+### Ramp Router: reliability first, then cost
+
+Ramp built its router in 2023 to fail over during provider outages. Because the coding agent sent every call through it, per-request tracking came free. That observability then enabled cost control and smart routing, and cut Ramp's own AI bill by **30%**. [Source: newsletter-rss-pragmatic-engineer-2026-12-01-inside-ramps-ai-transformation.md]
+
+The ordering is the lesson: **reliability, then observability, then cost**. MeterRouter starts at cost and treats reliability as a constraint. Ramp started at reliability and reached cost from the data it collected on the way.
+
+Two cost levers from the companion episode:
+
+- **Flex tiers.** OpenAI and Anthropic flex tiers are near half price at night and on weekends, with no guaranteed time-to-first-token. Ramp switches automatically and reports tier parity about half the time off peak.
+- **A long-tailed spend curve.** A small set of features and models carries most of the bill. OpenAI Luna is about **50x cheaper at task level than Astra**, so hundreds of Luna users can cost less than a handful of Astra users. A few targeted interventions beat dozens of small tweaks.
+
+Both are `[TENTATIVE]` — single interview source.
+
+### Index parity is not budget parity
+
+Amazon's Ergo matches GPT-6.1 Terra at medium reasoning on the Artificial Analysis index, but uses about **139K output tokens per task against about 11K for Terra**. Equal reported capability, roughly 12x the tokens. [Source: newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights.md]
+
+A router that ranks on a capability index alone will not see that difference. Cost per task must be measured per lane, not read from a leaderboard.
+
+### The harness is part of the lane
+
+MultiVerse ran the same models under one bare harness and four end-user harnesses. **No harness was consistently best**, and end-user harnesses averaged close to the bare loop. So a per-lane cost figure is a model-plus-harness figure. See @concepts/cross-harness-tool-use-evaluation.md.
+
+For `/route`, that is the measurement form of the four-tier rule: trust is per class of work, and the class must be measured with the harness that will run it.

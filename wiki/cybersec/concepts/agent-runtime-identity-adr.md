@@ -13,9 +13,11 @@ related:
   - concepts/agent-least-privilege-tool-selection.md
   - concepts/agent-execution-provenance.md
   - concepts/mcp-security-posture.md
+  - sources/arxiv-askwearables-minimum-necessary-context-2611.36646.md
+  - concepts/context-over-exposure-minimum-necessary.md
 maturity: draft
 created: 2026-08-21
-updated: 2026-08-21
+updated: 2026-12-03
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc + mcp-tool-control.mdc (K298 ADR/identity)"
 ---
@@ -31,6 +33,7 @@ wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc + mcp-tool-control.m
 - @concepts/agent-least-privilege-tool-selection.md — least-privilege tool grants pair with task-scoped access
 - @concepts/agent-execution-provenance.md — telemetry → evidence provenance
 - @concepts/mcp-security-posture.md — MCP tool calls are a primary telemetry + grant surface
+- @concepts/context-over-exposure-minimum-necessary.md — hash-chained receipts for every release and denial are an ADR-ready audit trail
 
 ## Raw Concept
 

@@ -108,9 +108,15 @@ related:
   - sources/substack-rss-event-horizon-2026-11-12-house-subcommittee-jabs-at-prediction-markets-du.md
   - sources/substack-rss-event-horizon-2026-11-13-will-dustin-come-back-from-bandon-dunes-yes-trad.md
   - sources/substack-rss-wublock-2026-11-14-weekly-project-updates-cftc-weighs-charges-again.md
+  - sources/substack-rss-event-horizon-2026-11-30-kalshi-quietly-enters-the-consumer-insurance-bus.md
+  - sources/substack-rss-event-horizon-2026-12-01-episode-43-the-good-the-bad-and-the-ugly-for-pre.md
+  - sources/substack-rss-event-horizon-2026-12-02-kalshi-is-preparing-to-offer-flex-parlays-that-a.md
+  - sources/substack-rss-event-horizon-2026-12-03-kalshi-needs-scotus-to-take-its-case-like-yester.md
+  - concepts/kalshi-cover-consumer-insurance.md
+  - concepts/prediction-market-flex-parlays.md
 maturity: validated
 created: 2026-04-23
-updated: 2026-11-14
+updated: 2026-12-03
 ---
 
 ## Relations
@@ -228,6 +234,18 @@ The parlay share is the load-bearing number for a market maker. Parlay flow is c
 **Novig ruling.** SDNY held that the CEA does not preempt New York gambling law for a competing DCM. The reasoning applies to the whole event-contract category, not only to Novig. See @concepts/dcm-state-preemption.md.
 
 Sources: @sources/substack-rss-event-horizon-2026-11-12-house-subcommittee-jabs-at-prediction-markets-du.md, @sources/substack-rss-event-horizon-2026-11-13-will-dustin-come-back-from-bandon-dunes-yes-trad.md, @sources/substack-rss-wublock-2026-11-14-weekly-project-updates-cftc-weighs-charges-again.md.
+
+### December 2026 — Cover, flex parlays, 21+ and California
+
+**Kalshi Cover.** Kalshi launched an insurance-like consumer product at kalshi.com/cover with no announcement. Concert and rainfall markets pay a chosen amount if an event is canceled or a threshold is crossed. See @concepts/kalshi-cover-consumer-insurance.md. Source: @sources/substack-rss-event-horizon-2026-11-30-kalshi-quietly-enters-the-consumer-insurance-bus.md.
+
+**Flex parlays.** A CFTC filing would allow combos that still pay if only some legs hit, matching sportsbook "flex" products. Combo products were about 70 percent of notional volume over the trailing 30 days. See @concepts/prediction-market-flex-parlays.md. Source: @sources/substack-rss-event-horizon-2026-12-02-kalshi-is-preparing-to-offer-flex-parlays-that-a.md.
+
+**New York 21+.** A New York court order bars Kalshi from offering sports event contracts to anyone under 21 in the state, during litigation. Kalshi proposed the limit rather than fight it. The Governor's office reported that New York City users aged 18 to 20 lost $9 million on Kalshi this year.
+
+**California suit.** The California Attorney General sued KalshiEX in Sacramento Superior Court for illegal sports gambling, seeking an injunction, civil penalties, disgorgement and restitution. The newsletter argues California and New York now seek money remedies, not only injunctions, and that Kalshi needs the Supreme Court to take the preemption question soon. Sources: @sources/substack-rss-event-horizon-2026-12-01-episode-43-the-good-the-bad-and-the-ugly-for-pre.md, @sources/substack-rss-event-horizon-2026-12-03-kalshi-needs-scotus-to-take-its-case-like-yester.md.
+
+**Volume.** Daily Kalshi volume in this window ran $3.26bn to $5.66bn; parlays held roughly 65 to 75 percent of it; trailing seven-day volume held near $31.8bn to $31.9bn. All from TickerTracker, a single vendor. [TENTATIVE]
 
 ## Snippets
 

@@ -5251,3 +5251,57 @@ New entities:
 | [accendra-health](entities/companies/accendra-health.md) | ACCH listing history and structure; no price, share or position data. | draft |
 
 Updated concepts: [atlas-engine](concepts/atlas-engine.md) (2026-11-29 backfill wave and counts table), [asia-tokenisation-and-exchange-policy-2026-11](concepts/asia-tokenisation-and-exchange-policy-2026-11.md) (Japan/Korea/Hong Kong late-November), [prediction-market-regulation-2026](concepts/prediction-market-regulation-2026.md) (rule to OIRA, 44 state AGs), [tokenized-us-equities-onchain-basis-trade](concepts/tokenized-us-equities-onchain-basis-trade.md) (OKXICE one-wallet concentration).
+
+## Ingest 2026-12-03 (Atlas launch total, 3 arXiv papers, 21 Substack posts)
+
+Twenty-five sources. One Atlas production artefact, one Atlas launch statement, three arXiv papers, two Capital Flows teasers, four Event Horizon posts, four Klement posts, seven Moontower posts and four Wu Blockchain posts.
+
+New sources:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [atlas regional spirits GI](sources/atlas-regional-spirits-gi-2026-12-03.md) | 170 net-new expressions, 48 countries, 163 of 170 rows carry an unverified flag. | draft |
+| [outlier weekly 874](sources/substack-rss-outlier-weekly-2026-12-01-three-atlases-one-static-engine-874-expressions.md) | 874 = 709 spirits + 65 spices + 100 coffee and tea; conflicts with the 300-expression build. | draft |
+| [fourier-block CTMC](sources/arxiv-fourier-block-ctmc-american-futures-options-2611.35557.md) | Exact DFT reduction of a joint price-variance generator for American futures options. | draft |
+| [Japanese TTS gap](sources/arxiv-japanese-tts-spoken-written-vocabulary-gap-2611.37197.md) | 1.9x written-versus-spoken kanji vocabulary; HTR dataset lifts rare-word accuracy to 92.3%. | draft |
+| [HistXLS](sources/arxiv-histxls-cross-lingual-historical-summarization-2611.37746.md) | Finetuned Qwen 72B best; modular pipelines fail because stage-one errors propagate. | draft |
+| [capital flows macro trades](sources/substack-rss-capital-flows-2026-11-29-macro-trades-alpha-generation.md) | Know why you are paid for a risk, or you cannot time profit or size. Teaser only. | draft |
+| [capital flows monetary reset](sources/substack-rss-capital-flows-2026-12-02-the-great-monetary-reset-structurally-higher-rat.md) | Rates and currency as one coin; a stock is a pair trade against its currency. Teaser only. | draft |
+| [event horizon Kalshi Cover](sources/substack-rss-event-horizon-2026-11-30-kalshi-quietly-enters-the-consumer-insurance-bus.md) | Insurance-like concert and rainfall markets; Utah Polymarket liquidation-only rule. | draft |
+| [event horizon episode 43](sources/substack-rss-event-horizon-2026-12-01-episode-43-the-good-the-bad-and-the-ugly-for-pre.md) | New York court, bill and Council probe; California amicus and CFTC comment letters. | draft |
+| [event horizon flex parlays](sources/substack-rss-event-horizon-2026-12-02-kalshi-is-preparing-to-offer-flex-parlays-that-a.md) | Combos that pay with losing legs; Kalshi 21+ in New York; Sixth Circuit denial. | draft |
+| [event horizon SCOTUS](sources/substack-rss-event-horizon-2026-12-03-kalshi-needs-scotus-to-take-its-case-like-yester.md) | California sues Kalshi; the newsletter argues Kalshi needs the Supreme Court soon. | draft |
+| [klement 9 percent](sources/substack-rss-klement-2026-11-30-9-over-six-and-a-half-years.md) | Populist governments raise emissions 9 percent after 6.4 years, relative to centrist. | draft |
+| [klement five books](sources/substack-rss-klement-2026-12-01-five-books-that-impressed-me-this-year.md) | Demographics and laundering-without-accounts are the two usable ideas. | draft |
+| [klement currencies](sources/substack-rss-klement-2026-12-02-useless-in-practice-but-absolutely-fascinating.md) | 163 of 568 currencies issued since 1850 survive; eurozone joins explain the 2000s wave. | draft |
+| [klement AI attitudes](sources/substack-rss-klement-2026-12-03-ai-friend-or-foe.md) | Finance sees threat; healthcare, construction and IT see facilitator; trust matters. | draft |
+| [moontower thanksgiving](sources/substack-rss-moontower-2026-11-25-happy-thanksgiving.md) | NVDA far left-tail puts expected to steepen versus 0.25-delta puts. | draft |
+| [moontower rent versus own](sources/substack-rss-moontower-2026-11-29-knowledge-you-rent-versus-own.md) | Rent knowledge for a pressing need, own what you reason with. | draft |
+| [moontower 338](sources/substack-rss-moontower-2026-11-29-moontower-338.md) | Compendium of three same-day posts; hyperscaler capex and Fed odds. | draft |
+| [moontower market thoughts](sources/substack-rss-moontower-2026-11-29-my-thoughts-on-the-market-if-you-insist.md) | AI capex $735B, backlog as receivable, private-credit build-out, valuation over being right. | draft |
+| [moontower vol and strike](sources/substack-rss-moontower-2026-11-29-vol-affects-the-strike-not-the-payoff.md) | 1-SD vertical pays 5.3 to 1 at any vol; skew moves the payout. | draft |
+| [moontower Arbor talk](sources/substack-rss-moontower-2026-12-02-a-talk-i-gave-at-the-arbor-bootcamp.md) | Options theory as the pons asinorum of finance; three transferable concepts. | draft |
+| [wublock weekly outlook](sources/substack-rss-wublock-2026-11-30-wublockchain-weekly-outlook-ai-chip-export-contr.md) | Huang Senate hearing on AI chip export controls; payrolls before the Fed. | draft |
+| [wublock CZ and Yi He](sources/substack-rss-wublock-2026-12-01-cz-and-yi-he-in-bangkok-how-can-crypto-rebuild-c.md) | Prediction markets tied to attention; outbound-connection defence; AI-vs-crypto capital. | draft |
+| [wublock Yi He](sources/substack-rss-wublock-2026-12-02-yi-he-binances-biggest-threat-always-comes-from.md) | Stock perps 40-50 percent of perps; least-privilege after excessive AI permissions. | draft |
+| [wublock CZ hack](sources/substack-rss-wublock-2026-12-03-cz-reflects-in-bangkok-on-binances-63-billion-ha.md) | $6bn hack path, SAFU use, and the aviation-style disclosure alliance proposal. | draft |
+
+New concepts:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [fourier-block-ctmc-american-option-pricing](concepts/fourier-block-ctmc-american-option-pricing.md) | DFT turns one NxNv matrix exponential into Nx blocks of size Nv. | draft |
+| [spoken-written-vocabulary-gap-tts](concepts/spoken-written-vocabulary-gap-tts.md) | Teacher-student loop for long-tail readings; transfers beyond TTS. | draft |
+| [cross-lingual-summarization-historical-documents](concepts/cross-lingual-summarization-historical-documents.md) | End-to-end beats modular for lossy cross-lingual tasks. | draft |
+| [vertical-spread-1sd-payout-invariance](concepts/vertical-spread-1sd-payout-invariance.md) | Vol sets the strike, not the odds; skew moves it. | draft |
+| [ai-capex-financing-cycle-2026](concepts/ai-capex-financing-cycle-2026.md) | Backlog, private credit and a rising cost of capital. | draft |
+| [options-theory-as-reasoning-pons-asinorum](concepts/options-theory-as-reasoning-pons-asinorum.md) | Risk cannot be erased, only reshaped; opportunity cost, stopping, distributions. | draft |
+| [rented-versus-owned-knowledge](concepts/rented-versus-owned-knowledge.md) | Retrieval versus skills, for people and for agents. | draft |
+| [populist-government-emissions-effect](concepts/populist-government-emissions-effect.md) | 9 percent relative emissions rise after 6.4 years. | draft |
+| [currency-survival-bis-1850-2026](concepts/currency-survival-bis-1850-2026.md) | 163 of 568 currencies survive, about 29 percent. | draft |
+| [ai-attitudes-by-profession-and-country](concepts/ai-attitudes-by-profession-and-country.md) | Threat versus facilitator by job and by country productivity. | draft |
+| [prediction-market-flex-parlays](concepts/prediction-market-flex-parlays.md) | Partial-credit parlays need the joint distribution, not a product of legs. | draft |
+| [kalshi-cover-consumer-insurance](concepts/kalshi-cover-consumer-insurance.md) | Event contracts reframed as protection; a second regulator enters. | draft |
+| [crypto-incident-disclosure-and-security-alliance](concepts/crypto-incident-disclosure-and-security-alliance.md) | Social-engineered attack path; aviation-style disclosure proposal. | draft |
+
+Updated concepts: [atlas-engine](concepts/atlas-engine.md) (170-expression GI pack, 874 total and the 300/413/709 conflict recorded, not resolved), [options-derivatives](concepts/options-derivatives.md), [option-surface-vs-stock-price](concepts/option-surface-vs-stock-price.md), [parlay-market-making](concepts/parlay-market-making.md), [post-quantum-crypto-migration-2026](concepts/post-quantum-crypto-migration-2026.md), [tokenized-us-equities-onchain-basis-trade](concepts/tokenized-us-equities-onchain-basis-trade.md), [capital-cycle-theory](concepts/capital-cycle-theory.md), [ai-industry-trends-2026](concepts/ai-industry-trends-2026.md), [capital-flows-sofr-conviction-framework](concepts/capital-flows-sofr-conviction-framework.md), [prediction-market-regulation-2026](concepts/prediction-market-regulation-2026.md), [prediction-market-venue-competition-2026](concepts/prediction-market-venue-competition-2026.md). Updated entities: [kalshi](entities/platforms/kalshi.md), [polymarket](entities/platforms/polymarket.md), [nvda](entities/tickers/nvda.md), [binance](entities/data-sources/binance.md).

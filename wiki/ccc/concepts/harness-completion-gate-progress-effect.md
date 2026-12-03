@@ -7,7 +7,9 @@ related:
   - concepts/agent-completion-verification-gates.md
   - concepts/harness-evolution-vs-test-time-scaling-baseline.md
   - concepts/benchmark-maintenance-debt.md
-updated: 2026-11-22
+  - sources/arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation.md
+  - concepts/verifier-gated-shared-agent-memory.md
+updated: 2026-12-03
 maturity: draft
 ---
 

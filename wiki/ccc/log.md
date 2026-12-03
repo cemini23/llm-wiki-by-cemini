@@ -3505,3 +3505,104 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - `sources/newsletter-rss-latent-space-2026-11-28-ainews-inside-the-exploding-coding-data-market.md` — **new**. Several ~1-year-old coding-data startups each at ~$100M/year (one X post, unverified). Gemini 4 Neon 0.934 vs Opus 5.5 0.910 on a private coding-agent benchmark. pi harness adapter with AsyncGRPOTrainer matches base accuracy at ~40% fewer output tokens. HyperHarness uses 90.32% fewer answer-time tokens. Codex cut Responses API payload ~80%. Claude "sabotage" claims rest on model-audits-model and are unverified.
 - `concepts/coding-data-market.md`, `concepts/harness-adapter-frozen-policy-specialization.md`, `concepts/model-vs-harness-performance-variance.md`, `concepts/agent-trace-debugging-gap.md`, `concepts/agent-completion-verification-gates.md` — **updated** backlinks.
 - Routing: Grok/Codex implementer lanes — the pi harness adapter is a trained-harness datapoint for the lane-swap question; the Codex payload cut is a token-cost win. No brief staged.
+
+## [2026-12-03] ingest | Coding Agents Are Zero-Shot Coordinators (2611.37528)
+
+- `sources/arxiv-2611.37528-coding-agents-are-zero-shot-coordinators.md` — **new**. Oxford BOLD and Sony. An off-the-shelf coding harness plus self-play feedback reaches state of the art on Overcooked V2 and Yokai. The earlier failure used single-pass policy generation. Conventions supplied in natural language raise Hanabi cross-play against Will-Hanabi and AH2AC2.
+- `concepts/coding-agent-policy-synthesis.md` — **new**. Code is executable, editable and reviewable; natural-language policies are none of the three.
+- `concepts/code-as-agent-harness.md`, `concepts/model-vs-harness-performance-variance.md` — **updated** backlinks.
+- Routing: `/route` lane failover — supports starting new automation as code plus a rollout loop, not as a prompt chain. Game benchmarks only, so no numbers are imported. No brief staged.
+
+## [2026-12-03] ingest | ChipArc — auditable multi-agent RTL generation (2611.37679)
+
+- `sources/arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation.md` — **new**. imec AI-Labs. Model proposes, deterministic controller accepts only on strict verifier improvement, every decision content-addressed. Kimi K3 solves 89/92 CVDP tasks; ChipBench mean 38 against 34 ACE-RTL and 27 MAGE; shared memory +12% repair coverage.
+- `concepts/verifier-gated-shared-agent-memory.md` — **new**. Write only after verification, exclude the current task, exclude hidden assets, keep provenance.
+- `concepts/harness-completion-gate-progress-effect.md`, `concepts/agent-completion-verification-gates.md`, `concepts/harness-repair-skill-consolidation.md` — **updated** backlinks.
+- Routing: harness evolution — the propose/verify split and replay-without-the-model property are the standards to hold implementer output to. A passing suite missed a protocol bug that a bounded formal check found. No brief staged.
+
+## [2026-12-03] ingest | Human-steered recursive improvement, month-long campaign (2611.37759)
+
+- `sources/arxiv-2611.37759-human-steered-recursive-improvement.md` — **new**. Sapient Intelligence and SJTU. Virtual Cell Challenge 2026: two submissions a day, one month, humans present. VenusCell 0.1041 → 0.2342 validation, top 8.4%, about $7,703. Proxy correlation 0.24 → 0.8.
+- `concepts/human-steered-recursive-improvement.md` — **new**. The proxy is the product; interpreting official results beat proposing methods; a few messages a day sufficed.
+- `concepts/continual-harness-online-self-improvement.md`, `concepts/harness-updating-vs-benefit-nonmonotonic.md`, `concepts/simulation-oracle-test.md` — **updated** backlinks.
+- Routing: harness evolution — applies to any loop gated by a slow reviewer. Measure proxy correlation before trusting a self-improving loop. No brief staged.
+
+## [2026-12-03] ingest | Bench the Weights — can agents debug neural networks? (2611.37936)
+
+- `sources/arxiv-2611.37936-bench-the-weights.md` — **new**. Basel. 42 broken networks, two or three bugs in at most 3% of weights, 25 minutes and 50 CPU forward passes, no gradients. GPT-6.2 Astra in Codex recovers 80%; most models 10–38%. Gemini 4 Neon 25% → 83% at two hours.
+- `concepts/weight-space-programming.md` — **updated**. Refines the earlier "patching language models fails" result: smaller targets work at the frontier, and target size is the limit.
+- `concepts/agent-trace-debugging-gap.md`, `concepts/model-vs-harness-performance-variance.md` — **updated**. Agents locate the bug, repair it, see no metric movement, and revert a correct edit.
+- Routing: Grok/Codex implementer lanes — rule against metric-only revert policies; budget, not insight, was the binding constraint. Every score is model-plus-provider-harness. No brief staged.
+
+## [2026-12-03] ingest | MultiVerse — trustworthy tool-use benchmark (2611.37957)
+
+- `sources/arxiv-2611.37957-multiverse-trustworthy-tool-use-benchmark.md` — **new**. Google DeepMind et al. 35 services, 809 tools, layered verifiers, one bare harness plus four end-user harnesses across 12 models. Best pair 70.0%, best open-weight 52.4%. No harness consistently best; end-user harnesses average close to the bare loop. 29.5% of multi-turn attempts never ask the user.
+- `concepts/cross-harness-tool-use-evaluation.md` — **new**. The harness is an experimental factor; a score without a failure-origin split is a marketing number for routing.
+- `concepts/budget-aware-multi-agent-routing.md`, `concepts/clarify-before-act-evidence-aligned-close.md`, `concepts/model-vs-harness-performance-variance.md`, `concepts/verifiable-deterministic-agent-benchmarking.md`, `concepts/client-as-first-order-harness-factor.md` — **updated**. Budget page now carries the measurement form of the four-tier rule; clarify page gains the 29.5% baseline.
+- Routing: `/route` trust and tool-use — this is the benchmark shape the four-tier rule needs. Linked to `@cybersecurity-wiki/concepts/cross-model-latent-handoff-security.md` from the ccc side only; the cybersec page was not edited because this run is scoped to `wiki/ccc/`. Brief candidate.
+
+## [2026-12-03] ingest | Latent Space — How Clay builds GTM agents (supersede)
+
+- `sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md` — **updated in place, not duplicated**. The 2026-12-03 copy (96,827 bytes) supersedes the truncated 2026-11-29 fetch (11,518 bytes): intro and show notes only, then full transcript. Location now points at the inbox copy; the egress path is recorded as the archived truncated fetch.
+- Narrative extended from the transcript: Claygents vs Sculptor vs Audiences; the CLI came from Clay's own GTM team in Cursor; Sculptor rebuilt on Pi plus customisation with the Vercel AI SDK; single-tenant; 12 launches in 12 weeks; hand-rolled BullMQ/Postgres/ClickHouse; second-order eval limits; the turn-your-bug-reports-into-a-benchmark suggestion.
+- `concepts/agent-code-review-economics.md`, `concepts/budget-aware-multi-agent-routing.md` — **updated** backlinks.
+- Routing: agent-toolkit — harness-agnostic CLI surface plus auto router remain the patterns to keep. Vendor claims `[TENTATIVE]`. No brief staged.
+
+## [2026-12-03] ingest | Latent Space AINews — Situational Awareness, two years in
+
+- `sources/newsletter-rss-latent-space-2026-11-30-ainews-situational-awareness-2-years-in-to-the-d.md` — **new**. SALP review plus link list. Pi adapter for Inkling 2 Mini: Terminal-Bench 2.1 pass@3 56.2 → 70.8 with 38% fewer output tokens. Eight communicating agents usually score below eight isolated ones, Opus 5.5 excepted. Neon OpenRouter usage +524% in a week.
+- `concepts/harness-adapter-frozen-policy-specialization.md`, `concepts/model-vs-harness-performance-variance.md`, `concepts/budget-aware-multi-agent-routing.md` — **updated**.
+- Routing: Grok/Codex implementer lanes — a token-cost datapoint. Unverified items flagged and not repeated as fact. No brief staged.
+
+## [2026-12-03] ingest | Latent Space — How Canva competes in the AI era
+
+- `sources/newsletter-rss-latent-space-2026-11-30-how-canva-competes-in-the-ai-era-models-evals-mc.md` — **new**. Craft built from scratch with scene-graph layout planning then diffusion; Brush on an unnamed open-weight base that changes often; no video model, pairing with Seedance 2.5 through MCP; MCP has product parity; a nine-part design rubric feeds training.
+- `concepts/harness-agnostic-agent-distribution.md` — **updated**. Second parity case, and the distinction between parity of function and parity of result.
+- Routing: agent-toolkit — weak fit, recorded as a distribution datapoint. No brief staged.
+
+## [2026-12-03] ingest | Latent Space — Your brain is not RAM (Viren Jain)
+
+- `sources/newsletter-rss-latent-space-2026-11-30-your-brain-is-not-ram-your-personality-is-in-the.md` — **new**. Show notes only, no transcript. Connectomics from fly to mouse; the last chapter asks what it would take to test a brain simulation.
+- `concepts/simulation-oracle-test.md` — **new**. The oracle question, plus the blinded-data rule.
+- Routing: wiki-only. No harness, routing or tool-use content. No brief staged.
+
+## [2026-12-03] ingest | Latent Space — How Gemini 4 put DeepMind back at the frontier
+
+- `sources/newsletter-rss-latent-space-2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-fro.md` — **new**. Chapter list only. Useful items: Carbon vs Hydrogen per job; a correct patch can still fail the mergeability test; 100,000+ internal Antigravity users shape post-training.
+- `sources/newsletter-rss-latent-space-2026-12-01-how-google-deepmind-post-trains-gemini-4-melvin.md` — **new**. Duplicate capture, same timestamp and body; points at the record page.
+- `concepts/agent-code-review-economics.md`, `concepts/agent-completion-verification-gates.md`, `concepts/operator-model-selection.md` — **updated** backlinks.
+- Routing: wiki-only. Thin capture; the measured merge-readiness evidence sits in the Ramp and Ergo sources. No brief staged.
+
+## [2026-12-03] ingest | Latent Space AINews — Ergo 1.1T open weights
+
+- `sources/newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights.md` — **new**. Ergo 1.1T/55B active, 1M context, AA Intelligence Index 38. Matches GPT-6.1 Terra at medium reasoning but uses about 139K output tokens per task against about 11K. Inkling-2-Mini Pi adapter replications. agent-eval-loop: 57% of passing fixes not merge-ready; Claude Code Vue merge-ready 23% → 49%. Codex Cloud gains browser, desktop, SSH, GitLab, HIPAA.
+- `concepts/agent-code-review-economics.md` — **new**. Merge-readiness vs passing, the review ladder, and the cost of review depth.
+- `concepts/harness-adapter-frozen-policy-specialization.md`, `concepts/model-vs-harness-performance-variance.md`, `concepts/budget-aware-multi-agent-routing.md`, `concepts/agent-completion-verification-gates.md` — **updated**.
+- Routing: Grok/Codex implementer lanes — a separate merge gate is now justified by a number. Brief candidate.
+
+## [2026-12-03] ingest | Latent Space AINews — NSA post-quantum alert, Freehand
+
+- `sources/newsletter-rss-latent-space-2026-12-03-ainews-nsa-frontier-labs-and-hyperscalers-raise.md` — **new**. NSA tells national-security owners and vendors to accelerate post-quantum migration immediately; CNSA 2.0 floors at AES-256 and SHA-384/512. Second half: Freehand, a ~200-word-prompt, one-bash-tool harness, reported +5.1 points at 49% lower cost against Codex, Claude Code and Gemini CLI, with the caveat that first-party harnesses win at lower tiers.
+- `concepts/minimal-single-tool-agent-harness.md` — **new**. Minimal wins when the model is strong; the ratio, not the rule.
+- `concepts/cross-harness-tool-use-evaluation.md`, `concepts/benchmark-maintenance-debt.md`, `concepts/harness-adapter-frozen-policy-specialization.md` — **updated**.
+- Routing: `/route` lane failover — Freehand is the strongest strip-back datapoint and its tier caveat bounds it. **Cross-wiki routing flag:** the post-quantum item belongs to `@cybersecurity-wiki`; it was not written there because this run is scoped to `wiki/ccc/`. Brief candidate for ccc (harness half), route candidate for cybersec (PQ half).
+
+## [2026-12-03] ingest | Latent Space — Why LLMs may get the scientific method first
+
+- `sources/newsletter-rss-latent-space-2026-12-03-why-llms-may-get-the-scientific-method-before-th.md` — **new**. Octant teaser, show notes only. Choosing the next experiment may be learnable before the biology is understood; OpenADMET scores models on blinded data.
+- `sources/newsletter-rss-latent-space-2026-12-03-why-you-cant-simulate-depression-in-a-dish-sri-k.md` — **new**. Duplicate capture, same episode and YouTube link.
+- `concepts/simulation-oracle-test.md` — **updated** backlinks.
+- Routing: wiki-only. Thin capture; no harness content. No brief staged.
+
+## [2026-12-03] ingest | Pragmatic Engineer — Inside Ramp's AI transformation
+
+- `sources/newsletter-rss-pragmatic-engineer-2026-12-01-inside-ramps-ai-transformation.md` — **new**. Seven decisions. Inspect at 99% of developers, sessions up sixfold. Router cut the AI bill by 30%. Laminar built by three engineers for durable execution, sandboxing, subagents, multiplayer, hooks and traces. 3,500 end-to-end tests in five minutes at ~0.1% flake. Testo writes throwaway adversarial tests. Review Buddy loops with Inspect; Stamp Buddy picks the human; a human clicks deploy. Negative result: product releases stayed flat while AI spend rose.
+- `entities/tools/ramp-ai-infra.md` — **new**. Inspect, Router, Laminar, Glass, plus Testo, Review Buddy, Stamp Buddy, Ramplify, Dojos, OCA.
+- `concepts/agent-session-multiplayer.md`, `concepts/agent-code-review-economics.md`, `concepts/agent-completion-verification-gates.md`, `concepts/budget-aware-multi-agent-routing.md` — **new or updated**.
+- Routing: `/route` lane failover and harness evolution — reliability first, observability second, cost third is the ordering to copy. Do not copy wholesale: 300 engineers and a multi-year test suite are preconditions. Brief candidate.
+
+## [2026-12-03] ingest | Pragmatic Engineer — How Ramp builds with AI
+
+- `sources/newsletter-rss-pragmatic-engineer-2026-12-02-how-ramp-builds-with-ai.md` — **new**. CTO merges 100–300 PRs a month. Flex tiers of OpenAI and Anthropic near half price off peak. Spend is long-tailed: Luna about 50x cheaper at task level than Astra. Review depth trades against tokens; tens of thousands of dollars for one PR is possible. Fine-tuning stopped: repeat work, too many changes, out-of-distribution repair prompts. No engineering-manager role; reviews weigh business impact.
+- `entities/tools/ramp-ai-infra.md`, `concepts/agent-code-review-economics.md`, `concepts/budget-aware-multi-agent-routing.md`, `concepts/operator-model-selection.md` — **updated** backlinks.
+- Routing: `/route` lane failover — flex-tier and long-tail data are direct cost inputs; a cheap classifier can carry a step a frontier model was doing. Brief candidate.

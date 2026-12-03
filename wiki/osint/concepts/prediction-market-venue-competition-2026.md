@@ -13,7 +13,11 @@ related:
   - entities/companies/draftkings.md
   - concepts/prediction-market-state-litigation-2026-11.md
   - concepts/prediction-market-regulation-2026.md
-updated: 2026-11-22
+  - sources/substack-rss-event-horizon-2026-11-30-kalshi-quietly-enters-the-consumer-insurance-bus.md
+  - sources/substack-rss-wublock-2026-12-01-cz-and-yi-he-in-bangkok-how-can-crypto-rebuild-c.md
+  - concepts/kalshi-cover-consumer-insurance.md
+  - concepts/prediction-market-flex-parlays.md
+updated: 2026-12-03
 ---
 
 ## Raw Concept

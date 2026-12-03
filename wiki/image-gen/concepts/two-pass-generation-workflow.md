@@ -30,9 +30,11 @@ related:
   - concepts/causal-multi-turn-image-editing.md
   - entities/adapters/flux-kontext.md
   - entities/custom-nodes/comfyui-angelo.md
+  - concepts/aesthetic-portrait-reshooting.md
+  - concepts/amodal-intrinsic-layer-decomposition.md
 maturity: validated
 created: 2026-05-09
-updated: 2026-06-15
+updated: 2026-12-03
 ---
 
 ## Relations

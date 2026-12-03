@@ -6,6 +6,7 @@ Content-oriented catalog of every page in this wiki. Update on every new page or
 
 | Page | Maturity | Summary |
 |------|----------|---------|
+| [`ramp-ai-infra`](entities/tools/ramp-ai-infra.md) | draft | Ramp Inspect / Router / Laminar / Glass — reliability-first router, in-house harness, review ladder |
 | [`claude-code`](entities/tools/claude-code.md) | core | The CLI harness — modes, slash commands, skills, hooks, MCP, agents, surrounding tool stack |
 | [`agent-toolkit`](entities/tools/agent-toolkit.md) | validated | Private /route script host (ROUTE_KIT) |
 | [`opencode`](entities/tools/opencode.md) | draft | sst/OpenCode coding agent — Phase-0 MIT; NO-GO `/route` swap; v2.4.1 Zen-free sidecar (live pick) |
@@ -269,7 +270,15 @@ Content-oriented catalog of every page in this wiki. Update on every new page or
 
 | Page | Maturity | Summary |
 |------|----------|---------|
-| [`budget-aware-multi-agent-routing`](concepts/budget-aware-multi-agent-routing.md) | draft | Money as an explicit constraint — MeterRouter's stopping rule, affordable set and priced token cap |
+| [`agent-code-review-economics`](concepts/agent-code-review-economics.md) | draft | Merge-readiness vs pass; review depth trades against cost; Ramp's Review/Stamp Buddy ladder |
+| [`agent-session-multiplayer`](concepts/agent-session-multiplayer.md) | draft | Public sessions, take-over, Glass — collaboration at the moment of work |
+| [`coding-agent-policy-synthesis`](concepts/coding-agent-policy-synthesis.md) | draft | Code plus a rollout loop beats single-pass policy generation on ZSC benchmarks |
+| [`cross-harness-tool-use-evaluation`](concepts/cross-harness-tool-use-evaluation.md) | draft | The harness is an experimental factor; no harness consistently best; 29.5% never ask |
+| [`human-steered-recursive-improvement`](concepts/human-steered-recursive-improvement.md) | draft | When the true grader is rationed, the learned proxy is the highest-leverage artefact |
+| [`minimal-single-tool-agent-harness`](concepts/minimal-single-tool-agent-harness.md) | draft | Freehand — 200-word prompt, one bash tool, cost meter; wins at the frontier, reverses below |
+| [`simulation-oracle-test`](concepts/simulation-oracle-test.md) | draft | What would a perfect prediction let you do; blinded data or no trust |
+| [`verifier-gated-shared-agent-memory`](concepts/verifier-gated-shared-agent-memory.md) | draft | Write memory only after verification; exclude the current task and hidden assets |
+| [`budget-aware-multi-agent-routing`](concepts/budget-aware-multi-agent-routing.md) | draft | Money as an explicit constraint — MeterRouter's stopping rule, affordable set and priced token cap; Ramp Router field data |
 | [`coding-agent-over-edit-necessity`](concepts/coding-agent-over-edit-necessity.md) | draft | Patch size is not the measure — 11% of agent code units unneeded, and how to prune them |
 | [`harness-repair-skill-consolidation`](concepts/harness-repair-skill-consolidation.md) | draft | Three-route repair of a failing harness; only verified repairs become skills |
 | [`harness-agnostic-agent-distribution`](concepts/harness-agnostic-agent-distribution.md) | draft | Build for the user's harness — CLI/MCP parity, 50/50 usage split (Clay) |
@@ -784,6 +793,23 @@ Content-oriented catalog of every page in this wiki. Update on every new page or
 
 | Page | Maturity | Summary |
 |------|----------|---------|
+| [`arxiv-2611.37528-coding-agents-are-zero-shot-coordinators`](sources/arxiv-2611.37528-coding-agents-are-zero-shot-coordinators.md) | draft | Coding agent plus self-play loop beats MARL baselines on ZSC; conventions in natural language |
+| [`arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation`](sources/arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation.md) | draft | ChipArc — deterministic controller, verifier-gated shared memory, replayable audit trail (imec) |
+| [`arxiv-2611.37759-human-steered-recursive-improvement`](sources/arxiv-2611.37759-human-steered-recursive-improvement.md) | draft | PRAXIST-RA — month-long campaign, proxy correlation 0.24 → 0.8, few messages a day suffice |
+| [`arxiv-2611.37936-bench-the-weights`](sources/arxiv-2611.37936-bench-the-weights.md) | draft | Bench the Weights — GPT-6.2 Astra 80% recovery; agents undo correct edits |
+| [`arxiv-2611.37957-multiverse-trustworthy-tool-use-benchmark`](sources/arxiv-2611.37957-multiverse-trustworthy-tool-use-benchmark.md) | draft | MultiVerse — 35 services, 809 tools; no harness consistently best; 29.5% never ask |
+| [`newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai`](sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md) | draft | Clay — deep-read via transcript; Claygents/Sculptor/Audiences, Pi harness, auto router, $1,500 for 40M companies |
+| [`newsletter-rss-latent-space-2026-11-30-ainews-situational-awareness-2-years-in-to-the-d`](sources/newsletter-rss-latent-space-2026-11-30-ainews-situational-awareness-2-years-in-to-the-d.md) | draft | SALP review + Pi adapter 56.2→70.8 at 38% fewer tokens; 8 communicating agents score lower |
+| [`newsletter-rss-latent-space-2026-11-30-how-canva-competes-in-the-ai-era-models-evals-mc`](sources/newsletter-rss-latent-space-2026-11-30-how-canva-competes-in-the-ai-era-models-evals-mc.md) | draft | Canva Craft/Brush; evals built with the model; MCP has product parity |
+| [`newsletter-rss-latent-space-2026-11-30-your-brain-is-not-ram-your-personality-is-in-the`](sources/newsletter-rss-latent-space-2026-11-30-your-brain-is-not-ram-your-personality-is-in-the.md) | draft | Connectomics show notes, no transcript — what it takes to test a brain simulation |
+| [`newsletter-rss-latent-space-2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-fro`](sources/newsletter-rss-latent-space-2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-fro.md) | draft | Gemini 4 post-training chapter list — correct patch can still fail mergeability |
+| [`newsletter-rss-latent-space-2026-12-01-how-google-deepmind-post-trains-gemini-4-melvin`](sources/newsletter-rss-latent-space-2026-12-01-how-google-deepmind-post-trains-gemini-4-melvin.md) | draft | Duplicate capture of the Gemini 4 post-training episode |
+| [`newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights`](sources/newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights.md) | draft | Ergo 1.1T open weights — index parity at 139K vs 11K output tokens; 57% of passing fixes not merge-ready |
+| [`newsletter-rss-latent-space-2026-12-03-ainews-nsa-frontier-labs-and-hyperscalers-raise`](sources/newsletter-rss-latent-space-2026-12-03-ainews-nsa-frontier-labs-and-hyperscalers-raise.md) | draft | NSA post-quantum alert (cross-wiki candidate); Freehand minimal harness +5.1 at 49% lower cost |
+| [`newsletter-rss-latent-space-2026-12-03-why-llms-may-get-the-scientific-method-before-th`](sources/newsletter-rss-latent-space-2026-12-03-why-llms-may-get-the-scientific-method-before-th.md) | draft | Octant teaser — oracle test, blinded OpenADMET challenges |
+| [`newsletter-rss-latent-space-2026-12-03-why-you-cant-simulate-depression-in-a-dish-sri-k`](sources/newsletter-rss-latent-space-2026-12-03-why-you-cant-simulate-depression-in-a-dish-sri-k.md) | draft | Duplicate capture of the Octant episode |
+| [`newsletter-rss-pragmatic-engineer-2026-12-01-inside-ramps-ai-transformation`](sources/newsletter-rss-pragmatic-engineer-2026-12-01-inside-ramps-ai-transformation.md) | draft | Ramp — 7 decisions, 99% Inspect adoption, Router -30%, 3,500 tests in 5 min, releases flat |
+| [`newsletter-rss-pragmatic-engineer-2026-12-02-how-ramp-builds-with-ai`](sources/newsletter-rss-pragmatic-engineer-2026-12-02-how-ramp-builds-with-ai.md) | draft | Ramp practices — flex tiers half price off peak, Luna 50x cheaper than Astra, no EM role |
 | [`arxiv-meterrouter-budget-aware-routing-2611.34327`](sources/arxiv-meterrouter-budget-aware-routing-2611.34327.md) | draft | Budget-aware multi-agent router — 66.72% accuracy at 2.56e-3 $/query, 82% cheaper (2611.34327) |
 | [`arxiv-coding-agents-over-edit-2611.34875`](sources/arxiv-coding-agents-over-edit-2611.34875.md) | draft | Delta Residue Attribution — 11% of agent code units unneeded, 89% change behaviour (2611.34875) |
 | [`arxiv-roboevo2-harness-policy-co-evolution-2611.34675`](sources/arxiv-roboevo2-harness-policy-co-evolution-2611.34675.md) | draft | RoboEvo2 harness–policy co-evolution; harness work substitutes for teleop data (robotics) (2611.34675) |

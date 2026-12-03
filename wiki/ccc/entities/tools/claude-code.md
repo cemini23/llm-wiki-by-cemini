@@ -6,6 +6,7 @@ keywords: [claude code, claude-code, anthropic cli, claude-cli, agent harness, o
 related:
   - sources/arxiv-agentic-harness-engineering-beta-2611.24924.md
   - sources/arxiv-turing-agent-formal-verification-mathematics-2611.21299.md
+  - entities/tools/ramp-ai-infra.md
   - sources/newsletter-rss-pragmatic-engineer-2026-11-16-software-engineering-after-code-becomes-cheap-wi.md
   - entities/tools/turing-agent.md
   - concepts/context-engineering.md

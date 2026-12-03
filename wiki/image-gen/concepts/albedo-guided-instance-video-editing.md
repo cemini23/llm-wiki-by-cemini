@@ -23,9 +23,12 @@ related:
   - sources/arxiv-2607-18227-flowmimic-mask-free-editing.md
   - sweeps/2026-07-21-daily.md
   - sources/arxiv-2607-19344-appearance-pointers.md
+  - concepts/amodal-intrinsic-layer-decomposition.md
+  - sources/arxiv-2611-37846-intrinsiclayers-amodal-intrinsic-layers.md
+  - entities/models/intrinsiclayers.md
 maturity: draft
 created: 2026-06-06
-updated: 2026-07-22
+updated: 2026-12-03
 ---
 
 ## Relations

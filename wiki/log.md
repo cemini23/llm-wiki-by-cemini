@@ -3,13 +3,25 @@ title: Federation wiki — operations log
 type: concept
 related:
   - index.md
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 
 # Operations log
 
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
+
+## [2026-12-03] ingest | 54 sources, and a public Atlas total that contradicts the build
+
+- **Scope.** 54 files: osint 25, ccc 17, seo 6, cybersec 3, image-gen 3. No duplicates.
+- **One file superseded rather than duplicated.** The Clay GTM newsletter already had a page from 2026-11-29, but the new copy is **96,827 bytes against 11,518 archived** — a full-body fetch of the same article, not a re-drop. The page was rewritten in place and moved to `deep-read`, with both copies recorded. The duplicate check rated it LIKELY because a title alone is not an identity; comparing content settled it.
+- **A public total contradicts the build, and both readings are now recorded.** The Outlier Weekly launch post states **874 expressions: 709 spirits, 65 spices, 100 coffee and tea**. That is a combined three-cartridge total, and it conflicts with every per-cartridge figure this wiki verified: spirits 709 vs build 300, cocktails 252 vs canon 242 and build 112, sitemap "300 URLs" vs 588 recorded routes. The article also keeps the sitemap at 300, which is the clue — **709 most likely counts the internal Extended Registry, not the published catalogue**. Neither page picks a winner; the reconciliation needs the build export. `[NEEDS VERIFICATION 2026-12-03]`
+- **SudoBench puts a number on why authorization belongs in the runtime.** With full authorization context supplied, ten frontier models still fail **37–39% of authorized requests**. A runtime can block a call; it cannot complete a missing one.
+- **Passing is not shippable, from two directions.** 57% of passing agent fixes were not merge-ready, and Ramp reports releases stayed flat while agent code rose 6×.
+- **MultiVerse gives the `/route` trust rule its measurement shape.** Harness as an experimental factor, no harness consistently best, and **29.5% of attempts never ask the user**.
+- **Honest non-fits.** Five of six seo papers have no search link and are filed under the overflow hub. EchoMERIT is a clinical imaging agent that matched on a `cs.CV` category; it keeps a skip page with a stated verdict and is the domain's only orphan.
+- **Accepted wrong turns recorded.** SimShoot is not retouching — the paper explicitly excludes retouching and grading, which the inbox filename implied. The page states the corrected scope.
+- **gate:** `wiki_lint.py` clean — 0 hard errors, 0 bidirectional gaps, 0 dangling links. One informational orphan (EchoMERIT) with its reason on the page. An attempt to create an image-gen overflow hub was reverted: the hub was itself an orphan, so it moved the problem rather than solving it.
 
 ## [2026-11-29] ingest | 36 sources — routing gains a cost curve and a safety caveat
 

@@ -2229,3 +2229,60 @@ Cross-wiki stub routed from `@osint-wiki/sources/newsletter-rss-sparktoro-2026-0
 - **New concept page** `concepts/gbp-cover-photo.md`.
 - Backlinks: `concepts/google-business-profile.md`, `entities/platforms/google-business-profile.md`, `concepts/local-pack-rankings.md`. Index rows added.
 - Routing: wiki-only; brief candidate (photo spec + display caveat).
+
+## [2026-12-03] ingest | Jev reranking reproducibility — pointwise decisions beat listwise over long tails
+
+- `sources/arxiv-jev-reranking-reproducibility-study-2611.37664.md` — **new**. Reproducibility benchmark of the Jev decision model against neural and generative rerankers on 14 datasets (TREC DL, BEIR, BRIGHT).
+- **Three paradigms mapped to Jev modes.** Noul = pointwise binary. Score = pointwise graded. Choice = listwise selection.
+- **Headline.** Score matches or beats GPT-4o-mini on many datasets, at up to 28x speed and about 80% less cost. `[TENTATIVE]` — single paper, academic test sets.
+- **Failure case.** Choice fails badly on long-tail passage sets for both Jev and generative models. The authors tie it to lost-in-the-middle and context limits.
+- **Honest scope note.** The link is retrieval-stage only. It says nothing about AI Overviews, citations, or business visibility. The page states this.
+- **Name collision recorded.** Jev here is a TypeSafe AI decision model. It is not OpenJev (the recommender paper) and not the workspace `jev` verification tool.
+- Backlinks: `concepts/retrieval-vs-citation-visibility-geo.md` (bidirectional). Index row added.
+- Routing: wiki-only; no distribution — thin retrieval-stage evidence, no operator tactic.
+
+## [2026-12-03] ingest | HPD — hierarchy-preserving diffusion for generative recommendation
+
+- `sources/arxiv-hpd-hierarchy-preserving-diffusion-generative-recommendation-2611.37093.md` — **new**. Meta + UIUC. Masked discrete diffusion for next-item recommendation with hierarchical semantic IDs.
+- **Core idea.** Full attention across items, prefix-preserving masking within one SID. Catalog-constrained beam search decodes coarse to fine.
+- **Reported.** HPD beats its matched autoregressive model at every cutoff. Best or tied-best in all 18 metric–domain combinations for the 8B LLaDA pair. `[TENTATIVE]`.
+- **Why out of scope.** Ranks catalog items for one user from that user's history. It does not rank pages for a query.
+- Backlinks: `concepts/corpus-overflow-out-of-scope.md` (bidirectional, with a contents row). Index row added.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-03] ingest | Antenna design at a turning point — agents that choose their tools
+
+- `sources/arxiv-antenna-design-ai-agents-choose-tools-2611.37276.md` — **new**. IEEE Antennas and Propagation Magazine, Industry Activities. University of Innsbruck.
+- **Core idea.** A general-purpose coding agent should choose among specialised tools over MCP, as an engineer does. The authors use Hertzon, built on the EMerge finite-element solver.
+- **Reported.** A 2.45 GHz patch uses the dedicated designer. Own variants took 23–74 solves per change, against about 800 full-wave simulations for a fixed tree-search plus Bayesian baseline. `[TENTATIVE]`.
+- **Why out of scope.** Antenna geometry and simulation. The MCP lesson is agent tooling, not search.
+- Backlinks: `concepts/corpus-overflow-out-of-scope.md` (bidirectional, with a contents row). Index row added.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-03] ingest | FlashEvolve — is evolution worth its tokens?
+
+- `sources/arxiv-flashevolve-token-fair-llm-program-search-2611.40326.md` — **new**. Rutgers and co-authors. Compares token budgets for LLM program search on ALE-Bench, CO-Bench, and ten contests.
+- **Core idea.** Charge every call to one ledger. Archive-based evolution raises the price of each tested program. A short refinement loop wins per token.
+- **Reported.** At 600k tokens, FlashEvolve is +140 points over a ported ShinkaEvolve and +116 over best-of-N. `[TENTATIVE]`.
+- **Why out of scope.** Code-optimization benchmark search. "Search" here is program search, not web search.
+- Backlinks: `concepts/corpus-overflow-out-of-scope.md` (bidirectional, with a contents row). Index row added.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-03] ingest | Jev-GR — semantic-ID prediction for generative recommendation
+
+- `sources/arxiv-jev-gr-autoregressive-semantic-id-prediction-2611.41084.md` — **new**. Tianjin and Hohai. Autoregressive SID prediction with a Qwen backbone and an OpenJev-initialized adapter.
+- **Core idea.** Rank only the legal continuations at each SID fork. A depth-specific projection scores children from one shared prefix state. Beam search ranks items by path log probability.
+- **Reported.** Recall@20 of 0.0893 and 0.0453 against 0.0721 and 0.0349 for the strongest baseline. `[TENTATIVE]`.
+- **Why out of scope.** Product recommender on Amazon 5-core. It does not rank pages for a query.
+- **Name collision recorded.** "Jev" here is OpenJev, a decision model used as an initialization. It is not the TypeSafe AI reranker and not the workspace `jev` verification tool.
+- Backlinks: `concepts/corpus-overflow-out-of-scope.md` (bidirectional, with a contents row); `sources/arxiv-jev-reranking-reproducibility-study-2611.37664.md` (bidirectional). Index row added.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-03] ingest | In search of machine normativity — norms in LLM collectives
+
+- `sources/arxiv-machine-normativity-llm-collectives-2611.41836.md` — **new**. University of Hertfordshire. A cognition-agnostic, behavioural definition of norms for AI and human–AI collectives.
+- **Core idea.** A group-level regularity is a norm if it is socially maintained. Three measurable properties: information flow, a stake, the means to affect it. A multiple-equilibria criterion captures arbitrariness.
+- **Method.** Three tests for any multi-agent system, applied to two LLM case studies. A two-step approach: detect the regularity, then study the mechanism.
+- **Why out of scope.** Social norms and AI alignment. Recommendation algorithms appear only as a motivating example, not a result.
+- Backlinks: `concepts/corpus-overflow-out-of-scope.md` (bidirectional, with a contents row). Index row added.
+- Routing: wiki-only; no distribution.

@@ -18,6 +18,8 @@ related:
   - concepts/algorithmic-impermeability-model-agnostic-orchestration.md
   - concepts/multilingual-long-horizon-agent-eval.md
   - sources/arxiv-polyworkbench-multilingual-long-horizon-2607.06008.md
+  - concepts/agent-session-multiplayer.md
+  - concepts/cross-harness-tool-use-evaluation.md
   - concepts/hierarchical-skill-stack-lazy-orchestration.md
   - concepts/mcp-contract-grounded-synthesis-and-validation-gate.md
   - concepts/mcp-multi-agent-graceful-degradation-stack.md
