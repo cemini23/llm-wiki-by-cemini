@@ -3714,3 +3714,22 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - `sources/eval-v1014-url-20-autogen.md` — **new**. Python multi-agent framework (`autogen-agentchat`) with Magentic-One's five-agent team and AutoGenBench, an isolated repeatable evaluation harness. Stars and SPDX license NOT FOUND; the Magentic-One paper is CC BY 4.0.
 - `concepts/multi-agent-framework-landscape-2026-11.md` — **updated** backlink.
 - Routing: CCC wiki primary; secondary Cybersec note on the AutoGenBench isolated evaluation pattern. v10.14 Context; v10.15 Track B stays Context. Wiki-only.
+
+## [2026-12-03] bakeoff | caveman trim-2 and caveman-browse (Track B pilot)
+
+- `briefs/workstation-harness-queue.md` — **updated**. Added "Bake-off result — `caveman` (2026-12-03)".
+- Verdict: `trim-2` package/hook **KILL** (no recovery handle; it dropped a queried lint section); `trim-2` via proxy **DEFER**; `caveman-browse` read/inspect **KEEP (conditional)**.
+- Offline proxy benchmark: 307,140 → 43,972 tokens (85.7%), 0 cache busts, 0 cross-session poison.
+- Real outputs: build log −96.8%, git diff −22.5%, wiki lint −38.0%, Go source −50.2%; all byte-exact.
+- Atlas101 `/spices/`: Playwright 20,570 tokens; caveman default 15,138 (−26.4%); `-i` 8,001 (−61.1%); query 433 (−97.9%). Small `/about/` page refused.
+- No skill, hook, router or MCP entry installed. Scratch tree in `/tmp/caveman-bakeoff` only.
+
+## [2026-12-03] adopt | caveman slot 1 closed — CLI-only `caveman-browse`
+
+- `briefs/workstation-harness-queue.md` — **updated**. Slot 1/2 marked closed. Accepted scope recorded as CLI only.
+- Verdicts accepted: bare `trim-2` **KILL**; `caveman` proxy **DEFER**; `caveman-browse` **KEEP, conditional**.
+- Installed: `~/.local/bin/caveman-browse` (38 MB, `JuliusBrussee/caveman-browse` `b78c50f`). Standalone binary only. No MCP entry, no hook, no skill, no Router.
+- No `--help` and no `version` command. Commands: `snapshot` (default, `-i`, query), `act`, `eval`, `recover`, `close`.
+- State: `~/.caveman/` (`ccr.db`, `browse-profile/`). One large page costs 1.14 MB in the store.
+- Cap: `CAVEMAN_CCR_MAX_BYTES`, default 512 MiB. No eviction; at the cap a snapshot fails closed. Recommended 128 MiB. Clear with `rm -f ~/.caveman/ccr.db*`.
+- Reason: `/about/` refuses, so Playwright stays as fallback and the CLI is net-additive. Zero baseline MCP token cost, −97.9% query win on large pages on demand.

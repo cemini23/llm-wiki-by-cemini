@@ -18,19 +18,19 @@ updated: 2026-12-03
 |---|---|
 | Scope | Local workstation coding harness — hooks, skills, plugins, routers, rules |
 | Batch | Eval v10.14 batch of 2026-12-03, re-graded under v10.15 Track B |
-| Cap | **2 HARNESS_PILOT or HARNESS_EXTRACT per batch.** This batch spends both. |
+| Cap | **2 HARNESS_PILOT or HARNESS_EXTRACT per batch.** This batch spends both. Slot 1 (`caveman`) closed 2026-12-03. |
 
 ## Summary
 
 Eval v10.14 carried a blanket Workstation Harness Freeze, so every harness-flavoured item in that batch was capped at Context. v10.15 replaces the blanket freeze with a two-track rubric: Track A keeps the product verdict, Track B admits a small, capped number of harness items.
 
-This queue holds the Track B admissions. **Nothing here installs a hook, plugin, skill or router yet.** These are briefs to be tested, not adoptions.
+This queue holds the Track B admissions. **No item here installs a hook, plugin, skill, router or MCP server.** Slot 1 was tested on 2026-12-03 and closed; its only installed artefact is one standalone CLI binary (see the bake-off section).
 
 Track A verdicts are unchanged and live on the source pages. This file adds only the Track B disposition.
 
 ## Track B — admitted (2 of 2)
 
-### 1. `caveman` — HARNESS_PILOT (1/2)
+### 1. `caveman` — HARNESS_PILOT (1/2) — **CLOSED 2026-12-03**
 
 **Repo:** `JuliusBrussee/caveman` · Apache-2.0 · URL 19 in the batch.
 
@@ -61,6 +61,132 @@ Track A verdicts are unchanged and live on the source pages. This file adds only
 **What it fixes.** Frontend agent drift on the Atlas101, atto and game-time surfaces: an agent restyles a page by guessing at intent because the design rules exist nowhere except in a person's head. A committed design convention gives the agent something to read.
 
 **What must happen before adoption.** None required. Extract the convention's structure into each of the three repos as plain Markdown, and keep it out of any hook.
+
+## Bake-off result — `caveman` (2026-12-03)
+
+Strictly bounded local test. No skill, hook, router or MCP entry was installed. All work ran in
+`/tmp/caveman-bakeoff` against `JuliusBrussee/caveman` at `41d4d9a` and
+`JuliusBrussee/caveman-browse` at `b78c50f`.
+
+### Verdict
+
+| Component | Verdict | Reason |
+|---|---|---|
+| `trim-2` as a bare package or hook | **KILL** | It has no recovery handle. A dropped line is gone for good. It dropped the exact section a multi-part lint query named. |
+| `trim-2` via `caveman-proxy` | **DEFER** | The numbers are strong and the cache is clean, but the proxy intercepts all provider traffic. That is a separate, larger pilot. |
+| `caveman-browse`, read/inspect on large pages | **KEEP (conditional, CLI only)** | 26–98% fewer tokens than Playwright MCP on the same page. It refuses on small pages, so Playwright stays as the fallback. Accepted 2026-12-03 as a standalone binary, not an MCP server. |
+
+No component touches the trust path. This result changes no routing rule.
+
+### 1. `trim-2` — offline proxy benchmark
+
+Command: `go run ./benchmarks/trim2-bench --mode offline`, 32 tasks, `o200k_base`, basis `inferred`.
+
+| Arm | Tokens | Reduction | 95% CI | Cache busts | Cross-session poison | p50 / p95 |
+|---|---:|---:|---|---:|---:|---:|
+| `direct` (`mode: record`, `trim_level: off`) | 307,140 | baseline | n/a | 0 | 0 | 2 / 7 ms |
+| `caveman` (`mode: compress`, `trim_level: smart_max`) | 43,972 | **85.7%** | 79.6% to 90.6% | 0 | 0 | 27 / 94 ms |
+
+The `failclosed_exhaustive_review` control task shows 0.0% reduction, as designed.
+
+### 2. `trim-2` — three real tool outputs from our repos
+
+Harness: a local Go program that imports `engine/trim2` and `engine/tokens`. It lives outside the
+repo. It checks every output line against the input, byte for byte, in order.
+
+| Sample | Tokens in | Tokens out | Cut | Verbatim | Notes |
+|---|---:|---:|---:|---|---|
+| Atlas101 `pnpm --filter web build` log (1,878 lines) | 54,043 | 1,720 | **96.8%** | exact | Exit status, `1774 page(s) built` and `Complete!` all kept. |
+| `git diff` of one sweep page (151 lines) | 2,225 | 1,724 | 22.5% | exact | All hunks kept. |
+| `wiki_lint.py` report (138 lines) | 2,821 | 1,750 | 38.0% | exact | **Dropped the "Bidirectional gaps" section that the query named.** |
+| `engine/trim2/trim.go` source (1,139 lines) | 12,245 | 6,104 | 50.2% | exact | Both target lines kept. |
+
+**Relevance limit, confirmed.** The model is lexical. A multi-part ask with one dominant term can
+lose the secondary section. With a targeted query (`bidirectional gaps asymmetric edges`), the
+section survives at a 62.3% cut. A follow-up `caveman_retrieve` recovers it only through the
+proxy and CCR. The bare package has no recovery, so the loss is permanent there.
+
+**Fail-closed, verified.** `review the whole file`, `every line`, `list all` and `continue` come
+back unchanged with reason `exhaustive query`. `ok fix it` comes back unchanged with reason
+`vague query`. The result is the same on a log and on a source file.
+
+**Egress, verified.** `go list -deps ./engine/trim2` pulls no `net`, `net/http`, `os/exec` or SQL
+package. The model is embedded. Nothing leaves the machine.
+
+### 3. `caveman-browse` — one local page, three modes
+
+Page: Atlas101 `/spices/`, served from `apps/web/dist` on `127.0.0.1:4173`. Baseline: Playwright
+MCP `browser_snapshot` on the same page, counted with the same `o200k_base` counter.
+
+| Representation | Tokens | vs Playwright | vs raw AX |
+|---|---:|---:|---:|
+| Raw `Accessibility.getFullAXTree` | 305,874 | — | — |
+| Playwright MCP snapshot | 20,570 | baseline | — |
+| `caveman-browse snapshot` (default) | 15,138 | **−26.4%** | −95.1% |
+| `caveman-browse snapshot -i` | 8,001 | **−61.1%** | −97.4% |
+| `caveman-browse snapshot … "coumarin TDI limit"` | 433 | **−97.9%** | −99.86% |
+
+**Small page `/about/`:** `caveman-browse` refuses (`cave_browser_snapshot_uncompressed`, ratio 0,
+`tokens_before` 33,160). Playwright returns 2,676 tokens for the same page. A small-page fallback
+is required.
+
+**Recovery:** `recover ccr_…` returned the raw AX payload, 1,116,277 bytes, byte-exact. A full
+recovery costs about 305k tokens, so use a query-scoped recover. CCR is local SQLite with a
+512 MiB default budget. Four snapshots used 45 MB.
+
+**Footprint:** standalone binary 38 MB. Scratch tree 221 MB, all in `/tmp`. The browse binary has
+no cloud, telemetry or Supabase dependency. CDP talks to a local Chrome only.
+
+**Scope note:** `caveman-browse` is for read and query inspection only. Its own benchmark states
+that a settle-proof re-snapshot loses on tokens in action-heavy loops. Do not use it for
+checkout and form loops.
+
+### 4. Accepted scope — CLI only (2026-12-03)
+
+The operator accepted all three verdicts. `caveman-browse` stays a standalone CLI binary. It is
+not an MCP server, not a hook and not a skill.
+
+- **Installed:** `~/.local/bin/caveman-browse`, 38 MB, from `JuliusBrussee/caveman-browse` at
+  `b78c50f`. `~/.local/bin` is already on PATH.
+- **Why it is net-additive:** the `/about/` page refuses, so Playwright stays as the fallback. The
+  CLI costs 0 baseline MCP tokens, and it gives the −97.9% large-page query win on demand.
+- **Out:** Playwright MCP stays for small pages and action loops. No `caveman` MCP entry, no
+  hook, no skill, no Router.
+- **CLI surface:** there is no `--help` and no `version` command. An unknown command exits 2 with
+  `unknown caveman-browse command`.
+
+```bash
+caveman-browse snapshot <url>           # default full snapshot
+caveman-browse snapshot -i <url>        # actionable nodes only
+caveman-browse snapshot <url> "terms"   # query-focused
+caveman-browse act <uid> click|type|select
+caveman-browse eval "<js>"
+caveman-browse recover <handle> [query]
+caveman-browse close
+```
+
+**State on disk.** All state lives in `~/.caveman/`: `ccr.db` (SQLite recovery store),
+`browse-profile/` (Chrome profile) and `browse-session.json`. One large page cost 1.14 MB in the
+store.
+
+**Cap and clear.** `CAVEMAN_CCR_MAX_BYTES` sets the budget in bytes. The default is 512 MiB. The
+store has no eviction: at the cap a snapshot fails closed with `cave_browser_snapshot_failed`
+("snapshot recovery unavailable"). Disk therefore never grows past the budget. Recommended cap is
+128 MiB, about 110 large pages:
+
+```bash
+export CAVEMAN_CCR_MAX_BYTES=134217728
+```
+
+Clear the store with a delete. The next snapshot recreates it:
+
+```bash
+rm -f ~/.caveman/ccr.db ~/.caveman/ccr.db-wal ~/.caveman/ccr.db-shm
+```
+
+Clear `~/.caveman/browse-profile/` when it grows; it holds the Chrome cache (6.5 MB after four
+pages). Tested 2026-12-03: a cleared store with a 128 MiB cap returned a 428-token snapshot on the
+same page.
 
 ## Track B — watched, no brief staged
 
