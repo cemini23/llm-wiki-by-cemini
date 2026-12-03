@@ -12,9 +12,10 @@ related:
   - concepts/cross-wiki-routing.md
   - "@osint-wiki/concepts/autosci-research-lifecycle-memory.md"
   - sources/arxiv-2610.37482-from-interaction-to-capability-task-advancement-2026-11-01.md
+  - sources/eval-v1014-url-10-open-deep-research.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-06-02
+updated: 2026-12-03
 ---
 
 ## Relations

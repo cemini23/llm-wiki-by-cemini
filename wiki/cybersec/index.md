@@ -1317,3 +1317,9 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | [SudoBench contextual authorization (2611.35886)](sources/arxiv-sudobench-contextual-authorization-benchmark-2611.35886.md) | draft | Four OpenClaw-lineage runtimes pass no user ID or scopes to the model. Ten models, three attack families. Security rises to 86%; utility stays near 61%. |
 | [AskWearables minimum-necessary context (2611.36646)](sources/arxiv-askwearables-minimum-necessary-context-2611.36646.md) | draft | Privacy paper with two security steals: context over-exposure as a vulnerability class, and release limits enforced in code. 1 leak in 300 runs against 55.0% for raw context. |
 | [Token Tells steering direction (2611.36832)](sources/arxiv-token-tells-steering-direction-2611.36832.md) | draft | Route test on 62 judged slots. Backdoor trigger audit calls 8 of 12 public backdoors. Judge over-counts injected-material declines by 0.364. |
+
+## v10.14 eval wave (2026-12-03)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [Bel-0 FHE chat preview (bel.belfortlabs.com)](sources/eval-v1014-url-07-belfortlabs-bel.md) | draft | Browser-encrypted Llama 3.1 8B inference under FHE. Closed, cloud-hosted, no terms or pricing; the vendor warns against real sensitive data. Context only. |

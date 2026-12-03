@@ -9,9 +9,10 @@ related:
   - concepts/anonymity-networks.md
   - concepts/endpoint-encryption-deniable-storage.md
   - concepts/account-recovery-deanonymization.md
+  - sources/eval-v1014-url-07-belfortlabs-bel.md
 maturity: draft
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-12-03
 wire_status: policy_wired
 wire_target: "Atto brief is the wire — ~/Projects/atto/briefs/2026-08-14_ente-e2ee-cloud-steal.md (K281)"
 ---

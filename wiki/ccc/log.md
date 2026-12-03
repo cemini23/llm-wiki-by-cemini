@@ -3606,3 +3606,111 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - `sources/newsletter-rss-pragmatic-engineer-2026-12-02-how-ramp-builds-with-ai.md` — **new**. CTO merges 100–300 PRs a month. Flex tiers of OpenAI and Anthropic near half price off peak. Spend is long-tailed: Luna about 50x cheaper at task level than Astra. Review depth trades against tokens; tens of thousands of dollars for one PR is possible. Fine-tuning stopped: repeat work, too many changes, out-of-distribution repair prompts. No engineering-manager role; reviews weigh business impact.
 - `entities/tools/ramp-ai-infra.md`, `concepts/agent-code-review-economics.md`, `concepts/budget-aware-multi-agent-routing.md`, `concepts/operator-model-selection.md` — **updated** backlinks.
 - Routing: `/route` lane failover — flex-tier and long-tail data are direct cost inputs; a cheap classifier can carry a step a frontier model was doing. Brief candidate.
+
+## [2026-12-03] ingest | eval v10.14 URL 1 — Nutlope/hallmark
+
+- `sources/eval-v1014-url-01-hallmark.md` — **new**. Anti-AI-slop design skill for Claude Code, Cursor, Codex, and OpenCode. 50 material themes, Floor/Reflex/Finish check gates, fresh-context subagent review, `install-hook.mjs` edit-time hook, and 755 Wikimedia photo references. MIT code, 4.2/10 Repowise code health.
+- `concepts/agent-skills-taxonomy.md` — **updated** backlink.
+- Routing: CCC wiki primary; the CC BY-SA `photos.json` warning blocks any FlavorOrigins asset reuse. v10.14 Context; v10.15 Track B stays Context. Wiki-only, no brief.
+
+## [2026-12-03] ingest | eval v10.14 URL 2 — google-labs-code/design.md
+
+- `sources/eval-v1014-url-02-design-md.md` — **new**. TypeScript spec and CLI for `DESIGN.md`, a structured Markdown design-system file for coding agents. Apache-2.0, 29,356 stars, 285 open issues.
+- `concepts/agent-skills-taxonomy.md` — **updated** backlink.
+- Routing: CCC wiki primary. v10.14 Context; v10.15 Track B overrides to HARNESS_EXTRACT on the strength of the portable schema. Tracked in `briefs/workstation-harness-queue.md`. Queue-only, no brief.
+
+## [2026-12-03] ingest | eval v10.14 URL 3 — pbakaus/impeccable
+
+- `sources/eval-v1014-url-03-impeccable.md` — **new**. 23-command design vocabulary (plus deprecated `craft`) and a zero-LLM `impeccable detect` detector with 62 rules and `--sarif`/`--github`/`--json` output. Apache-2.0, about 121k stars.
+- `concepts/agent-skills-taxonomy.md` — **updated** backlink.
+- Routing: CCC wiki primary; secondary SEO note on static a11y and heading rules. Plugin and hooks stay blocked (3.2–3.3/10 code health, network flags). v10.14 Context; v10.15 Track B stays Context. Wiki-only.
+
+## [2026-12-03] ingest | eval v10.14 URL 4 — nextlevelbuilder/ui-ux-pro-max-skill
+
+- `sources/eval-v1014-url-04-ui-ux-pro-max-skill.md` — **new**. Local Python BM25 engine over CSV tables — 79 styles (50 active), 192 palettes, 74 font pairings, 119 UX guidelines, 25 chart types, 22 stacks — with `SKILL.md` templates for 18+ assistants. MIT basic repo, paid Enterprise tier.
+- `concepts/agent-skills-taxonomy.md` — **updated** backlink.
+- Routing: CCC wiki primary. v10.14 Context; v10.15 Track B stays Context. Wiki-only.
+
+## [2026-12-03] ingest | eval v10.14 URL 5 — firecrawl/open-lovable
+
+- `sources/eval-v1014-url-05-open-lovable.md` — **new**. Firecrawl plus E2B demo that clones a target URL into a React frontend. MIT wrapper, AGPL-3.0 upstream scraper, mandatory cloud keys.
+- `sources/eval-v1014-url-14-gemini-md.md` — **updated** backlink.
+- Routing: none. Pass on cloud lock, copyleft upstream, and copyright exposure. Recorded in Dead Ends. v10.14 Pass; v10.15 Track B stays Pass.
+
+## [2026-12-03] ingest | eval v10.14 URL 6 — johannesjo/parallel-code
+
+- `sources/eval-v1014-url-06-parallel-code.md` — **new**. Desktop app that runs Claude Code, Codex, Copilot, OpenCode, Gemini CLI, and Antigravity in isolated git worktrees with symlinked `node_modules`, diff review comments, and QR-code mobile monitoring over Tailscale. MIT, about 1.1k stars.
+- `concepts/budget-aware-multi-agent-routing.md`, `concepts/agent-harness-tooling-2026-11.md` — **updated** backlinks.
+- Routing: CCC wiki primary. v10.14 Context; v10.15 Track B overrides to HARNESS_WATCH. Two cautions recorded: passing is not shippable, and MultiVerse shows multi-agent coordination can score lower than a single agent. Tracked in `briefs/workstation-harness-queue.md`.
+
+## [2026-12-03] ingest | eval v10.14 URL 8 — itsthecsguy/ratchet
+
+- `sources/eval-v1014-url-08-ratchet.md` — **new**. Rust CLI and hook runtime that compiles `CLAUDE.md`, `AGENTS.md`, and `SKILL.md` into deterministic lint, tool-call, and stop checks. 155 stars, created Nov 28, 2026, SPDX license NOT FOUND.
+- `@cybersecurity-wiki/concepts/contextual-authorization-agent-benchmark.md`, `concepts/agent-harness-tooling-2026-11.md` — **updated** backlinks.
+- Routing: CCC wiki primary. v10.14 Context; v10.15 Track B overrides to HARNESS_WATCH. Prose policy becomes an executable check — the same property SudoBench measures. Tracked in `briefs/workstation-harness-queue.md`.
+
+## [2026-12-03] ingest | eval v10.14 URL 9 — jingyaogong/minimind
+
+- `sources/eval-v1014-url-09-minimind.md` — **new**. Pure-PyTorch educational pipeline: about 64M dense and 0.2B MoE models trained from scratch, covering tokenizer, pretraining, SFT, LoRA, DPO, PPO/GRPO/CISPO, Agentic RL, distillation, YaRN, and export. Apache-2.0, 74,260 stars.
+- `@cybersecurity-wiki/concepts/local-abliterated-llm-pentest-stack.md` — **updated** backlink.
+- Routing: CCC wiki primary; secondary Cybersec reference for pure-PyTorch DPO and GRPO code. v10.14 Context; v10.15 Track B stays Context. Wiki-only.
+
+## [2026-12-03] ingest | eval v10.14 URL 10 — langchain-ai/open_deep_research
+
+- `sources/eval-v1014-url-10-open-deep-research.md` — **new**. Repository fetch blocked; no primary or secondary metadata. Content, stars, license, and issues all NOT FOUND.
+- `concepts/autosci-memory-centric-research-agents.md` — **updated** backlink.
+- Routing: CCC wiki primary; possible OSINT note once verified. v10.14 Context with NEEDS VERIFICATION retained; v10.15 Track B stays Context. No fabricated metric. Wiki-only.
+
+## [2026-12-03] ingest | eval v10.14 URL 11 — Jane Street socratic-tutor
+
+- `sources/eval-v1014-url-11-socratic-tutor.md` — **new**. Host-agnostic `SKILL.md` Socratic protocol: intent guard, 4–10 subskill decomposition, 3–5 question diagnostic, 0–5 mastery map with ASCII bars, one-question maieutic loop, spaced-review demotion, and portable save state. MIT, 14.8k stars.
+- `concepts/agent-skills-taxonomy.md` — **updated** backlink. Forward link to `@osint-wiki/concepts/atlas-engine.md` only; the OSINT page is outside this run's edit scope.
+- Routing: CCC wiki primary, product-routed to FlavorOrigins (`Projects/Atlas101`). v10.14 Extract; v10.15 Track B stays Extract. Brief action MERGE_INTO_PROJECT_ROLLUP; no wiki-side brief written.
+
+## [2026-12-03] ingest | eval v10.14 URL 12 — erkamyaman/unslop-anything
+
+- `sources/eval-v1014-url-12-unslop-anything.md` — **new**. Coding-agent UI review skill with a static detector, four style presets, and a review taxonomy the author states came from 5M app-store reviews. MIT, 2,389 stars, 174 open issues.
+- `concepts/agent-skills-taxonomy.md` — **updated** backlink.
+- Routing: CCC wiki primary. v10.14 Context; v10.15 Track B stays Context. Author states no testing in Safari, Firefox, mobile devices, or screen readers. Wiki-only.
+
+## [2026-12-03] ingest | eval v10.14 URL 14 — GEMINI.md Google Doc
+
+- `sources/eval-v1014-url-14-gemini-md.md` — **new**. Public Google Doc with a `GEMINI.md` scaffolding prompt for Antigravity. Body retrieval blocked; an informal post calls it about 12 months behind. License NOT FOUND.
+- `sources/eval-v1014-url-05-open-lovable.md` — **updated** backlink.
+- Routing: none. Pass on inaccessible body, unverified provenance, and the Gate #3 bar on Antigravity. Recorded in Dead Ends. v10.14 Pass; v10.15 Track B stays Pass.
+
+## [2026-12-03] ingest | eval v10.14 URL 15 — run-llama/llama_index
+
+- `sources/eval-v1014-url-15-llama-index.md` — **new**. MIT document-ingestion and RAG framework with 300+ integrations, beside the cloud LlamaParse service and the Apache-2.0 Rust `liteparse` parser (13,590 stars). 53,115 stars, 465 open issues.
+- `concepts/multi-agent-framework-landscape-2026-11.md` — **updated** backlink.
+- Routing: CCC wiki primary; minor OSINT pointer for archival document parsing. v10.14 Context; v10.15 Track B stays Context. Keep the `liteparse` pointer. Wiki-only.
+
+## [2026-12-03] ingest | eval v10.14 URL 16 — deepset-ai/haystack
+
+- `sources/eval-v1014-url-16-haystack.md` — **new**. Python framework for explicit, typed, testable DAG pipelines for RAG, hybrid search, and agents. v3.5.0 on Nov 10, 2026, 27,120 stars, SPDX license NOT FOUND.
+- `concepts/multi-agent-framework-landscape-2026-11.md` — **updated** backlink.
+- Routing: CCC wiki primary. v10.14 Context; v10.15 Track B stays Context. Wiki-only.
+
+## [2026-12-03] ingest | eval v10.14 URL 17 — langgenius/dify
+
+- `sources/eval-v1014-url-17-dify.md` — **new**. Visual-canvas LLM app, RAG, and LLMOps platform: Flask API, Next.js UI, Go `sandbox`/`local_sandbox`, 23+ vector connectors, OpenDAL storage. 158,819 stars.
+- `concepts/multi-agent-framework-landscape-2026-11.md` — **updated** backlink.
+- Routing: CCC wiki primary. v10.14 Context; v10.15 Track B stays Context. The Dify Open Source License is modified Apache-2.0 with extra commercial conditions — non-permissive, so vendor-in is blocked under Gate #4. Wiki-only.
+
+## [2026-12-03] ingest | eval v10.14 URL 18 — huggingface/smolagents
+
+- `sources/eval-v1014-url-18-smolagents.md` — **new**. No direct repository content and no secondary summary retrieved. Content, stars, license, and issues all NOT FOUND.
+- `concepts/multi-agent-framework-landscape-2026-11.md` — **updated** backlink.
+- Routing: CCC wiki primary. v10.14 Context with NEEDS VERIFICATION retained; v10.15 Track B stays Context. No fabricated capability. Wiki-only.
+
+## [2026-12-03] ingest | eval v10.14 URL 19 — JuliusBrussee/caveman
+
+- `sources/eval-v1014-url-19-caveman.md` — **new**. Go `trim-2` proxy, JS/TS CLI and Chrome a11y-snapshot MCP, Python/Shell integrations, plus the absorbed `cavemem` FTS5 and vector memory. Apache-2.0, about 125k stars. Vendor: 42.9% cheaper sessions, 21% lower Terminal-Bench 4 cost, 121 vs 15,704 tokens on a 200-row a11y table.
+- `sources/arxiv-2611.37957-multiverse-trustworthy-tool-use-benchmark.md`, `entities/tools/caveman.md`, `concepts/agent-harness-tooling-2026-11.md` — **updated** backlinks.
+- Routing: CCC wiki primary; secondary Cybersec note on lossless tool-output folding and compressed a11y snapshots. v10.14 Context; v10.15 Track B overrides to HARNESS_PILOT. Cost compression does not solve guardrail gaps. Tracked in `briefs/workstation-harness-queue.md`.
+
+## [2026-12-03] ingest | eval v10.14 URL 20 — microsoft/autogen
+
+- `sources/eval-v1014-url-20-autogen.md` — **new**. Python multi-agent framework (`autogen-agentchat`) with Magentic-One's five-agent team and AutoGenBench, an isolated repeatable evaluation harness. Stars and SPDX license NOT FOUND; the Magentic-One paper is CC BY 4.0.
+- `concepts/multi-agent-framework-landscape-2026-11.md` — **updated** backlink.
+- Routing: CCC wiki primary; secondary Cybersec note on the AutoGenBench isolated evaluation pattern. v10.14 Context; v10.15 Track B stays Context. Wiki-only.

@@ -5,9 +5,10 @@ tags: [tool, skill, token-economics, adopt-tier, k142]
 keywords: [caveman, output compression, token savings, Claude Code, Codex]
 related:
   - concepts/unhomed-pages-index.md
+  - sources/eval-v1014-url-19-caveman.md
 maturity: draft
 created: 2026-07-03
-updated: 2026-07-03
+updated: 2026-12-03
 ---
 
 ## Relations

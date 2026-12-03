@@ -7,6 +7,7 @@ related:
   - concepts/agent-least-privilege-tool-selection.md
   - concepts/intent-governed-tool-authorization.md
   - concepts/indirect-prompt-injection-boundary.md
+  - "@ccc-wiki/sources/eval-v1014-url-08-ratchet.md"
 maturity: draft
 updated: 2026-12-03
 ---

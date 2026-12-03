@@ -18,6 +18,8 @@ related:
   - entities/tools/ramp-ai-infra.md
   - sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md
   - sources/newsletter-rss-latent-space-2026-11-30-ainews-situational-awareness-2-years-in-to-the-d.md
+  - sources/eval-v1014-url-06-parallel-code.md
+  - briefs/workstation-harness-queue.md
 updated: 2026-12-03
 maturity: draft
 ---

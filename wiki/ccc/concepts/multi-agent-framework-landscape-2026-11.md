@@ -6,7 +6,12 @@ related:
   - "@osint-wiki/concepts/agent-link-evaluation-gates-v1013.md"
   - "@osint-wiki/entities/tools/letta-memgpt.md"
   - concepts/subagent-orchestration.md
-updated: 2026-11-26
+  - sources/eval-v1014-url-15-llama-index.md
+  - sources/eval-v1014-url-16-haystack.md
+  - sources/eval-v1014-url-17-dify.md
+  - sources/eval-v1014-url-18-smolagents.md
+  - sources/eval-v1014-url-20-autogen.md
+updated: 2026-12-03
 maturity: draft
 ---
 

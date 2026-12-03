@@ -119,7 +119,7 @@ It is a clean example of a domain-agnostic product with typed primitives and lic
 ### Verified build state (2026-11-26)
 
 - 313 tile features: 285 statutory, 18 cultural regions, 10 generic. 261 statutory features are EU spirit GIs, plus 7 country ring fallbacks and 17 feature references. The EU register total is 265.
-- 300 expressions, 112 cocktails, 35 timeline milestones.
+- ~~300 expressions, 112 cocktails, 35 timeline milestones.~~ **Superseded 2026-12-03:** the build data now holds **709 expressions and 252 cocktails**, with 35 timeline milestones unchanged. Counted from `cartridges/spirits/data/` at `bb4b3e9`. The 300/112 figures were the 2026-11-26 snapshot. See the reconciliation section below.
 - 160 pilot URLs across 5 segmented sitemaps; all 160 returned HTTP 200 with a trailing-slash canonical. The static build has 588 routes; 429 remain `noindex`.
 - 15 accuracy guardrails in `packages/data-validator/tests/accuracy.test.ts`; 15 tests present.
 - Legal layer: 643 clause records (581 unique verbatim quotes) in a 32.7 KB Brotli shard, from 162 of 165 specification PDFs.
@@ -173,19 +173,30 @@ The Flavor Origins publication Outlier Weekly stated on 2026-12-01 that the thre
 
 **874 is a combined three-cartridge total, not a per-cartridge figure.** Record it as a total only.
 
-The article conflicts with numbers already on this page. Both are recorded here; neither is deleted.
+**Reconciled against the live build on 2026-12-03.** The article is right and this page was stale. Counted directly from `~/Projects/Atlas101/cartridges/*/data/`:
 
-| Item | This page records | Outlier Weekly states | Status |
+| Cartridge | Expressions in build data | Blends | Cocktails |
 |---|---|---|---|
-| Spirits expressions | 300 (verified 2026-11-26 build) | 709 | Conflict |
-| Spirits cocktails | 112 (verified build); canon 242 | 252 | Conflict |
-| Spirits sitemap URLs | 588 routes, 429 noindex | 300 URLs across 7 sitemaps | Conflict |
-| Spice expressions | 65; 30 verified, 35 PENDING_SOURCING | 65; 26 CORPUS_VERIFIED, 39 PARTIAL_VERIFIED | Partial conflict |
-| Coffee and tea expressions | 60, rising to 100 after the 40 net-new backfill | 100 | Consistent with backfill |
+| Spirits | **709** | — | **252** |
+| Spice and Chili | **65** | 35 | — |
+| Coffee and Tea | **100** | 30 | — |
+| **Total** | **874** | | |
 
-The spirits gap is the largest. The wiki records 300 in the verified build, a projection of about 413 from the 11-29 pack, and the 12-03 pack adds 170 more. None of those pathways reaches 709. The article does not show what the 709 contains. The most likely reading is that 709 counts the internal "Extended Registry" rather than the live, indexable catalogue, because the same article says "the sitemap stays at 300 URLs across 7 sitemaps while the Extended Registry grows". That reading is a hypothesis, not a verified fact. `[NEEDS VERIFICATION 2026-12-03]`
+`709 + 65 + 100 = 874` exactly. Nothing is missing and nothing is duplicated.
 
-**Do not overwrite the per-cartridge numbers with 874 or 709.** The reconciliation needs the 300-expression build export and the Extended Registry count, neither of which is in the wiki. `[OPEN QUESTION 2026-12-03]`
+**The earlier "conflict" was a denominator problem, not an error.** 874 and 709 count **catalogue rows**. The 300 figure this page recorded counted **published URLs** from the 2026-11-26 snapshot. Both are true statements about different things, and neither page said which.
+
+**What is actually published.** The built sitemaps hold **307 URLs across 8 sitemaps**, not 300 across 7. Spirits accounts for 134 of them: 47 style pages, 56 region pages, 31 cocktail pages. So a 709-row catalogue is served through a few hundred pages — the expressions are data behind region and style pages, not one page each.
+
+**Cocktails have three different, all-valid numbers.** 252 in the build data, 242 in the verified canon dataset, and 112 in the stale 11-26 snapshot. Quote 252 as the build figure and 242 only as the canon dataset. The 10-row difference between canon and build is unexplained and small.
+
+**Corrections applied:**
+- The verified build state above still says 300 expressions and 112 cocktails. That is a **2026-11-26 snapshot** and is now out of date. Current is 709 and 252.
+- **The embargo on quoting 874 and 709 is lifted** — the build confirms both.
+
+**Still to fix, in the published post rather than here.** "874 expressions" reads as 874 pages to a reader who does not know the architecture. The post should say the 874 are catalogue entries across three cartridges and that about 307 are published as pages today. That is a wording fix, not a data error.
+
+`[CONFIRMED]` — counted from the build files at `bb4b3e9`, 2026-12-03.
 
 ### Open questions
 

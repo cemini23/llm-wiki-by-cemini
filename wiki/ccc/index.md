@@ -793,6 +793,24 @@ Content-oriented catalog of every page in this wiki. Update on every new page or
 
 | Page | Maturity | Summary |
 |------|----------|---------|
+| [`eval-v1014-url-01-hallmark`](sources/eval-v1014-url-01-hallmark.md) | draft | Anti-AI-slop design skill — 50 themes, Floor/Reflex/Finish gates; CC BY-SA `photos.json` warning |
+| [`eval-v1014-url-02-design-md`](sources/eval-v1014-url-02-design-md.md) | draft | DESIGN.md spec plus CLI for agent-readable design tokens; HARNESS_EXTRACT (v10.15) |
+| [`eval-v1014-url-03-impeccable`](sources/eval-v1014-url-03-impeccable.md) | draft | 23-command design vocabulary; 62-rule zero-LLM `detect`; hooks blocked, 3.2/10 code health |
+| [`eval-v1014-url-04-ui-ux-pro-max-skill`](sources/eval-v1014-url-04-ui-ux-pro-max-skill.md) | draft | Local BM25 over CSV tables — 79 styles, 192 palettes, 18+ assistant templates |
+| [`eval-v1014-url-05-open-lovable`](sources/eval-v1014-url-05-open-lovable.md) | draft | Cloud-locked Firecrawl/E2B React site-clone demo; Pass, Dead End |
+| [`eval-v1014-url-06-parallel-code`](sources/eval-v1014-url-06-parallel-code.md) | draft | git-worktree desktop orchestrator for CLI agents; HARNESS_WATCH, Passing≠shippable |
+| [`eval-v1014-url-08-ratchet`](sources/eval-v1014-url-08-ratchet.md) | draft | Compiles CLAUDE.md/SKILL.md into Rust lint and stop checks; HARNESS_WATCH, license unverified |
+| [`eval-v1014-url-09-minimind`](sources/eval-v1014-url-09-minimind.md) | draft | 64M pure-PyTorch LLM; dependency-free LoRA, DPO, GRPO/CISPO reference |
+| [`eval-v1014-url-10-open-deep-research`](sources/eval-v1014-url-10-open-deep-research.md) | draft | Fetch blocked, no metadata retrieved; Context with NEEDS VERIFICATION |
+| [`eval-v1014-url-11-socratic-tutor`](sources/eval-v1014-url-11-socratic-tutor.md) | draft | MIT Socratic mastery state machine; Extract, product-routed to FlavorOrigins |
+| [`eval-v1014-url-12-unslop-anything`](sources/eval-v1014-url-12-unslop-anything.md) | draft | App UI review skill; error and empty-state checklist, untested cross-browser |
+| [`eval-v1014-url-14-gemini-md`](sources/eval-v1014-url-14-gemini-md.md) | draft | Inaccessible Antigravity scaffolding doc, reported stale; Pass, Dead End |
+| [`eval-v1014-url-15-llama-index`](sources/eval-v1014-url-15-llama-index.md) | draft | RAG framework reference; keep the Apache-2.0 Rust `liteparse` pointer |
+| [`eval-v1014-url-16-haystack`](sources/eval-v1014-url-16-haystack.md) | draft | Typed, testable RAG DAG pipeline reference; SPDX license unverified |
+| [`eval-v1014-url-17-dify`](sources/eval-v1014-url-17-dify.md) | draft | Visual LLMOps platform; modified Apache-2.0 blocks vendor-in under Gate #4 |
+| [`eval-v1014-url-18-smolagents`](sources/eval-v1014-url-18-smolagents.md) | draft | No metadata retrieved; Context with NEEDS VERIFICATION |
+| [`eval-v1014-url-19-caveman`](sources/eval-v1014-url-19-caveman.md) | draft | Token compression proxy and memory suite; HARNESS_PILOT, folding beats terse prose |
+| [`eval-v1014-url-20-autogen`](sources/eval-v1014-url-20-autogen.md) | draft | Multi-agent framework; keep the AutoGenBench isolated evaluation pattern |
 | [`arxiv-2611.37528-coding-agents-are-zero-shot-coordinators`](sources/arxiv-2611.37528-coding-agents-are-zero-shot-coordinators.md) | draft | Coding agent plus self-play loop beats MARL baselines on ZSC; conventions in natural language |
 | [`arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation`](sources/arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation.md) | draft | ChipArc — deterministic controller, verifier-gated shared memory, replayable audit trail (imec) |
 | [`arxiv-2611.37759-human-steered-recursive-improvement`](sources/arxiv-2611.37759-human-steered-recursive-improvement.md) | draft | PRAXIST-RA — month-long campaign, proxy correlation 0.24 → 0.8, few messages a day suffice |

@@ -14,9 +14,15 @@ related:
   - concepts/agent-skills-progressive-disclosure.md
   - sources/arxiv-agent-skills-architecture-security-2602.12430.md
   - entities/tools/scienceaix-agentskills.md
+  - sources/eval-v1014-url-01-hallmark.md
+  - sources/eval-v1014-url-02-design-md.md
+  - sources/eval-v1014-url-03-impeccable.md
+  - sources/eval-v1014-url-04-ui-ux-pro-max-skill.md
+  - sources/eval-v1014-url-11-socratic-tutor.md
+  - sources/eval-v1014-url-12-unslop-anything.md
 maturity: draft
 created: 2026-06-02
-updated: 2026-06-04
+updated: 2026-12-03
 ---
 
 ## Relations

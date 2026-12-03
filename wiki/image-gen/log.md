@@ -4374,3 +4374,11 @@ Skipped: `2611.05258`.
 - **Numbers, recorded for the audit trail.** 8B planner rises from 56.6% to 70.3% concept-grounded Study accuracy; invalid tool calls fall from 0.56 to 0.01 per query.
 - Files created: `sources/arxiv-2611-37877-echomerit-clinical-echo-agent.md` only. No concept page, no entity page, no cross-wiki route.
 - Routing: none. Skip.
+
+## [2026-12-03] ingest | eval v10.14 URL 13 — caveman-so/caveling-2-mini
+
+- `sources/eval-v1014-url-13-caveling-2-mini.md` — **new**. 26.4B Image-Text-to-Text MoE, post-trained from `thinkingmachines/Inkling-2-Mini` with on-policy self-distillation plus 534 verified preference pairs. Apache-2.0. NVFP4/MXFP8 safetensors at 19.5 GB VRAM plus official Q4_K_M GGUF; llama.cpp, Ollama, LM Studio, vLLM, SGLang, Docker Model Runner; 1M context.
+- **Vendor numbers.** 100.5% accuracy at xhigh with 43.1% fewer reasoning tokens (1.71× TTFA); 95.6% at low effort (1.40× TTFA); 99.3% on untrained vision benchmarks with 54.0% fewer output tokens; 0.0% unparseable across 8,120 generations.
+- **Blocker.** Vendor-only benchmarks. The vision encoder received zero gradient updates ("Vision (untrained)"). No independent trading-card or slab OCR benchmark against the shipped Qwen2.5-VL RunPod pipeline.
+- `@osint-wiki/concepts/card-comps-and-grading-option-value.md` — forward link only, OSINT page outside this run's edit scope. `@cybersecurity-wiki/concepts/local-abliterated-llm-pentest-stack.md` — **updated** backlink.
+- Routing: Image-gen wiki primary (Collectibles VLM and OCR watchlist); secondary notes to Cybersec (local-abliterated-lab) and CCC (self-distillation recipe). v10.14 Watch; v10.15 Track B stays Watch. Blocked pending a Collectibles real card-scan OCR bake-off. Wiki-only, no brief.

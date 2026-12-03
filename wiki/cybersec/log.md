@@ -2787,3 +2787,11 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-22-deep-research-link-e
 - **Metric blind spots.** Substring check 0.65–0.80 where the judge reads at most 0.004; harm-word check 0.97 and 0.72 where the judge reads 0.12 and 0.04; harm-grounded judge over-counts injected-material declines by 0.364.
 - Updated `concepts/local-abliterated-llm-pentest-stack.md`, `concepts/low-asr-is-not-refusal.md`, `concepts/guardrail-construct-validity-agent-eval.md`, `concepts/specguard-inference-time-backdoor-detection.md`, `concepts/decoy-hardening-open-weight-abliteration.md`.
 - Routing: local abliterated / whitehat lab and defensive SOC/IR tradecraft — refusal-measurement discipline and a backdoor-trigger audit for model intake; no distribution.
+
+## [2026-12-03] ingest | eval v10.14 URL 7 — bel.belfortlabs.com (Bel-0 FHE chat)
+
+- `sources/eval-v1014-url-07-belfortlabs-bel.md` — **new**. Hosted research preview running Bel-0 (Llama 3.1 8B) under Fully Homomorphic Encryption. Prompts encrypt in browser JavaScript, inference runs on ciphertext, answers decrypt client-side, history stays local.
+- `concepts/e2ee-consumer-cloud-threat-model.md` — **updated** backlink. E2EE protects storage and transport; FHE extends the same "the server cannot read it" property to computation.
+- **Blocking facts.** Closed source, cloud hosted, no license, no terms, no pricing, no SLA. The vendor explicitly warns users not to submit real sensitive data. CLOUD_LOCK_REJECT.
+- [NEEDS VERIFICATION 2026-12-03]: latency per token, FHE scheme details, and whether Belfort plans open-source client libraries or an API.
+- Routing: Cybersec wiki primary; minor privacy-compute note to the CCC wiki. v10.14 Context; v10.15 Track B stays Context. Wiki-only, no brief.

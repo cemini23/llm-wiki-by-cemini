@@ -8,6 +8,10 @@ Format: each row is `[title](path) — one-line summary — tags`. A ⚠ marker 
 
 ## Sources
 
+### Ingest 2026-12-03 — v10.14 eval wave (1 model)
+
+- [Caveling-2-Mini (caveman-so)](sources/eval-v1014-url-13-caveling-2-mini.md) — 26.4B Image-Text-to-Text MoE, Apache-2.0, 19.5 GB VRAM plus Q4_K_M GGUF. Vendor reports 54.0% fewer vision output tokens and 1.71× TTFA at xhigh. Watch: untrained vision encoder, no independent trading-card OCR benchmark against Qwen2.5-VL. — `model, vlm, ocr, moe, collectibles, watch`
+
 ### K293 ingest (2026-10-20)
 
 - [k293-image-gen-wave](concepts/k293-image-gen-wave.md) — OpenVLHarness hub — `k293, harness`

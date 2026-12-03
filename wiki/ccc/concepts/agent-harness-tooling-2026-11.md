@@ -5,7 +5,10 @@ related:
   - "@osint-wiki/sources/2026-11-22-deep-research-link-eval-abliterated-harness.md"
   - "@osint-wiki/concepts/agent-link-evaluation-gates-v1013.md"
   - concepts/repeated-correction-mining.md
-updated: 2026-11-22
+  - sources/eval-v1014-url-06-parallel-code.md
+  - sources/eval-v1014-url-08-ratchet.md
+  - sources/eval-v1014-url-19-caveman.md
+updated: 2026-12-03
 maturity: draft
 ---
 
