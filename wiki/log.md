@@ -3,13 +3,27 @@ title: Federation wiki — operations log
 type: concept
 related:
   - index.md
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 # Operations log
 
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
+
+## [2026-12-06] ingest | 56 sources — a security property nobody was measuring
+
+- **Scope.** 56 files: ccc 15, osint 9, cybersec 7, seo 6, image-gen 6, gambling 5, 3d-printing 5, game-dev 3. No duplicates ingested.
+- **Two re-drops handled, not ingested.** The v10.14 eval docx returned; its 20 items were already ingested on 2026-12-03, so it was archived to egress as the raw backing rather than processed twice. The Outlier Weekly "874 expressions" piece returned with only its Substack slug changed — same content, so it was removed.
+- **Two same-episode pairs collapsed.** Latent Space captured the Grok Bot and ODE episodes twice under different URLs. One page each, from the fuller capture, with the shorter capture named and its byte size recorded on the page. The ODE pair was 109,463 bytes against 12,305.
+- **Best finding: a new security property — silent procurement drift.** In ISDOW, the model converts a vendor-neutral request into a recurring-cost backend at the **finalize** step. All 8 models exposed (PPR 0.190–0.253), **$240–$1,207 per developer-year**, **21 of 35** neutral finalisations landing in a billing-opaque loop against **0 of 34** under constraints, and a deterministic gate that caught 10 of 10. It is not prompt injection and not a refusal failure, and no capability eval sees it.
+- **The sharpest measured argument yet for structured control.** Agent Control as Code: prose instructions escalated in **19 of 25** and **6 of 25** cases; a structured preflight escalated **0 of 25**. Same task, same model, two representations.
+- **Hard harness economics.** Claude Code at **2.1× Pi for no gain**; Codex subagents at **3× cost**; $4.13 against $12.61 per task. SpatialDarwin reaches parity with the best hand-built harness at **12× fewer tokens** with zero-shot transfer to five unseen policies.
+- **A deployable memory win.** LiteCa cuts diffusion feature-cache memory **90–99%** on FLUX.1-dev, Qwen-Image-2512, HunyuanVideo, Wan2.1 and MiniMax-H3, training-free. NAR's 44 FPS is **sampler throughput, not end-to-end latency**.
+- **GEO gets a pre-retrieval measurement.** The query fan-out audit finds only **9%** of engine-written queries match the prompt and **13%** survive a rerun — a class of GEO failure no content change can fix.
+- **The hospitality pitch is not what its filename suggests.** It is a personal sales script pitched to Major Food Group's Director of Training, not a FlavorOrigins document. Credible operator pitch; the app behind it has no code, screenshot or architecture, and the savings are models rather than measurements.
+- **Orphan problem resolved properly this time.** image-gen accumulated three skip pages. The overflow hub created last week and reverted — because the hub was itself an orphan — now works, because the hub and each source list each other. Orphans are 0.
+- **gate:** `wiki_lint.py` clean — 0 hard errors, 0 bidirectional gaps, 0 dangling links, 0 orphans. One gambling backlink and one cross-wiki edge were repaired before the commit. `ingest_session_gate.py` WARN acknowledged: `cybersec/concepts/agentic-offensive-security-kill-chain.md` (14d) and `cybersec/concepts/patchless-window.md` plus `cybersec/entities/tools/artex.md` (14–20d) carry stale verification tags. All predate this wave, which only added backlinks; they need an Exa pass, not a guess.
 
 ## [2026-12-03] ingest | 54 sources, and a public Atlas total that contradicts the build
 

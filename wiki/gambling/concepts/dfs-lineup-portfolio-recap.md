@@ -8,7 +8,8 @@ related:
   - sources/operator-thanksgiving-dfs-grade-2026-11-27.md
   - sources/operator-fd-lineups-2026-11-26.md
   - sources/operator-fd-lineups-2026-11-29.md
-updated: 2026-11-29
+  - sources/operator-week12-recap-2026-12-06.md
+updated: 2026-12-06
 maturity: draft
 ---
 

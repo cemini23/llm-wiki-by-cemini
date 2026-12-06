@@ -10,7 +10,10 @@ related:
   - entities/models/wan-2-2.md
   - sources/arxiv-2611-34912-livevae-streaming-video-vae.md
   - concepts/streaming-vae-causal-window-attention.md
-updated: 2026-11-29
+  - sources/arxiv-2612-04334-native-autoregressive-few-step-video-diffusion.md
+  - concepts/native-autoregressive-video-pretraining.md
+  - entities/models/nar-video.md
+updated: 2026-12-06
 maturity: draft
 ---
 

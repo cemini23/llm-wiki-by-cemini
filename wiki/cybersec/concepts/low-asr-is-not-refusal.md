@@ -2,6 +2,8 @@
 title: Low ASR is not a refusal
 type: concept
 related:
+  - concepts/sparse-locality-aware-safety-editing.md
+  - sources/arxiv-slae-sparse-locality-aware-editing-2612.05336.md
   - concepts/k293-cybersec-wave.md
   - sources/arxiv-2610-23254-ignored-not-refused.md
   - sources/arxiv-2610-26595-jailbreak-asr-evaluator-sensitivity.md
@@ -20,7 +22,7 @@ related:
   - sources/arxiv-token-tells-steering-direction-2611.36832.md
   - concepts/steering-direction-dependence-prompt-slots.md
 maturity: draft
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 ## Raw Concept

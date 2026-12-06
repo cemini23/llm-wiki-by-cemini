@@ -11993,3 +11993,68 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - Attack path: fake recruiter interviews, Zoom-update Trojan, lateral movement, AI-assisted source review, falsified signing via EIP-7702. Roughly half of SAFU and half of the futures insurance fund used. Proposal for an aviation-style disclosure and security alliance.
 - `concepts/crypto-incident-disclosure-and-security-alliance.md` and `entities/data-sources/binance.md` — **updated**.
 - Routing: GuruWatcher candidate on crypto-infrastructure risk and the alliance proposal. Wiki-only otherwise.
+
+## [2026-12-06] ingest | Luxury hospitality NRO training pitch
+
+- `sources/luxury-hospitality-nro-training-pitch-2026-12-06.md` — **new** (DOCX, 4.99 MB).
+- Not a FlavorOrigins study pack. It is a personal sales brief for an NRO training app, pitched to Major Food Group's Director of Training by a newly hired Captain at Ristorante Caruso. Three ask levels, a 60-second demo script, seven compliance export fields.
+- Market research is real and cited: Home of Training, Opus, Wisetail, 7shifts, Harri, 1Huddle pricing; California SB 68 (effective 1 July 2026, 20+ locations, nine allergens); Raglan Road litigation.
+- The app is asserted, never shown. Savings are models, not measurements. Verdict recorded: credible operator pitch, not a monetization proposal.
+- `concepts/hospitality-nro-training-software.md` — **new**.
+- Routing: wiki-only. Not Atlas material; the only overlap with the Atlas line is the FSRS study-pack idea. Nothing to route to Atto, GuruWatcher, Basgiath, CeminiDFS, CeminiParlays, XSP or the PM/Kalshi retail bot.
+
+## [2026-12-06] ingest | SABR explicit distributional representation (2611.40813)
+
+- `sources/arxiv-explicit-distributional-representation-sabr-2611.40813.md` — **new**.
+- SABR reduced to a one-dimensional explosive diffusion (Karatzas-Ruf). Exact law as a functional of two Brownian motions; Black-Scholes mixture for calls; Rao-Blackwellized Monte Carlo; explosion-time survival formulas in the uncorrelated case.
+- `concepts/sabr-explosive-diffusion-representation.md` — **new**. `concepts/options-derivatives.md` — **updated**.
+- Routing: XSP killer bot, as a pricer-path improvement to evaluate, not a signal. No production change without a benchmark first.
+
+## [2026-12-06] ingest | Exact finite superhedging on conditional return supports (2612.01659)
+
+- `sources/arxiv-exact-finite-superhedging-conditional-return-2612.01659.md` — **new**.
+- Finite-box return supports admit an exact endpoint tree; one position must cover every compatible box. Conditional supports cut capital 24.83 bp (bounded shorts) and 58.33 bp (no shorts), but raise losses outside the support on historical ETF paths.
+- `concepts/robust-superhedging-conditional-return-supports.md` — **new**. `concepts/options-derivatives.md` — **updated**.
+- Routing: PM/Kalshi retail bot and XSP killer bot. Design rule: report support capital and support-exit loss separately.
+
+## [2026-12-06] ingest | Geometric centering in generalized CRR trees (2612.02489)
+
+- `sources/arxiv-geometric-centering-gcrr-2612.02489.md` — **new**.
+- One parity-free condition `K^2 = S_low * S_high` centers the strike in even and odd trees. Exact phase-gap identity as a unit test; same-phase Richardson reaches O(n^-2); half-node convention restores O(n^-1) for digitals.
+- `concepts/gcrr-geometric-centering.md` — **new**. `concepts/options-derivatives.md` — **updated**.
+- Routing: XSP killer bot, as a lattice-refinement upgrade and a test harness. No signal.
+
+## [2026-12-06] ingest | Capital Flows — trade update teaser
+
+- `sources/substack-rss-capital-flows-2026-12-03-video---trade-update-macro-fomc-robotics-and-sem.md` — **new**.
+- Teaser only. Rates, China and equity rotations framing into FOMC. No levels, dates or positions.
+- `concepts/capital-flows-sofr-conviction-framework.md` — **updated**.
+- Routing: wiki-only. No GuruWatcher alert without a checkable claim.
+
+## [2026-12-06] ingest | Klement — the benefits of working from home
+
+- `sources/substack-rss-klement-2026-12-04-the-benefits-of-working-from-home.md` — **new**.
+- Aksoy et al. 2026: 38 countries; both partners able to work from home at least one day a week is associated with +0.32 lifetime children versus neither.
+- `concepts/remote-work-fertility-effect.md` — **new**.
+- Routing: wiki-only. One secondary account; `[TENTATIVE]` until the underlying paper is read.
+
+## [2026-12-06] ingest | Wu Blockchain — AI break risk triggers Bitcoin slump
+
+- `sources/substack-rss-wublock-2026-12-04-wublockchain-weekly-ai-break-risk-triggers-bitco.md` — **new**.
+- NSA warning after unpublished OpenAI and Anthropic cryptographic findings (RSA-2048 not broken). BTC -7.8 percent to $50,117; realized-price band $52,860, first touch since March 2023; $1.287bn long liquidations. California AG sues Kalshi.
+- `concepts/post-quantum-crypto-migration-2026.md` and `concepts/prediction-market-state-litigation-2026-11.md` — **updated**.
+- Routing: GuruWatcher on crypto-infrastructure and quantum-scare risk; PM/Kalshi retail bot on California venue availability as a correctness input.
+
+## [2026-12-06] ingest | Wu Blockchain — weekly project updates, post-quantum roadmaps
+
+- `sources/substack-rss-wublock-2026-12-05-weekly-project-updates-solana-sets-quantum-resis.md` — **new**.
+- Six venues publish PQ dates: Solana (mainnet assets by 31 March 2027), Ethereum (pq-devnet-2 on 8 December 2026), BNB Chain (testnet about January 2027), Polygon (devnet live), Sui (Q1-H1 2027), Google (2029). Chainlink drops 11 chains, Axelar proposes dropping 23.
+- `concepts/post-quantum-crypto-migration-2026.md` — **updated**.
+- Routing: GuruWatcher, as dated infrastructure risk. Wiki-only otherwise.
+
+## [2026-12-06] ingest | Wu Blockchain — Asia weekly top 10
+
+- `sources/substack-rss-wublock-2026-12-06-asias-weekly-top10-crypto-news-south-korea-fx-ac.md` — **new**.
+- South Korea amended FX Act effective 3 December: cross-border crypto transfers reported to the Bank of Korea next business day, without user consent, shared with tax, customs, FSS and FIU. Japan NRI-Canton RWA MOU and SBI crypto-backed loans in 2027. MAS rejects deposit-style crypto compensation.
+- `concepts/asia-tokenisation-and-exchange-policy-2026-11.md` — **updated**.
+- Routing: wiki-only. GuruWatcher watch candidate on Korea FX surveillance as a template for other jurisdictions.

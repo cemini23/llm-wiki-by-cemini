@@ -295,13 +295,14 @@ related:
   - sources/arxiv-2611-26617-one-prior-two-dynamics-latent-action.md
   - sources/arxiv-2611-34912-livevae-streaming-video-vae.md
   - concepts/streaming-vae-causal-window-attention.md
+  - entities/models/rover.md
 title: Wan 2.2 (Alibaba)
 type: entity
 tags: [model, video, dit, moe, wan, alibaba, eastern-vanguard, completely-uncensored-after-lora]
 keywords: [wan2.2, wan-2-2, alibaba, mixture-of-experts, dual-expert, snr-routing, 27b, 14b, 5b, ti2v, apache-2.0, abliterated-text-encoder, mq-lab, blink, theyurilover]
 maturity: draft
 created: 2026-05-07
-updated: 2026-11-29
+updated: 2026-12-06
 ---
 ## Relations
 

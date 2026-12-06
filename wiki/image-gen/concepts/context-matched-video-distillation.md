@@ -17,9 +17,11 @@ related:
   - sources/arxiv-2608-16585-squad-attention-distillation.md
   - sources/arxiv-2609-28923-virdm.md
   - entities/models/virdm.md
+  - sources/arxiv-2612-04334-native-autoregressive-few-step-video-diffusion.md
+  - concepts/native-autoregressive-video-pretraining.md
 maturity: draft
 created: 2026-08-14
-updated: 2026-09-25
+updated: 2026-12-06
 ---
 
 ## Relations

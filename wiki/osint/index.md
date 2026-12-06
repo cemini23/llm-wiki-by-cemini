@@ -5305,3 +5305,31 @@ New concepts:
 | [crypto-incident-disclosure-and-security-alliance](concepts/crypto-incident-disclosure-and-security-alliance.md) | Social-engineered attack path; aviation-style disclosure proposal. | draft |
 
 Updated concepts: [atlas-engine](concepts/atlas-engine.md) (170-expression GI pack, 874 total and the 300/413/709 conflict recorded, not resolved), [options-derivatives](concepts/options-derivatives.md), [option-surface-vs-stock-price](concepts/option-surface-vs-stock-price.md), [parlay-market-making](concepts/parlay-market-making.md), [post-quantum-crypto-migration-2026](concepts/post-quantum-crypto-migration-2026.md), [tokenized-us-equities-onchain-basis-trade](concepts/tokenized-us-equities-onchain-basis-trade.md), [capital-cycle-theory](concepts/capital-cycle-theory.md), [ai-industry-trends-2026](concepts/ai-industry-trends-2026.md), [capital-flows-sofr-conviction-framework](concepts/capital-flows-sofr-conviction-framework.md), [prediction-market-regulation-2026](concepts/prediction-market-regulation-2026.md), [prediction-market-venue-competition-2026](concepts/prediction-market-venue-competition-2026.md). Updated entities: [kalshi](entities/platforms/kalshi.md), [polymarket](entities/platforms/polymarket.md), [nvda](entities/tickers/nvda.md), [binance](entities/data-sources/binance.md).
+
+### Ingest 2026-12-06 (osint inbox wave, 9 sources)
+
+Four inbox documents and five newsletters. Three arXiv papers are pricing-method results with no signal. One business doc is a personal sales brief, not a product. The newsletters carry post-quantum migration, a crypto price shock, the California Kalshi suit, and Asia policy.
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [hospitality NRO pitch](sources/luxury-hospitality-nro-training-pitch-2026-12-06.md) | MFG Director of Training pitch for an NRO study app; well-researched script, no evidence of a built product. | draft |
+| [SABR explicit distribution](sources/arxiv-explicit-distributional-representation-sabr-2611.40813.md) | SABR reduced to a 1-D explosive diffusion; exact law, BS mixture, Rao-Blackwellized MC. | draft |
+| [exact finite superhedging](sources/arxiv-exact-finite-superhedging-conditional-return-2612.01659.md) | Conditional return supports cut capital 24.83-58.33 bp but can raise losses outside the support. | draft |
+| [GCRR geometric centering](sources/arxiv-geometric-centering-gcrr-2612.02489.md) | Parity-free strike centering, exact phase-gap unit test, half-node digital fix. | draft |
+| [capital flows FOMC teaser](sources/substack-rss-capital-flows-2026-12-03-video---trade-update-macro-fomc-robotics-and-sem.md) | Teaser only: rates, China and rotations framing before FOMC. | draft |
+| [klement work from home](sources/substack-rss-klement-2026-12-04-the-benefits-of-working-from-home.md) | Aksoy et al. 2026: both partners remote adds +0.32 lifetime children; one post, unverified. | draft |
+| [wublock AI-break risk](sources/substack-rss-wublock-2026-12-04-wublockchain-weekly-ai-break-risk-triggers-bitco.md) | NSA crypto warning, BTC -7.8 percent, $1.287bn long liquidations, California sues Kalshi. | draft |
+| [wublock PQ roadmaps](sources/substack-rss-wublock-2026-12-05-weekly-project-updates-solana-sets-quantum-resis.md) | Six venues publish post-quantum dates; cross-chain protocols prune low-usage chains. | draft |
+| [wublock Asia top 10](sources/substack-rss-wublock-2026-12-06-asias-weekly-top10-crypto-news-south-korea-fx-ac.md) | Korea folds cross-border crypto into FX reporting; Japan builds tokenised RWA and crypto-backed loans. | draft |
+
+New concepts:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [hospitality-nro-training-software](concepts/hospitality-nro-training-software.md) | NRO training market map, vendor pricing, and the SB 68 allergen wedge. | draft |
+| [sabr-explosive-diffusion-representation](concepts/sabr-explosive-diffusion-representation.md) | Why one-dimensional SABR simulation removes the near-zero bias. | draft |
+| [robust-superhedging-conditional-return-supports](concepts/robust-superhedging-conditional-return-supports.md) | Report capital and support-exit loss as two numbers, never one. | draft |
+| [gcrr-geometric-centering](concepts/gcrr-geometric-centering.md) | Sawtooth cause, parity-aware extrapolation, phase-gap implementation test. | draft |
+| [remote-work-fertility-effect](concepts/remote-work-fertility-effect.md) | The +0.32 child estimate and why to discount it. | draft |
+
+Updated concepts: [options-derivatives](concepts/options-derivatives.md), [post-quantum-crypto-migration-2026](concepts/post-quantum-crypto-migration-2026.md), [prediction-market-state-litigation-2026-11](concepts/prediction-market-state-litigation-2026-11.md), [asia-tokenisation-and-exchange-policy-2026-11](concepts/asia-tokenisation-and-exchange-policy-2026-11.md), [capital-flows-sofr-conviction-framework](concepts/capital-flows-sofr-conviction-framework.md). New entity: [major-food-group](entities/companies/major-food-group.md).

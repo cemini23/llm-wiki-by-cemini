@@ -4,6 +4,8 @@ type: concept
 tags: [concept, agent-security, abstention, safety, eval, k343]
 keywords: [2609.17516, CoSQ, abstention, selective risk control, TruthfulQA, grounded commitment]
 related:
+  - concepts/session-level-risk-control-abstention.md
+  - sources/arxiv-serc-session-level-risk-control-2612.03821.md
   - concepts/reliable-inference-procurement-routing.md
   - sources/arxiv-2609-17516-chain-of-self-questioning-abstention.md
   - concepts/refusal-under-knowledge-withhold-contract.md
@@ -14,7 +16,7 @@ related:
   - sources/arxiv-2609-22048-available-guardrails-selective-prediction.md
 maturity: draft
 created: 2026-09-16
-updated: 2026-10-09
+updated: 2026-12-06
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K343)"
 ---

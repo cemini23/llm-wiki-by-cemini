@@ -9,7 +9,8 @@ related:
   - sources/substack-rss-wublock-2026-11-27-wublockchain-weekly-uk-plans-to-bar-cex-executed.md
   - sources/substack-rss-wublock-2026-11-29-asias-weekly-top10-crypto-news-japans-fsa-propos.md
   - concepts/defi-access-regulation-2026-11.md
-updated: 2026-11-29
+  - sources/substack-rss-wublock-2026-12-06-asias-weekly-top10-crypto-news-south-korea-fx-ac.md
+updated: 2026-12-06
 ---
 
 ## Raw Concept
@@ -55,6 +56,20 @@ Three further postures arrived in the last week of November.
 Hong Kong also enacted the Crypto-Asset Reporting Framework: reporting providers register and begin collecting transaction data from 1 January 2027, with automatic exchange from 2028. China, Japan, South Korea and the 11 ASEAN states agreed on 26 November to form a working group on cross-border payments and digital-asset rules. [Source: substack-rss-wublock-2026-11-27-wublockchain-weekly-uk-plans-to-bar-cex-executed.md]
 
 The through-line holds: institutional and tokenized instruments advance inside licensed venues, while retail access is governed by disclosure and tax rules rather than opened. The UK and Japan lines are compared in `@concepts/defi-access-regulation-2026-11.md`.
+
+### Early-December update — Korea folds crypto into FX, Japan builds credit
+
+Two hard changes landed on 3 December. [Source: substack-rss-wublock-2026-12-06-asias-weekly-top10-crypto-news-south-korea-fx-ac.md]
+
+**South Korea makes cross-border crypto a foreign-exchange transaction.** The amended Foreign Exchange Transactions Act took effect 3 December. A transfer to or from an overseas VASP or personal wallet must be reported to the Bank of Korea on the next business day. The report carries name, internal ID, nationality, residence status, address and transaction records, **without separate user consent**. Domestic VASP-to-VASP transfers are out of scope. Twenty-six pre-registered providers must report; data is shared with the tax service, customs, the FSS and the FIU. Fines in lieu of suspension rose from 70 to 100 percent of illicit gains.
+
+That is a surveillance regime, not a licensing tweak. It also sets a template: the reporting duty lands on the platform, and consent is removed.
+
+**Japan builds regulated on-chain finance and credit.** NRI and Digital Asset signed an MOU to give Japanese institutions access to tokenised RWA through Canton Network, including tokenised JGBs and tokenised deposits. SBI VC Trade completed money-lending registration and plans yen loans against BTC, ETH and XRP in 2027. Neither is live; both are plumbing.
+
+**Singapore refuses the insurance analogy.** MAS rejected deposit-insurance-style crypto compensation, on the grounds that custody, segregation and cyber review cannot remove inherent risk, and that a scheme would create false security. It repeated that crypto is unsuitable for retail.
+
+The through-line shifts slightly. Korea is now a surveillance jurisdiction, not just a disclosure one. Japan is the clearest case of institutional tokenisation turning into credit products.
 
 ## Snippets
 

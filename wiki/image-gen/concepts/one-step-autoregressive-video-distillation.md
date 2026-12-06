@@ -38,9 +38,12 @@ related:
   - concepts/interactive-latency-autoregressive-video.md
   - sources/arxiv-2611-26629-posterior-matching-distillation.md
   - concepts/posterior-matching-distillation.md
+  - sources/arxiv-2612-04334-native-autoregressive-few-step-video-diffusion.md
+  - concepts/native-autoregressive-video-pretraining.md
+  - entities/models/nar-video.md
 maturity: draft
 created: 2026-06-06
-updated: 2026-11-22
+updated: 2026-12-06
 ---
 
 ## Relations

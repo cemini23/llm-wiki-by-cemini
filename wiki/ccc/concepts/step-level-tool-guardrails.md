@@ -15,9 +15,13 @@ related:
   - entities/patterns/external-reference-monitor.md
   - sources/arxiv-recognition-without-enforcement-2608.28502.md
   - briefs/2026-08-31_ccc-pretooluse-scout-bm25-sip-ready.md
+  - sources/arxiv-guardrailing-in-context-agentic-policy-design-2612.02844.md
+  - sources/arxiv-agent-control-as-code-cross-plane-governance-2612.03493.md
+  - concepts/context-specific-guardrail-policy.md
+  - concepts/declarative-agent-control-plane.md
 maturity: draft
 created: 2026-08-26
-updated: 2026-08-31
+updated: 2026-12-06
 ---
 
 ## Relations

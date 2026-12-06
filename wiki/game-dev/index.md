@@ -343,6 +343,9 @@ Catalog of all wiki pages. Updated on each ingest.
 | [arxiv-meta-access-interfaces-2611.08428](sources/arxiv-meta-access-interfaces-2611.08428.md) | read |
 | [arxiv-runtime-nl-criteria-verification-2611.23074](sources/arxiv-runtime-nl-criteria-verification-2611.23074.md) | read |
 | [arxiv-agent-trust-infrastructure-2611.23202](sources/arxiv-agent-trust-infrastructure-2611.23202.md) | read |
+| [arxiv-nethack-plus-configurable-environment-2612.06161](sources/arxiv-nethack-plus-configurable-environment-2612.06161.md) | read |
+| [arxiv-waiting-for-godel-self-improving-agents-2612.06167](sources/arxiv-waiting-for-godel-self-improving-agents-2612.06167.md) | read |
+| [arxiv-fireant-on-device-agentic-phone-control-2612.06285](sources/arxiv-fireant-on-device-agentic-phone-control-2612.06285.md) | read |
 
 ## K291 ingest (2026-10-14)
 

@@ -5,7 +5,8 @@ related:
   - "@osint-wiki/sources/2026-11-29-deep-research-multi-wiki-batch-link-eval.md"
   - "@osint-wiki/concepts/agent-link-evaluation-gates-v1013.md"
   - concepts/agent-verification-patterns.md
-updated: 2026-11-29
+  - sources/newsletter-rss-latent-space-2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with.md
+updated: 2026-12-06
 maturity: draft
 ---
 

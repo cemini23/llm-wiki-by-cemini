@@ -25,7 +25,17 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-30-how-canva-competes-in-the-ai-era-models-evals-mc.md
   - sources/newsletter-rss-latent-space-2026-12-02-ainews-amazon-ergo-11t-a55b-new-us-open-weights.md
   - sources/newsletter-rss-pragmatic-engineer-2026-12-02-how-ramp-builds-with-ai.md
-updated: 2026-12-03
+  - sources/arxiv-generalist-terminal-use-agents-aviation-event-extraction-2612.04222.md
+  - sources/arxiv-spatialdarwin-harness-evolution-spatial-reasoning-2612.04338.md
+  - sources/arxiv-pqcmigrate-bench-post-quantum-migrations-2612.06106.md
+  - sources/newsletter-rss-latent-space-2026-12-04-deep-dive-on-grok-bot-10-lauren-tan-matt-palmer.md
+  - sources/newsletter-rss-latent-space-2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderb.md
+  - sources/newsletter-rss-latent-space-2026-12-05-ainews-anthropic-joins-openai-and-mai-to-shows-i.md
+  - concepts/terminal-agent-evidence-extraction.md
+  - concepts/frozen-policy-harness-evolution.md
+  - concepts/backward-compatible-migration-benchmark.md
+  - concepts/private-test-set-leaderboard.md
+updated: 2026-12-06
 maturity: draft
 ---
 

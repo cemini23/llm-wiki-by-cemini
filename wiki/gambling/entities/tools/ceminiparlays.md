@@ -6,8 +6,10 @@ related:
   - concepts/bankroll-management.md
   - entities/tools/ceminidfs.md
   - sources/operator-parlays-slate-2026-11-29.md
+  - sources/operator-parlays-slate-2026-12-06.md
+  - sources/operator-paper-tickets-2026-12-06.md
   - sources/operator-thanksgiving-parlays-grade-2026-11-27.md
-updated: 2026-11-29
+updated: 2026-12-06
 maturity: draft
 ---
 

@@ -4382,3 +4382,63 @@ Skipped: `2611.05258`.
 - **Blocker.** Vendor-only benchmarks. The vision encoder received zero gradient updates ("Vision (untrained)"). No independent trading-card or slab OCR benchmark against the shipped Qwen2.5-VL RunPod pipeline.
 - `@osint-wiki/concepts/card-comps-and-grading-option-value.md` — forward link only, OSINT page outside this run's edit scope. `@cybersecurity-wiki/concepts/local-abliterated-llm-pentest-stack.md` — **updated** backlink.
 - Routing: Image-gen wiki primary (Collectibles VLM and OCR watchlist); secondary notes to Cybersec (local-abliterated-lab) and CCC (self-distillation recipe). v10.14 Watch; v10.15 Track B stays Watch. Blocked pending a Collectibles real card-scan OCR bake-off. Wiki-only, no brief.
+
+## [2026-12-06] ingest | Rover: interaction-preserving video reshooting (arXiv:2612.04354)
+
+- **On-topic.** Re-render an existing video from a new camera path while keeping contact, motion, and object state. NVIDIA, NTU, and A*STAR.
+- **Idea.** Interaction priors already live in a pretrained video generator. Generate interaction clips, filter them, and train the reshooting model to rebuild those clips from incomplete geometry. The source video anchors appearance; the target-view warp gives geometry; Plücker rays give the viewpoint; coordinate maps tie warped pixels to source pixels.
+- **Data.** ObjAlive, 13.5K filtered clips from about 15K I2V generations. Plus MultiCamVideo 13.6K, PhysInOne 5.3K, DexYCB 1K, HOI4D 2.9K, Syn4D 565, HO-Cap 64.
+- **Model.** Wan2.1-I2V-14B fine-tune; VAE, cross-attention, and FFN frozen. 49 frames at 832 × 480, 50 steps, empty text prompt. Long video uses history conditioning plus a static 3D background memory.
+- **Numbers.** Blinded four-way study, 21 participants: 71.6% interaction-fidelity votes on human–object video, 63.6% on robotics, with no robot-specific fine-tuning. Best MEt3R in both domains. Hand PA-MPJPE 6.16 mm against 6.70 mm. DyCheck full-frame PSNR +0.69 dB over Vista4D.
+- **Limit.** No code or weight release stated. Object-centric target trajectories; only DyCheck has synchronized ground truth. Depth and cameras come from a predictor for most inputs.
+- Files created: `sources/arxiv-2612-04354-rover-interaction-preserving-video-reshooting.md`, `concepts/interaction-preserving-video-reshooting.md`, `entities/models/rover.md`. Updated `concepts/camera-controlled-video-generation.md`, `concepts/hand-object-interaction-generation.md`, `entities/models/wan-2-2.md`.
+- Routing: wiki-only; no distribution. Brief candidate: re-angle a generated persona clip after the fact, so the source frames carry identity and only the camera changes.
+
+## [2026-12-06] ingest | LiteCa: memory-efficient feature caching for diffusion (arXiv:2612.06318)
+
+- **On-topic.** A memory lever for diffusion inference. National Yang Ming Chiao Tung University.
+- **Idea.** AdaLN gate, scale, and shift trajectories are low-rank over timesteps. Factor each gate into a time-varying basis and a static module weight, then sum module features into K aggregated caches plus one residual cache. Rank K sets the memory budget. Test-Time Correction estimates a correction coefficient online at anchor steps.
+- **Hosts.** TaylorSeer, HiCache, CG-Taylor, FreqCa. Training-free and plug-and-play.
+- **Numbers.** Cache memory down 90.6–99.17% on image models and 91.1–99.2% on video models; 3.14–4.88× speedup over full-step. FLUX.1-dev: 6.012 → 0.141 GiB at rank 1, latency 4.263 → 3.345 s, PSNR 16.03 → 16.92. HunyuanVideo: 28.367 → 0.934 GiB, 43.0 → 39.0 s. MiniMax-H3: 19.56 → 0.78 GiB.
+- **Memory ceiling.** TaylorSeer on HunyuanVideo at 720p/129 frames and MiniMax-H3 at 1344×768/124 frames exceeds a 96 GiB single-GPU budget; LiteCa rank 0–2 fits.
+- **Limit.** Assumes a linear host extrapolator and low-rank AdaLN. Best rank is model- and host-specific. Quality is PSNR/SSIM/LPIPS against a full-step reference, not human study. No code repository stated. Timings on Blackwell Pro 6000.
+- Files created: `sources/arxiv-2612-06318-liteca-memory-efficient-feature-caching.md`, `concepts/low-rank-adaln-feature-cache.md`, `entities/models/liteca.md`. Updated `concepts/budget-aware-diffusion-caching.md`, `entities/models/flux-1-dev.md`, `entities/models/qwen-image-2512.md`, `entities/models/hunyuanvideo-1-5.md`.
+- Routing: wiki-only. Brief candidate: run a heavy video DiT at native resolution on one card by compressing the cache, not the sampler.
+
+## [2026-12-06] ingest | NAR: native autoregressive few-step video diffusion (arXiv:2612.04334)
+
+- **On-topic.** A training-side lever for causal video models. HKU MMLab and JD Joy Future Academy.
+- **Idea.** Do not adapt a bidirectional model. Pretrain AR from scratch with an independent KV-cache writer and Decoupled Muon, then distill with Causal Score Distillation, which needs no bidirectional score model.
+- **Numbers.** UCF-101 I2V: 21.5% FVD gain over the bidirectional model and 24.2% over bidirectional-teacher-forcing. VBench: NAR-2B-Multistep 84.70 total (Wan2.1-1.3B 83.37, MAGI-1-4.5B 78.88); NAR-0.6B-4step 44.07 FPS at 0.04 s, total 83.14.
+- **Ablations.** A 75M KV writer beats 300M. Half KV size barely changes quality. Decoupled Muon FVD 177 against 190 for AdamW.
+- **Limit.** 100-prompt VBench sample. Scale stops at 2B. Project page only, no weights.
+- Files created: `sources/arxiv-2612-04334-native-autoregressive-few-step-video-diffusion.md`, `concepts/native-autoregressive-video-pretraining.md`, `entities/models/nar-video.md`. Updated `concepts/interactive-latency-autoregressive-video.md`, `concepts/one-step-autoregressive-video-distillation.md`, `concepts/context-matched-video-distillation.md`.
+- Routing: wiki-only. Brief candidate: the distillation-stage removal, not a deployable checkpoint. Note that 44 FPS is sampler throughput, not end-to-end latency.
+
+## [2026-12-06] ingest | ScaleTok: how latent token budgets should scale (arXiv:2612.06314)
+
+- **Partly on-topic.** A tokenizer study for multi-resolution diffusion. Google and Virginia Tech.
+- **Idea.** Decouple latent length from the patch grid. One tokenizer per configuration trains across four ImageNet geometries. CAPE keeps coordinates consistent across aspect ratios. Compare fixed, square-root, and linear allocation.
+- **Numbers.** At 512² with 256 text-token positions, square-root allocation approaches linear reconstruction fidelity with half the visual tokens. gFID 1.73 against 1.84 under DiT-XL; −53% estimated DiT FLOPs per step.
+- **Register effect.** Extra padded text positions help under fixed and square-root allocation at large sizes and hurt under linear allocation.
+- **Limit.** Class-conditional ImageNet only; no text-to-image, no video. ViT-B/16. No code stated.
+- Files created: `sources/arxiv-2612-06314-scaletok-latent-token-budgets.md`, `concepts/latent-token-budget-allocation.md`, `entities/models/scaletok.md`. Updated `concepts/vae-latent-space-downstream-diffusion.md`, `concepts/streaming-vae-causal-window-attention.md`, `concepts/holistic-visual-tokenizer-umm.md`.
+- Routing: wiki-only. No brief. Bears on the VAE/token-budget open question at concept level only; not a drop-in for Wan or HunyuanVideo.
+
+## [2026-12-06] ingest | LoopDrive: compact end-to-end autonomous driving (arXiv:2612.06316) — skip
+
+- **Off-topic.** End-to-end driving with selectively looped Transformer blocks. PolyU, SJTU, Tongji, Tsinghua, and Afari Intelligent Drive.
+- **Relevance.** None for image or video generation. It generates no images, trains no generative model, and edits nothing. The `cs.CV` match is a false positive from the daily arXiv lane.
+- **One transferable idea.** Looping helps modules that iteratively refine one representation and hurts modules that make several independent judgments. That is a compact-model design rule, not a generation method.
+- **Numbers, recorded for the audit trail.** 21M parameters. NAVSIM-v1 PDMS 93.7; NAVSIM-v2 EPDMS 48.3; HUGSIM HD-Score 35.7. 48% fewer parameters and 16.5% fewer GFLOPs than DrivoR.
+- Files created: `sources/arxiv-2612-06316-loopdrive-autonomous-driving.md` only. No concept page, no entity page, no cross-wiki route.
+- Routing: none. Skip.
+
+## [2026-12-06] ingest | AfterMath: predicting 3D world motion (arXiv:2612.04328) — skip
+
+- **Off-topic.** Action-conditioned 3D point trajectory prediction. Johns Hopkins University.
+- **Relevance.** None for image or video generation. It predicts 3D point motion from hand or robot actions, not pixels. Robotics and physical-intelligence work.
+- **One point of interest.** A pretrained video diffusion backbone acts as a one-step dynamics prior with no pixel decoding. That is a world-model result; it does not enter the generation stack.
+- **Numbers, recorded for the audit trail.** 21 future frames per second on one RTX PRO 6000 Blackwell at 8.7 GB peak. DQS +53.3%; 4.6× fewer training epochs.
+- Files created: `sources/arxiv-2612-04328-aftermath-3d-world-motion.md` only. No concept page, no entity page, no cross-wiki route.
+- Routing: none. Skip.

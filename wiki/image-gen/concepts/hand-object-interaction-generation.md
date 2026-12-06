@@ -8,9 +8,11 @@ related:
   - concepts/hunyuanvideo-homa-weak-hoi-video.md
   - entities/models/wan-2-2.md
   - sweeps/2026-07-31-daily.md
+  - sources/arxiv-2612-04354-rover-interaction-preserving-video-reshooting.md
+  - concepts/interaction-preserving-video-reshooting.md
 maturity: draft
 created: 2026-07-31
-updated: 2026-07-31
+updated: 2026-12-06
 ---
 
 ## Relations

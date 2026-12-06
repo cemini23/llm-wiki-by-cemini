@@ -1,7 +1,8 @@
 ---
 title: "EchoMERIT — clinical echocardiography verification agent (arXiv:2611.37877) — off-topic, skip"
 type: source
-related: []
+related:
+  - concepts/corpus-overflow-out-of-scope.md
 maturity: draft
 read_status: skimmed
 updated: 2026-12-03

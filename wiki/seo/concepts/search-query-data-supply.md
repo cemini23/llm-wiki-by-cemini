@@ -13,9 +13,11 @@ related:
   - concepts/share-of-influence-channel-measurement.md
   - sources/newsletter-rss-sparktoro-2026-11-24-new-feature-share-of-influence-lets-you-calculat.md
   - sources/arxiv-onequery-multilingual-ecommerce-query-2611.33653.md
+  - concepts/query-fanout-audit-geo.md
+  - sources/arxiv-query-fanout-external-audit-2612.03698.md
 maturity: draft
 created: 2026-11-14
-updated: 2026-11-25
+updated: 2026-12-06
 ---
 
 ## Raw Concept
@@ -51,6 +53,14 @@ The practitioner consequence is direct. The long tail is the part of the query d
 - Whether Article 6(11) gives **SEO tooling** access is unresolved. The remedy names third-party providers of online search engines, not analytics vendors. `[OPEN QUESTION 2026-11-14]`
 - Whether the final joint DMA/GDPR guidelines were adopted after the paper's cut-off. The paper states that no final version had been adopted at writing. `[NEEDS VERIFICATION 2026-11-16]`
 - Whether any commercial tool now reflects data from this route. `[OPEN QUESTION 2026-11-14]`
+
+### A fourth route that is closed — the LLM search API
+
+@sources/arxiv-query-fanout-external-audit-2612.03698.md adds a newer source of query data: the queries that an LLM writes before it searches. It calls them **derived queries**.
+
+These queries are the engine's own, not the user's. The audit found that the four large APIs expose between **3 and 9 of 13** dimensions of the path from prompt to source. None states its source-selection rule. Anthropic exposes the most, Google the least.
+
+So the derived query is both a new data type and a suppressed one. It shows what the engine thinks the user meant. It also shows how little of the process the vendor will state. See @concepts/query-fanout-audit-geo.md.
 
 ### Practical rule
 

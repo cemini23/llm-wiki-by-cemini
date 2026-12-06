@@ -57,9 +57,15 @@ related:
   - concepts/fourier-block-ctmc-american-option-pricing.md
   - sources/substack-rss-moontower-2026-12-02-a-talk-i-gave-at-the-arbor-bootcamp.md
   - concepts/options-theory-as-reasoning-pons-asinorum.md
+  - sources/arxiv-explicit-distributional-representation-sabr-2611.40813.md
+  - concepts/sabr-explosive-diffusion-representation.md
+  - sources/arxiv-exact-finite-superhedging-conditional-return-2612.01659.md
+  - concepts/robust-superhedging-conditional-return-supports.md
+  - sources/arxiv-geometric-centering-gcrr-2612.02489.md
+  - concepts/gcrr-geometric-centering.md
 maturity: draft
 created: 2026-04-27
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 ## Relations
@@ -117,3 +123,11 @@ Cross-cluster overlap with other hubs is explicit (a single source can be tagged
 ## Snippets
 
 *(None yet — index-only hub page.)*
+
+## Method wave, 2026-12-06
+
+Three arXiv papers landed in one batch. Each is a pricing-method result, not a signal.
+
+- **SABR exact distribution.** @sources/arxiv-explicit-distributional-representation-sabr-2611.40813.md reduces SABR to a one-dimensional explosive diffusion and gives a Black-Scholes mixture plus a Rao-Blackwellized Monte Carlo. Concept: @concepts/sabr-explosive-diffusion-representation.md.
+- **Robust superhedging.** @sources/arxiv-exact-finite-superhedging-conditional-return-2612.01659.md shows conditional return supports cut capital by 24.83-58.33 bp but can raise losses outside the support. Concept: @concepts/robust-superhedging-conditional-return-supports.md.
+- **Binomial strike centering.** @sources/arxiv-geometric-centering-gcrr-2612.02489.md gives a parity-free geometric-center condition, an exact phase-gap identity usable as a unit test, and a half-node fix for digital-option atoms. Concept: @concepts/gcrr-geometric-centering.md.

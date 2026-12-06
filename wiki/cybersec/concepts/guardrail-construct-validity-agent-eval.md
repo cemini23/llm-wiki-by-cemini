@@ -4,6 +4,8 @@ type: concept
 tags: [concept, agent-security, audit, measurement, guardrails, k321]
 keywords: [construct validity, protocol isolation, incentive validity, stochastic stability, welfare accounting, agent market eval, guardrail measurement]
 related:
+  - concepts/verifier-input-provenance.md
+  - sources/arxiv-garbage-in-verified-out-verifier-wrong-2612.05155.md
   - sources/arxiv-2610-12313-verdict-without-the-rule-compliance-invariance.md
   - concepts/compliance-verdict-rule-invariance.md
   - concepts/threat-preserving-representation-sensitivity.md
@@ -46,7 +48,7 @@ related:
   - concepts/steering-direction-dependence-prompt-slots.md
 maturity: draft
 created: 2026-09-02
-updated: 2026-11-25
+updated: 2026-12-06
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K321)"
 ---

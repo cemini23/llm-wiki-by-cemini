@@ -21,9 +21,11 @@ related:
   - concepts/skilladaptor-step-level-skill-adaptation.md
   - sources/arxiv-skilladaptor-2606.01311.md
   - concepts/claude-skills-folder-taxonomy.md
+  - sources/newsletter-rss-latent-space-2026-12-04-deep-dive-on-grok-bot-10-lauren-tan-matt-palmer.md
+  - concepts/skill-restate-and-blind-eval.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-06-09
+updated: 2026-12-06
 cross-wiki-source: "@osint-wiki/sources/trading-posts-compilation-31-2026-06-01.md"
 ---
 

@@ -4,6 +4,8 @@ type: concept
 tags: [concept, agent-security, provenance, observability, evaluation, audit, methodology]
 keywords: [evidence tracing, execution provenance, agent traces, W3C PROV, claim attribution, trace completeness, process accountability]
 related:
+  - concepts/verifier-input-provenance.md
+  - sources/arxiv-garbage-in-verified-out-verifier-wrong-2612.05155.md
   - sources/arxiv-2610-10533-engramedit-conditional-memory-knowledge-updates.md
   - concepts/conditional-memory-knowledge-editing.md
   - concepts/agentic-containment-principles.md
@@ -53,7 +55,7 @@ related:
   - concepts/collective-reward-reporting-erosion.md
 maturity: draft
 created: 2026-06-07
-updated: 2026-11-25
+updated: 2026-12-06
 ---
 
 ## Relations

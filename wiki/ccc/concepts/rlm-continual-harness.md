@@ -10,9 +10,10 @@ related:
   - concepts/harness-continual-learning-guarded-evolution.md
   - concepts/skill-misevolution.md
   - briefs/2026-08-25_ccc-k300-k309-sip-ready.md
+  - sources/newsletter-rss-latent-space-2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with.md
 maturity: draft
 created: 2026-08-25
-updated: 2026-08-25
+updated: 2026-12-06
 ---
 
 ## Relations

@@ -2286,3 +2286,60 @@ Cross-wiki stub routed from `@osint-wiki/sources/newsletter-rss-sparktoro-2026-0
 - **Why out of scope.** Social norms and AI alignment. Recommendation algorithms appear only as a motivating example, not a result.
 - Backlinks: `concepts/corpus-overflow-out-of-scope.md` (bidirectional, with a contents row). Index row added.
 - Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | An approach to the external auditing of query fan-out
+
+- `sources/arxiv-query-fanout-external-audit-2612.03698.md` — **new**. Kizzy Terra and Diogo Cortiz (PUC-SP). A 36-page technical report from a doctoral study.
+- **Core idea.** Before an LLM with web search answers, it writes its own queries. The paper calls this query fan-out and calls the rewrites derived queries. It audits the step from outside, through public APIs.
+- **Design.** Four systems (GPT-5.6 Luna, Claude Sonnet 5.5, Gemini 3.6 Flash, DeepSeek V4 Flash), 12 Brazilian topics, PT and EN prompts, BR and US origin, five identical runs. 960 API calls, US$22.61, no provider agreement.
+- **Reported.** 9% of derived queries match the literal prompt, 0% in OpenAI. 13% reappear verbatim in an identical run. The search decision flips in 18 of 192 combinations. Google cites YouTube for 11% of sources; DeepSeek cites Chinese state media for about 10%. The four APIs expose 3 to 9 of 13 process dimensions. `[TENTATIVE]` on the cross-provider figures.
+- **SEO link.** Strong. It is direct GEO evidence for the step before retrieval.
+- **New page.** `concepts/query-fanout-audit-geo.md`.
+- Backlinks: `concepts/retrieval-vs-citation-visibility-geo.md`, `concepts/geo-visibility-measurement.md`, `concepts/multilingual-geo-audit.md`, `concepts/search-query-data-supply.md`, `concepts/generative-engine-optimization.md` (all bidirectional). Index rows added.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | REAL — rubric- and evidence-driven relevance labelling
+
+- `sources/arxiv-real-rubric-evidence-agentic-labelling-2612.03806.md` — **new**. Harbin Institute of Technology and Kuaishou.
+- **Core idea.** Model the whole annotation workflow, not one stage. Separate query analysis from item analysis. Apply a versioned rubric. Review only the low-confidence cases. Change the rubric only through validation.
+- **Reported.** 75.4% agreement with human grades on the industrial KVAS set, against 65.8% for the strongest baseline. Largest gain +10.7 points on MSRD. An A/B test on Kuaishou search ads reports +1.11% revenue and 3 points fewer top-8 bad cases. `[TENTATIVE]`.
+- **SEO link.** Thin. It is search-ad relevance grading, not organic ranking or AI visibility. The steal is the grading structure.
+- **New page.** `concepts/rubric-evidence-grading.md`, marked `[TENTATIVE]`.
+- Backlinks: `concepts/passage-evidence-screening-geo.md`, `concepts/competitive-geo-citation-factors.md` (bidirectional). Index rows added.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | Agentic program search for primordial black hole models
+
+- `sources/arxiv-agentic-program-search-pbh-inflation-2612.03968.md` — **new**. University of Chinese Academy of Sciences.
+- **Core idea.** Use AgenticEvolve, an LLM-driven evolutionary program search, to build single-field inflation potentials. Each island runs a persistent agent session. The agents call a numerical solver between evaluations.
+- **Reported.** Dozens of potentials yield asteroid-mass PBH dark matter under Planck and ACT DR6 constraints. `[TENTATIVE]`.
+- **Why out of scope.** Theoretical cosmology. "Search" here is program search, not web search.
+- Backlinks: `concepts/corpus-overflow-out-of-scope.md` (bidirectional, with a contents row). Index row added.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | SpikeRSI — recursive self-improvement for spiking network design
+
+- `sources/arxiv-spikersi-recursive-self-improvement-2612.05516.md` — **new**. National University of Singapore.
+- **Core idea.** Two loops. The inner loop improves the spiking model from spike-level evidence. The outer loop improves the search procedure itself.
+- **Reported.** With 100 trained candidates, it beats EoH, FunSearch, and OpenArchEvo on four datasets. Hard SynOps cap: +6.5 to 19.7 points accuracy. Soft trade-off: 6% to 13% of the initial SynOps. `[TENTATIVE]`.
+- **Why out of scope.** Neural architecture search for neuromorphic models. No web-search link.
+- Backlinks: `concepts/corpus-overflow-out-of-scope.md` (bidirectional, with a contents row). Index row added.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | Bi-SSD — bi-grained self-speculative decoding
+
+- `sources/arxiv-bi-ssd-self-speculative-decoding-2612.05672.md` — **new**. Nanjing University of Science and Technology and Northeastern University.
+- **Core idea.** Search for draft subnets inside the unchanged target model at two grains: blocks and MLP channels. Route each step with a probe-aware policy. Verify against the full model, so the output distribution is unchanged.
+- **Method.** No extra training and no separate draft model.
+- **Why out of scope.** LLM decoding throughput. The only adjacent interest is inference cost.
+- Backlinks: `concepts/corpus-overflow-out-of-scope.md` (bidirectional, with a contents row). Index row added.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | StageGate-RSI — gated self-improvement for vulnerability agents
+
+- `sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md` — **new**. Google.
+- **Core idea.** Build a recursive self-improvement loop for agents that find code vulnerabilities. Remove benchmark leakage with two paired benchmarks. Split hypothesis generation from verification. Gate every rubric or policy change with a pre-registered statistical test.
+- **Reported.** Pre-fix recall 74.84–76.96% against post-fix specificity 39.22–43.12%. Stage-1 topic shift explains 56.9% of post-fix false positives. Pre-fix hypothesis forcing lifts post-fix specificity by +32.36 points. Confirmed L0 search gain +2.26 points. `[TENTATIVE]`.
+- **Why out of scope.** Security evaluation on source code. Primary home is `cybersecurity-wiki`; secondary note for `ccc-wiki`. This session did not route it, because the task bounds the ingest to `wiki/seo/`.
+- Backlinks: `concepts/corpus-overflow-out-of-scope.md` (bidirectional, with a contents row). Index row added.
+- Routing: wiki-only; no distribution.

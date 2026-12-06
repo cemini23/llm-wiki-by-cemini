@@ -4,6 +4,7 @@ type: concept
 tags: [concept, llm-security, defensive-deception, abliteration, k295]
 keywords: [decoy hardening, Fool's Gold, abliterated honeypot, denial of trust]
 related:
+  - sources/newsletter-rss-tldrsec-2026-12-03-tldr-sec-356---honeypots-that-hack-artex-back-pe.md
   - concepts/local-abliterated-llm-pentest-stack.md
   - sources/arxiv-2608-17202-fools-gold-defensive-deception.md
   - concepts/conditional-safety-adapter-routing.md
@@ -16,7 +17,7 @@ related:
   - concepts/steering-direction-dependence-prompt-slots.md
 maturity: draft
 created: 2026-08-20
-updated: 2026-12-03
+updated: 2026-12-06
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-lab-redteam.mdc (K295)"
 ---

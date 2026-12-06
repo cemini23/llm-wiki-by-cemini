@@ -3,6 +3,7 @@ title: "The patchless window: public fix before public CVE"
 type: concept
 maturity: draft
 related:
+  - concepts/vulnerability-advisory-triage.md
   - sources/newsletter-rss-tldrsec-2026-11-12-tldr-sec-354---artex-agentic-hacking-in-the-wild.md
   - concepts/software-maintenance-institutional-insecurity.md
   - concepts/responsible-disclosure.md
@@ -11,7 +12,7 @@ related:
   - sources/newsletter-rss-tldrsec-2026-11-19-tldr-sec-355---cyber-chaos-monkey-offsec-harness.md
   - sources/substack-rss-secpro-2026-11-20-the-chase-outage-and-the-trust-were-placing-in-a.md
   - concepts/supply-chain-credential-hygiene.md
-updated: 2026-11-22
+updated: 2026-12-06
 ---
 
 ## Raw Concept

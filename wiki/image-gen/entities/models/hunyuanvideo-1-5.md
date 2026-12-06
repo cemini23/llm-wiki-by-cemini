@@ -60,13 +60,16 @@ related:
   - concepts/mllm-dit-video-fusion.md
   - sources/arxiv-2608-14043-mllm-dit-video-fusion.md
   - sources/arxiv-2610-12459-worldguide.md
+  - sources/arxiv-2612-06318-liteca-memory-efficient-feature-caching.md
+  - concepts/low-rank-adaln-feature-cache.md
+  - entities/models/liteca.md
 title: HunyuanVideo 1.5 (Tencent)
 type: entity
 tags: [model, video, dit, hunyuanvideo, tencent, eastern-vanguard, completely-uncensored-after-lora]
 keywords: [hunyuanvideo, hunyuan-1-5, tencent, ssta, selective-sliding-tile-attention, 8.3b, 3d-causal-vae, fp8-gemm, step-distilled, nsfwsks, theyurilover, 480p, 720p, 1080p]
 maturity: draft
 created: 2026-05-07
-updated: 2026-08-20
+updated: 2026-12-06
 ---
 ## Relations
 

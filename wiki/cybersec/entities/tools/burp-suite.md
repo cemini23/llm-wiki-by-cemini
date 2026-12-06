@@ -4,6 +4,8 @@ type: entity
 tags: [web-pentest, proxy, portswigger, commercial-plus-free]
 keywords: [burp, portswigger, intercepting proxy, repeater, intruder, scanner, extender]
 related:
+  - concepts/mcp-security-posture.md
+  - sources/newsletter-rss-tldrsec-2026-12-03-tldr-sec-356---honeypots-that-hack-artex-back-pe.md
   - concepts/web-pentest-methodology.md
   - concepts/bug-bounty.md
   - sources/burp-suite-plugin-development.md
@@ -14,7 +16,7 @@ related:
   - entities/tools/hacktools.md
 maturity: draft
 created: 2026-05-12
-updated: 2026-08-03
+updated: 2026-12-06
 ---
 
 ## Relations

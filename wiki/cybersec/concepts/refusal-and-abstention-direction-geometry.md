@@ -3,6 +3,8 @@ title: "Refusal and abstention direction geometry — what the steering vector a
 type: concept
 maturity: draft
 related:
+  - concepts/sparse-locality-aware-safety-editing.md
+  - sources/arxiv-slae-sparse-locality-aware-editing-2612.05336.md
   - sources/arxiv-refusal-register-causally-steerable-2611.20405.md
   - sources/arxiv-abstention-direction-llm-2611.20441.md
   - sources/arxiv-scientific-misconduct-recognition-refusal-2611.25492.md
@@ -13,7 +15,7 @@ related:
   - concepts/head-attribution-non-identifiability.md
   - concepts/machine-unlearning-privileged-context.md
   - concepts/refusal-induction-as-defense.md
-updated: 2026-11-22
+updated: 2026-12-06
 ---
 
 ## Raw Concept

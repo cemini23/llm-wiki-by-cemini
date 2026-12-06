@@ -65,9 +65,12 @@ related:
   - sources/arxiv-2610-13941-sfg-semantic-feedback-guidance.md
   - concepts/rl-post-training-as-activation-steering.md
   - sources/arxiv-2611-26627-rl-post-training-activation-steering.md
+  - sources/arxiv-2612-06318-liteca-memory-efficient-feature-caching.md
+  - concepts/low-rank-adaln-feature-cache.md
+  - entities/models/liteca.md
 maturity: validated
 created: 2026-05-06
-updated: 2026-11-22
+updated: 2026-12-06
 ---
 
 ## Relations

@@ -66,9 +66,12 @@ related:
   - sources/arxiv-2610-10457-morca-cache-scheduling.md
   - sources/arxiv-2611-23226-fastframes-interactive-latency-video.md
   - concepts/interactive-latency-autoregressive-video.md
+  - sources/arxiv-2612-06318-liteca-memory-efficient-feature-caching.md
+  - concepts/low-rank-adaln-feature-cache.md
+  - entities/models/liteca.md
 maturity: draft
 created: 2026-06-07
-updated: 2026-11-22
+updated: 2026-12-06
 ---
 
 ## Relations

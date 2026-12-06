@@ -1,7 +1,7 @@
 ---
 title: Wiki Index
 type: index
-updated: 2026-11-26
+updated: 2026-12-06
 ---
 
 # Wiki Index
@@ -589,3 +589,25 @@ Five of the six are out of scope. One has a narrow, honest retrieval-stage link.
 | [sources/arxiv-machine-normativity-llm-collectives-2611.41836.md](sources/arxiv-machine-normativity-llm-collectives-2611.41836.md) | source | No SEO link. Behavioural definition of norms in LLM collectives. Overflow. |
 | [concepts/corpus-overflow-out-of-scope.md](concepts/corpus-overflow-out-of-scope.md) | concept | Updated. Five new contents rows with the reason each is out of scope. |
 | [concepts/retrieval-vs-citation-visibility-geo.md](concepts/retrieval-vs-citation-visibility-geo.md) | concept | Updated. Backlink to the Jev reranker paper as retrieval-stage evidence. |
+
+## Ingest 2026-12-06 — SEO arXiv batch (6)
+
+Two of the six have a real search link. Four are out of scope. Every page says which.
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/arxiv-query-fanout-external-audit-2612.03698.md](sources/arxiv-query-fanout-external-audit-2612.03698.md) | source | Strong GEO evidence. External audit of query fan-out across four LLM search APIs. 9% literal-match queries, 13% verbatim rerun stability, 3–9 of 13 observable dimensions. `[TENTATIVE]` on the cross-provider numbers |
+| [sources/arxiv-real-rubric-evidence-agentic-labelling-2612.03806.md](sources/arxiv-real-rubric-evidence-agentic-labelling-2612.03806.md) | source | Thin, honest link. Rubric, evidence, and selective review for search-ad relevance labels. Method steal for content grading, not a ranking result |
+| [sources/arxiv-agentic-program-search-pbh-inflation-2612.03968.md](sources/arxiv-agentic-program-search-pbh-inflation-2612.03968.md) | source | No SEO link. Program search for primordial black hole inflation models. Overflow. |
+| [sources/arxiv-spikersi-recursive-self-improvement-2612.05516.md](sources/arxiv-spikersi-recursive-self-improvement-2612.05516.md) | source | No SEO link. Recursive self-improvement for spiking network design. Overflow. |
+| [sources/arxiv-bi-ssd-self-speculative-decoding-2612.05672.md](sources/arxiv-bi-ssd-self-speculative-decoding-2612.05672.md) | source | No SEO link. Self-speculative decoding for faster inference. Overflow. |
+| [sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md](sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md) | source | No SEO link. Gated self-improvement for vulnerability-discovery agents. Overflow; primary home `cybersecurity-wiki`. |
+| [concepts/query-fanout-audit-geo.md](concepts/query-fanout-audit-geo.md) | concept | **New.** The derived query as the first selection point. Noise floor, source repertoires, observability map. |
+| [concepts/rubric-evidence-grading.md](concepts/rubric-evidence-grading.md) | concept | **New.** Rubric plus evidence plus selective review, as a reusable grading pattern. `[TENTATIVE]` |
+| [concepts/corpus-overflow-out-of-scope.md](concepts/corpus-overflow-out-of-scope.md) | concept | Updated. Four new contents rows with the reason each is out of scope. |
+| [concepts/retrieval-vs-citation-visibility-geo.md](concepts/retrieval-vs-citation-visibility-geo.md) | concept | Updated. The chain now starts one step earlier, at the derived query. |
+| [concepts/geo-visibility-measurement.md](concepts/geo-visibility-measurement.md) | concept | Updated. Query-layer noise floor and the seven audit principles. |
+| [concepts/multilingual-geo-audit.md](concepts/multilingual-geo-audit.md) | concept | Updated. The engine can switch the query language. |
+| [concepts/search-query-data-supply.md](concepts/search-query-data-supply.md) | concept | Updated. Derived queries as a fourth, mostly closed, data route. |
+| [concepts/generative-engine-optimization.md](concepts/generative-engine-optimization.md) | concept | Updated. Fan-out noted as the hidden step before retrieval. |
+| [concepts/passage-evidence-screening-geo.md](concepts/passage-evidence-screening-geo.md) | concept | Updated. Links to the fan-out page and the rubric grading page. |

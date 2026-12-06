@@ -30,9 +30,10 @@ related:
   - sources/substack-rss-capital-flows-2026-08-10-fx-volatility.md
   - sources/substack-rss-capital-flows-2026-11-29-macro-trades-alpha-generation.md
   - sources/substack-rss-capital-flows-2026-12-02-the-great-monetary-reset-structurally-higher-rat.md
+  - sources/substack-rss-capital-flows-2026-12-03-video---trade-update-macro-fomc-robotics-and-sem.md
 maturity: draft
 created: 2026-07-10
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 ## Relations

@@ -10,9 +10,10 @@ related:
   - sources/2026-hatton-parallelobox-aabb-decomposition.md
   - concepts/industrial-am-monitoring.md
   - sources/2025-leet-ts-aces-smart-factory.md
+  - sources/arxiv-predictive-reactive-digital-twin-waam-2612.04040.md
 maturity: draft
 created: 2026-05-06
-updated: 2026-05-06
+updated: 2026-12-06
 ---
 
 ## Relations
@@ -69,6 +70,14 @@ Parallelobox [Source: 2026-hatton-parallelobox-aabb-decomposition.pdf p.12] uses
 | Print farm | Both regimes complement each other |
 
 [CONFIRMED] Both implementations exist and are open source. [CONFIRMED] Sequential printing is the more impactful for solo / small operators because it adds value at fleet size 1; parallel decomposition needs ≥2 printers to mean anything.
+
+### Thermal-aware interleaving (2026-12-06)
+
+@sources/arxiv-predictive-reactive-digital-twin-waam-2612.04040.md adds a third scheduling regime: **interleave parts to fill thermal waits**. In wire arc AM each part must cool between passes. The scheduler prints a second part during the first part's cooling interval, so idle time becomes work. It batches parts with a set-partitioning optimisation, then a queue-based rule reacts to thermal readings.
+
+The result: a 12-part order finished in 897 min measured, against an 881 min predicted plan, 55% shorter than one-at-a-time fabrication.
+
+The process is metal WAAM, not FDM. The regime still belongs here because the reasoning is general: any process with a mandatory wait between steps can use the same wait to work on another part. A desktop FDM analogue is thin — FDM has no interpass cooling limit — but the batch-and-refill logic carries to a multi-printer farm. [TENTATIVE — one order, one machine]
 
 ## Snippets
 

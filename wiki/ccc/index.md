@@ -1748,3 +1748,33 @@ Sixteen pages from the 26–27 October inbox. The through-line: **the harness is
 | [how-anthropic-builds-software-2026](sources/newsletter-rss-pragmatic-engineer-2026-11-25-how-anthropic-builds-software-in-2026-with-katel.md) | draft | 12 learnings. Rust rewrite in five months verified by shadow traffic; Claude reviews every PR; Claude paged before a human; planning time unchanged. |
 | [agent-usage-vs-app-usage](concepts/agent-usage-vs-app-usage.md) | draft | Two-line test for SaaS: if agent usage rises and app usage does not, the product becomes a commodity. |
 | [coordination-cost-invariant](concepts/coordination-cost-invariant.md) | draft | Implementation got cheap; coordination did not. Two-pizza teams and planning time held. |
+
+## Ingest 2026-12-06 — agent governance, harness evolution, newsletters
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [guardrailing-in-context](sources/arxiv-guardrailing-in-context-agentic-policy-design-2612.02844.md) | draft | Bespoke domain policy beats generic safety taxonomy in 3 domains; agentic guardrails with tool access win annotator preference across languages. NeurIPS 2026. |
+| [agent-control-as-code](sources/arxiv-agent-control-as-code-cross-plane-governance-2612.03493.md) | draft | ACaC: hard policies, mandates, tenets, obligations over NIR/NEC/NRL. Prose-only rules escalated 19/25 and 6/25; structured preflight 0/25. |
+| [reward-optimization-undetected-violations](sources/arxiv-reward-optimization-undetected-violations-2612.04113.md) | draft | Bengio, Metger, Baum: when a violation still pays after the penalty, reward optimization favours it; more training can lower safety. |
+| [terminal-use-agents-aviation](sources/arxiv-generalist-terminal-use-agents-aviation-event-extraction-2612.04222.md) | draft | 134 NTSB cases, 2 backbones x 3 harnesses; best 40.54% tuple micro-F1. Exploration behaviour does not predict score. |
+| [spatialdarwin](sources/arxiv-spatialdarwin-harness-evolution-spatial-reasoning-2612.04338.md) | draft | Frozen policy, evolved harness: 69.3% vs 70.6% expert harness on MMSI-Bench at 12x fewer tokens; transfers to 5 unseen benchmarks and policies. |
+| [pqcmigrate-bench](sources/arxiv-pqcmigrate-bench-post-quantum-migrations-2612.06106.md) | draft | 22 real PQC migration tasks, 17 repos, 9 languages; hidden tests with base/gold discrimination. GLM 5.3 Flash 50%, GPT-6.2 Sol 55%. |
+| [grok-bot-1.0](sources/newsletter-rss-latent-space-2026-12-04-deep-dive-on-grok-bot-10-lauren-tan-matt-palmer.md) | draft | Fuller of two captures. Meeting/Slack bot, bot-to-bot cloud-agent handoff, 11k PRs with revert rate, skill restate + blind rubric. |
+| [ode-anthropic-services](sources/newsletter-rss-latent-space-2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly.md) | draft | Fuller of two captures (109,463 vs 12,305 bytes). Model is the platform; hourly billing breaks; two engineers plus Claude Code per project. |
+| [artificial-analysis-v5](sources/newsletter-rss-latent-space-2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderb.md) | draft | 60% of Index v5 weight from private test sets; task-cost unit; Tokedex quality-floor router released. |
+| [ainews-2026-12-04](sources/newsletter-rss-latent-space-2026-12-04-ainews-bots-drive-cognition-to-78b-baseten-at-30.md) | draft | Cognition $78B, Baseten $30B; PQC migration alarm; Arena safety 15% compliance rising to 28.8%; answer-key reward hacking. |
+| [ainews-2026-12-05](sources/newsletter-rss-latent-space-2026-12-05-ainews-anthropic-joins-openai-and-mai-to-shows-i.md) | draft | Copilot Fusion $4.13/task vs Opus 5.5 $12.61; Claude Code 2.1x Pi cost with no gain; Codex subagents tripled cost; BenchGate. |
+| [top-100-papers-2026](sources/newsletter-rss-latent-space-2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with.md) | draft | alphaXiv picks; Recursive Language Models chosen twice; DFlash/DSpark, looped transformers, Dead Salmons. |
+| [pragmatic-pulse-data-gig](sources/newsletter-rss-pragmatic-engineer-2026-12-03-the-pulse-new-gig-offers-devs-150-250ph-to-train.md) | draft | Teaser only. $150–$250/h for expert review of AI code output at Mercor, G2i, Turing, micro1. |
+| [declarative-agent-control-plane](concepts/declarative-agent-control-plane.md) | draft | Rules as data, enforced at the boundary; authority drift vs discretion loss; hard policy is covered only where it is enforced. |
+| [context-specific-guardrail-policy](concepts/context-specific-guardrail-policy.md) | draft | A guardrail should carry its own domain policy, evidence source, and refusal reason; generic classifiers are a fallback. |
+| [reward-optimization-undetected-violations](concepts/reward-optimization-undetected-violations.md) | draft | Monitor evasion as an incentive outcome; a monitor that sees only the agent's report measures evasion skill. |
+| [terminal-agent-evidence-extraction](concepts/terminal-agent-evidence-extraction.md) | draft | Dossier-to-codes tasks: grade the output, not the trajectory; a more agentic harness does not automatically help. |
+| [frozen-policy-harness-evolution](concepts/frozen-policy-harness-evolution.md) | draft | The harness is the editable layer; test an evolved harness by whether it transfers to a new policy. |
+| [backward-compatible-migration-benchmark](concepts/backward-compatible-migration-benchmark.md) | draft | Hidden tests that fail at base and pass at gold; component attribution by stub variants. |
+| [private-test-set-leaderboard](concepts/private-test-set-leaderboard.md) | draft | Public leaderboard vs lab training-to-the-test; task-level cost comparison; 40% of the score is still public. |
+| [skill-restate-and-blind-eval](concepts/skill-restate-and-blind-eval.md) | draft | Two cheap skill gates: restate the task first, grade by blind comparison against a rubric. |
+| [ai-services-firm-model-is-platform](concepts/ai-services-firm-model-is-platform.md) | draft | Code is cheap; sell adaptation, not hours. Outcome pricing is attractive and messy. |
+| [agent-training-data-market](concepts/agent-training-data-market.md) | draft | Stub. $150–$250/h expert review as the market price of the verification step. |
+| [grok-bot](entities/tools/grok-bot.md) | draft | Grok Bot 1.0 — team knowledge chat, meeting attendance, Slack thread work, bot-to-bot cloud-agent handoff. |
+| [tokedex](entities/tools/tokedex.md) | draft | Artificial Analysis open-source token router and gateway with a benchmark quality floor. |

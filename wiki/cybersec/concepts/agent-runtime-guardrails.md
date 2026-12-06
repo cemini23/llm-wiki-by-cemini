@@ -4,6 +4,12 @@ type: concept
 tags: [methodology, agent-security, guardrail, mcp, prompt-injection, runtime-enforcement, formal-methods]
 keywords: [agent guardrail, authority confusion, permission laundering, sleeper attack, epca, airguard, chaincaps, adaptive attack rate, tool composition safety]
 related:
+  - concepts/procurement-integrity-coding-agents.md
+  - sources/arxiv-isdow-procurement-integrity-coding-agents-2612.02980.md
+  - concepts/verifier-input-provenance.md
+  - sources/arxiv-garbage-in-verified-out-verifier-wrong-2612.05155.md
+  - concepts/drift-monitor-gated-advisor.md
+  - sources/arxiv-drift-monitor-gated-advisor-2612.06122.md
   - concepts/nomos-compiled-policy-enforcement.md
   - sources/arxiv-2610-11030-nomos-compiled-policy-tool-gate.md
   - concepts/llm-adversarial-fuzzing.md
@@ -201,7 +207,7 @@ related:
   - concepts/collective-reward-reporting-erosion.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-11-25
+updated: 2026-12-06
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-mcp-tool-control.mdc"
 ---

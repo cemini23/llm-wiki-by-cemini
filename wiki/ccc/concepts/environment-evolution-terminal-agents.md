@@ -8,11 +8,13 @@ related:
   - concepts/harness-as-eval-artifact.md
   - concepts/phase1-adopt-wire.md
   - briefs/2026-09-04_ccc-k342-k345-sip-ready.md
+  - sources/arxiv-generalist-terminal-use-agents-aviation-event-extraction-2612.04222.md
+  - concepts/terminal-agent-evidence-extraction.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-09-04
-updated: 2026-09-04
+updated: 2026-12-06
 ---
 
 ## Relations

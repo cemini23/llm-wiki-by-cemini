@@ -20,9 +20,12 @@ related:
   - concepts/streaming-vae-causal-window-attention.md
   - sources/arxiv-2611-34929-pixelmatte-pixel-space-image-matting.md
   - concepts/pixel-space-image-matting.md
+  - sources/arxiv-2612-06314-scaletok-latent-token-budgets.md
+  - concepts/latent-token-budget-allocation.md
+  - entities/models/scaletok.md
 maturity: draft
 created: 2026-06-24
-updated: 2026-11-29
+updated: 2026-12-06
 ---
 
 ## Relations

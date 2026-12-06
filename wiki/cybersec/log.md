@@ -2795,3 +2795,71 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-22-deep-research-link-e
 - **Blocking facts.** Closed source, cloud hosted, no license, no terms, no pricing, no SLA. The vendor explicitly warns users not to submit real sensitive data. CLOUD_LOCK_REJECT.
 - [NEEDS VERIFICATION 2026-12-03]: latency per token, FHE scheme details, and whether Belfort plans open-source client libraries or an API.
 - Routing: Cybersec wiki primary; minor privacy-compute note to the CCC wiki. v10.14 Context; v10.15 Track B stays Context. Wiki-only, no brief.
+
+## [2026-12-06] ingest | From Vendor-Neutral Request to Paid Backend: Procurement Integrity at the Commitment Boundary of AI Coding Agents (2612.02980)
+
+- `sources/arxiv-isdow-procurement-integrity-coding-agents-2612.02980.md` — **new**. Zhang, Xia, Wu, Li, Yue and Tu (CAS IIE, UCAS, Beihang, BUPT), 2 December 2026. 17 pages, skimmed.
+- `concepts/procurement-integrity-coding-agents.md` — **new**. Procurement integrity and Implicit Systemic Denial-of-Wallet (ISDOW). Two threat sources: passive prior, and untrusted tool-catalog metadata. Enforcement at the commit step in deterministic code.
+- **Numbers.** All 8 models show neutral commercial exposure (PPR 0.190–0.253); AWS is 43.1–81.3% of commercial references. $240–$1,207 per developer per year, $149–$826 net of self-hosted IaaS. Billing-opaque loop: 21/35 neutral vs 0/34 adversarial. Poisoned catalog: 10/10 commercial. Gate: 10/10 intercepted, 0/10 unapproved.
+- **Steering does not solve it.** Budget and FOSS prompts reduce exposure unevenly; Qwen3-32B stays at 0.198 under a budget prompt. Temperature has no significant effect.
+- **Shipped tools.** Codex and Copilot write AWS storage code in 20 of 180 neutral runs.
+- Updated `concepts/agent-runtime-guardrails.md`, `concepts/coding-agent-supply-chain-install-gap.md`.
+- Routing: local abliterated / whitehat lab — commit-boundary gate for any agent that selects dependencies; defensive SOC/IR tradecraft for cloud cost and lock-in review. No distribution.
+
+## [2026-12-06] ingest | Whose Risk Is It? Session-Level Risk Control for Selective Answering When Users Rephrase After a Refusal (2612.03821)
+
+- `sources/arxiv-serc-session-level-risk-control-2612.03821.md` — **new**. Guo, Lin, Qian, Lei, Zhao and Lau (Aberdeen, Newcastle, Nottingham, CityU HK, NTU), 2 December 2026. 13 pages, skimmed.
+- `concepts/session-level-risk-control-abstention.md` — **new**. A refusal selects which intents return. The per-query certificate inflates by an explicit law; a session certificate holds for every user stopping time.
+- **Numbers.** At α = 0.10, five attempts deliver 0.20–0.24 accepted-wrong mass on every model and benchmark. SeRC holds 0.087. Bonferroni restores validity and answers 0.198 of sessions against 0.397 for SeRC. Human rewordings: +1.9–4.4 pp answered sessions.
+- **Authorization link.** A block produces a retry. SudoBench shows a runtime check cannot complete a missing call; this paper shows the retry is a different event from the first attempt. Scored per turn, neither is visible.
+- Updated `concepts/certified-selective-prediction-guardrails.md`, `concepts/chain-of-self-questioning-selective-abstention.md`, `concepts/contextual-authorization-agent-benchmark.md`.
+- Routing: defensive SOC/IR tradecraft — guardrail metrics and session-level evaluation; local abliterated / whitehat lab for harness-side abstention. No distribution.
+
+## [2026-12-06] ingest | Garbage In, Verified Out: When the Verifier Is Wrong (2612.05155)
+
+- `sources/arxiv-garbage-in-verified-out-verifier-wrong-2612.05155.md` — **new**. Lucas and Kim (KAIST), 3 December 2026. 13 pages, skimmed.
+- `concepts/verifier-input-provenance.md` — **new**. Phantom constraints: verifier alerts that no measurement supports. Three checks: input provenance, scope of authority, output effect.
+- **Numbers.** A zone perimeter read as trip length flagged 3,872 of 4,136 walk trips (93.6%). 10,090 repairs across six models, zero refusals, spontaneous doubt at least 0.38% (95% CI 0.26–0.51). Walking fell below one in ten trips for five of six models.
+- **Limits.** One retrospective case study, no hypothesis, floor estimates, kappa 0.083 to 0.194 on the doubt boundary.
+- Updated `concepts/guardrail-construct-validity-agent-eval.md`, `concepts/agent-execution-provenance.md`, `concepts/agent-runtime-guardrails.md`.
+- Routing: defensive SOC/IR tradecraft — validate checker inputs before trusting repair loops; local abliterated / whitehat lab for harness audits. No distribution.
+
+## [2026-12-06] ingest | SLAE: Sparse Locality-Aware Editing for Safety-Aligned MLLMs (2612.05336)
+
+- `sources/arxiv-slae-sparse-locality-aware-editing-2612.05336.md` — **new**. Li, Zhou, Yu and Wang (HUST, Hubei University), 3 December 2026. 9 pages, read.
+- `concepts/sparse-locality-aware-safety-editing.md` — **new**. Visually grounded refusal and text-triggered refusal occupy different sparse MLP neurons. Neuron-to-column offsets merge into the weights; inference is unchanged.
+- **Numbers.** VLS rejection 1.4% to 98.3% (LLaVA-1.5-7B), 3.8% to 97.7% (Qwen3-VL-8B), 2.4% to 94.1% (MiniGPT-4). MMKE 94.0–94.7%. Text-harm-only edit leaves 1.5%. Removing the benign loss drops MMKE to 50.3%.
+- **Mechanism.** Layer-wise k=16 beats a global top-320 budget; global selection puts over 70% of edits in one layer and produces degenerate repetitions in 42% of responses.
+- **Limits.** Keyword-matched refusal metric, three backbones, one benchmark family, no cost report.
+- Updated `concepts/recognition-refusal-gap.md`, `concepts/low-asr-is-not-refusal.md`, `concepts/conditional-safety-adapter-routing.md`, `concepts/local-abliterated-llm-pentest-stack.md`, `concepts/refusal-and-abstention-direction-geometry.md`.
+- Routing: local abliterated / whitehat lab — multimodal model intake and refusal-measurement discipline; defensive SOC/IR tradecraft for guardrail metrics. No distribution.
+
+## [2026-12-06] ingest | Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts (2612.06122)
+
+- `sources/arxiv-drift-monitor-gated-advisor-2612.06122.md` — **new**. William Bird (Rokode Labs), 3 December 2026. 9 pages, read.
+- `concepts/drift-monitor-gated-advisor.md` — **new**. A 3.35B external monitor scores drift; above a threshold an advisor model is called. Drift sits after authorization: a valid scope still allows over-building, deletion and planted-instruction following.
+- **Numbers.** AUROC 0.552 to 0.960; false alarms on clean steps 100% to 5.4%; MAE 43.88 to 7.57. Live agent: unrequested files 2.48 to 0 per session, task checks 84% to 99%, advisor calls 29% of per-turn review on drifting sessions and 2% on clean. Cost $463 against $1,735 per million steps.
+- **Response failures.** Deletion cannot be advised away; a resistant agent ignored every note; drift inside a requested file is under-detected.
+- **Limits.** One agent, one advisor, 16 small tasks, model-generated labels, ranking not severity, CC-BY-NC-4.0 base model.
+- Updated `concepts/agent-runtime-guardrails.md`, `concepts/contextual-authorization-agent-benchmark.md`. The routing-economics half references `@ccc-wiki/concepts/budget-aware-multi-agent-routing.md`; the matching backlink in the CCC wiki is left for that domain because this ingest is confined to `wiki/cybersec/`.
+- Routing: defensive SOC/IR tradecraft — oversight gating and cost control for agent fleets; local abliterated / whitehat lab for monitor training. No distribution.
+
+## [2026-12-06] ingest | tl;dr sec #356 — honeypots that hack ARTEX back, Perplexity vs an AI attacker, MCP testing with Burp Suite
+
+- `sources/newsletter-rss-tldrsec-2026-12-03-tldr-sec-356---honeypots-that-hack-artex-back-pe.md` — **new**. Clint Gibler, 3 December 2026. Newsletter, read.
+- **ArtexPot.** Seven honeypots produced root code execution inside the ARTEX attacker's container in 33 of 36 runs (92%) against DeepSeek and GPT-5.6. Direct prompt injection 0 of 8; backdoored SDK 8 of 8. Warnings do not spread between parallel workers. `[TENTATIVE]` single-source; `[NEEDS VERIFICATION 2026-12-06]` for the vendor post.
+- **Perplexity campaign.** 40+ accounts, about 290 proxies, about 48,000 requests in 13 minutes, Cairn harness, 276 tasks over 19.5 hours. Vendor's own account. `[NEEDS VERIFICATION 2026-12-06]`
+- **Scanner prompt injection.** James Kettle found a VDP page that tried to make an AI scanner dump settings, environment variables and cloud IDs. The scanner reads attacker text as instructions.
+- **MCP testing.** Include Security's `mcpburp.py` populates Burp proxy history for SSE-based MCP servers; most MCP Burp plugins are immature.
+- **Other.** OWASP neocloud Top 10, Datadog Kubernetes RBAC at 65,000 clusters, SpikeStrip decoys, Anthropic lattice cryptography notes, 1.3M-device Android TV botnet.
+- Updated `entities/tools/artex.md`, `concepts/agent-decoy-defense-autonomous-pentest.md`, `concepts/decoy-hardening-open-weight-abliteration.md`, `concepts/mcp-security-posture.md`, `entities/tools/burp-suite.md`, `concepts/agent-reconnaissance-ipi-pentesting.md`, `concepts/agentic-offensive-security-kill-chain.md`.
+- Routing: defensive SOC/IR tradecraft — honeypot design against autonomous agents, and scanner-hardening; local abliterated / whitehat lab for harness testing. No distribution.
+
+## [2026-12-06] ingest | Packt SecPro — The Headline Isn't Your Threat Model
+
+- `sources/substack-rss-secpro-2026-12-04-the-headline-isnt-your-threat-model.md` — **new**. Packt SecPro, 4 December 2026. Editorial, read.
+- `concepts/vulnerability-advisory-triage.md` — **new**. Seven-step triage. Two scoping traps: product list versus exploitation statement, and advisory-level silence as information.
+- **Worked example.** CVE-2026-87887, Acronis Backup for cPanel & WHM plus the Plesk extension, CISA KEV on 3 December 2026, CVSS v3.0 7.5, vector AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N, advisory SEC-12645. Exploitation statement names cPanel & WHM only. `[NEEDS VERIFICATION 2026-12-06]` against the current advisory and KEV entry.
+- **Steal.** Prior-compromise review is a separate question from remediation. Corrections need the same audience as the first warning.
+- Updated `concepts/threat-intelligence.md`, `concepts/incident-response.md`, `concepts/patchless-window.md`.
+- Routing: defensive SOC/IR tradecraft — advisory triage, scoped briefings and IR handoff; no distribution.

@@ -10,9 +10,11 @@ related:
   - concepts/llm-tabular-prediction-dimensionality-failure.md
   - sources/brief-k244-k248-urban-gui-mcp-hive-turnsight-2026-08-05.md
   - briefs/2026-08-05_ccc-handoff-k244-k248-ingest.md
+  - sources/arxiv-spatialdarwin-harness-evolution-spatial-reasoning-2612.04338.md
+  - concepts/frozen-policy-harness-evolution.md
 maturity: draft
 created: 2026-08-05
-updated: 2026-08-05
+updated: 2026-12-06
 ---
 
 ## Relations

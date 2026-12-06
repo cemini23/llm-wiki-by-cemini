@@ -8,7 +8,8 @@ related:
   - concepts/prediction-market-venue-competition-2026.md
   - sources/substack-rss-event-horizon-2026-11-16-episode-41-weather-markets-with-interactive-brok.md
   - concepts/cme-settlement-mechanics-for-prediction-markets.md
-updated: 2026-11-22
+  - sources/substack-rss-wublock-2026-12-04-wublockchain-weekly-ai-break-risk-triggers-bitco.md
+updated: 2026-12-06
 ---
 
 ## Raw Concept
@@ -40,6 +41,14 @@ Utah's Third Judicial District Court requires the Kalshi co-founders to appear i
 The Senate passed a bill to bar prediction markets from listing contracts on terrorism, assassination, war, military operations or an individual's death; it goes to the House. In parallel, 43 state attorneys general plus DC formally asked the CFTC to withdraw the rule that would define sports event contracts as swaps. Pew reports at least 15 states considered prediction-market legislation in 2026, and three enacted tax laws: North Carolina, Kentucky and Illinois.
 
 The operator rule stands: venue availability is a correctness input. An injunction, a criminal arraignment or a federal pause can change the tradable list faster than any market signal.
+
+### California sues Kalshi (2026-12-04 update)
+
+California Attorney General Rob Bonta sued Kalshi, alleging an illegal sports-betting business. The relief sought is broad: stop the business in California, disgorge profits, compensate consumers, and impose civil penalties.
+
+Two details matter. First, the legal hook is explicit: Bonta cited a **Ninth Circuit** ruling that sports-event contracts can fall within state gambling regulation. That gives the Ninth Circuit's position reach beyond one state. Second, Kalshi's defence is unchanged: it is a CFTC-regulated derivatives exchange, and derivatives trading is the CFTC's exclusive jurisdiction. Federal courts remain split, so the question can reach the Supreme Court. [Source: substack-rss-wublock-2026-12-04-wublockchain-weekly-ai-break-risk-triggers-bitco.md]
+
+California is the largest state market outside the already-contested set. For an operator, it means the geofence map must be treated as volatile in the largest US state.
 
 [TENTATIVE] Newsletter accounts of filings. Docket numbers and the count of states were not checked against court records.
 

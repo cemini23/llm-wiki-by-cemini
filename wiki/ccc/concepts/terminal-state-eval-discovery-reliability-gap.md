@@ -16,11 +16,15 @@ related:
   - concepts/phase1-adopt-wire.md
   - concepts/benchmark-maintenance-debt.md
   - sources/arxiv-benchmarks-as-software-terminal-bench-2611.08417.md
+  - sources/arxiv-generalist-terminal-use-agents-aviation-event-extraction-2612.04222.md
+  - sources/arxiv-pqcmigrate-bench-post-quantum-migrations-2612.06106.md
+  - concepts/terminal-agent-evidence-extraction.md
+  - concepts/backward-compatible-migration-benchmark.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-08-21
-updated: 2026-11-10
+updated: 2026-12-06
 ---
 
 ## Relations

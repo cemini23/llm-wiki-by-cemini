@@ -12,7 +12,9 @@ related:
   - concepts/framewise-pixel-space-video-generation.md
   - concepts/pixel-space-video-diffusion.md
   - entities/models/wan-2-2.md
-updated: 2026-11-29
+  - sources/arxiv-2612-06314-scaletok-latent-token-budgets.md
+  - concepts/latent-token-budget-allocation.md
+updated: 2026-12-06
 ---
 
 ## Raw Concept

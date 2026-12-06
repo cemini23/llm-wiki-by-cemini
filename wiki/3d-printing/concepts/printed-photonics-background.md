@@ -15,9 +15,12 @@ related:
   - sources/arxiv-gradient-free-inverse-design-3d-nanophotonics-2611.15656.md
   - concepts/inverse-design-am-parts.md
   - sources/arxiv-compact-slow-wave-hybrid-magnonics-2611.31612.md
+  - sources/arxiv-air-clad-polypropylene-thz-waveguides-2612.01401.md
+  - sources/arxiv-hybrid-holographic-acoustic-tweezers-2612.05345.md
+  - sources/arxiv-3d-printing-crystalline-silicon-nanostructures-2612.05706.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-11-25
+updated: 2026-12-06
 ---
 
 ## Relations
@@ -45,6 +48,16 @@ Exception: planar FDM prints as **THz optics** (@sources/2025-adams-fdm-thz-em-v
 The pattern worth keeping is the pause-and-insert fixture. Print a dielectric pocket first, pause the job, drop an external part into the pocket, then print on top of it. The printer keeps its coordinate frame across the pause, so the pattern stays registered. This needs a control extension that exposes the layer sequence. It is not a stock feature.
 
 Still not an FDM result. No desktop printer, filament, or slicer is involved. The fixture trick is a design pattern with no desktop measurement behind it. [TENTATIVE]
+
+### Printed diffractive and nanophotonic devices (2026-12-06)
+
+Three more papers with no FDM content, filed so the inbox is clean and a query does not false-positive on the word "printed".
+
+- @sources/arxiv-air-clad-polypropylene-thz-waveguides-2612.01401.md — printed polypropylene terahertz guides. The study is thermal phase shift, not printing. A 32 K rise moves mode phase by up to 2.2 rad and power by −8 to +3.9 dB. The guide is a printed optical part; the paper says nothing about how to print it.
+- @sources/arxiv-hybrid-holographic-acoustic-tweezers-2612.05345.md — a passive 3D-printed resin hologram sits on a phased ultrasonic array. This is acoustics, not photonics, but the printed part is the same class of passive diffractive element. Lab instrument; no FDM setting reported.
+- @sources/arxiv-3d-printing-crystalline-silicon-nanostructures-2612.05706.md — crystalline-silicon optics at 20 nm. The "printing" is layer transfer of lithographically patterned silicon layers, not additive extrusion. A six-layer photonic crystal converts up to nearly half of transmitted light to the orthogonal polarisation, about 7x a single layer.
+
+None of the three changes the store-ops verdict above: near zero. [TENTATIVE — one paper each]
 
 ## Snippets
 

@@ -4,6 +4,8 @@ type: concept
 tags: [concept, supply-chain, coding-agent, llm, install-gap]
 keywords: [2607.15143, pre-install gate, typosquat, separator confusion, registry redirect, harness]
 related:
+  - concepts/procurement-integrity-coding-agents.md
+  - sources/arxiv-isdow-procurement-integrity-coding-agents-2612.02980.md
   - entities/tools/background-agents.md
   - concepts/model-is-not-a-security-boundary-kubernetes-agents.md
   - concepts/inbound-security-wave-2026-10-07.md
@@ -28,7 +30,7 @@ related:
   - sources/arxiv-2610.35043-steering-for-safety-hijacking-for-profit-trojan-2026-10-27.md
 maturity: draft
 created: 2026-07-17
-updated: 2026-10-09
+updated: 2026-12-06
 ---
 
 ## Relations

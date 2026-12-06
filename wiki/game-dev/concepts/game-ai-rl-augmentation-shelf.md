@@ -32,9 +32,10 @@ related:
   - sources/inbox-arxiv-reject-batch-2026-07-18.md
   - sources/inbox-arxiv-reject-batch-2026-07-19.md
   - sources/unity-sentis-practical-shelf-2026-06-23.md
+  - sources/arxiv-nethack-plus-configurable-environment-2612.06161.md
 maturity: validated
 created: 2026-06-20
-updated: 2026-10-25
+updated: 2026-12-06
 ---
 
 ## Relations
@@ -88,6 +89,10 @@ Hand-coded director (FSM/BT/GOAP)
 QUEEN pairs a **silent expert encoder** (a chess network) with a language model trained only to interpret the expert's state and explain it — reaching grandmaster play and fluent explanations with a 4B model. The transferable shape for castle-sim is the **split**: the hand-coded director stays the decision-maker, and any language model is an explainer over the director's state. That gives readable play plus readable reasons without handing decisions to an LLM.
 
 The prerequisite is a strong expert to interpret, which the JSON lord director is not yet. Phase E+ note, not a W2 action. See @sources/arxiv-2610.03695-queen-chess-explains-moves-2026-10-05.md.
+
+### Long-horizon environment infrastructure (2026-12-06) [TENTATIVE]
+
+NetHack+ makes NetHack a better long-horizon test bed: it saves and restores state, exposes 17 difficulty settings, and runs 2.1x faster than NLE. The lesson for this shelf is not NetHack itself. It is the two measurement ideas. First, a progression metric must block the degenerate path — the old BALmax let an agent descend without gaining experience, so the new BALmin rewards balanced depth and experience. Second, checkpoint-based search over saved states beats independent attempts. Both are harness-level ideas, held here as reference. No RL adoption. See @sources/arxiv-nethack-plus-configurable-environment-2612.06161.md.
 
 ## Dead Ends
 

@@ -3,6 +3,8 @@ title: "ARTEX — AI-native penetration-testing framework"
 type: entity
 maturity: draft
 related:
+  - sources/newsletter-rss-tldrsec-2026-12-03-tldr-sec-356---honeypots-that-hack-artex-back-pe.md
+  - concepts/agent-decoy-defense-autonomous-pentest.md
   - sources/newsletter-rss-tldrsec-2026-11-12-tldr-sec-354---artex-agentic-hacking-in-the-wild.md
   - concepts/agentic-offensive-security-kill-chain.md
   - entities/tools/hexstrike-ai.md
@@ -12,7 +14,7 @@ related:
   - entities/tools/offsec-harness-index.md
   - "@osint-wiki/sources/2026-11-22-deep-research-link-eval-abliterated-harness.md"
   - concepts/open-weight-abliterated-models-2026-11.md
-updated: 2026-11-22
+updated: 2026-12-06
 ---
 
 ## Raw Concept

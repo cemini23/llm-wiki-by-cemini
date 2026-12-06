@@ -7,7 +7,8 @@ related:
   - concepts/dfs-lineup-portfolio-recap.md
   - sources/operator-dfs-salaries-2026-11-29.md
   - sources/operator-blank-template-2026-11-29.md
-updated: 2026-11-29
+  - sources/operator-week12-recap-2026-12-06.md
+updated: 2026-12-06
 read_status: read
 maturity: draft
 ---

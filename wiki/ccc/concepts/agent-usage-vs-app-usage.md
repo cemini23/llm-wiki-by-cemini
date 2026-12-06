@@ -8,7 +8,10 @@ related:
   - concepts/harness-agnostic-agent-distribution.md
   - sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md
   - concepts/agent-session-multiplayer.md
-updated: 2026-12-03
+  - sources/newsletter-rss-latent-space-2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly.md
+  - sources/newsletter-rss-latent-space-2026-12-04-ainews-bots-drive-cognition-to-78b-baseten-at-30.md
+  - concepts/ai-services-firm-model-is-platform.md
+updated: 2026-12-06
 maturity: draft
 ---
 

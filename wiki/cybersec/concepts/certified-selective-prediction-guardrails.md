@@ -4,6 +4,8 @@ type: concept
 tags: [concept, agent-security, audit, guardrails, abstention, eval, k354]
 keywords: [2609.22048, selective prediction, certified availability, abstention gate, tool-calling, partition planning]
 related:
+  - concepts/session-level-risk-control-abstention.md
+  - sources/arxiv-serc-session-level-risk-control-2612.03821.md
   - concepts/reliable-inference-procurement-routing.md
   - sources/arxiv-2609-22048-available-guardrails-selective-prediction.md
   - concepts/guardrail-construct-validity-agent-eval.md
@@ -16,7 +18,7 @@ related:
   - concepts/external-filter-safety-utility-tradeoff.md
 maturity: draft
 created: 2026-09-21
-updated: 2026-11-10
+updated: 2026-12-06
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K354)"
 ---

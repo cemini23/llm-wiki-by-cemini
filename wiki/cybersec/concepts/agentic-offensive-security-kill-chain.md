@@ -4,6 +4,7 @@ type: concept
 tags: [concept, agent-security, red-team, llm-pentest, kill-chain, agent-phishing, sandbox]
 keywords: [agentic red team, agent-phishing, worker orchestrator separation, 2606.24496, offensive security agents]
 related:
+  - sources/newsletter-rss-tldrsec-2026-12-03-tldr-sec-356---honeypots-that-hack-artex-back-pe.md
   - sources/arxiv-2606-24496-red-teaming-the-agentic-red-team.md
   - concepts/llm-pentest-automation.md
   - concepts/agent-runtime-guardrails.md
@@ -32,7 +33,7 @@ related:
   - entities/tools/offsec-harness-index.md
 maturity: draft
 created: 2026-06-25
-updated: 2026-11-22
+updated: 2026-12-06
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-containment.mdc"
 ---

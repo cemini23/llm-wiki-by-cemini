@@ -25,9 +25,11 @@ related:
   - sources/arxiv-lesionagent-training-free-tumor-tracking-2611.27876.md
   - sources/arxiv-ruibench-robot-use-interface-2611.31115.md
   - sources/arxiv-autorsp-radar-pipeline-agent-2611.34754.md
+  - sources/arxiv-agent-control-as-code-cross-plane-governance-2612.03493.md
+  - concepts/declarative-agent-control-plane.md
 maturity: draft
 created: 2026-06-10
-updated: 2026-11-29
+updated: 2026-12-06
 ---
 
 ## Relations

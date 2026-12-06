@@ -21,9 +21,11 @@ related:
   - sources/arxiv-better-harnesses-smaller-models-2607.08938.md
   - sources/arxiv-rethinking-harness-evolution-evaluation-2607.12227.md
   - concepts/agent-optimizer-compounding-and-regression-control.md
+  - sources/arxiv-spatialdarwin-harness-evolution-spatial-reasoning-2612.04338.md
+  - concepts/frozen-policy-harness-evolution.md
 maturity: draft
 created: 2026-06-16
-updated: 2026-07-16
+updated: 2026-12-06
 ---
 
 ## Relations

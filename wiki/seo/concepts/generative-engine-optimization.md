@@ -158,9 +158,11 @@ related:
   - sources/arxiv-capta-identifying-llms-behind-ai-agents-2611.32686.md
   - concepts/scaled-thin-ai-content-risk.md
   - sources/newsletter-rss-sterling-sky-2026-11-22-the-dangers-of-thin-and-scaled-ai-content.md
+  - concepts/query-fanout-audit-geo.md
+  - sources/arxiv-query-fanout-external-audit-2612.03698.md
 maturity: validated
 created: 2026-05-07
-updated: 2026-11-25
+updated: 2026-12-06
 ---
 
 ## Relations
@@ -467,6 +469,8 @@ When a user asks an AI engine — "best barbershop in [CITY, ST]," "where can I 
 4. **Cross-mention density** — a business mentioned across many independent sources gets cited; one mentioned only on its own website does not
 
 The operator's job is to be *citable*: appear in retrieval, have the structured data the engines can parse cleanly, and be mentioned in independent third-party places (directories, blogs, news, Reddit, niche forums, Yelp, GBP).
+
+Before step 1, there is a hidden step. The engine writes its own queries before it searches. @sources/arxiv-query-fanout-external-audit-2612.03698.md measured this **query fan-out** across four APIs. Only **9%** of derived queries matched the literal prompt, and only **13%** reappeared verbatim in an identical run. The consequence for this page is simple: aim the content at the intent and the entity, not at one exact string. Full treatment: @concepts/query-fanout-audit-geo.md.
 
 ### "Coherence" as an operator frame [TENTATIVE]
 

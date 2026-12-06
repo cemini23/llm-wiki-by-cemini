@@ -20,7 +20,16 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-30-ainews-situational-awareness-2-years-in-to-the-d.md
   - sources/eval-v1014-url-06-parallel-code.md
   - briefs/workstation-harness-queue.md
-updated: 2026-12-03
+  - sources/arxiv-guardrailing-in-context-agentic-policy-design-2612.02844.md
+  - sources/arxiv-agent-control-as-code-cross-plane-governance-2612.03493.md
+  - sources/newsletter-rss-latent-space-2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderb.md
+  - sources/newsletter-rss-latent-space-2026-12-05-ainews-anthropic-joins-openai-and-mai-to-shows-i.md
+  - entities/tools/tokedex.md
+  - concepts/context-specific-guardrail-policy.md
+  - concepts/declarative-agent-control-plane.md
+  - concepts/private-test-set-leaderboard.md
+  - "@cybersecurity-wiki/concepts/drift-monitor-gated-advisor.md"
+updated: 2026-12-06
 maturity: draft
 ---
 

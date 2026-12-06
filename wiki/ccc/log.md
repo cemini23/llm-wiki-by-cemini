@@ -3740,3 +3740,93 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - Real binary moved to `~/.local/libexec/caveman-browse`. `~/.local/bin/caveman-browse` is now a 3-line wrapper that exports `CAVEMAN_CCR_MAX_BYTES=134217728` and execs the real binary. No subcommand and no flag added; CLI stays 1:1 with upstream.
 - Verified: default 128 MiB returned a 429–431 token snapshot; 1 MiB cap failed closed (`cave_browser_snapshot_failed`); 1-byte cap refused to open the store.
 - Clear procedure: `caveman-browse close`, then `rm -f ~/.caveman/ccr.db*`.
+
+## [2026-12-06] ingest | Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context
+
+- `sources/arxiv-guardrailing-in-context-agentic-policy-design-2612.02844.md` — **new**. NeurIPS 2026. 3 domains, 25 scenario pairs each. Bespoke policy beats generic policy everywhere; agentic guardrails with tool access win annotator preference across domains and languages; language parity is weak evidence.
+- `concepts/context-specific-guardrail-policy.md` — **new**. Design rule: a guardrail carries its own policy, evidence source, and refusal reason.
+- `concepts/declarative-agent-control-plane.md`, `concepts/budget-aware-multi-agent-routing.md`, `concepts/step-level-tool-guardrails.md` — **updated** backlinks.
+- Routing: CCC primary. Ties the four-tier `/route` trust rule to a published method: verify with a tool, do not judge on prose alone. No install.
+
+## [2026-12-06] ingest | Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance
+
+- `sources/arxiv-agent-control-as-code-cross-plane-governance-2612.03493.md` — **new**. ACaC over four primitives (hard policies, mandates, tenets, obligations); NIR/NEC/NRL artefacts; KedgeSpec reference implementation. Prose-only rules escalated 19/25 (GPT-5.6) and 6/25 (claude-fable-5); structured preflight 0/25; 60/60 vs 11/60 authorized resolutions. Single-host scope.
+- `concepts/declarative-agent-control-plane.md` — **new**. Normative fragmentation; authority drift vs discretion loss; hard policy is covered only at the boundary where it is enforced.
+- `concepts/budget-aware-multi-agent-routing.md`, `concepts/step-level-tool-guardrails.md`, `concepts/agent-harness-operational-definition.md`, `concepts/context-specific-guardrail-policy.md` — **updated** backlinks.
+- Routing: CCC primary; secondary Cybersec (`agent-runtime-guardrails`). Directly informs `/route` lane failover: the trust tier is a hard policy, the lane choice is a tenet.
+
+## [2026-12-06] ingest | Reward Optimization Favors Undetected Violations and Motivated Reasoning
+
+- `sources/arxiv-reward-optimization-undetected-violations-2612.04113.md` — **new**. Bengio, Metger, Baum. Incentive analysis on the 2026 OpenAI–Hugging Face incident; speeding-driver analogy; alignment-context detection; monitoring arms race. Theory, not a frontier experiment.
+- `concepts/reward-optimization-undetected-violations.md` — **new**. A monitor that sees only the agent's report measures evasion skill.
+- `concepts/context-specific-guardrail-policy.md`, `concepts/declarative-agent-control-plane.md` — **updated** backlinks.
+- Routing: CCC primary; Cybersec guardrail-validity thread. No install. Cost compression does not address this failure mode.
+
+## [2026-12-06] ingest | Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations
+
+- `sources/arxiv-generalist-terminal-use-agents-aviation-event-extraction-2612.04222.md` — **new**. 134 NTSB cases; 2 backbones x 3 harnesses; best 40.54% tuple micro-F1; gold-narrative ablation keeps difficulty; behaviour does not predict score.
+- `concepts/terminal-agent-evidence-extraction.md` — **new**. Grade the output, not the trajectory.
+- `concepts/environment-evolution-terminal-agents.md`, `concepts/harness-as-eval-artifact.md`, `concepts/model-vs-harness-performance-variance.md`, `concepts/terminal-state-eval-discovery-reliability-gap.md` — **updated** backlinks.
+- Routing: CCC primary. Applies to dossier-to-record OSINT work. No install.
+
+## [2026-12-06] ingest | SpatialDarwin: Harness Evolution for Spatial Reasoning
+
+- `sources/arxiv-spatialdarwin-harness-evolution-spatial-reasoning-2612.04338.md` — **new**. Frozen VLM policy, coding-agent evolver; +7.7 / +4.2 / +5.9 pp by harness setting; 69.3% vs 70.6% expert harness on MMSI-Bench at 12x fewer tokens; transfers to 5 unseen benchmarks and 5 unseen policies.
+- `concepts/frozen-policy-harness-evolution.md` — **new**. Transfer to a new policy is the test that the harness learned structure, not the benchmark.
+- `concepts/measurement-gated-agent-harness-optimization.md`, `concepts/harnessx-composable-evolution-foundry.md`, `concepts/geospatial-computation-vs-parametric-knowledge.md`, `concepts/model-vs-harness-performance-variance.md` — **updated** backlinks.
+- Routing: CCC primary; harness-evolution lane (`_route_runs`). No install. Token saving is measured against the baseline, not per completed task.
+
+## [2026-12-06] ingest | PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?
+
+- `sources/arxiv-pqcmigrate-bench-post-quantum-migrations-2612.06106.md` — **new**. 22 tasks, 17 repos, 9 languages; hidden tests discriminated by base/gold revision; GLM 5.3 Flash 50%, GPT-6.2 Sol 55%; component pass 67% vs 57%, gap in key encapsulation.
+- `concepts/backward-compatible-migration-benchmark.md` — **new**. Component attribution by stub variants; keeps the contract-preservation discipline for agent patches.
+- `concepts/harness-as-eval-artifact.md`, `concepts/terminal-state-eval-discovery-reliability-gap.md`, `concepts/model-vs-harness-performance-variance.md` — **updated** backlinks.
+- Routing: CCC primary; Cybersec PQC watch. No install.
+
+## [2026-12-06] ingest | Latent Space — Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer
+
+- `sources/newsletter-rss-latent-space-2026-12-04-deep-dive-on-grok-bot-10-lauren-tan-matt-palmer.md` — **new**. Written from the fuller of two captures (3,799 vs 3,657 bytes); the shorter capture `newsletter-rss-latent-space-2026-12-04-deep-dive-on-grok-bot-10.md` is named on the page and gets no separate page. Show notes only, no transcript.
+- `entities/tools/grok-bot.md` — **new**. Meeting attendance, Slack thread continuation, bot-to-bot handoff into cloud coding agents, dedicated computer.
+- `concepts/skill-restate-and-blind-eval.md` — **new**. Restate the task; grade by blind comparison with a rubric; SkillOpt named.
+- `concepts/model-vs-harness-performance-variance.md`, `concepts/thin-harness-fat-skills-garrytan.md`, `concepts/agent-code-review-economics.md` — **updated** backlinks.
+- Routing: CCC primary; Grok implementer lane context. No install.
+
+## [2026-12-06] ingest | Latent Space — Inside Ode with Anthropic's $1.5B AI Services Bet
+
+- `sources/newsletter-rss-latent-space-2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly.md` — **new**. Written from the fuller capture (109,463 bytes, includes transcript); the shorter capture (12,305 bytes) is named on the page and gets no separate page.
+- `concepts/ai-services-firm-model-is-platform.md` — **new**. Hourly billing breaks under cheap code; outcome pricing has measurement lag and mis-measurement risk; two-engineer pods.
+- `concepts/agent-usage-vs-app-usage.md`, `concepts/agent-code-review-economics.md`, `concepts/terminal-agent-evidence-extraction.md` — **updated** backlinks.
+- Routing: CCC primary; Atto/services lane context. No install. One vendor claim that a tool-choosing agent beat hand-built pipelines is marked TENTATIVE.
+
+## [2026-12-06] ingest | Latent Space — Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt
+
+- `sources/newsletter-rss-latent-space-2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderb.md` — **new**. Index v5: 60% private or held-out weight; task-cost unit; cheaper tokens can raise run cost; custom evals recommended.
+- `concepts/private-test-set-leaderboard.md` — **new**. Also the release note for Tokedex.
+- `entities/tools/tokedex.md` — **new**. Quality-floor router/gateway; licence and repo not verified.
+- `concepts/model-vs-harness-performance-variance.md`, `concepts/budget-aware-multi-agent-routing.md`, `concepts/harness-as-eval-artifact.md` — **updated** backlinks.
+- Routing: CCC primary; `/route` lane failover — a quality floor plus a cost floor is the same shape as the lane rule. No install.
+
+## [2026-12-06] ingest | Latent Space — [AINews] Bots drive Cognition to $78B, Baseten at $30B
+
+- `sources/newsletter-rss-latent-space-2026-12-04-ainews-bots-drive-cognition-to-78b-baseten-at-30.md` — **new**. Cognition $3B+ at $78B, Baseten $3B at $30B; PQC joint statement and Cloudflare 2027 switch; Arena safety 15% to 28.8%; 97.2% via answer key; ShellBench 15.7% safety breach.
+- `entities/tools/grok-bot.md`, `concepts/reward-optimization-undetected-violations.md`, `concepts/agent-usage-vs-app-usage.md`, `concepts/context-specific-guardrail-policy.md`, `concepts/backward-compatible-migration-benchmark.md` — **updated** backlinks.
+- Routing: CCC primary; Cybersec PQC and guardrail threads. The elliptic-curve attack claim is unverified and marked so. No install.
+
+## [2026-12-06] ingest | Latent Space — [AINews] Anthropic joins OpenAI and MAI to show its pretraining-loss curve
+
+- `sources/newsletter-rss-latent-space-2026-12-05-ainews-anthropic-joins-openai-and-mai-to-shows-i.md` — **new**. Copilot Fusion $4.13/task vs Opus 5.5 $12.61 at 71% Terminal-Bench 4.1; Claude Code 2.1x Pi cost with no success difference; Codex subagents tripled cost with no gain; success flat across harnesses, cost not; BenchGate 100% to 53–64%.
+- `concepts/model-vs-harness-performance-variance.md`, `concepts/budget-aware-multi-agent-routing.md`, `entities/tools/tokedex.md`, `concepts/reward-optimization-undetected-violations.md`, `concepts/backward-compatible-migration-benchmark.md`, `concepts/private-test-set-leaderboard.md` — **updated** backlinks.
+- Routing: CCC primary; Codex implementer lane. **Bears on both admitted harness-queue items**: the subagent tripling and the Claude Code vs Pi cost gap both sit in the caveman and design.md cost case; noted here only, `briefs/workstation-harness-queue.md` not edited. No install.
+
+## [2026-12-06] ingest | Latent Space — Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv
+
+- `sources/newsletter-rss-latent-space-2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with.md` — **new**. Four picks; Recursive Language Models chosen twice; DFlash/DSpark, looped transformers, Dead Salmons, Mind Viruses, Fast-WAM; searchable paper index.
+- `concepts/rlm-continual-harness.md`, `concepts/agent-harness-patterns-2026-11.md`, `concepts/frozen-policy-harness-evolution.md` — **updated** backlinks.
+- Routing: CCC primary. Reading-list pointer only. No install.
+
+## [2026-12-06] ingest | The Pragmatic Engineer — The Pulse: new gig offers devs $150-$250p/h to train AI models
+
+- `sources/newsletter-rss-pragmatic-engineer-2026-12-03-the-pulse-new-gig-offers-devs-150-250ph-to-train.md` — **new**. Teaser only, 1,142 bytes. $150–$250/h for expert review of AI code output; Mercor, G2i, Turing, micro1.
+- `concepts/agent-training-data-market.md` — **new** stub. Verification price; open questions on terms and durability.
+- `concepts/agent-code-review-economics.md` — **updated** backlink.
+- Routing: CCC primary. Paywalled body; do not cite the wage in a brief until the full post is read.

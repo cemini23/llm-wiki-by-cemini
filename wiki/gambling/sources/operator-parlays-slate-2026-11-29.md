@@ -5,7 +5,8 @@ related:
   - concepts/parlay-and-correlated-bets.md
   - entities/tools/ceminiparlays.md
   - sources/operator-dfs-slate-2026-11-29.md
-updated: 2026-11-29
+  - sources/operator-parlays-slate-2026-12-06.md
+updated: 2026-12-06
 read_status: skimmed
 maturity: draft
 ---

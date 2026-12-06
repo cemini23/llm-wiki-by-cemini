@@ -1323,3 +1323,28 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | Page | Maturity | Summary |
 |------|----------|---------|
 | [Bel-0 FHE chat preview (bel.belfortlabs.com)](sources/eval-v1014-url-07-belfortlabs-bel.md) | draft | Browser-encrypted Llama 3.1 8B inference under FHE. Closed, cloud-hosted, no terms or pricing; the vendor warns against real sensitive data. Context only. |
+
+## Ingest wave (2026-12-06) — verifier validity, session risk, procurement integrity, MLLM editing, drift monitors
+
+### Concepts
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [procurement-integrity-coding-agents](concepts/procurement-integrity-coding-agents.md) | draft | **The commit step is a security boundary.** Under neutral prompts all 8 coding models pick paid backends (PPR 0.190–0.253); $240–$1,207 per developer per year. A deterministic gate at finalize intercepts 10/10 poisoned paid attempts. |
+| [session-level-risk-control-abstention](concepts/session-level-risk-control-abstention.md) | draft | **Refusal selects the next attempt.** A per-query 0.10 certificate inflates to 0.20–0.24 within five rewording attempts. A session certificate holds for every stopping time and answers more sessions than a tightened threshold. |
+| [verifier-input-provenance](concepts/verifier-input-provenance.md) | draft | **A checker is only as right as the data it reads.** A speed verifier read a zone perimeter as a trip length, flagged 93.6% of walks, and six models made 10,090 repairs with zero refusals. |
+| [sparse-locality-aware-safety-editing](concepts/sparse-locality-aware-safety-editing.md) | draft | **Text refusal and visual refusal live in different neurons.** Editing only text-harm neurons leaves visual rejection at 1.5%. Sparse column edits reach 94.1–98.3% with 94% benign capability kept. |
+| [drift-monitor-gated-advisor](concepts/drift-monitor-gated-advisor.md) | draft | **Buy oversight only when the agent drifts.** A 3.35B monitor lifts AUROC 0.552 to 0.960 and cuts false alarms to 5.4%; on a live agent it matches per-turn review at 29% of the advisor calls. Deletion and resistant agents need blocking. |
+| [vulnerability-advisory-triage](concepts/vulnerability-advisory-triage.md) | draft | **Keep the conditions that change the decision.** Seven-step triage: trace the source, confirm applicability, keep severity in context, act with an owner, treat prior compromise separately, brief in the same structure, correct the record. |
+
+### Sources
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [ISDOW procurement integrity (2612.02980)](sources/arxiv-isdow-procurement-integrity-coding-agents-2612.02980.md) | draft | ISDOW-Bench, 30 tasks, 8 models, 8,091 responses. Billing-opaque loop finalizes commercial backends in 21/35 neutral runs against 0/34 adversarial. Poisoned catalog: 10/10. |
+| [SeRC session-level risk control (2612.03821)](sources/arxiv-serc-session-level-risk-control-2612.03821.md) | draft | Proves the per-query certificate inflation law and certifies the first accepted session answer. Ten open models, three paraphrase benchmarks. +1.9–4.4 pp answered sessions on human rewordings. |
+| [Garbage in, verified out (2612.05155)](sources/arxiv-garbage-in-verified-out-verifier-wrong-2612.05155.md) | draft | Retrospective case study of a broken verifier: phantom constraints, zero refusals, 10,090 repairs, walking rewritten below one in ten trips for five of six models. |
+| [SLAE sparse safety editing (2612.05336)](sources/arxiv-slae-sparse-locality-aware-editing-2612.05336.md) | draft | Neuron-to-column editing on three MLLMs. VLS rejection 1.4–3.8% to 94.1–98.3%. Text-harm-only edits leave 1.5%. Benign loss removal drops capability to 50.3%. |
+| [Drift Monitor (2612.06122)](sources/arxiv-drift-monitor-gated-advisor-2612.06122.md) | draft | 3.35B drift classifier, 90,365 training rows, live Grok 4.7 agent. Unrequested files 2.48 to 0 per session; task checks 84% to 99%; cost 73% below per-turn review. |
+| [tl;dr sec #356](sources/newsletter-rss-tldrsec-2026-12-03-tldr-sec-356---honeypots-that-hack-artex-back-pe.md) | draft | ArtexPot turns ARTEX around (92% of runs); Perplexity's account of an autonomous credential hunter; scanner prompt injection; MCP testing with Burp. Single-source, incidents unverified. |
+| [Packt SecPro 2026-12-04](sources/substack-rss-secpro-2026-12-04-the-headline-isnt-your-threat-model.md) | draft | Editorial on advisory triage, worked through CVE-2026-87887 (Acronis Backup for cPanel/WHM, Plesk extension). Scoped exploitation statement versus product list. |

@@ -7,7 +7,9 @@ related:
   - entities/tools/ceminidfs.md
   - sources/operator-dfs-salaries-2026-11-29.md
   - sources/operator-parlays-slate-2026-11-29.md
-updated: 2026-11-29
+  - sources/operator-dfs-slate-2026-12-06.md
+  - sources/operator-week12-recap-2026-12-06.md
+updated: 2026-12-06
 read_status: skimmed
 maturity: draft
 ---

@@ -3,6 +3,8 @@ title: "The recognition-refusal gap — a model can see the harm and still compl
 type: concept
 maturity: draft
 related:
+  - concepts/sparse-locality-aware-safety-editing.md
+  - sources/arxiv-slae-sparse-locality-aware-editing-2612.05336.md
   - sources/arxiv-scientific-misconduct-recognition-refusal-2611.25492.md
   - sources/arxiv-deferred-semantic-commitment-2611.25929.md
   - sources/arxiv-seoyun-refusal-inducing-exam-documents-2611.26033.md
@@ -17,7 +19,7 @@ related:
   - concepts/deferred-semantic-commitment.md
   - sources/arxiv-llm-marketplace-advance-fee-scam-2611.32957.md
   - concepts/llm-fraud-labor-substitution.md
-updated: 2026-11-25
+updated: 2026-12-06
 ---
 
 ## Raw Concept

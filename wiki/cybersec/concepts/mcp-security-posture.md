@@ -4,6 +4,8 @@ type: concept
 tags: [concept, mcp, security, k100, admission-control, spi, dci]
 keywords: [mcp, attestation, prompt-injection, description-code, stored-spi, tool-allowlist]
 related:
+  - entities/tools/burp-suite.md
+  - sources/newsletter-rss-tldrsec-2026-12-03-tldr-sec-356---honeypots-that-hack-artex-back-pe.md
   - concepts/nomos-compiled-policy-enforcement.md
   - sources/arxiv-2610-11030-nomos-compiled-policy-tool-gate.md
   - concepts/agentic-containment-principles.md
@@ -121,7 +123,7 @@ related:
   - entities/tools/mcptrace.md
 maturity: validated
 created: 2026-06-05
-updated: 2026-11-14
+updated: 2026-12-06
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-mcp-tool-control.mdc"
 ---

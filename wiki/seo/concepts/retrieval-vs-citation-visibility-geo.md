@@ -16,9 +16,11 @@ related:
   - sources/arxiv-larf-learning-aligned-reasoning-search-relevance-2611.32125.md
   - concepts/ai-agent-traffic-identification.md
   - sources/arxiv-jev-reranking-reproducibility-study-2611.37664.md
+  - concepts/query-fanout-audit-geo.md
+  - sources/arxiv-query-fanout-external-audit-2612.03698.md
 maturity: validated
 created: 2026-10-14
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 ## Relations
@@ -73,6 +75,17 @@ A generative engine answers in two stages, and they are **separately optimisable
 - **Track retrieval stability, not just presence.** A page retrieved in 1 of 10 runs is not the same asset as one retrieved in 9.
 - **Re-test after a model change.** Jiang et al. find materially different retrieval behaviour across ChatGPT 5.2→5.5, including multi-round retrieval arriving in the Thinking mode.
 - **Do not infer causation from across-site correlations.** That is the specific error the within-website design corrects.
+
+### One step earlier — the derived query
+
+Both studies above start at retrieval. @sources/arxiv-query-fanout-external-audit-2612.03698.md measures the step before it: the engine writes its own queries before it searches. See @concepts/query-fanout-audit-geo.md.
+
+Two findings change the frame here:
+
+- Only **9%** of derived queries match the literal prompt, and only **13%** reappear verbatim in an identical run. So "relevance to the rewritten query" has a moving target.
+- The four audited APIs expose between 3 and 9 of 13 steps of the path. No provider states its source-selection rule.
+
+The split stays two-stage. The first stage now has a named first move: the fan-out.
 
 ### Open question
 

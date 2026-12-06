@@ -8,9 +8,10 @@ related:
   - concepts/retrieval-vs-citation-visibility-geo.md
   - concepts/generative-engine-optimization.md
   - concepts/on-page-seo-local.md
+  - concepts/rubric-evidence-grading.md
 maturity: draft
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-06
 ---
 
 ## Raw Concept
@@ -43,6 +44,8 @@ The design detail that matters for content work is why the first stage reads a *
 ### How the page fits with the rest of the wiki
 
 @concepts/retrieval-vs-citation-visibility-geo.md separates retrieval visibility from citation visibility. This page sits inside the retrieval half: it explains one reason a retrieved page never becomes a cited page. @concepts/on-page-seo-local.md carries the writing rules for the passage itself.
+
+Two further pages bracket this one. @concepts/query-fanout-audit-geo.md covers the step before retrieval, where the engine writes the query the passage must match. @concepts/rubric-evidence-grading.md covers the scoring side: how a grader applies a rule set and an evidence bundle to a page.
 
 ## Snippets
 

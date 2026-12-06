@@ -25,9 +25,11 @@ related:
   - sweeps/2026-09-16-daily.md
   - sources/arxiv-li-2026-baidu-google-ai-exposure-2609.24407-2026-09-23.md
   - sweeps/2026-09-23-daily.md
+  - concepts/query-fanout-audit-geo.md
+  - sources/arxiv-query-fanout-external-audit-2612.03698.md
 maturity: validated
 created: 2026-06-24
-updated: 2026-09-23
+updated: 2026-12-06
 ---
 
 ## Relations
@@ -92,6 +94,14 @@ Most GEO tools and operator habits default to **English queries**. Žatuchin 202
 @sources/arxiv-li-2026-baidu-google-ai-exposure-2609.24407-2026-09-23.md: matched English/Chinese query intents can yield **similar answer embeddings** while **visible cited host domains** differ sharply across Google vs Baidu and across language settings. For bilingual operators, track **link visibility in the overview**, not only brand mention in the answer paragraph.
 
 Pair with **verified mention** checks (@concepts/per-entity-bias-mapping-geo.md) — language shift can increase mentions without improving citation fidelity.
+
+### The engine can switch the query language `[TENTATIVE]`
+
+@sources/arxiv-query-fanout-external-audit-2612.03698.md extends the blind spot one layer down. The engine writes its own queries, and a Portuguese prompt raised the share of Portuguese derived queries by **65 to 87 points**. It also raised the `.br` share of retrieved sources by **14 to 43 points**.
+
+The same audit found that **prompt language moves queries and sources far more than the simulated user origin does**. The origin hypothesis stayed inconclusive.
+
+So a probe written in English can return Portuguese queries and Portuguese sources. Record the language of the answer and of the sources, not only the language of the prompt. See @concepts/query-fanout-audit-geo.md.
 
 ### Content / GBP implications `[TENTATIVE]`
 

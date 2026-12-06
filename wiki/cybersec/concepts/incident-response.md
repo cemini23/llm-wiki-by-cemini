@@ -4,6 +4,8 @@ type: concept
 tags: [dfir, blue-team, response]
 keywords: [incident response, ir, dfir, ecir]
 related:
+  - concepts/vulnerability-advisory-triage.md
+  - sources/substack-rss-secpro-2026-12-04-the-headline-isnt-your-threat-model.md
   - sources/substack-rss-secpro-2026-11-27-dwp-is-offline-why-does-the-next-failure-keep-ar.md
   - concepts/cascading-disruption-shared-dependencies.md
   - concepts/malware-analysis.md
@@ -54,7 +56,7 @@ related:
   - concepts/defensive-ai-trust-calibration.md
 maturity: validated
 created: 2026-05-12
-updated: 2026-11-29
+updated: 2026-12-06
 ---
 
 ## Relations

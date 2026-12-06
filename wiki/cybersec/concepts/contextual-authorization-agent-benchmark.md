@@ -2,6 +2,10 @@
 title: "Contextual authorization for LLM agents — capability list plus source label (SudoBench)"
 type: concept
 related:
+  - concepts/session-level-risk-control-abstention.md
+  - sources/arxiv-serc-session-level-risk-control-2612.03821.md
+  - concepts/drift-monitor-gated-advisor.md
+  - sources/arxiv-drift-monitor-gated-advisor-2612.06122.md
   - sources/arxiv-sudobench-contextual-authorization-benchmark-2611.35886.md
   - entities/tools/sudobench.md
   - concepts/agent-least-privilege-tool-selection.md
@@ -9,7 +13,7 @@ related:
   - concepts/indirect-prompt-injection-boundary.md
   - "@ccc-wiki/sources/eval-v1014-url-08-ratchet.md"
 maturity: draft
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 ## Raw Concept

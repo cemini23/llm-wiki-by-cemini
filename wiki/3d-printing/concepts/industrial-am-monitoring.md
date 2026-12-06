@@ -24,9 +24,10 @@ related:
   - concepts/precision-optomechanics-am.md
   - sources/arxiv-bulk-cmsx-4-single-crystal-lded-2611.16535.md
   - sources/arxiv-ded-agent-agentic-thermal-simulation-2611.32822.md
+  - sources/arxiv-predictive-reactive-digital-twin-waam-2612.04040.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-11-25
+updated: 2026-12-06
 ---
 
 ## Relations
@@ -74,6 +75,14 @@ The counterpart paper, @sources/arxiv-track-height-control-am-2611.07704.md, con
 On five published L-DED builds, error fell to 0.89–2.48% in three rounds for four builds. The fifth, a multi-track band on a tube, stopped at 8.26%, and the authors blame model form rather than the heat source.
 
 The transferable point for a farm is not the metal process. It is the failure mode: an under-specified request raised error from 9.13% to 13.12%. The agent flags every assumed parameter. A model built from guessed inputs looks as confident as one built from measured inputs.
+
+### WAAM — thermal-aware scheduling of many parts (2026-12-06)
+
+@sources/arxiv-predictive-reactive-digital-twin-waam-2612.04040.md turns the cooling wait into a scheduling problem. Wire arc AM must stop between passes until the part cools. Instead of idling, the scheduler interleaves deposition across several parts. An offline multi-part finite element model with balanced truncation predicts job durations within 10% and cuts simulation time by 65%. A set-partitioning optimisation batches the parts. An online queue-based scheduler then reacts to in-situ thermal readings.
+
+On a 12-part, three-geometry order the predicted plan was 881 min against 897 min measured, 55% shorter than fabricating every part alone. Batching gave most of the gain; offline optimisation added 8% and 14% over two baselines.
+
+The hardware is metal WAAM, outside a Bambu farm. The pattern that transfers to a print farm is the two-layer loop: an offline model sets the batch plan, and an online rule reacts to sensor data. That is the same shape as the control loops above, moved up one level from the melt pool to the job queue. [TENTATIVE — one order, one machine]
 
 ## Snippets
 

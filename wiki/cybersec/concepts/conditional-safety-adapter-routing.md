@@ -4,6 +4,8 @@ type: concept
 tags: [concept, llm-safety, alignment, adapter-routing, k301, defensive]
 keywords: [CLEAR, conditional safety, latent gate, safety LoRA, alignment tax, over-refusal, selective intervention]
 related:
+  - concepts/sparse-locality-aware-safety-editing.md
+  - sources/arxiv-slae-sparse-locality-aware-editing-2612.05336.md
   - concepts/local-abliterated-llm-pentest-stack.md
   - sources/arxiv-2608-21278-clear-latent-adapter-routing.md
   - concepts/reasoning-induced-misalignment.md
@@ -13,7 +15,7 @@ related:
   - concepts/chain-of-self-questioning-selective-abstention.md
 maturity: draft
 created: 2026-08-25
-updated: 2026-10-09
+updated: 2026-12-06
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K301)"
 ---

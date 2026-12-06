@@ -31,11 +31,17 @@ related:
   - concepts/eval-integrity-minimum-standards.md
   - entities/tools/harbor.md
   - entities/tools/analoglayoutworld.md
+  - sources/arxiv-generalist-terminal-use-agents-aviation-event-extraction-2612.04222.md
+  - sources/arxiv-pqcmigrate-bench-post-quantum-migrations-2612.06106.md
+  - sources/newsletter-rss-latent-space-2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderb.md
+  - concepts/terminal-agent-evidence-extraction.md
+  - concepts/backward-compatible-migration-benchmark.md
+  - concepts/private-test-set-leaderboard.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-09-02
-updated: 2026-11-14
+updated: 2026-12-06
 
 ---
 

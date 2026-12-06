@@ -1563,3 +1563,43 @@ Cross-wiki stub routed from `@image-gen-wiki/sources/arxiv-2607-28520-cs-rnr-opp
 - **Index** — 2026-11-29 section row.
 - Not archived.
 - Routing: CeminiDFS.
+
+## [2026-12-06] ingest | FanDuel Sunday Million packet — NFL Week 13, 6 December 2026
+
+- `sources/operator-dfs-slate-2026-12-06.md` — **new**. Read-only injury, reserve and weather packet. 11 Sunday daytime games. 269 joined injury rows; hard exclude 57. Roster whitelist 200, excluded 349. Starting QBs: 20 CONFIRMED, 2 CONFIRMED_CLUB_NEWS. Four weather flags. Salary CSV was NOT FOUND at compile time.
+- **Updated** `concepts/nfl-weekly-slate-hub-workflow.md`, `concepts/dfs-strategy-overview.md`, `entities/tools/ceminidfs.md` — reciprocal links.
+- **Index** — 2026-12-06 section row.
+- Not archived.
+- Routing: CeminiDFS.
+
+## [2026-12-06] ingest | FanDuel player list — NFL Week 13, 6 December 2026 (contest 137393)
+
+- `sources/operator-dfs-salaries-2026-12-06.md` — **new**. 561 players, 11 games, 22 teams, salary 3,000–11,700, 106 injury indicators. Player IDs are `137393-player`. Fills the salary gap the DFS packet recorded.
+- **Updated** `entities/platforms/fanduel.md`, `concepts/dfs-strategy-overview.md`, `entities/tools/ceminidfs.md` — reciprocal links.
+- **Index** — 2026-12-06 section row.
+- Not archived.
+- Routing: CeminiDFS.
+
+## [2026-12-06] ingest | CeminiParlays Sunday slate packet — NFL Week 13, 6 December 2026
+
+- `sources/operator-parlays-slate-2026-12-06.md` — **new**. 11 files. 11 Sunday daytime games. Weather rule with NWS primary and Open-Meteo second. QBs: 20 CONFIRMED, 2 CONFIRMED_CLUB_NEWS. Every scheme edge TENTATIVE. Spreads CLAIMED from ESPN DK lines. No book opened and no slip placed.
+- **Updated** `concepts/parlay-and-correlated-bets.md`, `entities/tools/ceminiparlays.md`, `concepts/nfl-weekly-slate-hub-workflow.md` — reciprocal links.
+- **Index** — 2026-12-06 section row.
+- Not archived.
+- Routing: CeminiParlays.
+
+## [2026-12-06] ingest | Paper tickets 2026-12-06 — Apple Numbers file
+
+- `sources/operator-paper-tickets-2026-12-06.md` — **new**. 149,049 bytes. The .numbers file is a zip of snappy-compressed IWA parts and is not readable. No `Index/*.xml`. A `preview.jpg` shows a spreadsheet grid but the cells are not legible. No ticket data is recorded.
+- **Updated** `entities/tools/ceminiparlays.md`, `entities/tools/ceminidfs.md` — reciprocal links.
+- **Index** — 2026-12-06 section row.
+- Not archived.
+- Routing: wiki-only. Open question asks the operator to export the sheet to CSV.
+
+## [2026-12-06] ingest | FanDuel Week 12 recap — Sunday 29 November 2026 (contest 137125), 150 lineups
+
+- `sources/operator-week12-recap-2026-12-06.md` — **new**. 150 of 150 lineups scored. Min 61.44, median 108.83, max 163.54, mean 111.46. Nine tool gaps, each `do_not_auto_apply`. CASH_SET=UNKNOWN, so no cash line, ROI or paper PnL. No projection bundle, so no MAE. One slate carries no statistical weight.
+- **Updated** `concepts/dfs-lineup-portfolio-recap.md`, `entities/tools/ceminidfs.md`, `entities/platforms/fanduel.md` — reciprocal links.
+- **Index** — 2026-12-06 section row.
+- Not archived.
+- Routing: CeminiDFS.

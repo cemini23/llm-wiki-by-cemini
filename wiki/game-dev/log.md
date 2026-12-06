@@ -1022,3 +1022,32 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-16-deep-research-link-e
 - `entities/tools/fast-anything.md` — **updated**. All three balancing loops ported in `298c8a1`: 8,127 parity cases at zero difference. Economy 1.92x (native default); raid 0.050x and AI 0.816x stay TypeScript behind `BALANCE_NATIVE`.
 - `entities/modern-web-guidance.md` — **updated**. Browser baseline checklist shipped as Section 5 of `AGENTS.md` in `c08bd1a`.
 - `entities/stitch-skills.md` (ccc) — **updated**. UI design loop shipped in the same commit.
+
+## [2026-12-06] ingest | NetHack+: A Configurable Environment for Long-Horizon Agent Research
+
+- Created `sources/arxiv-nethack-plus-configurable-environment-2612.06161.md`. Twenty-three pages. Liu, Zhang and Karten, Princeton, Prime Intellect and MIT.
+- Updated `concepts/agent-harness-castle-project.md` — backlink and a bench-ladder note: checkpoint-based search, plus a metric that blocks a degenerate shortcut.
+- Updated `concepts/game-ai-rl-augmentation-shelf.md` — backlink and a long-horizon environment note.
+- Updated `entities/tools/codehack.md` — backlink; NetHack+ is sibling infrastructure, not a skill library.
+- Method: refactors the NetHack Learning Environment to save and restore state, expose 17 difficulty settings, and plug into LLM harnesses including Claude Code. Runs 2.1x faster than NLE at 64 games per thread.
+- Results: a new metric BALmin rewards balanced depth and experience. Prime-agent-explore, an orchestrator over saved checkpoints, reaches 11.4% BALmin and 34.7% BALmax with full vision, 8.6x and 3.5x over single-life. Fog-of-war gives 6.0% and 30.9% against 4.0% and 13.2% for GPT-6 Astra.
+- **Judgement:** no castle-sim or Godot content. The link is the agent harness and the benchmark. The two transferable ideas are checkpoint-based search and a progression metric that blocks a shortcut.
+- Routing: wiki-only; no distribution. Serves the castle-sim harness as a bench reference. Not Basgiath (retired under v10.14). `@ccc-wiki` may be the better long-term home for the environment paper; filed here because it sits in this inbox.
+
+## [2026-12-06] ingest | Waiting for Gödel: Do Self-Improving Agents Improve at Improving?
+
+- Created `sources/arxiv-waiting-for-godel-self-improving-agents-2612.06167.md`. Twenty-nine pages. Surina, Foster, Kirsch and Hughes, Inherent Laboratories and EPFL.
+- Updated `concepts/agent-harness-castle-project.md` — backlink and rule **H19**.
+- Method: separate the editor (makes a change) from the target (receives it). Compare initial and self-modified agents as editors of the same fixed target, across five models and three benchmarks.
+- Result: self-modification improves validation-task performance for every model, but evolved editors do not consistently produce better edits, even when the loop selects for editor advantage. They do generate fewer tokens per edit. A simple prompt change narrows the reported advantage of earlier positive evidence.
+- **Judgement:** no game content. The link is harness methodology: a higher task score is not proof that the harness edits itself better.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | FireAnt: Efficient On-Device Agentic Phone Control
+
+- Created `sources/arxiv-fireant-on-device-agentic-phone-control-2612.06285.md`. Forty-five pages. Qualcomm AI Research.
+- Updated `concepts/agent-harness-castle-project.md` — backlink and a not-adopted note.
+- Method: mock target phone apps as lightweight FastAPI servers; train the agent over structured APIs, never pixels; a Portable Action Layer maps the mock to the real device so one policy runs on both.
+- Results: Pareto-dominates GUI-grounded and frontier baselines on success versus efficiency on MobileWorld and MobileGym++; runs on device under memory and latency limits.
+- **Judgement:** no game-dev content. The only transferable idea is a cheap mock-environment training substrate, recorded as not-adopted.
+- Routing: wiki-only; no distribution.

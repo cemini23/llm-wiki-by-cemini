@@ -4,6 +4,8 @@ type: concept
 tags: [threat-intel, blue-team, soc, osint, ttp]
 keywords: [threat intelligence, cti, strategic intel, tactical intel, operational intel, ioc, ttp, isac, misp, opencti]
 related:
+  - concepts/vulnerability-advisory-triage.md
+  - sources/substack-rss-secpro-2026-12-04-the-headline-isnt-your-threat-model.md
   - concepts/soc-operations.md
   - concepts/threat-hunting.md
   - concepts/incident-response.md
@@ -46,7 +48,7 @@ related:
   - entities/tools/torbot.md
 maturity: validated
 created: 2026-05-17
-updated: 2026-08-03
+updated: 2026-12-06
 ---
 
 ## Relations

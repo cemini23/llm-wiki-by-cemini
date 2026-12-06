@@ -588,3 +588,15 @@ Nine operator working files for NFL Week 12 (26 to 29 November 2026). Two stacks
 | [operator-fd-lineups-2026-11-29](sources/operator-fd-lineups-2026-11-29.md) | read | 150 lineups, contest 137125, 107 players, 18 teams |
 | [operator-blank-template-2026-11-26](sources/operator-blank-template-2026-11-26.md) | read | Blank FD sheet, contest 137123; 153-row pool |
 | [operator-blank-template-2026-11-29](sources/operator-blank-template-2026-11-29.md) | read | Blank FD sheet, contest 137125; 471-row pool |
+
+## Ingest 2026-12-06 — Week 13 operator desk files
+
+Five operator files for NFL Week 13 (6 December 2026). Two stacks stay separate: CeminiDFS for DFS projections and lineups, CeminiParlays for sportsbook parlays and SGP.
+
+| Page | Read | Summary |
+|------|------|---------|
+| [operator-dfs-slate-2026-12-06](sources/operator-dfs-slate-2026-12-06.md) | skimmed | FanDuel Sunday Million packet; 11 games, 269 injury rows, roster exports, QB tiers, T-90 checklist |
+| [operator-dfs-salaries-2026-12-06](sources/operator-dfs-salaries-2026-12-06.md) | read | FD player list, contest 137393; 561 players, 11 games, salary 3,000–11,700 |
+| [operator-parlays-slate-2026-12-06](sources/operator-parlays-slate-2026-12-06.md) | skimmed | CeminiParlays Week 13 packet; 11 games, weather rule, QB tiers, scheme card, Q4 RB checkdown |
+| [operator-week12-recap-2026-12-06](sources/operator-week12-recap-2026-12-06.md) | read | 150-lineup FD recap, contest 137125; median 108.83, max 163.54; cash set UNKNOWN; 9 tool gaps |
+| [operator-paper-tickets-2026-12-06](sources/operator-paper-tickets-2026-12-06.md) | unread-stub | Apple Numbers binary; preview.jpg shows a table, cells not legible; export to CSV needed |

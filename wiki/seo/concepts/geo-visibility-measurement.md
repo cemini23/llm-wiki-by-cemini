@@ -58,6 +58,8 @@ related:
   - sweeps/2026-08-04-daily.md
   - sources/arxiv-malmir-2026-impression-share-prediction-2608.16872-2026-08-18.md
   - sweeps/2026-08-18-daily.md
+  - concepts/query-fanout-audit-geo.md
+  - sources/arxiv-query-fanout-external-audit-2612.03698.md
   - sources/arxiv-iannelli-2026-event-time-confounding-burstcheck-2608.21294-2026-08-25.md
   - sweeps/2026-08-25-daily.md
   - sources/arxiv-martinez-2026-geo-visibility-prompt-corpora-2609.06811-2026-09-17.md
@@ -81,7 +83,7 @@ related:
   - sources/arxiv-rag-competitive-programming-2611.09791.md
 maturity: validated
 created: 2026-06-10
-updated: 2026-11-10
+updated: 2026-12-06
 ---
 
 ## Relations
@@ -186,6 +188,14 @@ Generative engines are **non-deterministic** at generation time. Sielinski's emp
 - Citation variability persists when cited page content is **stable** (checksum validation) — noise is engine behavior, not your page edits.
 
 Local-service queries untested `[OPEN QUESTION 2026-06-10]` — apply the same discipline until validated.
+
+### Noise starts at the query layer, not the citation layer `[TENTATIVE]`
+
+@sources/arxiv-query-fanout-external-audit-2612.03698.md measured the engine's own queries across 960 API calls on four systems. Only **13%** of derived queries reappear verbatim in an identical run, and the search/no-search decision flips in **18 of 192** combinations.
+
+Two operator rules follow. First, a repeated-run design must also log the derived queries when the API returns them, because the instability begins before retrieval. Second, a study that reports one prompt per topic measures one draw from a distribution. See @concepts/query-fanout-audit-geo.md.
+
+The paper's own seven principles — literalness, observability as data, noise floor, self-comparison, calibration, pre-commitment, traceability — are a usable wrapper for any AI-visibility audit.
 
 ### Reading a ranking study — two cautions from the K278/K279 waves
 

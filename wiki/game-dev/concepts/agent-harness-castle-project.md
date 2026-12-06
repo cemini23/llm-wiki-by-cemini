@@ -86,9 +86,12 @@ related:
   - concepts/runtime-nl-criteria-verification.md
   - sources/arxiv-runtime-nl-criteria-verification-2611.23074.md
   - sources/arxiv-agent-trust-infrastructure-2611.23202.md
+  - sources/arxiv-nethack-plus-configurable-environment-2612.06161.md
+  - sources/arxiv-waiting-for-godel-self-improving-agents-2612.06167.md
+  - sources/arxiv-fireant-on-device-agentic-phone-control-2612.06285.md
 maturity: draft
 created: 2026-06-13
-updated: 2026-11-22
+updated: 2026-12-06
 wire_status: policy_wired
 wire_target: briefs/W2-harness-kickoff.md
 ---
@@ -295,6 +298,18 @@ A meta-access ladder runs from tutoring (level 1) to metadata (2), content (3), 
 A 4B verifier can score 1,000 plain-text rules against one 4K-token trace in 1.81 s on an H100, and return YES, NO, or N/A per rule. That is a better failure report than a single pass/fail from a judge. It is not a gate: on real calls the model approved about 20% of the true violations, with high confidence. For castle-sim the pattern applies to the verify lane only, as a batch step that names a broken rule. The merge decision stays with the CI smoke and the operator. Detail: @concepts/runtime-nl-criteria-verification.md · @sources/arxiv-runtime-nl-criteria-verification-2611.23074.md
 
 **Not adopted — federated agent identity.** ATI (arXiv 2611.23202) gives each agent a certificate, a per-organization CA, and attestation of model, tools, and prompt. Castle-sim has one trust domain, one operator, and no cross-organization handoff. There is no job here for a certificate authority. Recorded for completeness: @sources/arxiv-agent-trust-infrastructure-2611.23202.md
+
+### Phase-1 wire (2026-12-06) — measuring the harness, not just the tasks
+
+**Rule H19 — a higher task score is not proof the harness edits itself better** [TENTATIVE — arXiv 2612.06167]
+
+A self-improving agent plays two roles: it makes an edit (the editor) and it receives an edit (the target). Waiting for Gödel holds the target fixed and compares editors to separate the two. Across five models and three benchmarks, self-modification raised validation-task performance for every model, but the evolved editors did not consistently produce better edits, even when the loop selected for editor advantage. They did produce fewer tokens per edit. For castle-sim: when the harness changes, measure the change against a fixed target set. Do not read a task-score rise as proof that the next harness edit will be better. Reads with **H11** (certify the verifier on a fixed reference set) and **H14** (admit a rule change only on deterministic replay). Detail: @sources/arxiv-waiting-for-godel-self-improving-agents-2612.06167.md
+
+**Bench-ladder addition — NetHack+ as a long-horizon environment** [TENTATIVE — arXiv 2612.06161]
+
+NetHack+ refactors the NetHack Learning Environment to save and restore state, expose 17 difficulty settings, and plug into LLM harnesses including Claude Code. It runs 2.1x faster than NLE at 64 games per thread. Its new metric BALmin exists because the older BALmax let an agent raise its score by descending without gaining experience. Two ideas transfer, as a shape not a tool: **checkpoint-based search** (an orchestrator saves states, tries branches, resumes) and **a metric that blocks a degenerate shortcut**. The paper has no Godot or castle-sim content. Detail: @sources/arxiv-nethack-plus-configurable-environment-2612.06161.md
+
+**Not adopted — API-first environment mocking.** FireAnt (arXiv 2612.06285) mocks target phone apps as cheap FastAPI servers and trains the agent over structured APIs, then maps the mock to the real device with a Portable Action Layer. The paper is phone control and has no game content. The only transferable idea is the general pattern of a cheap mock environment with a thin layer to the real system; it is recorded, not wired. Detail: @sources/arxiv-fireant-on-device-agentic-phone-control-2612.06285.md
 
 ## Snippets
 

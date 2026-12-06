@@ -178,9 +178,13 @@ related:
   - sources/arxiv-flashevolve-token-fair-llm-program-search-2611.40326.md
   - sources/arxiv-jev-gr-autoregressive-semantic-id-prediction-2611.41084.md
   - sources/arxiv-machine-normativity-llm-collectives-2611.41836.md
+  - sources/arxiv-agentic-program-search-pbh-inflation-2612.03968.md
+  - sources/arxiv-spikersi-recursive-self-improvement-2612.05516.md
+  - sources/arxiv-bi-ssd-self-speculative-decoding-2612.05672.md
+  - sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md
 maturity: draft
 created: 2026-05-16
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 ## Relations
@@ -505,6 +509,19 @@ The daily digest's `local-seo-paper` query contained a bare `all:GBP` clause. Th
 
 The one paper in this batch with a real, if narrow, SEO edge is not here:
 @sources/arxiv-jev-reranking-reproducibility-study-2611.37664.md (document reranking; retrieval-stage evidence).
+
+**Added 2026-12-06 — four arXiv arrivals, none SEO work.**
+
+| Stub | Topic | Why out-of-scope |
+|---|---|---|
+| @sources/arxiv-agentic-program-search-pbh-inflation-2612.03968.md | AgenticEvolve program search for primordial black hole models in single-field inflation (arXiv 2612.03968) | Theoretical cosmology. "Search" here is program search over potential functions |
+| @sources/arxiv-spikersi-recursive-self-improvement-2612.05516.md | SpikeRSI, recursive self-improvement for spiking neural network design (arXiv 2612.05516) | Neural architecture search for neuromorphic models. No web-search link |
+| @sources/arxiv-bi-ssd-self-speculative-decoding-2612.05672.md | Bi-SSD, bi-grained self-speculative decoding with draft subnets (arXiv 2612.05672) | LLM decoding throughput. Adjacent only through inference cost |
+| @sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md | StageGate-RSI, gated self-improvement for agentic vulnerability discovery (arXiv 2612.06134) | Security evaluation on code. Primary home is `cybersecurity-wiki`, secondary `ccc-wiki` |
+
+The two papers in this batch with a real SEO edge are not here:
+@sources/arxiv-query-fanout-external-audit-2612.03698.md (query fan-out audit; strong GEO evidence) and
+@sources/arxiv-real-rubric-evidence-agentic-labelling-2612.03806.md (rubric grading pattern; thin method steal).
 
 ## Snippets
 

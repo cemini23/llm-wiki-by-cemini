@@ -47,9 +47,12 @@ related:
   - concepts/dit-template-token-semantic-registers.md
   - sources/arxiv-2607-26004-pdd.md
   - concepts/parallel-decoding-distillation.md
+  - sources/arxiv-2612-06318-liteca-memory-efficient-feature-caching.md
+  - concepts/low-rank-adaln-feature-cache.md
+  - entities/models/liteca.md
 maturity: draft
 created: 2026-05-06
-updated: 2026-07-29
+updated: 2026-12-06
 ---
 
 ## Relations

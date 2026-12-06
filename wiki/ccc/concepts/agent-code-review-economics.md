@@ -12,7 +12,13 @@ related:
   - concepts/budget-aware-multi-agent-routing.md
   - entities/tools/ramp-ai-infra.md
   - sources/newsletter-rss-latent-space-2026-12-01-how-google-deepmind-post-trains-gemini-4-melvin.md
-updated: 2026-12-03
+  - sources/newsletter-rss-latent-space-2026-12-04-deep-dive-on-grok-bot-10-lauren-tan-matt-palmer.md
+  - sources/newsletter-rss-latent-space-2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly.md
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-03-the-pulse-new-gig-offers-devs-150-250ph-to-train.md
+  - concepts/skill-restate-and-blind-eval.md
+  - concepts/ai-services-firm-model-is-platform.md
+  - concepts/agent-training-data-market.md
+updated: 2026-12-06
 maturity: draft
 ---
 

@@ -14,9 +14,11 @@ related:
   - sources/arxiv-openforgerl-harness-native-training-2607.21557.md
   - concepts/counterfactual-advantage-harness-orchestration.md
   - sources/arxiv-chill-harness-counterfactual-learning-2607.25825.md
+  - sources/arxiv-spatialdarwin-harness-evolution-spatial-reasoning-2612.04338.md
+  - concepts/frozen-policy-harness-evolution.md
 maturity: draft
 created: 2026-07-21
-updated: 2026-07-30
+updated: 2026-12-06
 ---
 
 ## Relations

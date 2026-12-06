@@ -963,3 +963,49 @@ Re-delivered and already filed: `2611.02850`, `2611.03216`.
 - Notable failure mode: the same build with an under-specified prompt rose from 9.13% to 13.12% error. The agent flags every assumed parameter.
 - **Judgement:** weak fit for printing hardware, moderate fit as an agent-harness pattern. Powder-fed laser metal AM is outside a Bambu farm.
 - Routing: wiki-only; no distribution. The transferable part is the verify-and-retry shape, not the process.
+
+## [2026-12-06] ingest | Power Response of Air-Clad Polypropylene Terahertz Waveguides to Localized Heating
+
+- Created `sources/arxiv-air-clad-polypropylene-thz-waveguides-2612.01401.md`. Twenty-two pages. Liu and co-authors, Beijing Institute of Technology and Philipps University of Marburg.
+- Updated `concepts/printed-photonics-background.md` — backlink and a new section on printed diffractive and nanophotonic devices.
+- Method: continuous-wave measurement of four printed air-clad polypropylene guides from 110 to 320 GHz, with a thermomechanical model and a coupled-mode calculation.
+- Result: phase, not loss, sets the power response. A 32 K local rise shifts mode phase by up to 2.2 rad, and power by −8 to +3.9 dB. The sign depends on the interference state before heating.
+- **Judgement:** no FDM content. The guide is a printed optical part; the paper studies thermal phase, not printing.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | Predictive-Reactive Digital Twin for Thermal-Aware Scheduling in Multi-Part Wire Arc Additive Manufacturing
+
+- Created `sources/arxiv-predictive-reactive-digital-twin-waam-2612.04040.md`. Thirty-one pages. Li, Denoréaz, Bambach and Afrasiabi, ETH Zürich.
+- Updated `concepts/industrial-am-monitoring.md` — backlink and a section on thermal-aware scheduling of many parts.
+- Updated `concepts/print-job-scheduling.md` — backlink and a third regime: interleave parts to fill thermal waits.
+- Method: offline multi-part finite element thermal model with lumped build-platform coupling and balanced truncation; set-partitioning batching; online queue-based scheduler driven by in-situ thermal readings.
+- Results: a 12-part, three-geometry order at 897 min measured against 881 min predicted, 55% shorter than individual fabrication. Batching gave most of the gain; offline optimisation added 8% and 14%. Model reduction cut simulation time by 65%; duration error stayed within 10%.
+- **Judgement:** strong AM process fit, but metal WAAM. The two-layer loop — offline plan plus online sensor-reactive rule — transfers to a print farm; the heating physics does not. [TENTATIVE — one order, one machine]
+- Routing: wiki-only; no distribution. The scheduling pattern is noted, not wired.
+
+## [2026-12-06] ingest | Hybrid Holographic Acoustic Tweezers
+
+- Created `sources/arxiv-hybrid-holographic-acoustic-tweezers-2612.05345.md`. Twelve pages. Emmens and co-authors, University of Bristol.
+- Updated `concepts/printed-photonics-background.md` — backlink and a note that the printed part is a passive diffractive resin hologram.
+- Method: split each hologram into a dynamic part (phased ultrasonic array) and a static part (3D-printed resin hologram). The resin hologram sits on the array and raises effective resolution.
+- Results: a more uniform field; one quarter the drive voltage for the same peak RMS pressure; up to 3x stiffer trap in simulation; trapping time 23 s to 3 s.
+- **Judgement:** no FDM content. This is a lab acoustic-tweezer instrument; the printed part is likely SLA resin. [TENTATIVE — single source]
+- Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | 3D Printing of Crystalline Silicon Nanostructures
+
+- Created `sources/arxiv-3d-printing-crystalline-silicon-nanostructures-2612.05706.md`. Seven pages. Mikulicz and Semenova, DTU Electro and NanoPhoton.
+- Updated `concepts/printed-photonics-background.md` — backlink and a section note.
+- Method: electron-beam lithography of each cross-section layer in a silicon-on-insulator wafer, then transfer printing to assemble the layers into 3D. Features down to 20 nm.
+- Results: a 3D silicon photonic crystal with 46% air fraction, a metalens, and calibration structures, printed onto SOI, glass, waveguides and fibre. A six-layer crystal converts nearly half of transmitted light to the orthogonal polarisation, about 7x a single layer.
+- **Judgement:** no FDM content. The "printing" is layer transfer of lithographically patterned silicon, not extrusion. Nanophotonics only. [TENTATIVE — single source]
+- Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | Morphological Control in a Robophysical Analog of Aneuronal Animals (Casterbot)
+
+- Created `sources/arxiv-casterbot-robophysical-aneuronal-2612.06164.md`. Fifty pages. Leffell and Prakash, Stanford University.
+- Created `concepts/printed-morphology-robots.md` — a stub hub for printed robots where body geometry does the control work. Casterbot is the first source.
+- Method: a modular, untethered robot of 3D-printed motorised caster nodes with a passive rotational degree of freedom, linked by passive elastic springs, running open-loop with no on-board sensing or computation.
+- Findings: coherent collective modes — flocking, rigid rotation, travelling shear waves. Two geometry parameters, caster trail and lateral offset, tune the balance; shear waves need a non-zero lateral offset. The robot escapes a simple cage, and node chirality gives side-selective escape.
+- **Judgement:** weak FDM fit. The printed nodes are a fabrication convenience; the paper reports no filament, printer, or print setting. The transferable idea is to treat part geometry as a control parameter. [TENTATIVE — single source]
+- Routing: wiki-only; no distribution.

@@ -20,9 +20,11 @@ related:
   - concepts/shared-context-single-tokenizer-umm.md
   - entities/models/uniar.md
   - sources/arxiv-2610.42149-larc-latent-reasoning-continuous-2026-11-03.md
+  - sources/arxiv-2612-06314-scaletok-latent-token-budgets.md
+  - concepts/latent-token-budget-allocation.md
 maturity: draft
 created: 2026-06-12
-updated: 2026-06-21
+updated: 2026-12-06
 ---
 
 ## Relations
