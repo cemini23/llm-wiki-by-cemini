@@ -8,6 +8,7 @@ related:
   - sources/arxiv-kv-cache-working-set-capacity-2609.27746.md
   - concepts/phase1-adopt-wire.md
   - briefs/2026-09-24_ccc-k385-k389-sip-ready.md
+  - sources/eval-gh-v1015-url-04-omlx.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"

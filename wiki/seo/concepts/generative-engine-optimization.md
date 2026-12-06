@@ -16,6 +16,7 @@ related:
   - entities/tools/geo-seo-claude.md
   - entities/tools/seo-geo-claude-skills.md
   - entities/tools/marketingskills.md
+  - sources/eval-gh-v1015-url-18-openaeo.md
   - entities/tools/seomachine.md
   - concepts/first-90-days-playbook.md
   - concepts/creator-marketing-foundations.md

@@ -13,6 +13,8 @@ related:
   - concepts/claude-harness-dynamic-workflows-k88.md
   - concepts/thin-harness-fat-skills-garrytan.md
   - concepts/minimal-single-tool-agent-harness.md
+  - sources/eval-gh-v1015-url-19-freehand.md
+  - concepts/icm-folder-architecture.md
 maturity: draft
 created: 2026-05-28
 updated: 2026-12-03

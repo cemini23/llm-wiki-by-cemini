@@ -44,9 +44,10 @@ related:
   - entities/tools/pentestgpt.md
   - entities/tools/cai-framework.md
   - entities/tools/hexstrike-ai.md
+  - sources/eval-gh-v1015-url-08-bittersecurity-decepticon.md
 maturity: validated
 created: 2026-05-13
-updated: 2026-10-09
+updated: 2026-12-06
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-containment.mdc"
 ---

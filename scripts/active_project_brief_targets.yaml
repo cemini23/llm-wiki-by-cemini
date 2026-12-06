@@ -270,7 +270,7 @@ projects:
   local-abliterated-lab:
     label: "Local abliterated AI lab — authorized pentest assist / operator lab"
     code_root: "../Cybersecurity wiki"
-    wiki: "@cybersec-wiki/concepts/local-abliterated-llm-pentest-stack.md"
+    wiki: "@cybersecurity-wiki/concepts/local-abliterated-llm-pentest-stack.md"
     brief_dir: "../Cybersecurity wiki/briefs"
     scp_target: null
     co_primary: false

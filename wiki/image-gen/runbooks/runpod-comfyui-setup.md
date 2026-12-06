@@ -10,9 +10,10 @@ related:
   - entities/custom-nodes/impact-pack.md
   - runbooks/runpod-unified-gen-stack.md
   - concepts/persona-audio-stack.md
+  - sources/eval-gh-v1015-url-15-python-interpreter-node.md
 maturity: validated
 created: 2026-05-09
-updated: 2026-09-24
+updated: 2026-12-06
 ---
 
 ## Relations

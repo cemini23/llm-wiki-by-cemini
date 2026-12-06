@@ -5,7 +5,8 @@ related:
   - "@osint-wiki/sources/2026-11-24-deep-research-link-eval-runtime-tooling.md"
   - "@osint-wiki/concepts/agent-link-evaluation-gates-v1013.md"
   - concepts/api-security-audit-rubric.md
-updated: 2026-11-24
+  - sources/eval-gh-v1015-url-05-infisical-infisical.md
+updated: 2026-12-06
 maturity: draft
 ---
 

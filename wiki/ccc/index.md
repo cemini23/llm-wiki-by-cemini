@@ -271,6 +271,7 @@ Content-oriented catalog of every page in this wiki. Update on every new page or
 | Page | Maturity | Summary |
 |------|----------|---------|
 | [`agent-code-review-economics`](concepts/agent-code-review-economics.md) | draft | Merge-readiness vs pass; review depth trades against cost; Ramp's Review/Stamp Buddy ladder |
+| [`icm-folder-architecture`](concepts/icm-folder-architecture.md) | draft | Sequence/Shelf/Catalog primitives, dead-file class, walk test — folders as agent architecture (eval v10.15 URL 6) |
 | [`agent-session-multiplayer`](concepts/agent-session-multiplayer.md) | draft | Public sessions, take-over, Glass — collaboration at the moment of work |
 | [`coding-agent-policy-synthesis`](concepts/coding-agent-policy-synthesis.md) | draft | Code plus a rollout loop beats single-pass policy generation on ZSC benchmarks |
 | [`cross-harness-tool-use-evaluation`](concepts/cross-harness-tool-use-evaluation.md) | draft | The harness is an experimental factor; no harness consistently best; 29.5% never ask |
@@ -811,6 +812,17 @@ Content-oriented catalog of every page in this wiki. Update on every new page or
 | [`eval-v1014-url-18-smolagents`](sources/eval-v1014-url-18-smolagents.md) | draft | No metadata retrieved; Context with NEEDS VERIFICATION |
 | [`eval-v1014-url-19-caveman`](sources/eval-v1014-url-19-caveman.md) | draft | Token compression proxy and memory suite; HARNESS_PILOT, folding beats terse prose |
 | [`eval-v1014-url-20-autogen`](sources/eval-v1014-url-20-autogen.md) | draft | Multi-agent framework; keep the AutoGenBench isolated evaluation pattern |
+| [`eval-gh-v1015-url-01-openworker`](sources/eval-gh-v1015-url-01-openworker.md) | draft | local-first desktop coworker and harness SDK; 4 tool risk classes plus unattended approval Inbox; Context, NONE |
+| [`eval-gh-v1015-url-04-omlx`](sources/eval-gh-v1015-url-04-omlx.md) | draft | Apple Silicon MLX server with SSD KV cache; macOS 27 slowdown, memory kills, updater corruption; Watch, HARNESS_WATCH |
+| [`eval-gh-v1015-url-06-icm-architect`](sources/eval-gh-v1015-url-06-icm-architect.md) | draft | Folders as agent architecture; Sequence/Shelf/Catalog plus stdlib link and quote checks; Context, HARNESS_EXTRACT |
+| [`eval-gh-v1015-url-09-botmux`](sources/eval-gh-v1015-url-09-botmux.md) | draft | Feishu/Lark and WeCom bridge for coding agents; cloud lock, no stack fit; Pass, Dead End |
+| [`eval-gh-v1015-url-11-dozzle`](sources/eval-gh-v1015-url-11-dozzle.md) | draft | 7 MB Docker web log viewer; docker logs -f already covers it; Context, NONE |
+| [`eval-gh-v1015-url-13-notebooklm-py`](sources/eval-gh-v1015-url-13-notebooklm-py.md) | draft | Unofficial NotebookLM API; undocumented RPCs plus Google upload; public corpora only ban; Context, NONE |
+| [`eval-gh-v1015-url-14-exotic-s4`](sources/eval-gh-v1015-url-14-exotic-s4.md) | draft | Lean formalisation sprint on exotic four-spheres; proof project, not a tool; Pass, Dead End |
+| [`eval-gh-v1015-url-16-tov`](sources/eval-gh-v1015-url-16-tov.md) | draft | Agent-first TypeScript-shaped language; v0.1.0, no Windows, no class arrays; Context, HARNESS_WATCH |
+| [`eval-gh-v1015-url-17-nanoattention`](sources/eval-gh-v1015-url-17-nanoattention.md) | draft | Zig + Metal inference with Lean 4 kernel proofs; single sequence, ~2 tok/s prefill; Context, NONE |
+| [`eval-gh-v1015-url-19-freehand`](sources/eval-gh-v1015-url-19-freehand.md) | draft | Microsoft minimal harness; do not run v0.1.3 alpha; extract 4 principles; Context, HARNESS_EXTRACT |
+| [`eval-gh-v1015-url-20-yardmaster`](sources/eval-gh-v1015-url-20-yardmaster.md) | draft | Rust skills manager for 9 agents; stars/commits/issues NOT FOUND; Context, HARNESS_WATCH |
 | [`arxiv-2611.37528-coding-agents-are-zero-shot-coordinators`](sources/arxiv-2611.37528-coding-agents-are-zero-shot-coordinators.md) | draft | Coding agent plus self-play loop beats MARL baselines on ZSC; conventions in natural language |
 | [`arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation`](sources/arxiv-2611.37679-chiparc-auditable-multi-agent-rtl-generation.md) | draft | ChipArc — deterministic controller, verifier-gated shared memory, replayable audit trail (imec) |
 | [`arxiv-2611.37759-human-steered-recursive-improvement`](sources/arxiv-2611.37759-human-steered-recursive-improvement.md) | draft | PRAXIST-RA — month-long campaign, proxy correlation 0.24 → 0.8, few messages a day suffice |

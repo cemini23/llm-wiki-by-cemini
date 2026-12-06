@@ -4460,3 +4460,11 @@ Skipped: `2611.05258`.
 - **Verdict carried from the evaluation.** Tier Context, harness NONE. If local upscaling is ever needed, use a BSD-3-Clause Real-ESRGAN CLI.
 - Files created: `sources/eval-v1015-url-11-upscayl.md`. Updated `concepts/frozen-dit-video-super-resolution.md` with a backlink.
 - Routing: wiki-only. No brief. Whether main has fixed the telemetry opt-out is open `[NEEDS VERIFICATION 2026-12-06]`.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — christian-byrne/python-interpreter-node
+
+- **Pass, and ComfyUI-adjacent.** A ComfyUI custom node (Python 3.10+, Pillow, Ace editor front end) that runs arbitrary Python `exec()` inside a workflow graph, with 14 wildcard I/O sockets that need `.to()` reassignment.
+- **Why it failed, specifically.** Three independent blocks. ComfyUI Manager flags it `[UNSAFE]` because the `exec()` call has full user permissions and no sandbox. There is no LICENSE file, which blocks Integrate and Pilot. It breaks display and saving on ComfyUI 0.3.43, and the repository is stale (75 stars).
+- **Why the ComfyUI adjacency does not save it.** The ComfyUI lane is real here, but no shipped stack needs inline Python inside a graph. Collectibles uses Python 3.12 stdlib plus RunPod Qwen2.5-VL, Atlas101 uses Astro/MapLibre/PMTiles, and Game-Time uses permissive sprite pipelines.
+- Files created: `sources/eval-gh-v1015-url-15-python-interpreter-node.md`. Updated `runbooks/runpod-comfyui-setup.md` with a backlink.
+- Routing: wiki-only. No brief. Dead End.

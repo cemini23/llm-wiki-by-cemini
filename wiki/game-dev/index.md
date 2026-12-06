@@ -391,3 +391,9 @@ Catalog of all wiki pages. Updated on each ingest.
 | Page | Type | Note |
 |------|------|------|
 | [sources/eval-v1015-url-14-stateright.md](sources/eval-v1015-url-14-stateright.md) | source | Context. MIT Rust model checker for deterministic state machines. A genuine design reference for game-time tick, combat, and economy invariants, but the shipped stacks are TypeScript and Python. Harness NONE. |
+
+## GitHub Repo Evaluation batch (2026-12-06)
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/eval-gh-v1015-url-12-ppsspp.md](sources/eval-gh-v1015-url-12-ppsspp.md) | source | Pass. GPL-2.0-or-later PSP emulator. No overlap with Game-Time; copyleft triggers Gate #4 and the zero-copyleft ban. Harness NONE. |

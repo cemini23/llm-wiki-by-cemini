@@ -14,6 +14,7 @@ related:
   - concepts/generative-engine-optimization.md
   - sources/arxiv-sielinski-2026-ai-visibility-uncertainty-2603.08924-2026-06-10.md
   - sources/aggarwal-2024-geo-paper.md
+  - sources/eval-gh-v1015-url-18-openaeo.md
   - concepts/competitive-geo-citation-factors.md
   - entities/tools/local-falcon.md
   - entities/tools/google-search-console.md

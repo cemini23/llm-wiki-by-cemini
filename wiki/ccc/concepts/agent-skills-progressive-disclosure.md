@@ -5,6 +5,8 @@ tags: [concept, agent-skills, skill-md, mcp, progressive-disclosure]
 keywords: [2602.12430, level-1-metadata, level-2-instructions, level-3-resources, skills-vs-mcp]
 related:
   - concepts/skill-guided-teacher-rollout.md
+  - sources/eval-gh-v1015-url-06-icm-architect.md
+  - concepts/icm-folder-architecture.md
   - sources/arxiv-agent-skills-architecture-security-2602.12430.md
   - concepts/agent-skills-taxonomy.md
   - concepts/thin-harness-fat-skills-garrytan.md

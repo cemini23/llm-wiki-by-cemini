@@ -6,7 +6,8 @@ related:
   - sources/substack-rss-wublock-2026-11-12-global-crypto-mining-news-in-october-binance-poo.md
   - sources/substack-rss-wublock-2026-11-13-wublockchain-weekly-goldman-citi-launch-joint-us.md
   - concepts/osint-inbox-wave-2026-11-14.md
-updated: 2026-11-14
+  - sources/eval-gh-v1015-url-03-bitcoin-core.md
+updated: 2026-12-06
 ---
 
 ## Raw Concept

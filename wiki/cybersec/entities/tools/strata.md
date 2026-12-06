@@ -6,9 +6,10 @@ keywords: [github.com/Niko1221/Strata, K284]
 related:
   - concepts/reliable-inference-procurement-routing.md
   - concepts/local-abliterated-llm-pentest-stack.md
+  - sources/eval-gh-v1015-url-02-niko1221-strata.md
 maturity: draft
 created: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-06
 phase_0_verdict: "CONDITIONAL-GO K284 — MIT, active, high-star; local only. Verify the host has 35-55GB RAM and NVMe before adopting. No clone this batch."
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-lab-redteam.mdc (K284)"
@@ -30,6 +31,8 @@ Strata (local 125B-MoE inference engine) — evaluated from the inbound routed b
 **Why it matters for this wiki.** Two lanes gain at once. The **local abliterated lab / cyber analysis** lane gets strong local reasoning without a cloud call. **Atto air-gapped Latin/genealogical parsing** gets the privacy-perimeter path that never touches a cloud model. Because the endpoint is OpenAI/Anthropic-shaped, **existing agent code points at it with no code change** — which is the whole attraction.
 
 **Constraints, and they are real.** The **first load locks 35-55 GB of system RAM** and needs a fast **NVMe SSD** for n-gram table paging. It competes for RAM/VRAM with any other local workload. Check the host fits before planning around it. **Human-gated; no install performed.**
+
+**Tier revision (eval v10.15, 2026-12-06).** A later evaluation revises the tier to **Watch**. See @sources/eval-gh-v1015-url-02-niko1221-strata.md. Three blockers apply: a RepoWise code-health score of 5.2/10, community reports of breaking changes across releases, and Qwen Community License 1.0 on the Qwen3.8-Flash-Next weights. The weight licence restricts commercial "Model as a Service" and "AI Work Assistant" use. The engine stays MIT; the weights do not. Do not treat the K284 CONDITIONAL-GO above as current.
 
 ## Snippets
 

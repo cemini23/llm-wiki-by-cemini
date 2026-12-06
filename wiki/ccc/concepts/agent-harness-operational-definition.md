@@ -23,6 +23,7 @@ related:
   - concepts/model-vs-harness-performance-variance.md
   - sources/arxiv-shellbench-model-vs-harness-2611.32946.md
   - sources/arxiv-lesionagent-training-free-tumor-tracking-2611.27876.md
+  - sources/eval-gh-v1015-url-01-openworker.md
   - sources/arxiv-ruibench-robot-use-interface-2611.31115.md
   - sources/arxiv-autorsp-radar-pipeline-agent-2611.34754.md
   - sources/arxiv-agent-control-as-code-cross-plane-governance-2612.03493.md

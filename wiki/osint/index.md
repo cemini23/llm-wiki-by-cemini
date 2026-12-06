@@ -5361,3 +5361,12 @@ One `.docx` licence audit for a permissive, offline historical GIS atlas of Ital
 |------|---------|----------|
 | [italy historical GIS dataset audit](sources/italy-historical-gis-dataset-audit-2026-12-06.md) | Seven blocked sources, an allowlist, and a modelled 20.62 MB PMTiles under a 40 MB budget. OHM CC0 hides CC-BY-SA 2.0 coastlines. | draft |
 | [italy-historical-gis-boundaries](concepts/italy-historical-gis-boundaries.md) | Four-tier `boundary_precision` contract and the coverage gaps for pre-1861, dioceses and Archivi di Stato. | draft |
+
+### Ingest 2026-12-06 (GitHub repo eval batch — Pass rows)
+
+Two Pass rows from the Multi-Wiki GitHub Repo Evaluation (batch 2026-12-06). Both are Dead Ends. The pages record what the repository is and why it failed, so a future reader does not retry it.
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [bitcoin-core](sources/eval-gh-v1015-url-03-bitcoin-core.md) | Pass. MIT Bitcoin Core reference node, 91.6k stars. Zero product or harness fit; no node-operation or payment-rail lane. | draft |
+| [wacrm](sources/eval-gh-v1015-url-07-wacrm.md) | Pass. MIT WhatsApp CRM template on Next.js + Supabase. Cloud lock plus two 2026 CVEs; no WhatsApp lane. | draft |

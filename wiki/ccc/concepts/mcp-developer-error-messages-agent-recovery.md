@@ -9,6 +9,7 @@ related:
   - briefs/2026-09-29_ccc-k401-k405-sip-ready.md
   - concepts/agent-written-fuzz-harness.md
   - sources/arxiv-wake5-solidity-fuzzing-mcp-2611.09307.md
+  - sources/eval-gh-v1015-url-16-tov.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"

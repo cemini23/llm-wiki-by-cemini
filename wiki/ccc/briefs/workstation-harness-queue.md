@@ -17,8 +17,8 @@ updated: 2026-12-06
 | Field | Value |
 |---|---|
 | Scope | Local workstation coding harness — hooks, skills, plugins, routers, rules |
-| Batch | Eval v10.14 batch of 2026-12-03, re-graded under v10.15 Track B |
-| Cap | **2 HARNESS_PILOT or HARNESS_EXTRACT per batch.** This batch spends both. Both slots closed 2026-12-03. |
+| Batches | Eval v10.14 of 2026-12-03 (2/2 spent) · eval v10.15 GitHub batch of 2026-12-06 (2/2 spent) |
+| Cap | **2 HARNESS_PILOT or HARNESS_EXTRACT per batch.** Both batches spend both slots. Five items admitted so far, four of them extracts. |
 
 ## Summary
 
@@ -273,6 +273,70 @@ atto is the measured case: root instructions down **93.8%** and total agent-text
 ### `ratchet` — HARNESS_WATCH (carried from the 2026-12-03 batch)
 
 **Repo:** `itsthecsguy/ratchet` · URL 2 in this batch, URL 8 in the last. Re-evaluated and unchanged at Watch. Now 8–9 days old, still one contributor, SPDX licence still unverified. The batch recommends shadow mode on 5 planted hard-ban violations before any adoption.
+
+## Batch 2026-12-06 (GitHub) — 2 of 2 slots spent
+
+Eval v10.15 GitHub batch, 20 items. Two Track B admissions at the cap, three watches. **No overlap with the previous batch's slots** — that batch closed on 2026-12-06 and this one opened the same day.
+
+### 4. `FreeHand` — HARNESS_EXTRACT (1/2)
+
+**Repo:** `microsoft/FreeHand` · MIT · URL 19 · arXiv 2612.02442 · PyPI `freehand-ai`.
+
+**Phase-0: PASS, extract only.**
+
+| Check | Result |
+|---|---|
+| LICENSE | MIT, confirmed via the GitHub API licence field and the README badge |
+| Transitive licences | `uv.lock` scan finds **zero** GPL / AGPL / SSPL / ODbL |
+| **ISDOW commercial drift** | **Present.** Direct dependencies include `anthropic`, `microsoft-copilot-sdk` and `google-auth`. This is a vendor-integrated agent, not a standalone local tool |
+| Maturity | Alpha v0.1.3. The evaluation says explicitly: do not pilot the raw unsandboxed binary |
+
+**What to take — four principles, no code.**
+
+1. **Frontier-model prompt and MCP-schema diet.** CLI-first, with lazy skill pointers instead of eager tool schemas in context.
+2. **Tier-aware `/route` scaffolding.** Minimal rails for frontier models, structured rails for mid-tier models. The authors report a negative ablation for giving frontier models the heavier scaffolding — more scaffolding made them worse.
+3. **Per-turn token, cache and cost visibility** exposed to the operator rather than inferred afterwards.
+4. **`shell_environment_policy` env-var scrubbing** for `*KEY*`, `*SECRET*`, `*TOKEN*` before the model sees the environment.
+
+**Why it earns a slot.** Principle 2 is the interesting one and it contradicts the instinct to standardise. If a tier-aware split holds, the harness should carry two shapes, not one. Bloat delta is **net-negative**: the diet removes prose and eager schemas rather than adding a component.
+
+**Bake-off gate.** Six paired tasks across Atlas101, seo-pulse and collectibles. Require **at least 25% cost or token cut at parity pass rate**. If the tier split does not reproduce, drop principle 2 and keep 1, 3 and 4.
+
+### 5. `icm-architect` — HARNESS_EXTRACT (2/2)
+
+**Repo:** `RinDig/icm-architect` · MIT · URL 6 · 7,201 stars · pushed 2026-10-24.
+
+**Phase-0: PASS.**
+
+| Check | Result |
+|---|---|
+| LICENSE | MIT, confirmed via the GitHub API licence field |
+| Dependencies | **None at root.** `scripts/links.py` and `scripts/quotes.py` import only `json`, `os`, `re`, `sys`, `urllib.parse`, `pathlib`, `bisect` — verified by reading the files |
+| Local-first | Stateless scripts, no network, no account |
+| ISDOW commercial drift | None. No SaaS layer and no billing anywhere in the repo |
+| Parallel implementation | Nothing here covers folder-contract conventions or link/quote validation |
+
+**What to take.**
+
+- The three-primitive folder contract: **Sequence** (numbered stages), **Shelf** (uniform templates), **Catalog** (a thin pointer-only `AGENTS.md`). The Catalog is the load-bearing idea — it points at things instead of restating them.
+- The **memoryless walk test**: a fresh agent must be able to orient from the folder alone, with no conversation history.
+- Stdlib link-resolution and quote-versus-source verification scripts, adaptable to Atlas101, seo-pulse, collectibles and the research vaults.
+
+**Bloat delta:** zero-footprint. A Markdown convention plus two small stateless scripts.
+
+**Bake-off gate.** One multi-step pipeline with zero broken paths and links, a passing memoryless walk test, and **at least 20% orientation token drop**.
+
+### `oMLX` — HARNESS_WATCH
+
+**Repo:** `jundot/omlx` · URL 4. Apple Silicon local model serving. **Blocker:** reported macOS 27 long-context slowdown, memory-ceiling kills, and self-updater corruption. Also the candidate for a Collectibles OCR comparison against RunPod Qwen2.5-VL. Needs a CLI-only Homebrew bake-off on TTFT, RAM and OCR accuracy before it is reconsidered.
+
+### `Tov` — HARNESS_WATCH
+
+**Repo:** `richiemcilroy/Tov` · URL 16. **Blocker:** immature v0.1.0 single-developer prototype with no Windows support and no class-array support. Wait for v0.5 or later, and for a repair-turn benchmark on a real repository rather than a showcase.
+
+### `yardmaster` — HARNESS_WATCH
+
+**Repo:** `bartan34/yardmaster` · URL 20. **Blocker:** a single-developer Reddit showcase with stars, commits and issues all **NOT FOUND** — that is no maturity signal at all, not merely a weak one. If it is ever reconsidered, CLI-only, and verify the repository exists and is maintained first.
 
 ## Not in this queue
 

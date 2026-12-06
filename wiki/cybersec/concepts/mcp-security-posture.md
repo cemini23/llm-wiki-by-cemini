@@ -122,6 +122,7 @@ related:
   - concepts/task-conditioned-excess-authority.md
   - entities/tools/mcptrace.md
   - sources/eval-v1015-url-05-derrors-iphone-control.md
+  - sources/eval-gh-v1015-url-05-infisical-infisical.md
 maturity: validated
 created: 2026-06-05
 updated: 2026-12-06

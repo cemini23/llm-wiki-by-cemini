@@ -30,6 +30,7 @@ related:
   - sources/ai-3-4-3.md
   - sources/ai-7-4-3.md
   - sources/harness-3-4-5.md
+  - sources/eval-gh-v1015-url-07-wacrm.md
 maturity: draft
 created: 2026-04-26
 updated: 2026-05-17
@@ -116,6 +117,7 @@ Deleting the stubs would lose the inventory record of which PDFs were already tr
 | @sources/ai-3-4-3.md | AutoMOOSE: agentic AI orchestrating phase-field materials simulation in MOOSE | Materials-science finite-element simulation tooling; no trading-stack application path |
 | @sources/ai-7-4-3.md | MOOSEnger: domain-specific AI agent for the MOOSE multiphysics ecosystem | Materials-science simulation agent (NL→MOOSE input files); no trading-stack application path |
 | @sources/harness-3-4-5.md | GenAI tools for automated feedback in EAP writing assessment | University English-writing-assessment pedagogy; no financial/OSINT trading-stack transfer path |
+| @sources/eval-gh-v1015-url-07-wacrm.md | wacrm — WhatsApp CRM template | Cloud-locked (rejected on `CLOUD_LOCK_REJECT`) and carries CVE-2026-49141 and CVE-2026-67530; no product or harness fit (2026-12-06) |
 
 ## Snippets
 

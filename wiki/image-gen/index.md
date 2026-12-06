@@ -1388,3 +1388,7 @@ Entities:
 
 - [Scrolltide AI Studio skill — scroll-driven website skill pack](sources/eval-v1015-url-01-scrolltide-ai-studio-skill.md) — Context. MIT instructions and a Playwright multi-checkpoint QA script (`scrollshot.mjs`), but the 9 bundled library builds are proprietary and the pack cannot be vendored. Harness NONE. — `eval-v10.15, context, skill-pack, playwright, qa, licence-mixed`
 - [Upscayl — desktop AI image upscaler](sources/eval-v1015-url-11-upscayl.md) — Context. AGPL-3.0 plus a reported non-functional PostHog opt-out. Both disqualify vendor-in. Harness NONE. Prefer a BSD-3-Clause Real-ESRGAN CLI. — `eval-v10.15, context, upscaling, esrgan, electron, agpl`
+
+## GitHub Repo Evaluation batch (2026-12-06)
+
+- [python-interpreter-node — unsandboxed exec() ComfyUI node](sources/eval-gh-v1015-url-15-python-interpreter-node.md) — Pass. ComfyUI-adjacent, but no lane needs inline Python in a graph. [UNSAFE] in ComfyUI Manager, no LICENSE file, broken on ComfyUI 0.3.43, stale. Harness NONE. — `eval-gh-v10.15, pass, comfyui, custom-node, exec, no-licence`

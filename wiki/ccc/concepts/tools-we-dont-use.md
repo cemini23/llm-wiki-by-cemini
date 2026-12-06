@@ -21,6 +21,8 @@ related:
   - sources/newsletter-rss-pragmatic-engineer-2026-11-12-the-pulse-what-can-we-learn-from-the-railway-hac.md
   - entities/tools/aarri-bench.md
   - sources/arxiv-aarri-research-intern-bench-2606-07462-2026-06-09.md
+  - sources/eval-gh-v1015-url-09-botmux.md
+  - sources/eval-gh-v1015-url-14-exotic-s4.md
 maturity: draft
 created: 2026-05-22
 updated: 2026-06-09
@@ -109,6 +111,13 @@ Eval claimed MIT; **`gh api` verification** returned no LICENSE file — permane
 | Repo | Why not install |
 |------|-----------------|
 | `AARR-bench/AARRI-bench` | **NO-GO** — `license: null` (`gh api` 2026-06-09); rubric steal-only → `@entities/tools/aarri-bench.md` |
+
+### eval v10.15 GitHub batch (2026-12-06)
+
+| Repo | Why not install |
+|------|-----------------|
+| `deepcoldy/botmux` | Pass — needs a Feishu/Lark or WeCom cloud chat gateway; no stack fit, net-additive → `@sources/eval-gh-v1015-url-09-botmux.md` |
+| `kim-em/exotic-s4` | Pass — Lean proof sprint, not a tool; no licence, no product or harness fit → `@sources/eval-gh-v1015-url-14-exotic-s4.md` |
 
 ### Process
 

@@ -7,7 +7,8 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-21-ainews-riemann-hypothesis-provedtwice-independen.md
   - entities/tools/turing-agent.md
   - concepts/agent-completion-verification-gates.md
-updated: 2026-11-22
+  - sources/eval-gh-v1015-url-17-nanoattention.md
+updated: 2026-12-06
 maturity: draft
 ---
 

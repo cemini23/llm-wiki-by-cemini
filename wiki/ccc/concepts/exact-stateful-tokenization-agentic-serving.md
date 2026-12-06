@@ -11,6 +11,7 @@ related:
   - concepts/agentic-context-management-lifecycle.md
   - sources/brief-k234-k238-cyberneuro-mcp-tester-ham-accel-toktier-2026-08-03.md
   - briefs/2026-08-03_ccc-handoff-k234-k238-ingest.md
+  - sources/eval-gh-v1015-url-04-omlx.md
 maturity: draft
 created: 2026-08-03
 updated: 2026-08-03

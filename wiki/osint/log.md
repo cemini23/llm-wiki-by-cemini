@@ -12094,3 +12094,17 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - Key finding kept regardless of verification: OpenHistoricalMap is CC0-dedicated, but most coastlines, water bodies and streams came from OpenStreetMap under CC-BY-SA 2.0. A CC0 label does not make the geometry safe. Mitigation is a quarantine filter.
 - Every licence verdict is tagged unverified. The matrix is the document's, not ours. The 20.62 MB and 16.9x figures are modelled estimates, not measurements.
 - Routing: Atto (comuni-atlas) · wiki-only for the rest
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — bitcoin/bitcoin
+
+- **Pass.** MIT Bitcoin Core reference full node, 91.6k stars (39.7k forks), 38,716 open issues. C++ consensus validation, P2P layer, wallet, optional Qt GUI, Python functional tests.
+- **Why it failed.** Zero overlap with every priority project or revenue channel. No node-operation lane and no cryptocurrency payment-rail lane. The shipped-stack gap beaten is "none — already covered". Harness NONE.
+- Files created: `sources/eval-gh-v1015-url-03-bitcoin-core.md`. Updated `concepts/bitcoin-mining-economics-2026.md` with a backlink.
+- Routing: wiki-only. No brief. Dead End.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — ArnasDon/wacrm
+
+- **Pass.** MIT WhatsApp Business API CRM template (Next.js + Supabase + Tailwind + Meta webhooks, optional MCP server). 3.5k stars (7.4k forks). Shared inbox, Kanban deals, broadcasts, no-code automations.
+- **Why it failed.** No active product runs a WhatsApp sales desk. The licence gate is `CLOUD_LOCK_REJECT` (needs Meta WhatsApp Business API plus hosted Supabase). Two 2026 CVEs are on record: CVE-2026-49141 (multi-tenant RLS bypass via service-role client, patched in PR #194) and CVE-2026-67530 (`send_webhook` validation, version 0.7.0 and earlier).
+- Files created: `sources/eval-gh-v1015-url-07-wacrm.md`.
+- Routing: wiki-only. No brief. Dead End.

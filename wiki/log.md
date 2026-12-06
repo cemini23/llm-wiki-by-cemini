@@ -11,6 +11,39 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-06] ingest | eval v10.15 GitHub batch — 20 items, four winners, all Phase-0 audited
+
+- **Scope.** 20 URLs, no images. Filed ccc 11, cybersec 4, osint 2, game-dev 1, image-gen 1, seo 1. Every item filed at the verdict the evaluation assigned; none re-graded.
+- **Distribution.** 1 product Extract, 1 cybersec Extract, 2 HARNESS_EXTRACT (2/2 cap spent), 3 HARNESS_WATCH, 2 product Watch, 9 Context, 7 Pass, 0 unavailable.
+- **Phase-0 ran on all four winners and all four passed.** Every licence was read from the GitHub API licence field rather than taken from the evaluation, every dependency tree was scanned for copyleft, and every claim of "stdlib only" was checked by reading the imports.
+
+### The finding that matters: a commercial layer sitting beside the useful script
+
+`wespreadjam/openaeo` is a skill package, not a standalone tool. The script worth taking, `site_check.py`, is **genuinely stdlib-only** — 22,186 bytes importing only `argparse`, `gzip`, `json`, `re`, `ssl`, `sys`, `urllib`, `zlib`, `html.parser`. Sitting directly beside it is `jam_handoff.py`, a handoff to the vendor's paid SaaS, and a `.claude-plugin/` directory that makes the repo an installable plugin.
+
+`jam_handoff.py` is stdlib-only and writes a JSON payload rather than calling out, so it is a manual handoff rather than hidden exfiltration — a smaller problem than it could have been. It is still the vendor's revenue path. The extraction is the crawlability checks and the AEO scoring schema; the handoff, the plugin wrapper and the upsell copy stay behind.
+
+This is the third instance in two days of the same shape: the `axe-core` MPL dependency inside an MIT tool, the OpenHistoricalMap CC0 label over CC-BY-SA geometry, and now a paid handoff next to a free script. **The licence and the boundary you can see are not always the ones that bind.**
+
+### Phase-0 results
+
+| Item | Licence | Dependencies | Commercial drift | Verdict |
+|---|---|---|---|---|
+| openaeo (URL 18) | MIT confirmed | **stdlib confirmed by reading imports** | **`jam_handoff.py` + plugin manifest** | PASS, extract only |
+| Decepticon (URL 8) | Apache-2.0 confirmed | `uv.lock`: **0 copyleft** | none | PASS |
+| FreeHand (URL 19) | MIT confirmed | `uv.lock`: **0 copyleft** | **`anthropic`, `microsoft-copilot-sdk`, `google-auth`** | PASS, extract principles only |
+| icm-architect (URL 6) | MIT confirmed | **none at root; stdlib confirmed** | none | PASS |
+
+- **FreeHand's vendor SDKs are why it is an extract and not an install.** Taking four principles costs nothing; deploying the binary would put three vendor integrations into the terminal. It is also an alpha v0.1.3, and the evaluation says not to pilot the raw binary.
+- **Decepticon is 7,753 stars with a push today** — active, not abandoned. The unverified parts are the ones being extracted, so the Compose files and the tmux controller still need reading before copying.
+
+### Other work
+
+- **A config defect fixed.** `scripts/active_project_brief_targets.yaml` pointed the lab at `@cybersec-wiki/...`, which is not a real alias — the federation maps cybersec to `cybersecurity-wiki`. A stale alias silently rebinds a link, so it is corrected.
+- **Three orphans resolved without inventing links.** dozzle, PPSSPP and wacrm had no honest `related:` edge. Each is filed through a per-domain overflow hub, and ccc and game-dev gained a hub they did not have.
+- **Rollups written:** `seo-pulse-upgrade-queue.md` (openaeo, item 2), `local-abliterated-lab-upgrade-queue.md` (new file, Decepticon plus two watches), `wiki/ccc/briefs/workstation-harness-queue.md` (both extracts and all three watches).
+- **gate:** `wiki_lint.py` clean — 0 hard errors, **0 orphans**, 0 bidirectional gaps, 0 dangling links. Raw document archived to egress; all 20 pages point at the cold store. `ingest_session_gate.py` WARN acknowledged: `cybersec`-adjacent `ccc/concepts/formal-verification-faithfulness-gap.md` carries a 14-day-old tag. It predates this wave and needs an Exa pass, not a guess.
+
 ## [2026-12-06] ingest | 6 sources — a licence audit that fails its own headline
 
 - **Scope.** 6 sources: osint 5 (4 Moontower pieces plus an Italy historical GIS audit), ccc 1 (Latent Space on AI systems engineering). One further file was a revised re-capture and was archived rather than ingested.

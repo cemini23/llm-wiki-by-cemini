@@ -1360,3 +1360,14 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | [quantum-safe (eval v10.15 URL 7)](sources/eval-v1015-url-07-drcintas-quantum-safe.md) | draft | PQC migration skill for Claude Code. Licence NOT FOUND; stars and history NOT FOUND. Do not install. NIST PQC alignment unverified. |
 | [gpt-oss (eval v10.15 URL 16)](sources/eval-v1015-url-16-openai-gpt-oss.md) | draft | Apache-2.0 MoE reasoning weights: 20b in 16 GB VRAM, 120b on one H100. Reference server has open backend bugs; run the weights in vLLM, Ollama or llamafile. Weak non-English output. |
 | StageGate-RSI — gated self-improvement for vulnerability agents | [source](sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md) | 2612.06134 · 2026-12-03 | Context — moved home from seo 2026-12-06; stage-level attribution, 56.9% of post-fix false positives from a Stage-1 topic shift |
+
+## v10.15 eval wave — GitHub batch (2026-12-06)
+
+### Sources
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [Strata (eval v10.15 URL 2)](sources/eval-gh-v1015-url-02-niko1221-strata.md) | draft | Consumer-GPU MoE engine. MIT on the engine, but Qwen Community License 1.0 on the flagship weights. Watch: RepoWise 5.2/10 code health, breaking upgrade churn, and a commercial weight restriction that blocks the zero-copyleft lane. |
+| [Infisical (eval v10.15 URL 5)](sources/eval-gh-v1015-url-05-infisical-infisical.md) | draft | Open-core secrets and identity platform. MIT core, proprietary `ee/`. Custom-role RBAC now sits behind a paid tier. Context only; the stack needs Docker plus Postgres and Redis. |
+| [Decepticon (eval v10.15 URL 8)](sources/eval-gh-v1015-url-08-bittersecurity-decepticon.md) | draft | Apache-2.0 autonomous red-team orchestrator. **Extract** five executor patterns into the local-abliterated-lab. Phase-0 has not run; licence, sandbox isolation and the CVE-2026-61732 reference are unverified. |
+| [google-ai (eval v10.15 URL 10)](sources/eval-gh-v1015-url-10-hoangsvit-google-ai.md) | draft | Pass. Frida and ADB hook on Google One billing with an embedded Base64 DEX payload. ToS-gray, already failing in open issues, root-level opaque code. Dead End. |

@@ -29,6 +29,7 @@ related:
   - entities/tools/metatrader-mcp-server.md
   - entities/tools/open-claude-code.md
   - entities/tools/mercury-agent-skills.md
+  - sources/eval-gh-v1015-url-20-yardmaster.md
   - entities/tools/solo-founder-superpowers.md
   - entities/tools/andrej-karpathy-skills-multica.md
   - entities/tools/bmad-creative-intelligence-suite.md

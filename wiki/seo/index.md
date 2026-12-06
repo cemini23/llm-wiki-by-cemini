@@ -617,3 +617,9 @@ Two of the six have a real search link. Four are out of scope. Every page says w
 | Page | Type | Note |
 |------|------|------|
 | [sources/eval-v1015-url-15-seomator-seo-audit.md](sources/eval-v1015-url-15-seomator-seo-audit.md) | source | **Integrate.** `@seomator/seo-audit` v8.0.1, MIT (claimed), local-first. 398 claimed rules, deterministic exit codes, `seomator compare` deploy diffing, page-score caps, SSRF protection. Use the stateless CLI only. Phase-0 not run: licence, rule count, and `--format llm` reduction are unverified. |
+
+## GitHub Repo Evaluation batch (2026-12-06)
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/eval-gh-v1015-url-18-openaeo.md](sources/eval-gh-v1015-url-18-openaeo.md) | source | **Extract.** MIT (claimed, Phase-0 not run). Zero-dependency Python 3 stdlib AEO/GEO audit framework. Extract `site_check.py` crawlability checks and the AEO JSON scoring schema into a read-only weekly seo-pulse SQLite collector with human-gated Markdown tickets. Strip the Jam SaaS upsell, paste pack, and plugin wrapper. |

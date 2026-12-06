@@ -14,6 +14,7 @@ related:
   - concepts/failed-trajectory-harness-repair.md
   - concepts/gatekeeper-layered-agent-evaluation.md
   - concepts/code-as-agent-harness.md
+  - sources/eval-gh-v1015-url-13-notebooklm-py.md
   - entities/tools/deep-scientist.md
   - entities/tools/autoresearch-claw.md
   - concepts/autonomous-coding-agents-enterprise-data.md

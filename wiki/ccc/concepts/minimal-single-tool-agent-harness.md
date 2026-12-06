@@ -8,7 +8,8 @@ related:
   - concepts/harness-de-bloat-4x4-pattern.md
   - concepts/model-vs-harness-performance-variance.md
   - concepts/harness-adapter-frozen-policy-specialization.md
-updated: 2026-12-03
+  - sources/eval-gh-v1015-url-19-freehand.md
+updated: 2026-12-06
 maturity: draft
 ---
 
@@ -56,6 +57,16 @@ This is a stronger version of the de-bloat pattern: not fewer tools, but **one t
 
 - 11 settings, one model tier, self-reported.
 - A single bash tool moves the safety surface: more is possible, and less is bounded. That trade is not measured here.
+
+### The source page adds three things (2026-12-06)
+
+@sources/eval-gh-v1015-url-19-freehand.md files the repository behind the claim. Three facts change the picture.
+
+1. **Do not run the binary.** v0.1.3 is a five-day-old alpha with no sandbox, no approval prompts, and plaintext session logs. The harness grade is HARNESS_EXTRACT, not HARNESS_PILOT.
+2. **The tier split is explicit.** The authors' own ablation says lower-tier models lose accuracy without scaffolding. A minimal harness is a frontier-model configuration, not a global default.
+3. **The extract is four principles, not a tool.** Prompt and schema diet, tier-aware routing, per-turn cost metering, and env-var scrubbing. The bloat delta is negative.
+
+The 49% cost claim stays `[TENTATIVE]` until a local 6-task A/B test reproduces it.
 
 ## Snippets
 

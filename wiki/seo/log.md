@@ -2361,3 +2361,13 @@ Cross-wiki stub routed from `@osint-wiki/sources/newsletter-rss-sparktoro-2026-0
 - `arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md` was filed here on 2026-12-06 as SEO overflow. It now lives in `@cybersecurity-wiki/sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md`.
 - The seo page is reduced to a pointer so inbound links from this index and from other seo pages still resolve. It makes no SEO claim.
 - Cross-link is bidirectional: the cybersec page lists the seo pointer as related.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — wespreadjam/openaeo
+
+- **Extract.** MIT claimed (Phase-0 not run). Zero-dependency Python 3 standard-library AEO/GEO audit framework: `site_check.py`, scoring scripts, `test_scripts.py`, a 10-step `SKILL.md`, and a `knowledge/` library of guides, 8 playbooks, and case studies from about 40 audits. 898 stars per the GitHub org page.
+- **What to extract.** A read-only weekly seo-pulse SQLite collector across flavororigins.com, youratto.com, guruwatcher.com, and outlierweekly.com, emitting human-gated Markdown action tickets. Two parts: the technical crawlability checks (robots.txt and Cloudflare AI-bot blocks, JS-only text rendering, `llms.txt`, schema/canonical/noindex, sitemaps) and the structured AEO JSON scoring schema (mentions, citations, recommendations, rank, share of voice).
+- **What to strip.** The Jam SaaS upsell, the ad footer, the manual paste pack, and the manual single-pass Claude Code plugin wrapper. The evaluation is explicit that the vendor's commercial layer is not part of the extraction. Harness verdict NONE.
+- **Gap beaten.** seo-pulse collects GSC/Bing/PSI/Cloudflare/IndexNow telemetry but has no deterministic AEO/GEO crawler and no structured AEO scoring schema.
+- **Phase-0 has not run.** The MIT claim, the stdlib-only claim, and the AEO scoring schema details are `[NEEDS VERIFICATION 2026-12-06]`. The user-agent/rate-limit and zero-mutation proof is `[OPEN QUESTION 2026-12-06]`. The repository is young (created 29 Nov 2026, 3 contributors, no tagged releases) and is Jam lead-gen.
+- Files created: `sources/eval-gh-v1015-url-18-openaeo.md`. Updated `concepts/generative-engine-optimization.md` and `concepts/geo-visibility-measurement.md` with backlinks.
+- Routing: seo-pulse upgrade queue (stage into `seo-pulse/briefs/seo-pulse-upgrade-queue.md`). Read-only and human-gated; no auto-mutation.

@@ -2914,3 +2914,45 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-22-deep-research-link-e
 - **Why it matters beyond vuln discovery.** Any gated self-improvement loop can be scored end-to-end and look like it works while the effort lands on the wrong stage.
 - The seo page stays as a pointer so inbound links still resolve. Related concepts: `@concepts/llm-vulnerability-discovery.md`, `@concepts/rrsi-regularized-harness-self-improvement.md`, `@concepts/recursive-safety-improvement-pareto.md`.
 - Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — Niko1221/Strata
+
+- `sources/eval-gh-v1015-url-02-niko1221-strata.md` — **new**. Reviewed from the eval document only; `skimmed`.
+- **What it is.** A C++ MoE inference engine with a Python CLI and server and a Rust and TypeScript GUI. It splits a 125B MoE model across consumer GPUs of 8–24 GB VRAM plus 32–64 GB system RAM. OpenAI- and Anthropic-compatible APIs on localhost; optional image input.
+- **Tier.** Watch. Harness verdict NONE. Three blockers: a RepoWise code-health score of 5.2/10 ("needs work"), community reports of breaking upgrade churn, and Qwen Community License 1.0 on the Qwen3.8-Flash-Next weights.
+- **The disqualifying blocker.** The weight licence restricts commercial "Model as a Service" and "AI Work Assistant" use. MIT covers the engine only. A zero-copyleft lane cannot ship a stack whose flagship weights block commercial serving.
+- Updated `entities/tools/strata.md` — the v10.15 tier revision from the K284 CONDITIONAL-GO to Watch. Updated `concepts/local-abliterated-llm-pentest-stack.md` — inference engine option subsection.
+- `[NEEDS VERIFICATION 2026-12-06]` — independent Apple Silicon throughput and VLM accuracy against RunPod Qwen2.5-VL; current open issue count.
+- Routing: Cybersec primary; CCC and Image-gen secondary. Active project routing: local-abliterated-lab. wiki-only; no distribution (eval v10.15).
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — Infisical/infisical
+
+- `sources/eval-gh-v1015-url-05-infisical-infisical.md` — **new**. Reviewed from the eval document only; `skimmed`.
+- **What it is.** A self-hostable secrets and identity platform: secrets, KMS, internal PKI, PAM, secret scanning, and agent/MCP identity governance. Node and TypeScript, Postgres, Redis, Docker Compose.
+- **Licence.** MIT Expat for the core. The `ee/` directory carries a separate proprietary licence. Do not read "MIT core" as "fully open product."
+- **RBAC paywall.** Late-2026 self-hosters reported newly enforced Enterprise RBAC restrictions on custom roles. The founder said the feature was priced as paid since April 2024 but previously unenforced. The useful parts now sit behind a commercial tier.
+- **Tier.** Context. Harness verdict NONE. Docker plus Postgres plus Redis is net-additive bloat for a solo-operator stack.
+- Updated `concepts/mcp-security-posture.md` and `concepts/secret-masking-regression-tests.md` — related edges.
+- `[NEEDS VERIFICATION 2026-12-06]` — live star count, open issue count, and current `ee/` licence terms.
+- Routing: wiki-only; Cybersec primary, CCC secondary. No distribution (eval v10.15).
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — BitterSecurity/Decepticon
+
+- `sources/eval-gh-v1015-url-08-bittersecurity-decepticon.md` — **new**. Reviewed from the eval document only; `skimmed`.
+- **What it is.** A Python and LangGraph autonomous red-team orchestrator on multi-container Docker Compose. Release SBOMs cover eight images. 16 kill-chain agents, a tier-based model fallback router, persistent tmux sessions with interactive prompt detection, and a read-only RoE scope contract.
+- **Tier.** **Extract** — the only cybersec-side Extract winner in this batch. Harness verdict NONE. This is clean-room pattern extraction, not deployment.
+- **Five patterns to take.** (1) Persistent tmux prompt detection for `msfconsole`, `sliver-client` and `evil-winrm`. (2) Dual-network Kali sandbox isolation. (3) Read-only RoE with scope invalidation on approval. (4) Fresh per-objective context scoping. (5) ChatML special-token neutralization of target output, the CVE-2026-61732 defect class.
+- **Constraint, binding.** Authorized owned-lab scope only, and local inference only. Strip cloud OAuth and hosted provider paths during extraction.
+- **Phase-0 has NOT run.** These claims are `[NEEDS VERIFICATION 2026-12-06]`: the Apache-2.0 licence, the `sandbox-net` / `decepticon-net` isolation design, and the CVE-2026-61732 record and fix commit.
+- Updated `entities/decepticon.md` — re-evaluation at 7.5k–7.7k stars and the five-pattern Extract. Updated `concepts/local-abliterated-llm-pentest-stack.md` — executor patterns subsection. Updated `concepts/agent-vm-sandboxing.md` — related edge.
+- Routing: Cybersec primary. Active project routing: local-abliterated-lab (`local-abliterated-lab-upgrade-queue.md`). No distribution (eval v10.15).
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — hoangsvit/google-ai
+
+- `sources/eval-gh-v1015-url-10-hoangsvit-google-ai.md` — **new**. Reviewed from the eval document only; `skimmed`.
+- **What it is.** A Python Textual TUI plus launchers. It bundles ADB, pinned Frida 16.5.9, and an embedded Base64 DEX at `assets/modules/module_521.b64`. It hooks Google One and BillingClient on rooted Android to chain AI Pro and Ultra promotional checkouts.
+- **Tier.** Pass — Dead End. Harness verdict NONE.
+- **Why it failed.** It is a ToS-gray billing workaround. The flows already fail in open issues #134 and #143. It carries account-suspension and real-charge risk. It executes unaudited Base64 code with Android root.
+- **Licence.** NOT FOUND. Do not install. Do not execute `module_521.b64`.
+- Updated `concepts/mobile-pentest.md` — related edge.
+- Routing: wiki-only; no cross-wiki routing. No distribution (eval v10.15).

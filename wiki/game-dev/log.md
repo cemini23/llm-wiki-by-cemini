@@ -1060,3 +1060,10 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-16-deep-research-link-e
 - **Verdict carried from the evaluation.** Tier Context, harness NONE. Upstream is slow: last commit 27 Jul 2025, and the Rust 1.90 clippy fix is still an open PR.
 - Files created: `sources/eval-v1015-url-14-stateright.md`. Updated `concepts/travian-civ-browser-strategy-design.md` with a backlink.
 - Routing: wiki-only. No brief.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — hrydgard/ppsspp
+
+- **Pass.** Mature C/C++ PlayStation Portable HLE emulator. Vulkan/OpenGL/D3D11/Metal, JIT, RetroAchievements, VR. 15.1k stars; v1.22 triage within 1–4 days of the Dec 2026 snapshot.
+- **Why it failed.** No overlap with Game-Time, which is a browser and TypeScript strategy simulation. The GPL-2.0-or-later licence triggers Gate #4 and the Game-Time zero-copyleft hard ban. The licence gate is `EXTRACT_ONLY_COPYLEFT`, but no pattern is worth extraction.
+- Files created: `sources/eval-gh-v1015-url-12-ppsspp.md`.
+- Routing: wiki-only. No brief. Dead End.

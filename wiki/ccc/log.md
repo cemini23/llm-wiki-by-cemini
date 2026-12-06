@@ -3901,3 +3901,79 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - `concepts/ai-systems-engineering-four-bounds.md` — **new**.
 - `concepts/coordination-cost-invariant.md` and `concepts/budget-aware-multi-agent-routing.md` — **updated** backlinks.
 - Routing: wiki-only; no distribution. Touches the workstation harness lane (the essay treats harness tweaks as low-leverage, and information-flow feedback as higher leverage), but this ingest does not edit `briefs/workstation-harness-queue.md`.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — andrewyng/openworker
+
+- `sources/eval-gh-v1015-url-01-openworker.md` — **new**. MIT (third-party claim), 21.3k stars. Local-first desktop coworker plus harness SDK: Tauri, Python aisuite server, Rust STT sidecar, OpenShell sandbox.
+- Keep the pattern: four typed tool risk classes plus an unattended approval Inbox. Bloat is net-additive against terminal Claude Code + Cursor.
+- Tier Context, Harness NONE. Licence and issue count `[NEEDS VERIFICATION 2026-12-06]`.
+- Routing: wiki-only; no brief. Cross-wiki candidate: cybersec sandbox pattern.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — jundot/omlx
+
+- `sources/eval-gh-v1015-url-04-omlx.md` — **new**. Apache-2.0, 24.7k stars, v0.8.5. Apple Silicon MLX server: continuous batching, OpenAI/Anthropic APIs, VLM and OCR, two-tier RAM+SSD KV cache.
+- Blocker recorded: macOS 27 long-context slowdown (10x), memory-ceiling kills, self-updater bundle corruption. Do not install the GUI updater.
+- Tier Watch, HARNESS_WATCH. Routed to `collectibles` for an OCR bake-off; also local abliterated lab.
+- Routing: wiki-only; no brief. Cross-wiki candidates: image-gen (local VLM/OCR), cybersec (local model backend).
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — RinDig/icm-architect
+
+- `sources/eval-gh-v1015-url-06-icm-architect.md` — **new**. MIT, 7.2k stars. Folders as agent architecture: Sequence, Shelf, Catalog; stdlib link and quote checks; memoryless walk test.
+- `concepts/icm-folder-architecture.md` — **new**. Three primitives, dead-file class, deterministic checks, limits.
+- Tier Context, HARNESS_EXTRACT. Phase-0 has not run: licence, dependencies, and local-first claims are `[NEEDS VERIFICATION 2026-12-06]`.
+- Routing: wiki-only; no brief. Track B to workstation-harness rollup. Cross-wiki candidates: OSINT vault indexing, SEO cartridge curation.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — deepcoldy/botmux
+
+- `sources/eval-gh-v1015-url-09-botmux.md` — **new**. MIT, 2.3k stars. Feishu/Lark and WeCom bridge that spawns CLI coding-agent sessions; native macOS Swift app replaced Electron.
+- **Pass.** Cloud lock on Feishu/WeCom gateways, no stack fit, net-additive bloat. Dead End recorded.
+- `concepts/tools-we-dont-use.md` — **updated** reject register row.
+- Routing: wiki-only; no brief.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — amir20/dozzle
+
+- `sources/eval-gh-v1015-url-11-dozzle.md` — **new**. MIT, 15.1k stars. 7 MB Go + Vue real-time container log viewer; stateless; opt-out Google Analytics.
+- Tier Context, Harness NONE. No multi-container Docker fleet in the stack; `docker compose logs -f` already covers the need.
+- Routing: wiki-only; no brief. No cross-wiki route.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — teng-lin/notebooklm-py
+
+- `sources/eval-gh-v1015-url-13-notebooklm-py.md` — **new**. MIT, 20,474 stars. Unofficial NotebookLM API, CLI, and skill over undocumented Google RPCs with Playwright cookie capture.
+- **Privacy ban recorded:** public-corpus synthesis only. Never private vault data, card data, or family records. Mandatory Google upload.
+- Tier Context, Harness NONE. Bloat net-additive; silent endpoint breakage risk.
+- Routing: wiki-only; no brief. Cross-wiki candidate: OSINT public-source synthesis note.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — kim-em/exotic-s4
+
+- `sources/eval-gh-v1015-url-14-exotic-s4.md` — **new**. Licence NOT FOUND; stars and issues NOT FOUND. Lean formalisation sprint on a claimed Khovanov-homology route to the smooth 4D Poincaré conjecture, opened Dec 4, 2026.
+- **Pass.** Academic proof project, not a tool. No product or harness fit. Underlying claim not peer reviewed.
+- `concepts/tools-we-dont-use.md` — **updated** reject register row.
+- Routing: wiki-only; no brief.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — richiemcilroy/Tov
+
+- `sources/eval-gh-v1015-url-16-tov.md` — **new**. MIT, 792 stars. Agent-first TypeScript-shaped language in Rust; `tov check --json` returns machine-applicable fixes.
+- Watch reasons recorded: v0.1.0 single-dev prototype, no Windows support, no class arrays. Gate at v0.5 or later.
+- Tier Context, HARNESS_WATCH. Author benchmarks `[TENTATIVE]`.
+- Routing: wiki-only; no brief. Cross-wiki candidate: game-dev binary compilation watch.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — justrach/nanoattention
+
+- `sources/eval-gh-v1015-url-17-nanoattention.md` — **new**. MIT engine code, stars NOT FOUND, 197 issues. Zig 0.17.0 + Metal with Lean 4.35.0 kernel contract proofs; three models only.
+- Tier Context, Harness NONE. Single active request; ~2 tok/s serial prefill on M1 Max (issue #4). Strictly dominated by omlx for practical use.
+- Routing: wiki-only; no brief. No cross-wiki route.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — microsoft/FreeHand
+
+- `sources/eval-gh-v1015-url-19-freehand.md` — **new**. MIT, 2.8k stars, v0.1.3 preview released Dec 1, 2026. Minimal harness: ~200-word prompt, one bash tool, lazy skills, env-var scrubbing, per-turn cost meter.
+- **Do not pilot the raw alpha binary.** No sandbox, no approval prompts, plaintext logs. HARNESS_EXTRACT of four principles only.
+- Tier Context, HARNESS_EXTRACT. Phase-0 has not run: licence, dependencies, local-first, prompt semantics are `[NEEDS VERIFICATION 2026-12-06]`.
+- `concepts/minimal-single-tool-agent-harness.md` — **updated** section plus backlink. `concepts/harness-de-bloat-4x4-pattern.md` — backlink.
+- Routing: wiki-only; no brief. Track B to workstation-harness rollup.
+
+## [2026-12-06] ingest | eval v10.15 GitHub batch — bartan34/yardmaster
+
+- `sources/eval-gh-v1015-url-20-yardmaster.md` — **new**. MIT claimed in a Reddit showcase; stars, commits, and issues **NOT FOUND**. Rust skills manager for 9 agents, tray app, Homebrew CLI, 16-tool MCP.
+- Watch reasons recorded: no maturity signal at all; 16-tool MCP contradicts the CLI-first lesson; two-agent workstation.
+- Tier Context, HARNESS_WATCH. Licence and security audit `[NEEDS VERIFICATION 2026-12-06]`.
+- Routing: wiki-only; no brief. Cross-wiki candidate: cybersec transcript secret-leak scan.
