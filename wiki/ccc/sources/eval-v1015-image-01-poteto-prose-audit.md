@@ -76,11 +76,20 @@ Run the audit first, then re-check ratchet. Delete dead prose and move every com
 
 The bloat delta is net-negative by construction: the protocol deletes instructions. It adds no runtime, no hook and no daemon.
 
-**Status: TIER 1 COMPLETE.** Pruning and hard-ban conversion finished across `Projects/atto/`, `Projects/Atlas101/`, `Projects/seo-pulse/` and `Projects/collectibles/`.
+**Status: TIER 1 COMPLETE.** Measured 2026-12-06, root = `AGENTS.md` + `CLAUDE.md`:
 
-atto is the measured case: total agent-facing text down **93.8%**, root instructions down **75.0%**, and **4 hard bans now fail their test when deliberately broken**. The target was 40% root reduction and 3 hard-ban conversions, so it beat both.
+| Repo | Root | Total | Change | Enforcement added |
+|---|---|---|---|---|
+| atto | 34,591 → 8,662 B | 159,315 → 9,947 B | −75.0% / −93.8% | 4 hard bans fail→pass |
+| collectibles | 1,856 → 1,739 B | 3,210 → 3,007 B | −6.3% | `test_stdlib_only_core.py` |
+| Atlas101 | 123 → 123 B | 123 → 123 B | 0%, already lean | `check-licenses.mjs` fail→pass |
+| seo-pulse | 0 → 0 B | 0 → 0 B | n/a | `test_no_live_mutation.py` |
 
-**Tier 2 is intentionally deferred for atto** until the post-audit refactor lands — an 18-run blinded ablation against a tree about to be restructured would measure the old shape. Deferral is a scheduling decision, not a failed gate.
+The target was 40% root reduction and 3 hard-ban conversions. atto beat the byte target; every repo met the enforcement half.
+
+**One threshold consequence worth stating plainly.** Only collectibles ends under 3,072 B. atto ends at 8,662 B root and 9,947 B total, which is **above** the 3 KB line at which this protocol requires Tier 2 before retaining a bundle. So Tier 2 on atto is **owed**, not waived. It waits for the post-audit refactor so the ablation measures the final shape rather than one about to change.
+
+atto's baseline and measurement command are recorded in `Projects/atto/docs/agent-prose-inventory.md`.
 
 ### Open work
 

@@ -11,6 +11,23 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-06] result | harness Tier 1 measured across all four Priority #1 repos
+
+Measured, not estimated. Root = `AGENTS.md` + `CLAUDE.md`; total adds `.cursor/rules/**` and skills.
+
+| Repo | Root | Total | Change | Enforcement added |
+|---|---|---|---|---|
+| atto | 34,591 → **8,662 B** | 159,315 → **9,947 B** | −75.0% / −93.8% | 4 hard bans fail→pass, incl. `packages/truth/tests/test_truth_ged_immutability.py` |
+| collectibles | 1,856 → **1,739 B** | 3,210 → **3,007 B** | −6.3% | `tests/test_stdlib_only_core.py` |
+| Atlas101 | 123 → **123 B** | 123 → **123 B** | 0%, already lean | `scripts/check-licenses.mjs` verified fail→pass |
+| seo-pulse | 0 → **0 B** | 0 → **0 B** | n/a | `tests/test_no_live_mutation.py` |
+
+- **atto's figures re-measured independently** with the command in `Projects/atto/docs/agent-prose-inventory.md`, against that document's 34,591 / 159,315 baseline. Both percentages reproduce exactly.
+- **All four enforcement files exist on disk.** atto's truth.ged test is at `packages/truth/tests/test_truth_ged_immutability.py`, not `tests/` — the path matters for anyone looking for it.
+- **One correction to the record.** Only collectibles ends under the 3,072 B threshold. atto ends at 8,662 B root and 9,947 B total, which is **above** it. The protocol requires Tier 2 before retaining a bundle over 3 KB, so atto's Tier 2 is **owed, not waived**. It is deferred to the post-audit refactor so the ablation measures the final shape, but it is not triggered-off by the numbers.
+- **Not written:** "atto is under 3 KB". It is not, and no page says so.
+- **gate:** lint clean — 0 hard errors, 0 orphans.
+
 ## [2026-12-06] policy | zero-copyleft vs CI-only dependencies, and both winners shipped
 
 - **The ruling.** The zero-copyleft ban applies strictly to shipped code, bundled assets, open-source terroirkit code, and GIS and data pipelines. Weak file-level copyleft (MPL-2.0 via `axe-core`) in an external CI or audit binary is permitted **only if it is never added to `package.json` or the lockfile**. `scripts/check-licenses.mjs` stays 100% strict with zero exceptions.
