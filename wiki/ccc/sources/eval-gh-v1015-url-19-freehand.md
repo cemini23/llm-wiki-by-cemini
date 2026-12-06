@@ -4,6 +4,7 @@ type: source
 related:
   - concepts/minimal-single-tool-agent-harness.md
   - concepts/harness-de-bloat-4x4-pattern.md
+  - briefs/workstation-harness-queue.md
 updated: 2026-12-06
 read_status: skimmed
 maturity: draft
@@ -84,7 +85,7 @@ The paper reports a win over Claude Code, Codex, and Gemini CLI in 11 of 11 fron
 
 Still unverified, and now narrowed to what actually matters for the extraction:
 
-- the `shell_environment_policy` semantics and `src/freehand/prompt.md` contents `[NEEDS VERIFICATION 2026-12-06]`
+- the `shell_environment_policy` semantics and `src/freehand/prompt.md` contents — **verified 2026-12-06.** `src/freehand/runtime/shellenv.py` is 43 lines and filters on `inherit` (`all`/`core`/`none`), `ignore_default_excludes`, `exclude`, `include_only` and `set`; the default is off, so `*KEY*`, `*SECRET*` and `*TOKEN*` are kept unless asked for. The docstring states it is not a security boundary. `src/freehand/prompt.md` is 7 lines, about 200 words, and names only one tool: bash. The port is `tools/shell_env_scrub.py`; the result is in @briefs/workstation-harness-queue.md.
 - the 49% cost claim and the 44% community-port result `[TENTATIVE]` — both need local replication at the bake-off
 
 ### Bake-off gate

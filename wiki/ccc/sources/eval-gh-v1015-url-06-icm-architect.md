@@ -4,6 +4,7 @@ type: source
 related:
   - concepts/icm-folder-architecture.md
   - concepts/agent-skills-progressive-disclosure.md
+  - briefs/workstation-harness-queue.md
 updated: 2026-12-06
 read_status: skimmed
 maturity: draft
@@ -70,7 +71,7 @@ Maturity: 7,201 stars, last push 2026-10-24.
 
 Still to check before copying, and only this:
 
-- the exact validation logic in `scripts/` for the target repository's link and quote shapes `[NEEDS VERIFICATION 2026-12-06]`
+- the exact validation logic in `scripts/` for the target repository's link and quote shapes — **verified 2026-12-06.** `links.py` (164 lines) checks Markdown links, `consumes:`/`produces:` frontmatter paths, `AGENTS.md` import lines and backticked `Inputs` paths. `quotes.py` (235 lines) checks `"text" (key position)` against timed, paged and plain sources, refuses a cut that drops a negation, and enforces a keep-out list. Both are standard library only. The merged checker is `tools/icm_check.py`; the result is in @briefs/workstation-harness-queue.md.
 
 ### Risks
 

@@ -7,6 +7,8 @@ related:
   - sources/eval-v1014-url-02-design-md.md
   - sources/eval-v1014-url-08-ratchet.md
   - sources/eval-v1014-url-06-parallel-code.md
+  - sources/eval-gh-v1015-url-19-freehand.md
+  - sources/eval-gh-v1015-url-06-icm-architect.md
 maturity: draft
 created: 2026-12-03
 updated: 2026-12-06
@@ -302,6 +304,8 @@ Eval v10.15 GitHub batch, 20 items. Two Track B admissions at the cap, three wat
 
 **Bake-off gate.** Six paired tasks across Atlas101, seo-pulse and collectibles. Require **at least 25% cost or token cut at parity pass rate**. If the tier split does not reproduce, drop principle 2 and keep 1, 3 and 4.
 
+**Implemented 2026-12-06.** The env filter is `tools/shell_env_scrub.py`; the full six-task protocol is in the Implementation section below.
+
 ### 5. `icm-architect` — HARNESS_EXTRACT (2/2)
 
 **Repo:** `RinDig/icm-architect` · MIT · URL 6 · 7,201 stars · pushed 2026-10-24.
@@ -326,6 +330,8 @@ Eval v10.15 GitHub batch, 20 items. Two Track B admissions at the cap, three wat
 
 **Bake-off gate.** One multi-step pipeline with zero broken paths and links, a passing memoryless walk test, and **at least 20% orientation token drop**.
 
+**Implemented 2026-12-06.** The checker is `tools/icm_check.py`; the contract and walk test are documented in the Implementation section below.
+
 ### `oMLX` — HARNESS_WATCH
 
 **Repo:** `jundot/omlx` · URL 4. Apple Silicon local model serving. **Blocker:** reported macOS 27 long-context slowdown, memory-ceiling kills, and self-updater corruption. Also the candidate for a Collectibles OCR comparison against RunPod Qwen2.5-VL. Needs a CLI-only Homebrew bake-off on TTFT, RAM and OCR accuracy before it is reconsidered.
@@ -337,6 +343,167 @@ Eval v10.15 GitHub batch, 20 items. Two Track B admissions at the cap, three wat
 ### `yardmaster` — HARNESS_WATCH
 
 **Repo:** `bartan34/yardmaster` · URL 20. **Blocker:** a single-developer Reddit showcase with stars, commits and issues all **NOT FOUND** — that is no maturity signal at all, not merely a weak one. If it is ever reconsidered, CLI-only, and verify the repository exists and is maintained first.
+
+## Implementation 2026-12-06 — both extracts landed
+
+**Footprint: two scripts and this brief. No daemon, no MCP server, no hook, no skill, no package.**
+
+| Artefact | Path | Imports |
+|---|---|---|
+| Link, ref and quote validator | `tools/icm_check.py` | `argparse`, `bisect`, `json`, `os`, `re`, `sys`, `urllib.parse`, `pathlib` |
+| Environment filter | `tools/shell_env_scrub.py` | `argparse`, `fnmatch`, `os`, `sys` |
+
+Both are one-shot processes. Run them with `python3 -I`, so a planted `json.py` in the working folder cannot shadow the standard library.
+
+### The three-primitive folder contract
+
+From `RinDig/icm-architect` (MIT). A workspace is three primitives, nested freely.
+
+| Primitive | What it is | Rule | Where it already exists here |
+|---|---|---|---|
+| **Sequence** | Numbered stage folders. Each stage's `output/` is the next stage's input. | Number order is run order. One job per folder. | Not used. Our pipelines are scripts (`seo-pulse` collectors, the Atlas101 compiler), not folders. |
+| **Shelf** | A folder of same-shaped files, each copied from one template. | Uniform shape. A new unit is a copy, never a blank page. | Atlas101 `cartridges/<slug>/` and `docs/launch/`; `briefs/<project>-upgrade-queue.md`; wiki `sources/`, `concepts/`, `entities/`; `wiki/ccc/briefs/` |
+| **Catalog** | A thin file that points down and stores no content. | Under about 60 lines. It routes and never restates. | `AGENTS.md` at each repo root; wiki `index.md`; the workspace `CLAUDE.md` schema |
+
+**The Catalog is the load-bearing idea.** It is the one primitive with a measured failure mode here: a catalog that restates content becomes a second copy of the truth, and the two copies drift. The Tier 1 agent-prose audit already measured that shape. atto root text fell 93.8% when instructions stopped restating code and moved to an on-demand page.
+
+**Where we do not adopt it.** Numbered `01_` stage folders. The method's own guardrail says "three real stages beat seven imagined ones". No repo here has a repeating multi-step pipeline that needs folder sequencing. Adding `01_`–`07_` folders to Atlas101 or seo-pulse would be over-structure. The primitive that transfers is the Catalog. The one we already satisfy is the Shelf.
+
+**One rule we now keep.** A new page, brief or queue row is a copy of the existing shape in its folder. Do not invent a second shape for the same kind of file.
+
+### The memoryless walk test
+
+A fresh agent, with no conversation history, must orient from the folders alone. Six checks:
+
+1. Open the root. Can it answer "where am I" and "where do I go for this task" from the entry file plus at most two more reads?
+2. Pick any working folder. Does a contract name exact input paths, the job, the output and the check?
+3. Can it state status from what exists on disk alone, including any `check.md` verdicts?
+4. Is any routing file carrying content? Move the content to a shelf and leave a pointer.
+5. Is any fact stored in two places? Keep one home and link from the other.
+6. Does every link and input path resolve?
+
+**Only check 6 is automatable.** `tools/icm_check.py` covers it. Checks 1–5 need a fresh session or a person. Run the walk test after any folder restructure and record the verdict here.
+
+### `tools/icm_check.py`
+
+Validates five things in one pass. Standard library only. It installs nothing.
+
+| Kind | What it resolves |
+|---|---|
+| `link` | Markdown link targets, relative to the file that holds them |
+| `ref` | inline `@`-prefixed page refs |
+| `related` | frontmatter `related:` entries |
+| `input` | backticked paths in list items under an `Inputs` heading |
+| `quote` | `"verbatim" (source position)` against raw sources, with `--quotes` |
+
+**Resolution order for a ref.** An `@<domain>-wiki/...` alias first. Then `briefs/...`, which follows the workspace brief rule (`briefs/<domain>/x.md`, then flat `briefs/x.md`). Then the file's own folder, the documented root (`wiki/<domain>/`), the workspace root, and finally the walk root. Fenced code blocks are not read. `@scope/pkg.name` inside a command span and `path/to/...` placeholders are skipped.
+
+```bash
+python3 -I tools/icm_check.py wiki
+python3 -I tools/icm_check.py wiki/ccc
+python3 -I tools/icm_check.py ~/Projects/seo-pulse --wiki-root wiki
+python3 -I tools/icm_check.py . --quotes --raw sources/raw --show-cuts
+```
+
+Exit 1 means findings. `--json` gives the same result as machine-readable rows.
+
+**Measured 2026-12-06.**
+
+| Target | Files | Targets | Broken | Cross-tree skipped | Time |
+|---|---:|---:|---:|---:|---:|
+| seo-pulse | 21 | 17 | **0** | 14 | <1 s |
+| Atlas101 | 16 | 2 | **0** | 0 | <1 s |
+| collectibles | 25 | 0 | **0** | 0 | <1 s |
+| `wiki/ccc` | 1,890 | 19,897 | **19** | 491 | ~1 s |
+| `wiki` (all eight) | 11,544 | 134,137 | **292** | 1,374 | 9 s |
+
+**The three project repos are clean.** Atlas101 and seo-pulse each pass at exit 0. collectibles holds no relative links or refs to check.
+
+**What the wiki findings are.** Three repeated classes, with one example each:
+
+- **A page moved and the ref did not.** `concepts/glasswing-deliberate-disagreement.md` is cited from two ccc pages; the page itself is at `entities/patterns/`.
+- **A wrong prefix.** `wiki/entities/tools/codebase-memory-mcp.md` in `wiki/ccc/log.md` — the page is at `entities/tools/`.
+- **A brief that no longer exists.** `briefs/2026-10-07_k284-ccc-design-registries.md`, cited from three pages.
+
+**Not all 292 are errors, and not all are refs.** 87 are Markdown links with a dead target. Of the 205 refs, 11 resolve uniquely in exactly one peer domain, 2 are ambiguous, and 192 match no page at all. The tool reports all of them. Fix a ref by qualifying it with the alias: `@osint-wiki/concepts/ems-execution-security-gaps.md` resolves, while the bare form in `concepts/seclaw-agent-security-evaluation.md` does not. Do not copy the page to satisfy the link.
+
+### `tools/shell_env_scrub.py`
+
+From `microsoft/FreeHand` (MIT), `src/freehand/runtime/shellenv.py`. It filters the environment a subprocess inherits.
+
+| Policy key | Default | Effect |
+|---|---|---|
+| `inherit` | `all` | `all`, `core` (11 names) or `none` |
+| `ignore_default_excludes` | `true` | `false` drops `*KEY*`, `*SECRET*`, `*TOKEN*` |
+| `exclude` | none | extra case-insensitive globs |
+| `include_only` | none | keep only names that match |
+| `set` | none | add or overwrite names |
+
+```bash
+python3 -I tools/shell_env_scrub.py --strict --dropped
+python3 -I tools/shell_env_scrub.py --strict -- git status
+python3 -I tools/shell_env_scrub.py --strict --include-only 'HOME' --include-only 'PATH' -- cmd
+```
+
+**The policy is off by default.** FreeHand does the same, so ordinary workflows keep working. `--strict` turns it on. Measured here: 6 names dropped — `DEEPSEEK_API_KEY`, `OPENROUTER_API_KEY`, `CLAUDE_CODE_MESSAGING_TOKEN`, `DISCORD_OPS_TOKEN_ENV`, `OSINT_DISCORD_BOT_TOKEN`, `YOURATTO_DISCORD_BOT_TOKEN`.
+
+**One correction to the upstream pattern.** `*TOKEN*` also catches budgets. `CLAUDE_CODE_MAX_CONTEXT_TOKENS` was dropped, and a subprocess that read it would have run with the wrong limit. Names ending `_TOKENS`, `_TOKEN_LIMIT` or `_TOKEN_COUNT` now survive. A numeric budget is not a credential.
+
+**This is not a security boundary.** The upstream docstring says so, and it holds here. The helper keeps a key out of a command's output by accident. It does not stop a process that wants the value. Never treat `--strict` as a sandbox.
+
+### The 6-task paired A/B bake-off
+
+Tests principle 2 from the FreeHand extract: minimal rails for frontier models, structured rails for mid-tier models.
+
+| Arm | Model | Rails |
+|---|---|---|
+| **A — frontier, minimal** | frontier model | about 200-word prompt, CLI-first tools, lazy skill pointers, no eager MCP schemas |
+| **B — mid-tier, scaffolded** | Sonnet-class model | current setup: structured skills, MCP tools, full prose rails |
+
+**This is a deployment test, not a model test.** A and B differ in two factors at once. That is deliberate: the decision is "which shape do I run", not "which factor wins". Add **C — frontier, scaffolded** (the current default) on two tasks only, to see which factor moves. Do not run C on all six.
+
+**The six tasks.** Two per repo, one short and one multi-step. Proposed; the operator approves the final list before any run.
+
+| # | Repo | Task | Pass check |
+|---|---|---|---|
+| 1 | Atlas101 | Add one cartridge field end to end: schema, render, test | `pnpm test` green; field renders |
+| 2 | Atlas101 | Repair the broken internal links until `icm_check.py` exits 0 | exit 0 |
+| 3 | seo-pulse | Add one site to `sites.yaml`; make `analytics_only` skip the right collectors | new test green |
+| 4 | seo-pulse | Write a test that fails when a collector mutates live state | red before, green after |
+| 5 | collectibles | A stdlib-only core change plus its test | green; no new dependency |
+| 6 | collectibles | Repair the doc set until `icm_check.py` exits 0 | exit 0 |
+
+**Protocol.**
+
+1. Freeze the repo state. Record the commit in the result row.
+2. Run the same task text in both arms. Alternate the order: A first on odd tasks, B first on even tasks, so a warm cache does not favour one arm.
+3. Run one warm-up per arm and discard it. Then one counted run per arm per task. Six tasks × 2 arms = 12 counted runs.
+4. Judge blind. Rename outputs `run-01` … `run-12`; grade against the pass check without knowing the arm.
+5. Record per run: total tokens (input, output, cache), cost in USD, pass or fail, wall time, tool calls, and the number of times a person had to intervene.
+6. Take cost and tokens from each lane's own run record. Use the `_route_runs/` JSONL for a `/route` lane, and the JSON usage block for a Claude Code run. Do not estimate.
+
+**Pass condition.** Arm A cuts **at least 25% net token or cost** at **parity or better pass rate**. A pass on one task class does not generalise. Change the global default only for the class that passed.
+
+**Stop rule.** Arm A fails two tasks in a row on the same class → stop and record the number. A stopped run is a result.
+
+**Prior this tests.** The FreeHand paper reports +5.1 points at 49% lower cost across 11 frontier settings. A community port reports 44% lower cost on 6 bug-fix tasks. Our own queue carries the counter-measurement: Claude Code ran at **2.1× Pi for no gain**. The bake-off decides which number applies here.
+
+**Result table.** Empty until the run.
+
+| # | Commit | Arm | Tokens | Cost | Pass | Time | Interventions |
+|---|---|---|---:|---:|---|---:|---:|
+
+### Zero-footprint check
+
+| Check | Result |
+|---|---|
+| New MCP servers | **0.** No `.mcp.json` change, no `claude mcp add` |
+| New daemons or background services | **0.** Both scripts are one-shot |
+| New hooks | **0.** The user hooks in `~/.claude/settings.json` are unchanged |
+| New packages | **0.** Standard library only |
+| New always-loaded context | **0 bytes.** The tools are read on demand, and this brief is a page, not a rule file |
+
+The net effect is negative on prompt weight and zero on runtime weight. Nothing here needs a rollback step: delete the two files and the footprint is gone.
 
 ## Not in this queue
 
