@@ -12108,3 +12108,14 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - **Why it failed.** No active product runs a WhatsApp sales desk. The licence gate is `CLOUD_LOCK_REJECT` (needs Meta WhatsApp Business API plus hosted Supabase). Two 2026 CVEs are on record: CVE-2026-49141 (multi-tenant RLS bypass via service-role client, patched in PR #194) and CVE-2026-67530 (`send_webhook` validation, version 0.7.0 and earlier).
 - Files created: `sources/eval-gh-v1015-url-07-wacrm.md`.
 - Routing: wiki-only. No brief. Dead End.
+
+## [2026-12-06] ingest | deep multi-wiki URL eval — a failed run, completed
+
+- Ingested `Deep Multi-Wiki URL Evaluation.docx`, 20 items (19 GitHub plus one SourceForge).
+- **The document failed at retrieval and said so**: 0 of 19 GitHub root pages read, 9 direct fetches blocked. It then correctly refused to infer a stack from a slug and quarantined 17 items.
+- **The premise was false. All 19 repositories exist and are public.** Its own closing section prescribes `gh api repos/{owner}/{repo}`; that was run here and the result is on the source page.
+- **Verdicts, API-grounded: 18 Pass, 2 Context, 0 Integrate, 0 HARNESS.** Nothing is staged as a brief. Twelve of twenty carry no licence, which defaults to all-rights-reserved. Six were created on the day of the audit. Six are named `atlas` or a variant.
+- **Two real items were hidden by the quarantine.** `DresdenGman/Tactile-Math-Atlas` is a genuine MIT-licensed accessibility project routed to @3d-printing-wiki. `phall1/leonida-atlas` is a real TypeScript app, not the empty repository its 0 KB size implies, and it carries a separate `DATA-LICENSE.md` — a data licence split from the code licence.
+- **The batch looks like a stress test of the evaluator**, not a research batch: near-identical slugs, no maturity signal, a few honest READMEs among empties. If so, the correct behaviour is to say that rather than to quarantine.
+- Note: `pushed_at` is uniformly 2026-12-06 across all 19 while `created_at` spans a year. Treat `pushed_at` from this batch as unreliable.
+- Routing: wiki-only; no distribution.

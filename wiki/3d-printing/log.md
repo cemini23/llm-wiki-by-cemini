@@ -1009,3 +1009,12 @@ Re-delivered and already filed: `2611.02850`, `2611.03216`.
 - Findings: coherent collective modes — flocking, rigid rotation, travelling shear waves. Two geometry parameters, caster trail and lateral offset, tune the balance; shear waves need a non-zero lateral offset. The robot escapes a simple cage, and node chirality gives side-selective escape.
 - **Judgement:** weak FDM fit. The printed nodes are a fabrication convenience; the paper reports no filament, printer, or print setting. The transferable idea is to treat part geometry as a control parameter. [TENTATIVE — single source]
 - Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | Tactile Math Atlas — printable accessibility plates
+
+- Ingested `DresdenGman/Tactile-Math-Atlas` from the deep multi-wiki eval batch of 2026-12-06. MIT, plus a separate `LICENSE-MODELS.md` for the printable artefacts.
+- 28 plates and 4 swap-in tiles making graphs readable by hand, audible left to right, and explainable aloud — `y = x` through the Riemann zeta function, with AP Calculus and AP Statistics coverage. Generated from code; one command rebuilds the set.
+- **The README discloses what has not been done**: nothing printed, measured, reviewed by a certified braille transcriber, or tried with a blind or low-vision student. The plates are a design proposal until `docs/USER_TESTING_PROTOCOL.md` is executed. That disclosure is the most transferable part of the project.
+- Created `concepts/printable-educational-models.md` — the pattern for models whose acceptance test is a person rather than a fit.
+- Routing: wiki-only; no distribution. No Cemini project ships educational models.
+- Note: the evaluation document that surfaced this item had quarantined it as unverifiable. The repository was publicly readable throughout.

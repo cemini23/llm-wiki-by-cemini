@@ -5370,3 +5370,5 @@ Two Pass rows from the Multi-Wiki GitHub Repo Evaluation (batch 2026-12-06). Bot
 |------|---------|----------|
 | [bitcoin-core](sources/eval-gh-v1015-url-03-bitcoin-core.md) | Pass. MIT Bitcoin Core reference node, 91.6k stars. Zero product or harness fit; no node-operation or payment-rail lane. | draft |
 | [wacrm](sources/eval-gh-v1015-url-07-wacrm.md) | Pass. MIT WhatsApp CRM template on Next.js + Supabase. Cloud lock plus two 2026 CVEs; no WhatsApp lane. | draft |
+
+| Deep multi-wiki URL eval 2026-12-06 | [source](sources/deep-multi-wiki-url-eval-2026-12-06.md) | 20 items; evaluator read 0 of 19 GitHub pages, all 19 were public. 18 Pass, 2 Context, 0 winners |

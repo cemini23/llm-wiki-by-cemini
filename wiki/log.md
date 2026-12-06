@@ -11,6 +11,16 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-06] ingest | a failed eval run, completed — and two items the quarantine hid
+
+- **The document failed at retrieval and said so.** `Deep Multi-Wiki URL Evaluation.docx`, 20 items: **0 of 19 GitHub root pages read**, nine direct fetches blocked. It then applied the right anti-hallucination rule — never infer a stack from a slug — and quarantined 17.
+- **The premise was false. All 19 repositories exist and are public.** The document's own closing section prescribes `gh api repos/{owner}/{repo}`; that step was run here, and it settled every item in minutes.
+- **Verdicts, API-grounded: 18 Pass, 2 Context, 0 Integrate, 0 HARNESS.** No brief is owed. Twelve of twenty carry no licence, which defaults to all-rights-reserved. Six were created on the day of the audit. Six are named `atlas` or a variant.
+- **Two real items were hidden behind the quarantine.** `DresdenGman/Tactile-Math-Atlas` is a genuine MIT accessibility project — 28 plates making graphs readable by hand and audible left to right — now filed in the 3d-printing wiki with a new concept page on printable education models. `phall1/leonida-atlas` is a real TypeScript app, not the empty repository its 0 KB size implies, and carries a **separate `DATA-LICENSE.md`**: a data licence split from the code licence, which is the exact distinction this workspace keeps having to draw.
+- **The batch reads as a stress test of the evaluator**, not a research batch: near-identical slugs, almost no stars, a few deliberately honest READMEs among empties. If that is what it is, the correct answer is to say so, not to quarantine. "The tool could not reach it" and "it is not worth much" are different findings, and the document reported the second as the first.
+- **`pushed_at` is unusable for this batch** — uniformly 2026-12-06 across 19 unrelated repositories whose `created_at` spans a year. `created_at` is the maturity signal.
+- **gate:** lint clean — 0 hard errors, 0 orphans, 0 bidirectional gaps. Raw document archived to egress.
+
 ## [2026-12-06] ingest | eval v10.15 GitHub batch — 20 items, four winners, all Phase-0 audited
 
 - **Scope.** 20 URLs, no images. Filed ccc 11, cybersec 4, osint 2, game-dev 1, image-gen 1, seo 1. Every item filed at the verdict the evaluation assigned; none re-graded.
