@@ -11,6 +11,17 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-06] policy | zero-copyleft vs CI-only dependencies, and both winners shipped
+
+- **The ruling.** The zero-copyleft ban applies strictly to shipped code, bundled assets, open-source terroirkit code, and GIS and data pipelines. Weak file-level copyleft (MPL-2.0 via `axe-core`) in an external CI or audit binary is permitted **only if it is never added to `package.json` or the lockfile**. `scripts/check-licenses.mjs` stays 100% strict with zero exceptions.
+- **Why that formulation works.** The gate scans the pnpm workspace. Keeping the tool out-of-tree means axe-core never enters the graph, so the gate never sees it and keeps its current meaning. Adding a carve-out would satisfy the gate and destroy it. Invocation is `npx --yes @seomator/seo-audit@8.0.1`, pinned.
+- **seo-pulse IMPLEMENTED.** launchd plist copied and loaded, job status 0, 251 tests passing. Only a clean repo commit remains.
+- **Atlas101 CLEARED FOR IMPLEMENTATION** under the out-of-tree constraint.
+- **Harness Tier 1 COMPLETE** across all four Priority #1 repos. atto is the measured case: total agent-facing text **−93.8%**, root instructions **−75.0%**, and **4 hard bans now fail their test when deliberately broken**. The target was 40% root reduction and 3 conversions; atto beat both.
+- **atto Tier 2 deferred by choice** until the post-audit refactor — an 18-run ablation against a tree about to be restructured would measure the old shape. Deferral, not a failed gate.
+- The other three repos are complete but their byte figures are not published; the harness queue says so rather than implying a number.
+- **gate:** lint clean — 0 hard errors, 0 orphans, 0 bidirectional gaps, 0 dangling links.
+
 ## [2026-12-06] phase-0 | eval v10.15 — both winners reconciled against installed code
 
 - **Run against the installed package, not the evaluation.** `@seomator/seo-audit@8.0.1` in `Projects/seo-pulse/node_modules`, Node v24.13.0.

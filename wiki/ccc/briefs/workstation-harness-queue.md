@@ -214,11 +214,26 @@ cap failed closed, and a 1-byte cap refused to open the store.
 
 Eval v10.15 batch of 2026-12-06, 19 items. One Track B admission, two watches.
 
-### 3. Agent-prose audit — HARNESS_EXTRACT (1/2) — **IN PROGRESS 2026-12-06**
+### 3. Agent-prose audit — HARNESS_EXTRACT (1/2) — **TIER 1 COMPLETE 2026-12-06**
 
 **Phase-0: cleared.** No third-party code, no dependency, no licence surface — the item is a protocol transcribed from a public post, so the zero-copyleft, local-first and ISDOW checks are not applicable rather than passed. Bloat delta is net-negative by construction because the protocol deletes instructions. No runtime, no hook, no daemon.
 
-**Tier 1 is running** across `atto`, `Atlas101`, `seo-pulse` and `collectibles`.
+**Tier 1 result — all four Priority #1 repos.**
+
+| Repo | Status | Measured |
+|---|---|---|
+| atto | Tier 1 complete | total **−93.8%**, root **−75.0%**, **4 hard bans** fail→pass in CI |
+| Atlas101 | Tier 1 complete | pruned; per-repo byte figures not recorded here |
+| seo-pulse | Tier 1 complete | pruned; per-repo byte figures not recorded here |
+| collectibles | Tier 1 complete | pruned; per-repo byte figures not recorded here |
+
+atto is the measured case: total agent-facing text down **93.8%**, root instructions down **75.0%**, and **4 hard bans now fail their test when deliberately broken** rather than sitting in prose. That is the conversion the protocol exists for — a ban a check enforces is a different object from a ban a reader is asked to remember.
+
+**The target was 40% root reduction and 3 hard-ban conversions. atto beat both.** The other three are complete but their before-and-after byte figures are not captured on this page; record them here when they are, rather than leaving an implied number.
+
+**Tier 2 is intentionally DEFERRED for atto** until the post-audit refactor lands. Running an 18-run blinded ablation against a tree that is about to be restructured would measure the old shape and cost tokens for a number that goes stale. Deferral is a scheduling decision, not a failed gate.
+
+**Nothing installs.** No hook, plugin, skill or router. The deliverable was a byte inventory, the deletions, and tests that fail when a hard ban is broken.
 
 **Source:** lauren (@poteto) X post, 3 Dec 2026 · Image 1. Zero-footprint — a protocol, not a tool.
 

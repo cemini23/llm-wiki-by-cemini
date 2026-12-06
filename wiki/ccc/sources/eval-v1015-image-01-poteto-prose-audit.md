@@ -76,7 +76,11 @@ Run the audit first, then re-check ratchet. Delete dead prose and move every com
 
 The bloat delta is net-negative by construction: the protocol deletes instructions. It adds no runtime, no hook and no daemon.
 
-**Status: IN PROGRESS.** Tier 1 is running across `Projects/atto/`, `Projects/Atlas101/`, `Projects/seo-pulse/` and `Projects/collectibles/`.
+**Status: TIER 1 COMPLETE.** Pruning and hard-ban conversion finished across `Projects/atto/`, `Projects/Atlas101/`, `Projects/seo-pulse/` and `Projects/collectibles/`.
+
+atto is the measured case: total agent-facing text down **93.8%**, root instructions down **75.0%**, and **4 hard bans now fail their test when deliberately broken**. The target was 40% root reduction and 3 hard-ban conversions, so it beat both.
+
+**Tier 2 is intentionally deferred for atto** until the post-audit refactor lands — an 18-run blinded ablation against a tree about to be restructured would measure the old shape. Deferral is a scheduling decision, not a failed gate.
 
 ### Open work
 
