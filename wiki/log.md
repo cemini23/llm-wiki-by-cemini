@@ -11,6 +11,15 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-06] result | atto refactor lands; Tier 2 closed
+
+atto root instructions: **34,591 → 2,145 B** (`AGENTS.md` 1,821 + `CLAUDE.md` 324), a **−93.8%** cut. Total agent text **159,315 → 3,430 B**, **−97.8%**.
+
+- **The second cut came from relocation, not deletion.** The 3.8 KB workflow table moved to `docs/agent-playbook.md` (3,927 B) and is now read on demand rather than loaded every turn. On-demand docs do not spend context by default, which is why moving the table did more than pruning it in place.
+- **Tier 2 NOT TRIGGERED / CLOSED** across all four Priority #1 repos, on the root basis. atto clears 3,072 B with 927 B of margin; collectibles 1,739 B, Atlas101 123 B, seo-pulse 0 B.
+- **One number kept visible.** atto's *total* is 3,430 B — 358 B over the same line. The gap is one always-applied rule file, `.cursor/rules/atto-agent.mdc`, at 1,285 B. The closure holds on root and not on total. Recorded so the distinction is not rediscovered later: if the threshold ever covers always-applied rules too, atto is the only repo where the answer changes, and the file to look at is `atto-agent.mdc`, not the playbook.
+- **gate:** lint clean — 0 hard errors, 0 orphans.
+
 ## [2026-12-06] result | harness Tier 1 measured across all four Priority #1 repos
 
 Measured, not estimated. Root = `AGENTS.md` + `CLAUDE.md`; total adds `.cursor/rules/**` and skills.

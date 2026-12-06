@@ -220,31 +220,35 @@ Eval v10.15 batch of 2026-12-06, 19 items. One Track B admission, two watches.
 
 **Tier 1 result — all four Priority #1 repos.**
 
-Measured 2026-12-06. Root means `AGENTS.md` plus `CLAUDE.md`; total includes `.cursor/rules/**` and skills.
+Measured 2026-12-06, after the atto refactor. Root means `AGENTS.md` plus `CLAUDE.md`; total adds `.cursor/rules/**`.
 
 | Repo | Root | Total | Change | Enforcement added |
 |---|---|---|---|---|
-| **atto** | 34,591 → **8,662 B** | 159,315 → **9,947 B** | −75.0% root, −93.8% total | 4 hard bans fail→pass, incl. `packages/truth/tests/test_truth_ged_immutability.py` |
+| **atto** | 34,591 → **2,145 B** | 159,315 → **3,430 B** | −93.8% root, −97.8% total | 4 hard bans fail→pass, incl. `packages/truth/tests/test_truth_ged_immutability.py` |
 | **collectibles** | 1,856 → **1,739 B** | 3,210 → **3,007 B** | −6.3% | `tests/test_stdlib_only_core.py` |
 | **Atlas101** | 123 → **123 B** | 123 → **123 B** | 0%, already lean | `scripts/check-licenses.mjs` verified fail→pass |
 | **seo-pulse** | 0 → **0 B** | 0 → **0 B** | n/a, no root prose | `tests/test_no_live_mutation.py` |
 
-atto is the measured case: root instructions down **75.0%** and total agent-facing text down **93.8%**, and **4 hard bans now fail their test when deliberately broken** rather than sitting in prose. A ban a check enforces is a different object from a ban a reader is asked to remember. The atto baseline and the command that produced both figures are recorded in `Projects/atto/docs/agent-prose-inventory.md`.
+**atto root: `AGENTS.md` 1,821 B plus `CLAUDE.md` 324 B = 2,145 B.** The 3.8 KB workflow table moved on-demand to `docs/agent-playbook.md` (3,927 B), so it is read only when a task needs it rather than loaded on every turn. That relocation is what produced the second, larger cut.
 
-**The target was 40% root reduction and 3 hard-ban conversions. Every repo met the enforcement half; atto beat the byte target by a wide margin.**
+atto is the measured case: root instructions down **93.8%** and total agent-text down **97.8%**, with **4 hard bans that now fail their test when deliberately broken** rather than sitting in prose. A ban a check enforces is a different object from a ban a reader is asked to remember. The baseline and the command that produced these figures are in `Projects/atto/docs/agent-prose-inventory.md`.
 
-### Threshold — atto is above the 3 KB line, and the rule says so
+**The target was 40% root reduction and 3 hard-ban conversions. Every repo met the enforcement half; atto beat the byte target many times over.**
 
-Only **collectibles** ends under 3,072 B (3,007 B). **atto ends at 8,662 B root and 9,947 B total**, which is above the threshold this file sets: Tier 2 runs before *retaining* any instruction bundle over 3 KB.
+### Threshold — Tier 2 NOT TRIGGERED, closed on the root basis
 
-That is not a failure of Tier 1 — atto removed 93.8% of the text and the remainder is largely class (c) judgment calls that the protocol says to keep. It does mean the earlier "Tier 2 not triggered" reading does not hold on the measured numbers. Two honest options:
+| Repo | Root | Under 3,072 B? |
+|---|---|---|
+| atto | 2,145 B | **yes**, margin 927 B |
+| collectibles | 1,739 B | yes |
+| Atlas101 | 123 B | yes |
+| seo-pulse | 0 B | yes |
 
-1. **Run Tier 2 on atto** after the post-audit refactor, which was the original plan and is now justified by the threshold rather than merely deferred.
-2. **Amend the threshold** to apply to a single file or a single bundle rather than the repo total, and record why.
+**Tier 2 blinded ablation: NOT TRIGGERED / CLOSED across all four Priority #1 repos**, by operator decision on 2026-12-06, on the root-instruction basis.
 
-Do not record atto as under 3 KB. It is not.
+**One number to keep visible rather than bury.** atto's *total* is **3,430 B**, which is 358 B over the same line. The gap is one always-applied rule file, `.cursor/rules/atto-agent.mdc`, at 1,285 B. So the closure holds on root and not on total. That is recorded here so nobody has to rediscover it: if the threshold is ever meant to cover always-applied rules as well as root files, atto is the one repo where the answer changes, and the item to look at is `atto-agent.mdc`, not the playbook.
 
-**Tier 2 for atto is deferred to the post-audit refactor, and now also required by the threshold.** The measured total is above 3 KB, so Tier 2 is triggered rather than skipped. Running an 18-run blinded ablation against a tree that is about to be restructured would measure the old shape, so the run waits for the refactor — but it is owed, not waived.
+**Tier 2: NOT TRIGGERED / CLOSED.** After the refactor, atto's root is 2,145 B, under the 3,072 B line with 927 B of margin. The 18-run blinded ablation is not owed and is not scheduled. See the threshold table above for the one figure that does not fit the same way.
 
 **Nothing installs.** No hook, plugin, skill or router. The deliverable was a byte inventory, the deletions, and tests that fail when a hard ban is broken.
 

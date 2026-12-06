@@ -80,16 +80,16 @@ The bloat delta is net-negative by construction: the protocol deletes instructio
 
 | Repo | Root | Total | Change | Enforcement added |
 |---|---|---|---|---|
-| atto | 34,591 → 8,662 B | 159,315 → 9,947 B | −75.0% / −93.8% | 4 hard bans fail→pass |
+| atto | 34,591 → 2,145 B | 159,315 → 3,430 B | −93.8% / −97.8% | 4 hard bans fail→pass |
 | collectibles | 1,856 → 1,739 B | 3,210 → 3,007 B | −6.3% | `test_stdlib_only_core.py` |
 | Atlas101 | 123 → 123 B | 123 → 123 B | 0%, already lean | `check-licenses.mjs` fail→pass |
 | seo-pulse | 0 → 0 B | 0 → 0 B | n/a | `test_no_live_mutation.py` |
 
-The target was 40% root reduction and 3 hard-ban conversions. atto beat the byte target; every repo met the enforcement half.
+The target was 40% root reduction and 3 hard-ban conversions. atto beat the byte target many times over; every repo met the enforcement half.
 
-**One threshold consequence worth stating plainly.** Only collectibles ends under 3,072 B. atto ends at 8,662 B root and 9,947 B total, which is **above** the 3 KB line at which this protocol requires Tier 2 before retaining a bundle. So Tier 2 on atto is **owed**, not waived. It waits for the post-audit refactor so the ablation measures the final shape rather than one about to change.
+**atto's second cut came from relocation, not deletion.** The 3.8 KB workflow table moved to `docs/agent-playbook.md`, read on demand rather than loaded every turn. Root is `AGENTS.md` 1,821 B plus `CLAUDE.md` 324 B.
 
-atto's baseline and measurement command are recorded in `Projects/atto/docs/agent-prose-inventory.md`.
+**Tier 2: NOT TRIGGERED / CLOSED** on the root basis — atto's 2,145 B clears the 3,072 B line with 927 B of margin. One number stays visible: the *total* is 3,430 B, 358 B over the line, and the gap is the always-applied `.cursor/rules/atto-agent.mdc` at 1,285 B. The closure holds on root, not on total.
 
 ### Open work
 
