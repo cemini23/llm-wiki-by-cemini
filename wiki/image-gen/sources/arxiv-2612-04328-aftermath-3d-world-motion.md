@@ -17,7 +17,7 @@ updated: 2026-12-06
 | Title | AfterMath: Predicting 3D World Motion from Human and Robot Actions |
 | Authors | Suyu Ye, Yash Jangir, Tianmin Shu, Homanga Bharadhwaj (Johns Hopkins University) |
 | Type | arXiv:2612.04328v1 [cs.CV], 2 Dec 2026, 22 pages |
-| Location | `research to be indexed/image-gen/arxiv-2612.04328-aftermath-predicting-3d-world-motion-from-human.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.04328-aftermath-predicting-3d-world-motion-from-human.pdf` |
 | URL | https://arxiv.org/abs/2612.04328 · https://aftermathwm.github.io |
 | Retrieved | 2026-12-06 |
 | Read status | skimmed (abstract, intro) |

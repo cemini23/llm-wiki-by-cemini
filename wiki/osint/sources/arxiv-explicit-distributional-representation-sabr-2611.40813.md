@@ -16,7 +16,7 @@ maturity: draft
 | Title | An Explicit Distributional Representation for the SABR Model via Explosive Diffusions |
 | Author | Michal Barski, Bartlomiej Polaczyk, Maciej Wisniewolski (University of Warsaw) |
 | Type | arXiv preprint, q-fin.MF |
-| Location | `research to be indexed/osint/arxiv-2611.40813-an-explicit-distributional-representation-for-th.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2611.40813-an-explicit-distributional-representation-for-th.pdf` |
 | arXiv | 2611.40813v1, submitted 30 November 2026 |
 | Pages | 28 |
 | Read status | read |

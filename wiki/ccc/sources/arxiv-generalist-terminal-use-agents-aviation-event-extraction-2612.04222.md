@@ -21,7 +21,7 @@ maturity: draft
 | arXiv | 2612.04222 |
 | Type | arXiv preprint, NeurIPS 2026 workshop (Interpreting Agent Behavior) |
 | File | `arxiv-2612.04222-generalist-terminal-use-agents-for-event-extract.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.04222-generalist-terminal-use-agents-for-event-extract.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.04222-generalist-terminal-use-agents-for-event-extract.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 20 |
 | URL | https://arxiv.org/abs/2612.04222 |

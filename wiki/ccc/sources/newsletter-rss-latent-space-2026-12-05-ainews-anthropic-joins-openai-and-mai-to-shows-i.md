@@ -21,7 +21,7 @@ maturity: draft
 | Author | Latent Space / AINews digest |
 | Type | News digest |
 | File | `newsletter-rss-latent-space-2026-12-05-ainews-anthropic-joins-openai-and-mai-to-shows-i.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-05-ainews-anthropic-joins-openai-and-mai-to-shows-i.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-05-ainews-anthropic-joins-openai-and-mai-to-shows-i.md` |
 | Retrieved | 2026-12-05 |
 | URL | https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its |
 | Size | 41,312 bytes |

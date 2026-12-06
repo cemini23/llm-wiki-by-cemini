@@ -21,7 +21,7 @@ maturity: draft
 | arXiv | 2612.04338 |
 | Type | arXiv preprint |
 | File | `arxiv-2612.04338-spatialdarwin-harness-evolution-for-spatial-reas.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.04338-spatialdarwin-harness-evolution-for-spatial-reas.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.04338-spatialdarwin-harness-evolution-for-spatial-reas.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 36 |
 | URL | https://arxiv.org/abs/2612.04338 |

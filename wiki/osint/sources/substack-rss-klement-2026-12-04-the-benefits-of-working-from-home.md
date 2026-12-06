@@ -15,7 +15,7 @@ maturity: draft
 | Title | The benefits of working from home |
 | Author | Joachim Klement |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-klement-2026-12-04-the-benefits-of-working-from-home.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-12-04-the-benefits-of-working-from-home.md` |
 | URL | https://klementoninvesting.substack.com/p/the-benefits-of-working-from-home |
 | Published | 2026-12-04 |
 | Read status | read |

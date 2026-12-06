@@ -17,7 +17,7 @@ maturity: draft
 | Affiliation | University of Bristol (Physics, Medical School, Engineering) |
 | Type | arXiv preprint, physics.app-ph |
 | arXiv | 2612.05345v1 (3 Dec 2026) |
-| Location | `research to be indexed/3d-printing/arxiv-2612.05345-hybrid-holographic-acoustic-tweezers.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/3d-printing/arxiv-2612.05345-hybrid-holographic-acoustic-tweezers.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 12 |
 | Read status | read |

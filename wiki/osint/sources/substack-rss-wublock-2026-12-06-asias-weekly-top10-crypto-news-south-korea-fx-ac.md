@@ -15,7 +15,7 @@ maturity: draft
 | Title | Asia's weekly TOP10 crypto news: South Korea FX Act Takes Effect, SBI Plans Crypto-Backed Loans in 2027 and Top10 News |
 | Author | Wu Blockchain |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-06-asias-weekly-top10-crypto-news-south-korea-fx-ac.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-06-asias-weekly-top10-crypto-news-south-korea-fx-ac.md` |
 | URL | https://wublock.substack.com/p/asias-weekly-top10-crypto-news-south-b77 |
 | Published | 2026-12-06 |
 | Read status | read |

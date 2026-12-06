@@ -20,7 +20,7 @@ maturity: draft
 | Author | Latent Space podcast (interview with Lauren Tan and Matt Palmer, Cursor) |
 | Type | Podcast transcript / show notes |
 | File | `newsletter-rss-latent-space-2026-12-04-deep-dive-on-grok-bot-10-lauren-tan-matt-palmer.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-04-deep-dive-on-grok-bot-10-lauren-tan-matt-palmer.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-04-deep-dive-on-grok-bot-10-lauren-tan-matt-palmer.md` |
 | Retrieved | 2026-12-04 |
 | URL | https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/ |
 | Size | 3,799 bytes |

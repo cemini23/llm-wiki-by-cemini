@@ -19,7 +19,7 @@ maturity: draft
 | Title | CeminiParlays Sunday Wk13 slate packet 2026-12-06 |
 | Author | Operator working file (CeminiParlays desk) |
 | Type | Operator document, .docx, read-only packet bundle |
-| Location | `research to be indexed/gambling/parlays-slate-2026-12-06.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/parlays-slate-2026-12-06.docx` |
 | Retrieved | 2026-12-06 (file timestamp 2026-12-05 17:50) |
 | Slate date | 2026-12-06 (Sunday daytime) |
 | Read status | skimmed (packet, weather, injury, QB tiers, scheme card, Q4 RB, gaps) |

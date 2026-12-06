@@ -20,7 +20,7 @@ maturity: draft
 | Author | Latent Space podcast (interview with Micah Hill-Smith and George Cameron, Artificial Analysis) |
 | Type | Podcast show notes |
 | File | `newsletter-rss-latent-space-2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderb.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderb.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderb.md` |
 | Retrieved | 2026-12-04 |
 | URL | https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/ |
 | Size | 3,427 bytes |

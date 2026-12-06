@@ -21,7 +21,7 @@ updated: 2026-12-06
 | Authors | Chaoyue Song, Tianshi Cao, Kangxue Yin, Shengyu Huang, Tianchang Shen, Zan Gojcic, Fayao Liu, Guosheng Lin, Jiawei Ren |
 | Affiliation | NVIDIA; Nanyang Technological University; A*STAR |
 | Type | arXiv:2612.04354v1 [cs.CV], 2 Dec 2026, 39 pages |
-| Location | `research to be indexed/image-gen/arxiv-2612.04354-rover-interaction-preserving-video-reshooting.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.04354-rover-interaction-preserving-video-reshooting.pdf` |
 | URL | https://arxiv.org/abs/2612.04354 · https://research.nvidia.com/labs/sil/projects/rover/ |
 | Retrieved | 2026-12-06 |
 | Read status | read (abstract, method, experiments) |

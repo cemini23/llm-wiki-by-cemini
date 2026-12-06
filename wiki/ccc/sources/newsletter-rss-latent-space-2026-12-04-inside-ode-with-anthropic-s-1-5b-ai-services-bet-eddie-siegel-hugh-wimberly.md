@@ -18,7 +18,7 @@ maturity: draft
 | Author | Latent Space podcast (interview with Eddie Siegel, CTO, and Hugh Wimberly, staff engineer, Ode) |
 | Type | Podcast transcript / show notes |
 | File | `newsletter-rss-latent-space-2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly.md` |
 | Retrieved | 2026-12-04 |
 | URL | https://latent.space/p/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly/ |
 | Size | 109,463 bytes (includes a full transcript) |

@@ -17,7 +17,7 @@ maturity: draft
 | Affiliation | Qualcomm AI Research |
 | Type | arXiv preprint, cs.AI |
 | arXiv | 2612.06285v1 (3 Dec 2026) |
-| Location | `research to be indexed/game-dev/arxiv-2612.06285-fireant-efficient-on-device-agentic-phone-contro.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/game-dev/arxiv-2612.06285-fireant-efficient-on-device-agentic-phone-contro.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 45 |
 | Read status | read |

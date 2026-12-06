@@ -18,7 +18,7 @@ maturity: draft
 | Title | FanDuel-NFL-2026 EST-12 EST-06 EST-137393-players-list.csv — FanDuel player list and salaries, Sunday 6 December 2026 |
 | Author | FanDuel contest export, no named author |
 | Type | Operator working file, .csv |
-| Location | `research to be indexed/gambling/FanDuel-NFL-2026 EST-12 EST-06 EST-137393-players-list.csv` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/FanDuel-NFL-2026 EST-12 EST-06 EST-137393-players-list.csv` |
 | Retrieved | 2026-12-06 (file timestamp 2026-12-05 17:53) |
 | Slate date | 2026-12-06 |
 | Read status | read (schema, counts, salaries, injury column) |

@@ -19,7 +19,7 @@ maturity: draft
 | Affiliation | Princeton University; Prime Intellect; MIT |
 | Type | arXiv preprint, cs.CL |
 | arXiv | 2612.06161v1 (3 Dec 2026) |
-| Location | `research to be indexed/game-dev/arxiv-2612.06161-nethack-a-configurable-environment-for-long-hori.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/game-dev/arxiv-2612.06161-nethack-a-configurable-environment-for-long-hori.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 23 |
 | Read status | read |

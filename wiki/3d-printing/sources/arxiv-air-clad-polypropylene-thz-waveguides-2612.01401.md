@@ -17,7 +17,7 @@ maturity: draft
 | Affiliation | Beijing Institute of Technology; Tangshan Research Institute; Philipps University of Marburg |
 | Type | arXiv preprint, physics / photonics |
 | arXiv | 2612.01401v1 (Dec 2026) |
-| Location | `research to be indexed/3d-printing/arxiv-2612.01401-power-response-of-air-clad-polypropylene-teraher.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/3d-printing/arxiv-2612.01401-power-response-of-air-clad-polypropylene-teraher.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 22 |
 | Read status | read |

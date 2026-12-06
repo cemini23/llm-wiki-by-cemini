@@ -17,7 +17,7 @@ maturity: draft
 | Author | Gergely Orosz / The Pragmatic Engineer |
 | Type | Newsletter (RSS teaser) |
 | File | `newsletter-rss-pragmatic-engineer-2026-12-03-the-pulse-new-gig-offers-devs-150-250ph-to-train.md` |
-| Location | `research to be indexed/newsletter-rss-pragmatic-engineer-2026-12-03-the-pulse-new-gig-offers-devs-150-250ph-to-train.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-pragmatic-engineer-2026-12-03-the-pulse-new-gig-offers-devs-150-250ph-to-train.md` |
 | Retrieved | 2026-12-03 |
 | URL | https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150 |
 | Size | 1,142 bytes (teaser only) |

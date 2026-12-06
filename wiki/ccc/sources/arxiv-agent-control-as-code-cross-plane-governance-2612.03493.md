@@ -21,7 +21,7 @@ maturity: draft
 | arXiv | 2612.03493 |
 | Type | arXiv preprint |
 | File | `arxiv-2612.03493-agent-control-as-code-a-declarative-specificatio.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.03493-agent-control-as-code-a-declarative-specificatio.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.03493-agent-control-as-code-a-declarative-specificatio.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 24 |
 | URL | https://arxiv.org/abs/2612.03493 |

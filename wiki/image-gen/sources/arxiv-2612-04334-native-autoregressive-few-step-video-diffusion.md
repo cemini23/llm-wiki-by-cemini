@@ -22,7 +22,7 @@ updated: 2026-12-06
 | Authors | Haoyu Wu, Weiyang Jin, Sijin Chen, Jun-hao Zhuang, Yaowei Li, Zihan Su, Songchun Zhang, Yuming Li, Zeyue Xue, Xihui Liu |
 | Affiliation | HKU MMLab; Joy Future Academy, JD |
 | Type | arXiv:2612.04334v1 [cs.CV], 2 Dec 2026, 24 pages |
-| Location | `research to be indexed/image-gen/arxiv-2612.04334-native-autoregressive-few-step-video-diffusion-m.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.04334-native-autoregressive-few-step-video-diffusion-m.pdf` |
 | URL | https://arxiv.org/abs/2612.04334 · https://native-ar-video.github.io |
 | Retrieved | 2026-12-06 |
 | Read status | read (abstract, method, tables 1–5) |

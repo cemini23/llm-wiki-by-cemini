@@ -16,7 +16,7 @@ maturity: draft
 | Title | Exact finite superhedging on conditional return supports under trading constraints |
 | Author | Wenqing Zhang (College of Mathematical Sciences, China Three Gorges University) |
 | Type | arXiv preprint, q-fin.PR |
-| Location | `research to be indexed/osint/arxiv-2612.01659-exact-finite-superhedging-on-conditional-return.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2612.01659-exact-finite-superhedging-on-conditional-return.pdf` |
 | arXiv | 2612.01659v1, submitted 1 December 2026 |
 | Pages | 27 |
 | Read status | read |

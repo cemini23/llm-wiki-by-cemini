@@ -21,7 +21,7 @@ maturity: draft
 | Author | Latent Space / AINews digest |
 | Type | News digest |
 | File | `newsletter-rss-latent-space-2026-12-04-ainews-bots-drive-cognition-to-78b-baseten-at-30.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-04-ainews-bots-drive-cognition-to-78b-baseten-at-30.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-04-ainews-bots-drive-cognition-to-78b-baseten-at-30.md` |
 | Retrieved | 2026-12-04 |
 | URL | https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/ |
 | Size | 40,090 bytes |

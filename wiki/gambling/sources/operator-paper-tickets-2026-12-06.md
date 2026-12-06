@@ -16,7 +16,7 @@ maturity: draft
 | Title | paper_tickets_2026-12-06.numbers |
 | Author | Operator working file, no named author |
 | Type | Apple Numbers spreadsheet, binary, not read |
-| Location | `research to be indexed/gambling/paper_tickets_2026-12-06.numbers` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/paper_tickets_2026-12-06.numbers` |
 | Retrieved | 2026-12-06 (file timestamp 2026-12-05 18:31) |
 | Size | 149,049 bytes |
 | Slate date | 2026-12-06 (from the filename) |

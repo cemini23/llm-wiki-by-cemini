@@ -17,7 +17,7 @@ maturity: draft
 | Affiliation | Inherent Laboratories; EPFL |
 | Type | arXiv preprint, cs.AI |
 | arXiv | 2612.06167v1 (3 Dec 2026) |
-| Location | `research to be indexed/game-dev/arxiv-2612.06167-waiting-for-g-del-do-self-improving-agents-impro.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/game-dev/arxiv-2612.06167-waiting-for-g-del-do-self-improving-agents-impro.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 29 |
 | Read status | read |

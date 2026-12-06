@@ -22,7 +22,7 @@ updated: 2026-12-06
 | Authors | Yusuf Dalva, Arpit Bansal, Ashwini Pokle, Peyman Milanfar, Mauricio Delbracio |
 | Affiliation | Google; Virginia Tech (work done during a Google internship) |
 | Type | arXiv:2612.06314v1 [cs.CV], 3 Dec 2026, 26 pages |
-| Location | `research to be indexed/image-gen/arxiv-2612.06314-scaletok-how-should-latent-token-budgets-scale-f.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.06314-scaletok-how-should-latent-token-budgets-scale-f.pdf` |
 | URL | https://arxiv.org/abs/2612.06314 · https://scaletok.github.io |
 | Retrieved | 2026-12-06 |
 | Read status | read (abstract, intro, results, conclusion) |

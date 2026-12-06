@@ -20,7 +20,7 @@ updated: 2026-12-06
 | Affiliation | Aberdeen, Newcastle, Nottingham, CityU Hong Kong, NTU |
 | Type | arXiv preprint (cs.AI) |
 | arXiv | 2612.03821v1 |
-| Location | `research to be indexed/cybersec/arxiv-2612.03821-whose-risk-is-it-session-level-risk-control-for.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.03821-whose-risk-is-it-session-level-risk-control-for.pdf` |
 | URL | https://arxiv.org/abs/2612.03821 |
 | Submitted | 2 December 2026 |
 | Pages | 13 |

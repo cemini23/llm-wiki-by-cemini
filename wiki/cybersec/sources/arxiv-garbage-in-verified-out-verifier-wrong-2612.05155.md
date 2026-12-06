@@ -20,7 +20,7 @@ updated: 2026-12-06
 | Affiliation | Cho Chun Shik Graduate School of Mobility, KAIST |
 | Type | arXiv preprint (cs.AI), retrospective case study |
 | arXiv | 2612.05155v1 |
-| Location | `research to be indexed/cybersec/arxiv-2612.05155-garbage-in-verified-out-when-the-verifier-is-wro.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.05155-garbage-in-verified-out-when-the-verifier-is-wro.pdf` |
 | URL | https://arxiv.org/abs/2612.05155 |
 | Submitted | 3 December 2026 |
 | Pages | 13 |

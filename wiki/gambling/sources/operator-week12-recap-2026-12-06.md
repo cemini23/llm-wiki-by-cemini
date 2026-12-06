@@ -20,7 +20,7 @@ maturity: draft
 | Title | FanDuel NFL Week 12 recap: Sunday 2026-11-29 main slate (contest 137125), 150 lineups |
 | Author | Cemini23 |
 | Type | Operator document, .docx, graded portfolio recap |
-| Location | `research to be indexed/gambling/week12recap.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/week12recap.docx` |
 | Retrieved | 2026-12-06 (file timestamp 2026-12-03 20:45) |
 | Slate date | 2026-11-29 (built 2026-12-03 05:59 PM ET) |
 | Read status | read (slate, scores, exposure, QB check, tool gaps) |

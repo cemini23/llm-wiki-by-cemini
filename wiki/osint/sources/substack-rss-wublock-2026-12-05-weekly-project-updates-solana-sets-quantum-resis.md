@@ -15,7 +15,7 @@ maturity: draft
 | Title | Weekly Project Updates: Solana Sets Quantum-Resistant Upgrade Timeline, Chainlink CCIP Ends Support for 11 Blockchains, BNB Chain Unveils Post-Quantum Security Roadmap, etc |
 | Author | Wu Blockchain |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-05-weekly-project-updates-solana-sets-quantum-resis.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-05-weekly-project-updates-solana-sets-quantum-resis.md` |
 | URL | https://wublock.substack.com/p/weekly-project-updates-solana-sets |
 | Published | 2026-12-05 |
 | Read status | read |

@@ -18,7 +18,7 @@ maturity: draft
 | Author | Latent Space podcast (with Rehaan Ahmad, Daniel Kim, Lino Le Van of alphaXiv) |
 | Type | Podcast show notes |
 | File | `newsletter-rss-latent-space-2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with.md` |
 | Retrieved | 2026-12-06 |
 | URL | https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/ |
 | Size | 5,845 bytes |

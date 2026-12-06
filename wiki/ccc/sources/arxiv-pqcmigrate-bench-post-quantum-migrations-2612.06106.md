@@ -20,7 +20,7 @@ maturity: draft
 | arXiv | 2612.06106 |
 | Type | arXiv preprint, AAAI 2027 copyright notice |
 | File | `arxiv-2612.06106-pqcmigrate-bench-can-llm-agents-perform-real-wor.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.06106-pqcmigrate-bench-can-llm-agents-perform-real-wor.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.06106-pqcmigrate-bench-can-llm-agents-perform-real-wor.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 11 |
 | URL | https://arxiv.org/abs/2612.06106 |

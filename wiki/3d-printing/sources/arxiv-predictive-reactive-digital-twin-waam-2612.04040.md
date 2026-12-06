@@ -18,7 +18,7 @@ maturity: draft
 | Affiliation | Advanced Manufacturing Lab, ETH Zürich |
 | Type | arXiv preprint, eess.SY |
 | arXiv | 2612.04040v1 (2 Dec 2026) |
-| Location | `research to be indexed/3d-printing/arxiv-2612.04040-predictive-reactive-digital-twin-for-thermal-awa.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/3d-printing/arxiv-2612.04040-predictive-reactive-digital-twin-for-thermal-awa.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 31 |
 | Read status | read |

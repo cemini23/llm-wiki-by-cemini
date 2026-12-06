@@ -20,7 +20,7 @@ updated: 2026-12-06
 | Affiliation | Institute of Information Engineering (CAS); UCAS; Beihang University; BUPT |
 | Type | arXiv preprint (cs.CR) |
 | arXiv | 2612.02980v1 |
-| Location | `research to be indexed/cybersec/arxiv-2612.02980-from-vendor-neutral-request-to-paid-backend-proc.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.02980-from-vendor-neutral-request-to-paid-backend-proc.pdf` |
 | URL | https://arxiv.org/abs/2612.02980 |
 | Submitted | 2 December 2026 |
 | Pages | 17 |

@@ -20,7 +20,7 @@ maturity: draft
 | Title | FanDuel Sunday Million packet: NFL 2026 Week 13, Sunday Dec 6, 2026 (all Sunday daytime kicks) |
 | Author | Cemini23 |
 | Type | Operator document, .docx, read-only slate packet |
-| Location | `research to be indexed/gambling/2026-12-06.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/gambling/2026-12-06.docx` |
 | Retrieved | 2026-12-06 (file timestamp 2026-12-05 17:50) |
 | Slate date | 2026-12-06 |
 | Read status | skimmed (slate, injury table, roster exports, weather, QB table, T-90 checklist) |

@@ -17,7 +17,7 @@ maturity: draft
 | Affiliation | DTU Electro and NanoPhoton, Technical University of Denmark |
 | Type | arXiv preprint, physics.optics |
 | arXiv | 2612.05706v1 (3 Dec 2026) |
-| Location | `research to be indexed/3d-printing/arxiv-2612.05706-3d-printing-of-crystalline-silicon-nanostructure.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/3d-printing/arxiv-2612.05706-3d-printing-of-crystalline-silicon-nanostructure.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 7 |
 | Read status | read |

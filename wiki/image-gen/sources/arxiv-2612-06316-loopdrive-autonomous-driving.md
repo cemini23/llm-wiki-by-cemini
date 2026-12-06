@@ -18,7 +18,7 @@ updated: 2026-12-06
 | Authors | Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin Diao, Xiwu Chen, Feiyang Tan, Hangning Zhou, Hao Zhao |
 | Affiliation | PolyU Hong Kong, SJTU, Tongji, CUC, BIT, Afari Intelligent Drive, Tsinghua |
 | Type | arXiv:2612.06316v1 [cs.CV], 2 Dec 2026, 24 pages |
-| Location | `research to be indexed/image-gen/arxiv-2612.06316-loopdrive-compact-end-to-end-autonomous-driving.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.06316-loopdrive-compact-end-to-end-autonomous-driving.pdf` |
 | URL | https://arxiv.org/abs/2612.06316 |
 | Retrieved | 2026-12-06 |
 | Read status | skimmed (abstract, intro, headline tables) |

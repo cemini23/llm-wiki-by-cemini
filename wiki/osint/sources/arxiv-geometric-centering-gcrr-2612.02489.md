@@ -16,7 +16,7 @@ maturity: draft
 | Title | Geometric Centering in Generalized Cox-Ross-Rubinstein Trees |
 | Author | Hsuan-Chi Chen, David Davila (University of New Mexico) |
 | Type | arXiv preprint, q-fin.CP |
-| Location | `research to be indexed/osint/arxiv-2612.02489-geometric-centering-in-generalized-cox-ross-rubi.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2612.02489-geometric-centering-in-generalized-cox-ross-rubi.pdf` |
 | arXiv | 2612.02489v1, submitted 29 November 2026 |
 | Pages | 34 (plus online appendix) |
 | Read status | read |

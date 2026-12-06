@@ -20,7 +20,7 @@ maturity: draft
 | arXiv | 2612.02844 |
 | Type | arXiv preprint, NeurIPS 2026 |
 | File | `arxiv-2612.02844-guardrailing-in-context-how-agentic-behavior-wit.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.02844-guardrailing-in-context-how-agentic-behavior-wit.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.02844-guardrailing-in-context-how-agentic-behavior-wit.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 26 |
 | URL | https://arxiv.org/abs/2612.02844 |

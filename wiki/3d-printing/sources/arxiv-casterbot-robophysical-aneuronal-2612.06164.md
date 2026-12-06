@@ -17,7 +17,7 @@ maturity: draft
 | Affiliation | Department of Bioengineering, Biology and Oceans, Stanford University |
 | Type | arXiv preprint, physics.app-ph |
 | arXiv | 2612.06164v1 (3 Dec 2026) |
-| Location | `research to be indexed/3d-printing/arxiv-2612.06164-morphological-control-in-a-robophysical-analog-o.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/3d-printing/arxiv-2612.06164-morphological-control-in-a-robophysical-analog-o.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 50 |
 | Read status | read |

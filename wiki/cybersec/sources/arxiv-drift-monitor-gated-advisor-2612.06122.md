@@ -20,7 +20,7 @@ updated: 2026-12-06
 | Affiliation | Rokode Labs; Lexsi AI Safety and Alignment Hackathon 2026 |
 | Type | arXiv preprint (cs.LG) |
 | arXiv | 2612.06122v1 |
-| Location | `research to be indexed/cybersec/arxiv-2612.06122-drift-monitor-calling-a-smarter-model-only-when.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.06122-drift-monitor-calling-a-smarter-model-only-when.pdf` |
 | URL | https://arxiv.org/abs/2612.06122 |
 | Submitted | 3 December 2026 |
 | Pages | 9 |

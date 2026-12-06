@@ -23,7 +23,7 @@ updated: 2026-12-06
 | Authors | Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng, Yu-Lun Liu |
 | Affiliation | Department of Computer Science, National Yang Ming Chiao Tung University |
 | Type | arXiv:2612.06318v1 [cs.CV], 3 Dec 2026, preprint under review, 36 pages |
-| Location | `research to be indexed/image-gen/arxiv-2612.06318-liteca-memory-efficient-feature-caching-for-diff.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.06318-liteca-memory-efficient-feature-caching-for-diff.pdf` |
 | URL | https://arxiv.org/abs/2612.06318 · https://samynhn.github.io/LiteCa/ |
 | Retrieved | 2026-12-06 |
 | Read status | read (abstract, method, results tables) |

@@ -16,7 +16,7 @@ maturity: draft
 | Title | WuBlockchain Weekly: AI Break Risk Triggers Bitcoin Slump, Trump Crypto Project Costs Investors $5.6B, etc |
 | Author | Wu Blockchain |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-04-wublockchain-weekly-ai-break-risk-triggers-bitco.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-04-wublockchain-weekly-ai-break-risk-triggers-bitco.md` |
 | URL | https://wublock.substack.com/p/wublockchain-weekly-ai-break-risk |
 | Published | 2026-12-04 |
 | Read status | read |

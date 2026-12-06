@@ -15,7 +15,7 @@ maturity: draft
 | Title | New Restaurant Opening Training Strategy and Director of Training Pitch Brief for Major Food Group |
 | Author | Unnamed operator, written in second person as the pitching party |
 | Type | Business document, DOCX, 4.99 MB |
-| Location | `research to be indexed/osint/Luxury Hospitality NRO Training Pitch.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/Luxury Hospitality NRO Training Pitch.docx` |
 | Retrieved | 2026-12-06 |
 | Pages | About 85 paragraphs, 4 tables, about 55 cited works |
 | Read status | read |

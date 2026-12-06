@@ -22,7 +22,7 @@ updated: 2026-12-06
 | Affiliation | Huazhong University of Science and Technology; Hubei University |
 | Type | arXiv preprint (cs.CR); AAAI 2027 copyright notice |
 | arXiv | 2612.05336v1 |
-| Location | `research to be indexed/cybersec/arxiv-2612.05336-slae-sparse-locality-aware-editing-for-safety-al.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.05336-slae-sparse-locality-aware-editing-for-safety-al.pdf` |
 | URL | https://arxiv.org/abs/2612.05336 |
 | Submitted | 3 December 2026 |
 | Pages | 9 |

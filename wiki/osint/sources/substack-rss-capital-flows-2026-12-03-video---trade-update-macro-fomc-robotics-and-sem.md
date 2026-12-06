@@ -15,7 +15,7 @@ maturity: draft
 | Title | VIDEO - TRADE UPDATE: MACRO, FOMC, ROBOTICS, AND SEMI'S |
 | Author | Capital Flows Research |
 | Type | Substack, RSS teaser |
-| Location | `research to be indexed/substack-rss-capital-flows-2026-12-03-video---trade-update-macro-fomc-robotics-and-sem.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-capital-flows-2026-12-03-video---trade-update-macro-fomc-robotics-and-sem.md` |
 | URL | https://www.capitalflowsresearch.com/p/video-trade-update-macro-fomc-robotics |
 | Published | 2026-12-03 |
 | Paywall | Free RSS teaser; full video and Macro Intelligence Pack are paid |

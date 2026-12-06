@@ -19,7 +19,7 @@ maturity: draft
 | arXiv | 2612.04113 |
 | Type | arXiv preprint |
 | File | `arxiv-2612.04113-reward-optimization-favors-undetected-violations.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.04113-reward-optimization-favors-undetected-violations.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.04113-reward-optimization-favors-undetected-violations.pdf` |
 | Retrieved | 2026-12-06 |
 | Pages | 27 |
 | URL | https://arxiv.org/abs/2612.04113 |
