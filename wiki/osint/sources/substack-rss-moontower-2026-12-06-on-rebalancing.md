@@ -18,7 +18,7 @@ maturity: draft
 | Publisher | Moontower Meta (Substack RSS) |
 | Published | 2026-12-06 |
 | File | `substack-rss-moontower-2026-12-06-on-rebalancing.md` |
-| Location | `research to be indexed/substack-rss-moontower-2026-12-06-on-rebalancing.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-moontower-2026-12-06-on-rebalancing.md` |
 | URL | https://moontowermeta.com/on-rebalancing/ |
 | Read status | deep-read |
 

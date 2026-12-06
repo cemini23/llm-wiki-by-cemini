@@ -19,7 +19,7 @@ maturity: draft
 | Publisher | Moontower Meta (Substack RSS) |
 | Published | 2026-12-06 |
 | File | `substack-rss-moontower-2026-12-06-moontower-339.md` |
-| Location | `research to be indexed/substack-rss-moontower-2026-12-06-moontower-339.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-moontower-2026-12-06-moontower-339.md` |
 | URL | https://moontowermeta.com/moontower-339/ |
 | Read status | skimmed (weekly digest) |
 

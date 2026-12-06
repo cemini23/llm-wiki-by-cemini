@@ -17,7 +17,7 @@ maturity: draft
 | Publisher | Moontower Meta (Substack RSS) |
 | Published | 2026-12-06 |
 | File | `substack-rss-moontower-2026-12-06-christmas-list-hack-to-shakedown-grandparents.md` |
-| Location | `research to be indexed/substack-rss-moontower-2026-12-06-christmas-list-hack-to-shakedown-grandparents.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-moontower-2026-12-06-christmas-list-hack-to-shakedown-grandparents.md` |
 | URL | https://moontowermeta.com/christmas-list-hack-to-shakedown-grandparents/ |
 | Read status | read |
 

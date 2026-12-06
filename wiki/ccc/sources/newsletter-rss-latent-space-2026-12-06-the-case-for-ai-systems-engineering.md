@@ -17,7 +17,7 @@ maturity: draft
 | Type | Newsletter essay (text form of an AI Engineer Sydney keynote at NeurIPS 2026) |
 | Published | 2026-12-06 |
 | File | `newsletter-rss-latent-space-2026-12-06-the-case-for-ai-systems-engineering.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-06-the-case-for-ai-systems-engineering.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-06-the-case-for-ai-systems-engineering.md` |
 | URL | https://latent.space/p/aisys/ |
 | Read status | read |
 

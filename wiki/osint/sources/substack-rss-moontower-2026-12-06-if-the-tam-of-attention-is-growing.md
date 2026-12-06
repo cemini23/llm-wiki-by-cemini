@@ -17,7 +17,7 @@ maturity: draft
 | Publisher | Moontower Meta (Substack RSS) |
 | Published | 2026-12-06 |
 | File | `substack-rss-moontower-2026-12-06-if-the-tam-of-attention-is-growing.md` |
-| Location | `research to be indexed/substack-rss-moontower-2026-12-06-if-the-tam-of-attention-is-growing.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-moontower-2026-12-06-if-the-tam-of-attention-is-growing.md` |
 | URL | https://moontowermeta.com/if-the-tam-of-attention-is-growing/ |
 | Read status | read |
 

@@ -16,7 +16,7 @@ maturity: draft
 | Title | Permissive Offline Historical GIS Architecture and License Audit for comuni-atlas (1563–2026) |
 | Author | Not stated. LLM-produced research document. |
 | Type | Research report, `.docx` |
-| Location | `research to be indexed/osint/Italy Historical GIS Dataset Audit.docx` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/Italy Historical GIS Dataset Audit.docx` |
 | URL | Not stated |
 | Pages | Not stated. Long report with four appended tables. |
 | Retrieved | 2026-12-06 |
