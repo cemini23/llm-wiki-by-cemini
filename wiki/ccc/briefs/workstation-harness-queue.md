@@ -214,7 +214,11 @@ cap failed closed, and a 1-byte cap refused to open the store.
 
 Eval v10.15 batch of 2026-12-06, 19 items. One Track B admission, two watches.
 
-### 3. Agent-prose audit — HARNESS_EXTRACT (1/2)
+### 3. Agent-prose audit — HARNESS_EXTRACT (1/2) — **IN PROGRESS 2026-12-06**
+
+**Phase-0: cleared.** No third-party code, no dependency, no licence surface — the item is a protocol transcribed from a public post, so the zero-copyleft, local-first and ISDOW checks are not applicable rather than passed. Bloat delta is net-negative by construction because the protocol deletes instructions. No runtime, no hook, no daemon.
+
+**Tier 1 is running** across `atto`, `Atlas101`, `seo-pulse` and `collectibles`.
 
 **Source:** lauren (@poteto) X post, 3 Dec 2026 · Image 1. Zero-footprint — a protocol, not a tool.
 

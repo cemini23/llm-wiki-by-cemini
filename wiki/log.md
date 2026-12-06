@@ -11,6 +11,19 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-06] phase-0 | eval v10.15 — both winners reconciled against installed code
+
+- **Run against the installed package, not the evaluation.** `@seomator/seo-audit@8.0.1` in `Projects/seo-pulse/node_modules`, Node v24.13.0.
+- **MIT confirmed** by reading `LICENSE` directly. **398 rules confirmed** — `getRuleCount()` returns 398 and `getAllRules().length` is 398. The CLI help string is built from `getRuleCount()` at runtime, so it is not a stale literal.
+- **The 332 figure is resolved, not a conflict.** It appears in the public GitHub description and in some `dist/index.d.ts` comments, but those comments describe a *reporting* count. One explains the confusion outright: the HTML report said 332 while the dashboard said 2,656 for the same audit, because the dashboard counted rule-per-page evaluations (332 × 8 pages). Cite 398.
+- **Local-first confirmed** — `seomator self doctor` detects local Chrome 158. ISDOW commercial-drift check PASS: no cloud account, no recurring SaaS backend. Exit codes 0/1/2 verified; skipped checks report `not-measured` rather than a false pass.
+- **One dependency is not on the allowed list.** A full scan found 178 packages and exactly one copyleft: **`axe-core` under MPL-2.0**, transitive, for accessibility rules. Weak file-level copyleft, not GPL or AGPL, and build-time only. It still does not clear the FlavorOrigins zero-copyleft list as written, so the Atlas101 rollup now carries two defensible readings and asks for a decision rather than quietly passing it.
+- **`--format llm` stays [TENTATIVE]** — vendor-claimed, 50–70 percent in `SKILL.md` and 81.6 percent in the vendor blog. Not benchmarked locally.
+- **Operational finding:** launchd has no `/usr/local/bin` on PATH by default, so a bare `seomator` call fails from a scheduled job. Fixed in `seo-pulse/deploy/com.cemini.seo-pulse.plist`.
+- **@poteto protocol cleared.** No third-party code, no dependency, no licence surface — a protocol is not vendored, so the licence and ISDOW checks are not applicable rather than passed.
+- **Status:** seo-pulse IMPLEMENTED (built, 251 tests passing; pending plist copy and commit). Atlas101 IN PROGRESS, one licence decision open. Harness Tier 1 IN PROGRESS across atto, Atlas101, seo-pulse and collectibles.
+- **gate:** lint clean — 0 hard errors, 0 orphans, 0 bidirectional gaps, 0 dangling links.
+
 ## [2026-12-06] ingest | eval v10.15 — 19 items, one Integrate, one harness extract
 
 - **Scope.** `Multi-Wiki Repo and Prompt Evaluation.docx`, batch of 2026-12-06: 18 unique URLs plus 1 uploaded screenshot, 19 items. Filed ccc 11, cybersec 4, image-gen 2, game-dev 1, seo 1.

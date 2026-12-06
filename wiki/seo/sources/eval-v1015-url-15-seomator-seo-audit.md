@@ -49,19 +49,23 @@ The integration play is a read-only subprocess collector inside the seo-pulse we
 - **`--format llm` XML output.** `SKILL.md` states it is 50–70 percent smaller than JSON. The founder's 22 Nov 2026 vendor blog reports an 81.6 percent reduction on seomator.com (38.6 KB against 209.5 KB).
 - **Custom project rules** through `seomator.toml`.
 
-### What is unverified
+### Phase-0 result — 2026-12-06
 
-**Phase-0 has not run.** Three load-bearing claims come from the evaluation and are not checked against the repository:
+Phase-0 ran against the **installed package** `@seomator/seo-audit@8.0.1` in `Projects/seo-pulse/node_modules`, on Node v24.13.0.
 
-- the MIT licence;
-- the 398-rule count across 20 categories;
-- the 50–70 percent `--format llm` size reduction (the 81.6 percent figure is a vendor blog claim).
+| Claim | Result | Evidence |
+|---|---|---|
+| MIT licence | **[CONFIRMED]** | `node_modules/@seomator/seo-audit/LICENSE` read directly: "MIT License, Copyright (c) 2024-present SEOmator". `package.json` `license` field: `MIT`. |
+| 398 rules across 20 categories | **[CONFIRMED] 398** | `getRuleCount()` returns **398** and `getAllRules().length` is **398** on the installed build. The CLI help string is built from `getRuleCount()` at runtime, so it is not a stale literal. |
+| Local-first, offline | **[CONFIRMED]** | `seomator self doctor` detects local Chrome 158. No cloud account and no recurring SaaS backend. ISDOW commercial-drift check: **PASS**. |
+| Exit codes 0 / 1 / 2 | **[CONFIRMED]** | Verified in the seo-pulse Phase-0 run. Skipped checks report `not-measured` rather than a false pass. |
+| `--format llm` size reduction | **[TENTATIVE] vendor-claimed** | Not benchmarked locally. `SKILL.md` claims 50–70 percent; the 22 Nov 2026 vendor blog claims 81.6 percent on seomator.com. Both are the vendor's own numbers. Measure before quoting. |
 
-Treat all three as claimed, not confirmed. `[NEEDS VERIFICATION 2026-12-06]`
+**The 332-versus-398 discrepancy is resolved.** The public GitHub description lags, and the `dist/index.d.ts` comments that mention "around 332" are documentation about a **reporting** count, not the rule registry. One of them explains the source of the confusion directly: the HTML report said 332 while the dashboard said 2,656 for the same audit because the dashboard counted rule-per-page evaluations (332 × 8 pages). The registry itself returns 398. Cite 398.
 
-The evaluation also records a version discrepancy. The GitHub short description still says "332 audit rules". The v8.0.1 README, `SKILL.md`, and `AGENTS.md` say 398. The 398 figure is the current documentation claim. The public description lags.
+**One dependency is not on the allowed list.** A scan of the full installed tree found 178 packages: 145 MIT, 13 ISC, 9 BSD-2-Clause, 5 Apache-2.0, 3 BSD-3-Clause, 1 MIT-or-WTFPL, 1 BSD/MIT/Apache triple, and **`axe-core` under MPL-2.0**. MPL-2.0 is weak, file-level copyleft, not GPL or AGPL, and it arrives as a transitive dependency of an audit tool rather than as shipped site code. It is nevertheless **not** MIT, Apache-2.0, BSD, CC0 or CC BY 4.0, so it does not clear the FlavorOrigins zero-copyleft list as written. See the rollup decision points below.
 
-The exact Node 20.18.1+ requirement and Chrome detection on the macOS launchd environment are also unchecked. The bake-off gate is `seomator self doctor` plus `seomator audit https://flavororigins.com --cwv --format json`, and a `--staging --allow-private` run on a local preview. `[NEEDS VERIFICATION 2026-12-06]`
+**launchd PATH.** `/usr/local/bin` is not on the default launchd PATH, so a bare `seomator` call fails from a scheduled job. Fixed in `seo-pulse/deploy/com.cemini.seo-pulse.plist`.
 
 ### Business risk
 

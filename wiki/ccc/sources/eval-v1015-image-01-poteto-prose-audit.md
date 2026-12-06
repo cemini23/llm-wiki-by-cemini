@@ -70,9 +70,17 @@ Step 3 runs 3 conditions x 3 replicates x 2 tasks = 18 isolated agent runs, plus
 
 Run the audit first, then re-check ratchet. Delete dead prose and move every compiler-checkable rule into a native check. Only residual command and path rules could later justify a runtime hook binary (@sources/eval-v1015-url-02-ratchet.md).
 
+### Phase-0 result — 2026-12-06
+
+**Cleared.** This item carries no third-party code, no dependency and no licence surface — it is a four-step protocol transcribed from a public post. There is nothing to vendor, so the zero-copyleft, local-first and ISDOW commercial-drift checks are all **not applicable** rather than passing.
+
+The bloat delta is net-negative by construction: the protocol deletes instructions. It adds no runtime, no hook and no daemon.
+
+**Status: IN PROGRESS.** Tier 1 is running across `Projects/atto/`, `Projects/Atlas101/`, `Projects/seo-pulse/` and `Projects/collectibles/`.
+
 ### Open work
 
-- [NEEDS VERIFICATION 2026-12-06] Measure the baseline byte sizes of `AGENTS.md`, `CLAUDE.md`, `.cursor/rules/**`, and active skills in `Projects/atto/`, `Projects/collectibles/`, `Projects/Atlas101/`, and `Projects/seo-pulse/` before any Tier 1 run, so the before and after saving is logged.
+- [OPEN QUESTION 2026-12-06] Measure the baseline byte sizes of `AGENTS.md`, `CLAUDE.md`, `.cursor/rules/**`, and active skills in each target repo before its Tier 1 run, so the before-and-after saving is a measured number rather than a claim. This is part of the Tier 1 run itself, not a blocker on it.
 - [OPEN QUESTION 2026-12-06] Does the quoted prompt match the original post? The evaluation transcribed it from a screenshot; the full thread was not read.
 
 ## Snippets
