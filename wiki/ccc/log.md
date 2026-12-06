@@ -3977,3 +3977,12 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - Watch reasons recorded: no maturity signal at all; 16-tool MCP contradicts the CLI-first lesson; two-agent workstation.
 - Tier Context, HARNESS_WATCH. Licence and security audit `[NEEDS VERIFICATION 2026-12-06]`.
 - Routing: wiki-only; no brief. Cross-wiki candidate: cybersec transcript secret-leak scan.
+
+## [2026-12-06] harness | FreeHand and icm-architect extracts implemented
+
+- `briefs/workstation-harness-queue.md` — **updated**. New Implementation section: the three-primitive folder contract, the memoryless walk test, both scripts, and the full 6-task paired A/B protocol.
+- `tools/icm_check.py` — **new**, workspace root. Stateless checker for Markdown links, `@path` refs, `related:` entries, `Inputs` paths and quote-to-source fidelity. Merges `links.py` and `quotes.py` from `RinDig/icm-architect` (MIT). Standard library only.
+- `tools/shell_env_scrub.py` — **new**, workspace root. Port of `microsoft/FreeHand`'s `shell_environment_policy` (MIT). `*KEY*`, `*SECRET*` and `*TOKEN*` are kept by default; `--strict` drops them. Corrected for numeric `*_TOKENS` names.
+- **Measured 2026-12-06:** seo-pulse 0 broken of 17 targets; Atlas101 0 of 2; collectibles 0 targets; `wiki/ccc` 19 broken of 19,890; whole wiki 292 broken of 134,130 in 9 s.
+- `sources/eval-gh-v1015-url-06-icm-architect.md` and `sources/eval-gh-v1015-url-19-freehand.md` — the `[NEEDS VERIFICATION 2026-12-06]` items are resolved by reading the code at source. Backlinks added.
+- **Zero footprint:** no daemon, no MCP server, no hook, no package, no always-loaded context.

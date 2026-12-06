@@ -144,19 +144,21 @@ Three changes in the source landscape:
 
 The arithmetic problem recorded above was real: the document did exclude the metadata that ships with the tiles. But it was arguing about a budget the build was never close to. A modelled size is not a measurement, and this is the cleanest example in the wiki: same sources, same contract, 40 MB predicted, 5.6 MB actual.
 
-### Licence gate — actual result, not a pass
+### Licence gate — pass, verified in the managed venv
 
-`scripts/check_licenses.py`, run 2026-12-06:
+`uv run python scripts/check_licenses.py` in atto's project environment, 2026-12-06:
 
 | Ecosystem | Packages | Copyleft hits | Result |
 |---|---|---|---|
 | npm | 334 | 0 | **pass** |
 | cargo | 520 | 0 | **pass** |
-| python | 3 | 1 | **fail** |
+| python | 3 | 0 | **pass** |
 
-**The python failure is a missing dependency, not a copyleft finding.** The gate reports `missing argon2-cffi`. That package is declared in `pyproject.toml` (`argon2-cffi>=23.1.0`), used by `packages/concierge/crypto_bundle.py` for the argon2id KDF, and is **MIT** upstream. It is absent from the interpreter the gate ran in, so its licence could not be read.
+**`license gate: pass` — 857 packages, 0 copyleft.**
 
-So the honest statement is: **854 of 857 packages resolve with zero copyleft; one Python dependency is unresolved because it is not installed in the gate's environment.** Fix the environment and the gate goes green. Do not record this as "0 copyleft" until it does — an unresolved package is not a clean package, and the gate exists precisely to refuse that inference.
+An earlier run against the bare system interpreter reported `python 3 1 fail` with `missing argon2-cffi`. That was an environment artifact, not a licence finding: `argon2-cffi` is declared in `pyproject.toml` (`argon2-cffi>=23.1.0`), used by `packages/concierge/crypto_bundle.py` for the argon2id KDF, and is MIT upstream. It was simply not installed in the interpreter the gate ran in, so its licence could not be read.
+
+The lesson is to run the gate in the project's own environment, not the system one. A dependency the gate cannot see is not a clean dependency, and a red gate is not a false alarm until you know why it is red.
 
 ### Master source verification table — the document's verdicts
 
