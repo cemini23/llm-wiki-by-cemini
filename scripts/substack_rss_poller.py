@@ -29,9 +29,11 @@ from macro_charts_common import (  # noqa: E402
     INBOX,
     REPO_ROOT,
     html_to_text,
+    inbox_has_title_date,
     inbox_has_url,
     is_rss_teaser_only,
     post_already_exported,
+    post_already_exported_title,
     post_slug_from_url,
     read_post_state,
     record_post_export,
@@ -45,6 +47,11 @@ NS = {
     "content": "http://purl.org/rss/1.0/modules/content/",
     "dc": "http://purl.org/dc/elements/1.1/",
 }
+
+
+def _yaml_safe(text: str) -> str:
+    """A title is untrusted feed text; it must not break the frontmatter."""
+    return (text or "").replace("\\", "\\\\").replace('"', "'").replace("\n", " ")
 
 
 def load_config() -> dict[str, Any]:
@@ -131,7 +138,8 @@ def build_markdown(
     tag_yaml = ", ".join(feed.tags + ["inbox-auto", "rss"])
     lines = [
         "---",
-        f'title: "{feed.name} — {item.title}"',
+        f'title: "{feed.name} — {_yaml_safe(item.title)}"',
+        f'source_title: "{_yaml_safe(item.title)}"',
         "type: source-stub",
         f"tags: [{tag_yaml}]",
         f"retrieved: {date_part}",
@@ -192,6 +200,15 @@ def poll_feed(
         if inbox_has_url(item.link):
             skipped += 1
             continue
+        # Substack re-slugs published posts, so the same article returns under a
+        # new URL. Key on title and date as well, or it is exported twice.
+        pub_date = item.pub_date.strftime("%Y-%m-%d")
+        if post_already_exported_title(state, item.title, pub_date):
+            skipped += 1
+            continue
+        if inbox_has_title_date(item.title, pub_date):
+            skipped += 1
+            continue
 
         body = html_to_text(item.content_html) if item.content_html else item.description
         teaser_only = is_rss_teaser_only(item.content_html, body, item.link)
@@ -216,6 +233,8 @@ def poll_feed(
             item.link,
             source=f"rss:{feed.id}",
             filename=out_name,
+            title=item.title,
+            date_part=pub_date,
         )
         exported += 1
 

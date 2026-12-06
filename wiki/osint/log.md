@@ -12119,3 +12119,12 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - **The batch looks like a stress test of the evaluator**, not a research batch: near-identical slugs, no maturity signal, a few honest READMEs among empties. If so, the correct behaviour is to say that rather than to quarantine.
 - Note: `pushed_at` is uniformly 2026-12-06 across all 19 while `created_at` spans a year. Treat `pushed_at` from this batch as unreliable.
 - Routing: wiki-only; no distribution.
+
+## [2026-12-06] update | GIS audit closed against the shipped build; RSS dedup fixed
+
+- **`comuni-atlas` shipped and measured.** `comuni-atlas.pmtiles` is 5,091,980 bytes (4.86 MiB), SHA-256 `b9d5259072f44063c1ec03895a3ea3437f09230ebf9fe10428e9ada32ad41d3b`, 8,921 geometries, 11,529 spans, plus 765 KB brotli metadata. Verified on disk, not taken on trust.
+- **The audit's size model was wrong by about 7x.** It predicted 20.62 MB of tiles plus 19.38 MB of metadata — exactly the 40 MB budget. The real build is ~5.6 MB. The arithmetic criticism was correct; the budget it argued about was never in play. A modelled size is not a measurement.
+- **The verification queue is closed for the five sources that ship** (ISTAT, guglielmo/geojson-italy, IndicePA, ANSC, CulturaItalia), all allowlisted. The seven blocked sources are hard-rejected in `etl/fetch_sources.py`.
+- **`check_licenses.py` is not green, and the record says so.** npm 334/0 pass and cargo 520/0 pass; python reports `missing argon2-cffi` and fails. That package is MIT upstream and declared in `pyproject.toml` — it is simply absent from the interpreter the gate ran in. Recording that as "0 copyleft" would be an unresolved package counted as clean.
+- **RSS lane now dedups on title and date as well as URL.** Three double-captures in two waves came from Substack re-slugging posts. `scripts/macro_charts_common.py` gains `title_date_key`, `post_already_exported_title` and `inbox_has_title_date`; `scripts/substack_rss_poller.py` checks both before exporting and records the key on export. Tokens are sorted, so a reordered title collides correctly. A dry run over 21 feeds returns exported=0 skipped=366 with no regression.
+- **Known limit of the fix:** exact token match catches re-slug and reorder, not an editorial re-wording that adds or removes a word. The NeurIPS pair differs by one "with" and would still pass through.

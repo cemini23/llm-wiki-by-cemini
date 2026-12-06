@@ -125,9 +125,42 @@ Three changes in the source landscape:
 - **geojson-italy changed owner and branch.** The repository moved from `openpolis/geojson-italy` to `guglielmo/geojson-italy`. The default branch renamed from `master` to `main` in August 2026. GitHub redirects are not guaranteed. Pinned URLs need updating. The asset adds intra-year act dates back to 21 October 2001, plus Belfiore and ISTAT codes.
 - **IndicePA resolves by IODL version.** IndicePA is cleared under CC-BY-4.0. For supplemental Italian datasets, IODL v2.0 is cleared: attribution-only, commercial derivatives allowed, no ShareAlike. Legacy **IODL v1.0 is blocked**, because it carries ShareAlike.
 
+### Shipped build — 2026-12-06, and the audit's estimate was wrong by 7x
+
+`comuni-atlas` is built and shipping. Verified against the artefact on disk:
+
+| Field | Value |
+|---|---|
+| File | `apps/site/assets/atlas/comuni-atlas.pmtiles` |
+| Size | **5,091,980 bytes = 4.86 MiB** |
+| SHA-256 | `b9d5259072f44063c1ec03895a3ea3437f09230ebf9fe10428e9ada32ad41d3b` |
+| Geometry count | 8,921 |
+| Temporal spans | 11,529 |
+| Metadata | `atlas-meta.json`, 11,983,095 bytes raw, ~765 KB brotli |
+
+**Sources actually used**, all allowlisted: ISTAT (CC-BY-4.0), `guglielmo/geojson-italy` (CC-BY-4.0), IndicePA (CC-BY-4.0), ANSC (CC0-1.0), CulturaItalia (CC0-1.0). The seven blocked sources are hard-rejected in `etl/fetch_sources.py`, so they cannot enter the build by accident.
+
+**The estimate was wrong, in the safe direction.** The audit modelled **20.62 MB** of tiles plus **19.38 MB** of sidecar metadata — exactly 40.00 MB against a 40 MB budget. The shipped build is **4.86 MiB of tiles plus 765 KB of metadata, about 5.6 MB in total**. The real artefact is roughly **7× smaller** than the model.
+
+The arithmetic problem recorded above was real: the document did exclude the metadata that ships with the tiles. But it was arguing about a budget the build was never close to. A modelled size is not a measurement, and this is the cleanest example in the wiki: same sources, same contract, 40 MB predicted, 5.6 MB actual.
+
+### Licence gate — actual result, not a pass
+
+`scripts/check_licenses.py`, run 2026-12-06:
+
+| Ecosystem | Packages | Copyleft hits | Result |
+|---|---|---|---|
+| npm | 334 | 0 | **pass** |
+| cargo | 520 | 0 | **pass** |
+| python | 3 | 1 | **fail** |
+
+**The python failure is a missing dependency, not a copyleft finding.** The gate reports `missing argon2-cffi`. That package is declared in `pyproject.toml` (`argon2-cffi>=23.1.0`), used by `packages/concierge/crypto_bundle.py` for the argon2id KDF, and is **MIT** upstream. It is absent from the interpreter the gate ran in, so its licence could not be read.
+
+So the honest statement is: **854 of 857 packages resolve with zero copyleft; one Python dependency is unresolved because it is not installed in the gate's environment.** Fix the environment and the gate goes green. Do not record this as "0 copyleft" until it does — an unresolved package is not a clean package, and the gate exists precisely to refuse that inference.
+
 ### Master source verification table — the document's verdicts
 
-The table below condenses the document's master matrix. **The verdicts are the document's, not ours.** Read it as a work queue. `[NEEDS VERIFICATION 2026-12-06]`
+The table below condenses the document's master matrix. **The verdicts are the document's, not ours.** The verification queue is now **closed for the five sources that actually ship**; the remainder is retained as research context, not as an open task.
 
 | Dataset | Coverage | Claimed licence | Verdict |
 |---------|----------|------------------|---------|

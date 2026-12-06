@@ -71,12 +71,35 @@ def post_already_exported(state: dict[str, Any], url: str, *, prefer_source: str
     return True
 
 
+def title_date_key(title: str, date_part: str) -> str:
+    """Identity of a post that survives a re-slug.
+
+    Substack re-slugs published posts, so the same article can arrive twice
+    under different URLs. Tokens are sorted because the re-slug also reorders
+    the words. The match is exact rather than fuzzy on purpose: a near-match
+    would suppress a genuinely new post, which costs more than a missed
+    duplicate.
+    """
+    tokens = re.findall(r"[a-z0-9]+", (title or "").lower())
+    return f"{' '.join(sorted(tokens))}|{date_part}"
+
+
+def post_already_exported_title(
+    state: dict[str, Any], title: str, date_part: str
+) -> bool:
+    """Return True if a post with this title and date was already exported."""
+    key = title_date_key(title, date_part)
+    return key in (state.get("title_keys") or {})
+
+
 def record_post_export(
     state: dict[str, Any],
     url: str,
     *,
     source: str,
     filename: str,
+    title: str | None = None,
+    date_part: str | None = None,
 ) -> None:
     key = normalize_post_url(url)
     state.setdefault("posts", {})[key] = {
@@ -84,6 +107,8 @@ def record_post_export(
         "filename": filename,
         "url": url,
     }
+    if title and date_part:
+        state.setdefault("title_keys", {})[title_date_key(title, date_part)] = filename
 
 
 _INBOX_TEXT_CACHE: dict[Path, str] | None = None
@@ -117,6 +142,34 @@ def inbox_has_url(url: str) -> bool:
     slug = post_slug_from_url(url)
     for path, text in _inbox_texts().items():
         if url in text or slug in path.name:
+            return True
+    return False
+
+
+def _inbox_source_title(text: str) -> str | None:
+    """The post's own title, without the feed-name prefix the frontmatter adds."""
+    m = re.search(r"^source_title:[ \t]*[\"']?(.+?)[\"']?[ \t]*$", text, re.M)
+    if m:
+        return m.group(1)
+    m = re.search(r"^title:[ \t]*[\"']?(.+?)[\"']?[ \t]*$", text, re.M)
+    if not m:
+        return None
+    raw = m.group(1)
+    return raw.rsplit(" — ", 1)[-1] if " — " in raw else raw
+
+
+def inbox_has_title_date(title: str, date_part: str) -> bool:
+    """Return True if an inbox file for this date already carries this title.
+
+    Covers the re-slug case the URL check cannot see: the same article cannot
+    share both a date and a token-for-token title with a different post.
+    """
+    key = title_date_key(title, date_part)
+    for path, text in _inbox_texts().items():
+        if date_part not in path.name:
+            continue
+        candidate = _inbox_source_title(text)
+        if candidate and title_date_key(candidate, date_part) == key:
             return True
     return False
 
