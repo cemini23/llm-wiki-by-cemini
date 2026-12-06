@@ -1795,3 +1795,12 @@ Sixteen pages from the 26–27 October inbox. The through-line: **the harness is
 | [eval-v1015-url-13-instagram-agent-skill](sources/eval-v1015-url-13-instagram-agent-skill.md) | draft | 13 Instagram skills; honest AUC 0.56 vs 0.83 disclosure; unmaintained since Sep 2026. Context. |
 | [eval-v1015-url-03-llm-c](sources/eval-v1015-url-03-llm-c.md) | draft | MIT C/CUDA GPT-2 pretraining reference, ~31k stars, dormant since 2025. Context. |
 | [eval-v1015-url-17-micrograd](sources/eval-v1015-url-17-micrograd.md) | draft | MIT scalar autograd teaching repo, frozen since 2020. Context. |
+
+## Ingest 2026-12-06 — Latent Space, AI systems engineering
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [case-for-ai-systems-engineering](sources/newsletter-rss-latent-space-2026-12-06-the-case-for-ai-systems-engineering.md) | draft | Four bounds (intelligence, efficiency, context, throughput), mapped to Goldratt and Meadows. Essay, no benchmark. |
+| [ai-systems-engineering-four-bounds](concepts/ai-systems-engineering-four-bounds.md) | draft | Diagnostic table, constraint discipline, Little's Law and Kingman trap, leverage-point order. |
+
+Updated concepts: [coordination-cost-invariant](concepts/coordination-cost-invariant.md), [budget-aware-multi-agent-routing](concepts/budget-aware-multi-agent-routing.md).

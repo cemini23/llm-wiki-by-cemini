@@ -8,10 +8,12 @@ related:
   - sources/eval-multi-wiki-link-revenue-v10.10-batch-a-2026-11-01.md
   - entities/tools/lexifina-global-law.md
   - entities/tools/jiangshan-map.md
+  - concepts/italy-historical-gis-boundaries.md
+  - sources/italy-historical-gis-dataset-audit-2026-12-06.md
   - "@seo-wiki/concepts/atto-atlas-suite-outlier-notes.md"
 maturity: draft
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-12-06
 ---
 
 ## Raw Concept

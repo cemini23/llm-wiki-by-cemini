@@ -12058,3 +12058,39 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - South Korea amended FX Act effective 3 December: cross-border crypto transfers reported to the Bank of Korea next business day, without user consent, shared with tax, customs, FSS and FIU. Japan NRI-Canton RWA MOU and SBI crypto-backed loans in 2027. MAS rejects deposit-style crypto compensation.
 - `concepts/asia-tokenisation-and-exchange-policy-2026-11.md` — **updated**.
 - Routing: wiki-only. GuruWatcher watch candidate on Korea FX surveillance as a template for other jurisdictions.
+
+## [2026-12-06] ingest | Moontower Meta — Moontower #339
+
+- `sources/substack-rss-moontower-2026-12-06-moontower-339.md` — **new**.
+- Weekly digest. It reprints three shorter posts in full: the newsletter-market commentary, the Trump Account how-to, and the rebalancing essay. The Munger item is a link with no body.
+- Routing: wiki-only. No project fit. The rebalancing section is filed on its own source page and concept.
+
+## [2026-12-06] ingest | Moontower Meta — christmas list hack to shakedown grandparents
+
+- `sources/substack-rss-moontower-2026-12-06-christmas-list-hack-to-shakedown-grandparents.md` — **new**.
+- Dated how-to for a US Trump Account (530A): $1,000 Treasury seed for kids born 2025-2028 on Form 4547; Dell $250 for 25 million kids; one SpaceX Class A share per "active" account; $5,000 a year contribution cap. Treasury auto-created about 70 million accounts; more than 90% unclaimed.
+- Routing: wiki-only. Personal finance, no GuruWatcher, CeminiParlays, or CeminiDFS lane. Numbers tagged `[TENTATIVE]` and `[NEEDS VERIFICATION 2026-12-06]`.
+
+## [2026-12-06] ingest | Moontower Meta — if the TAM of attention is growing
+
+- `sources/substack-rss-moontower-2026-12-06-if-the-tam-of-attention-is-growing.md` — **new**.
+- Thin personal essay on the newsletter market. Own data point: free subscriber growth slowed over six months, paid growth accelerated. One alpha-decay analogy.
+- Routing: wiki-only. No project fit. Page kept short on purpose.
+
+## [2026-12-06] ingest | Moontower Meta — on rebalancing
+
+- `sources/substack-rss-moontower-2026-12-06-on-rebalancing.md` — **new**.
+- 300,000 ten-year monthly paths at zero arithmetic return and 20% vol: mean ending value $100 for both risky strategies; buy-and-hold median worse than monthly rebalancing. Geometric return = arithmetic − σ²/2; σ = 15% gives about 1.125% drag. Worked 50/50 cash example cuts drag from about 1.08% to 0.27% but halves return. Rebalancing loses in a relentless trend.
+- `concepts/rebalancing-and-volatility-drag.md` — **new**.
+- `concepts/compounding-through-risk-not-return.md` — **updated** backlink and a pointer to the σ²/2 coefficient.
+- Routing: wiki-only. No live parameter change. `[OPEN QUESTION 2026-12-06]` check the identity against the XSP lane return series.
+
+## [2026-12-06] ingest | Italy historical GIS dataset audit
+
+- `sources/italy-historical-gis-dataset-audit-2026-12-06.md` — **new**. Licence audit for a permissive offline historical GIS atlas of Italy, 1563–2026. Modelled 20.62 MB PMTiles under a 40 MB budget, four-tier `boundary_precision` contract.
+- `concepts/italy-historical-gis-boundaries.md` — **new**. Precision tiers and coverage gaps, plus the rule that a CC0 dataset label does not prove upstream geometry is safe.
+- `concepts/historical-jurisdiction-atlas.md` — **updated**. Bidirectional link to the new pages.
+- Document names seven blocked sources: CShapes 2.0 / CShapes-Europe (CC-BY-NC-SA 4.0), aourednik/historical-basemaps (GPL-3.0), Euratlas (proprietary paid), CASTORE Toscana (CC-BY-NC-SA 4.0), MPIDR CensusMosaic (non-commercial), OpenStreetMap / Geofabrik (ODbL 1.0), Portale Antenati (Ministry of Culture copyright, no mirroring).
+- Key finding kept regardless of verification: OpenHistoricalMap is CC0-dedicated, but most coastlines, water bodies and streams came from OpenStreetMap under CC-BY-SA 2.0. A CC0 label does not make the geometry safe. Mitigation is a quarantine filter.
+- Every licence verdict is tagged unverified. The matrix is the document's, not ours. The 20.62 MB and 16.9x figures are modelled estimates, not measurements.
+- Routing: Atto (comuni-atlas) · wiki-only for the rest

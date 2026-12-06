@@ -6,7 +6,8 @@ related:
   - sources/substack-rss-moontower-2026-11-11-compounding-through-risk-not-return.md
   - concepts/options-derivatives.md
   - concepts/osint-inbox-wave-2026-11-14.md
-updated: 2026-11-14
+  - concepts/rebalancing-and-volatility-drag.md
+updated: 2026-12-06
 ---
 
 ## Raw Concept
@@ -20,6 +21,8 @@ Source: @sources/substack-rss-moontower-2026-11-11-compounding-through-risk-not-
 ### The core identity
 
 Compound return equals average return minus a risk drag. Average return is alpha, and alpha is fickle. Risk is measurable and the measurement improves with finer sampling. Therefore risk is the tractable lever.
+
+The drag has an explicit coefficient on @concepts/rebalancing-and-volatility-drag.md: geometric return equals arithmetic return minus σ²/2, and rebalancing moves the compounded return toward that ceiling.
 
 The Merton 1980 appendix is the formal support:
 

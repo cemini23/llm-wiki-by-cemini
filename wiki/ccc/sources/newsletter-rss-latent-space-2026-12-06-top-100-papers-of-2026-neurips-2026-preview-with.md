@@ -55,3 +55,14 @@ The alphaXiv team also published a searchable 2026 paper index with topic filter
 > "Daniel and swyx both picked Recursive Language Models." [Source: newsletter-rss-latent-space-2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with.md]
 
 > "Daniel's Recursive Language Models pick lets a model break up a long prompt and spend more compute on the hard parts." [Source: same file]
+
+## Re-slugged revision — 2026-12-06
+
+The same article was captured a second time under a different Substack slug later that day. The second capture is an **editorial rewrite**, not a byte-identical re-drop: the intro is different, the section headings differ, and the body is about 5% shorter. Both list the same four picks — Finetuning with Sampling, LeJEPA, Recursive Language Models (first rec: Rehaan) and MiMo-V2.6.
+
+- **First capture (used above):** `/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/`, 5,845 bytes.
+- **Second capture (revision):** `/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/`, 5,558 bytes. Archived at `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-06-neurips-2026-preview-alphaxivs-top-100-papers-of.md`.
+
+No second page was created. One article gets one page. The revision is kept on egress because the wording changed, which makes it a distinct artefact even though the facts did not.
+
+This is the third episode in two waves to arrive twice under different slugs — after the Outlier Weekly "874 expressions" piece and the Latent Space Grok Bot and ODE pairs. The publication appears to re-slug posts after first publication, so a repeated episode is expected rather than exceptional.

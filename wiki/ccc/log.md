@@ -3892,3 +3892,12 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 
 - `sources/eval-v1015-url-17-micrograd.md` — **new**. MIT scalar autograd in ~100 lines, 19.3k stars, frozen on master since 2020. Context; teaching artefact only.
 - Routing: wiki-only; no distribution (eval v10.15)
+
+## [2026-12-06] ingest | Latent Space — The Case for AI Systems Engineering
+
+- `sources/newsletter-rss-latent-space-2026-12-06-the-case-for-ai-systems-engineering.md` — **new**. Essay form of an AI Engineer Sydney keynote at NeurIPS 2026.
+- Four bounds for an agent failure: intelligence, efficiency, context, throughput. Reliability folds into efficiency. The bounds map to Goldratt's Theory of Constraints, then to Meadows' twelve leverage points.
+- Named traps: Little's Law and Kingman's formula — AI flooding work-in-progress raises cycle time instead of cutting it, and cycle time grows non-linearly near 100% utilization.
+- `concepts/ai-systems-engineering-four-bounds.md` — **new**.
+- `concepts/coordination-cost-invariant.md` and `concepts/budget-aware-multi-agent-routing.md` — **updated** backlinks.
+- Routing: wiki-only; no distribution. Touches the workstation harness lane (the essay treats harness tweaks as low-leverage, and information-flow feedback as higher leverage), but this ingest does not edit `briefs/workstation-harness-queue.md`.

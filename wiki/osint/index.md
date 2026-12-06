@@ -5333,3 +5333,31 @@ New concepts:
 | [remote-work-fertility-effect](concepts/remote-work-fertility-effect.md) | The +0.32 child estimate and why to discount it. | draft |
 
 Updated concepts: [options-derivatives](concepts/options-derivatives.md), [post-quantum-crypto-migration-2026](concepts/post-quantum-crypto-migration-2026.md), [prediction-market-state-litigation-2026-11](concepts/prediction-market-state-litigation-2026-11.md), [asia-tokenisation-and-exchange-policy-2026-11](concepts/asia-tokenisation-and-exchange-policy-2026-11.md), [capital-flows-sofr-conviction-framework](concepts/capital-flows-sofr-conviction-framework.md). New entity: [major-food-group](entities/companies/major-food-group.md).
+
+### Ingest 2026-12-06 (Moontower wave, 4 sources)
+
+Four Moontower posts from one feed pull. Three are reprinted inside the fourth, the weekly digest, so the pages overlap. Only the rebalancing piece carries quantitative content. The Trump Account post is a dated personal-finance note. The newsletter-market post is a thin personal essay.
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [moontower-339](sources/substack-rss-moontower-2026-12-06-moontower-339.md) | Weekly digest. Reprints three shorter posts; only the rebalancing section has trading content. | draft |
+| [trump-accounts-howto](sources/substack-rss-moontower-2026-12-06-christmas-list-hack-to-shakedown-grandparents.md) | $1,000 Treasury seed, Dell $250, SpaceX share; claim steps. No trading content. | draft |
+| [attention-tam](sources/substack-rss-moontower-2026-12-06-if-the-tam-of-attention-is-growing.md) | Thin personal essay on the newsletter market; one alpha-decay analogy. | draft |
+| [on-rebalancing](sources/substack-rss-moontower-2026-12-06-on-rebalancing.md) | 300,000-path simulation; geometric = arithmetic − σ²/2; rebalancing lifts the median, not the mean. | draft |
+
+New concept:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [rebalancing-and-volatility-drag](concepts/rebalancing-and-volatility-drag.md) | Vol drag scales with σ²; rebalancing trades return for a tighter distribution; loses in trends. | draft |
+
+Updated concept: [compounding-through-risk-not-return](concepts/compounding-through-risk-not-return.md) — links the σ²/2 coefficient to the tail-first doctrine.
+
+### Ingest 2026-12-06 (Italy historical GIS dataset audit)
+
+One `.docx` licence audit for a permissive, offline historical GIS atlas of Italy, 1563–2026, for Atto's desktop installer and youratto.com. The page records the document's claims. It verifies none of them.
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [italy historical GIS dataset audit](sources/italy-historical-gis-dataset-audit-2026-12-06.md) | Seven blocked sources, an allowlist, and a modelled 20.62 MB PMTiles under a 40 MB budget. OHM CC0 hides CC-BY-SA 2.0 coastlines. | draft |
+| [italy-historical-gis-boundaries](concepts/italy-historical-gis-boundaries.md) | Four-tier `boundary_precision` contract and the coverage gaps for pre-1861, dioceses and Archivi di Stato. | draft |

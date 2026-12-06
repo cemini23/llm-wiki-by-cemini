@@ -11,6 +11,19 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-06] ingest | 6 sources — a licence audit that fails its own headline
+
+- **Scope.** 6 sources: osint 5 (4 Moontower pieces plus an Italy historical GIS audit), ccc 1 (Latent Space on AI systems engineering). One further file was a revised re-capture and was archived rather than ingested.
+- **The GIS audit is the substantial item, and its headline does not survive contact with its own numbers.** It reports a 20.62 MB PMTiles build "nearly 50% below" a 40 MB budget. The same document reserves **19.38 MB** for sidecar metadata. `20.62 + 19.38 = 40.00 MB` — exactly the budget, not below it. The 50% claim holds only for the tile blob with the metadata it depends on excluded. The same margin is also stated twice, as "nearly 50% below" and "48.5% headroom", which reads as two findings and is one.
+- **The finding that matters most: a CC0 label does not prove the geometry is safe.** OpenHistoricalMap is CC0-dedicated, but most of its coastlines, water bodies and streams were imported from OpenStreetMap under **CC-BY-SA 2.0**. Anyone trusting the declared licence inherits ShareAlike geometry. Mitigation recorded as an automated quarantine filter. Same class as the `axe-core` finding from the eval wave: the licence you can see is not always the licence that binds.
+- **Seven sources recorded as blocked, as a work queue rather than a verdict.** CShapes (CC-BY-NC-SA), aourednik (GPL-3.0), Euratlas (proprietary, €150–800 per century), CASTORE Toscana (NC-SA), MPIDR CensusMosaic (non-commercial), OSM/Geofabrik (ODbL), Portale Antenati (Ministry of Culture, no mirroring). **Nothing is marked `[CONFIRMED]`** — this is an LLM-produced research document, and treating its table as checked would repeat the error Phase-0 exists to prevent.
+- **Four ambiguities recorded, not resolved:** no author or date (the first citation is `unknown_url`), Cliopatria appearing as both v0.2.x and v1.2 with no version bridge, ISTAT 1861–1921 provincial granularity unconfirmed inside the archives, and bare citation superscripts that dangle.
+- **Moontower: one of four pieces carried real content.** On rebalancing is worth keeping: 300,000-path simulation, geometric = arithmetic − σ²/2, about **1.125% drag at σ = 15%**, and a 50/50 example where rebalancing cuts drag from 1.08% to 0.27% but halves the return and loses in a trend. The other three are a digest, a personal-finance how-to, and an essay.
+- **Moontower #339 reprints the other three verbatim**, so those four pages overlap by design. Recorded rather than deduplicated, because the hub issue is itself the artefact.
+- **Latent Space argues harness tweaking is low leverage** compared with information-flow feedback. Noted against the harness lane without editing the queue.
+- **Third double-capture in two waves.** The NeurIPS newsletter arrived again under a different Substack slug, and this time the body genuinely differs — an editorial rewrite, 5% shorter, same four paper picks. Archived as a revision with a note on the existing page; no second page. The RSS lane keys dedup on URL, which cannot see a re-slug.
+- **gate:** lint clean — 0 hard errors, 0 orphans, 0 bidirectional gaps, 0 dangling links.
+
 ## [2026-12-06] result | atto refactor lands; Tier 2 closed
 
 atto root instructions: **34,591 → 2,145 B** (`AGENTS.md` 1,821 + `CLAUDE.md` 324), a **−93.8%** cut. Total agent text **159,315 → 3,430 B**, **−97.8%**.
