@@ -1383,3 +1383,8 @@ Entities:
 - [LiteCa](entities/models/liteca.md) — Training-free cache compressor for TaylorSeer, HiCache, CG-Taylor, and FreqCa. Tested on FLUX.1-dev, Qwen-Image-2512, Z-Image, HunyuanVideo, Wan2.1, and MiniMax-H3. — `entity, model, inference, caching, memory, adaln`
 - [NAR](entities/models/nar-video.md) — Native AR video family at 0.6B and 2B. CSD distillation, 44.07 FPS at 4 steps on one H200. No weights. — `entity, model, video-generation, autoregressive, few-step`
 - [ScaleTok](entities/models/scaletok.md) — Continuous tokenizer with an adjustable latent budget; CAPE for aspect ratios. ViT-B/16, ImageNet-1K, no code. — `entity, model, tokenizer, vae, efficiency`
+
+## Link Evaluation v10.15 (2026-12-06)
+
+- [Scrolltide AI Studio skill — scroll-driven website skill pack](sources/eval-v1015-url-01-scrolltide-ai-studio-skill.md) — Context. MIT instructions and a Playwright multi-checkpoint QA script (`scrollshot.mjs`), but the 9 bundled library builds are proprietary and the pack cannot be vendored. Harness NONE. — `eval-v10.15, context, skill-pack, playwright, qa, licence-mixed`
+- [Upscayl — desktop AI image upscaler](sources/eval-v1015-url-11-upscayl.md) — Context. AGPL-3.0 plus a reported non-functional PostHog opt-out. Both disqualify vendor-in. Harness NONE. Prefer a BSD-3-Clause Real-ESRGAN CLI. — `eval-v10.15, context, upscaling, esrgan, electron, agpl`

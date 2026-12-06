@@ -129,9 +129,10 @@ related:
   - concepts/convergent-detour-hijacking-progressive-disclosure.md
   - entities/patterns/convergent-detour-hijacking.md
   - sources/arxiv-convergent-detour-hijacking-cdh-2608.12273.md
+  - sources/eval-v1015-url-13-instagram-agent-skill.md
 maturity: draft
 created: 2026-05-17
-updated: 2026-08-13
+updated: 2026-12-06
 ---
 
 ## Relations
@@ -215,6 +216,10 @@ K252 ArtAnno / BiHAA: bidirectional human–AI augmentation — humans distill t
 - **GO** — all 5 steps pass; skill enters Cemini's `~/.claude/skills/` or project `.claude/skills/`.
 - **CONDITIONAL-GO** — passes steps 1-4 but step 5 surfaces noisy behavior; pin the SHA and re-audit on each upgrade.
 - **NO-GO** — any of steps 1-4 fails, or step 5 surfaces malicious behavior. Record the failure in @entities/mcp-servers/anthropic-skills.md § Dead Ends with the date and reason.
+
+### The author's own numbers are evidence (v10.15, 2026-12-06)
+
+A skill pack can stay useful to read when its own metrics are weak, if it publishes them. `instagram-agent-skill` reports AUC 0.83 for catching deliberately weak hooks but only AUC 0.56 for picking a winner among decent hooks. That is a weak-hook detector, not a hook ranker, and the author said so first. Record the losing number in the audit: it rules out the claim the vendor page implies. Page: `@sources/eval-v1015-url-13-instagram-agent-skill.md`.
 
 ### Why "do not depend on catalog content"
 

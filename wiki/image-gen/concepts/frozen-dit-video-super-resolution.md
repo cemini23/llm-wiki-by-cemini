@@ -12,9 +12,10 @@ related:
   - sources/video-generation-survey-2026.md
   - sources/arxiv-2607-15711-ddr-difficulty-aware-real-isr.md
   - sweeps/2026-07-20-daily.md
+  - sources/eval-v1015-url-11-upscayl.md
 maturity: draft
 created: 2026-06-11
-updated: 2026-07-20
+updated: 2026-12-06
 ---
 
 ## Relations

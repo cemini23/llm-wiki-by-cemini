@@ -611,3 +611,9 @@ Two of the six have a real search link. Four are out of scope. Every page says w
 | [concepts/search-query-data-supply.md](concepts/search-query-data-supply.md) | concept | Updated. Derived queries as a fourth, mostly closed, data route. |
 | [concepts/generative-engine-optimization.md](concepts/generative-engine-optimization.md) | concept | Updated. Fan-out noted as the hidden step before retrieval. |
 | [concepts/passage-evidence-screening-geo.md](concepts/passage-evidence-screening-geo.md) | concept | Updated. Links to the fan-out page and the rubric grading page. |
+
+## Link Evaluation v10.15 (2026-12-06)
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/eval-v1015-url-15-seomator-seo-audit.md](sources/eval-v1015-url-15-seomator-seo-audit.md) | source | **Integrate.** `@seomator/seo-audit` v8.0.1, MIT (claimed), local-first. 398 claimed rules, deterministic exit codes, `seomator compare` deploy diffing, page-score caps, SSRF protection. Use the stateless CLI only. Phase-0 not run: licence, rule count, and `--format llm` reduction are unverified. |

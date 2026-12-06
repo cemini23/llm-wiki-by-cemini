@@ -6,6 +6,8 @@ related:
   - entities/tools/grok-bot.md
   - concepts/thin-harness-fat-skills-garrytan.md
   - concepts/agent-code-review-economics.md
+  - concepts/agent-prose-audit-protocol.md
+  - sources/eval-v1015-image-01-poteto-prose-audit.md
 updated: 2026-12-06
 maturity: draft
 ---
@@ -31,3 +33,5 @@ The habit matters because a skill author is a bad judge of a skill. A blind pair
 **Third claim, not recorded.** The segment list includes "what the harness still owns as the models get better", but the capture is show notes, so the argument is missing. [OPEN QUESTION 2026-12-06: get the transcript for that segment]
 
 **Why it matters here.** This wiki already treats a skill as an institutional-memory artefact. A restate step and a blind rubric are two low-cost gates that fit the existing skill-vetting pattern. See `@concepts/thin-harness-fat-skills-garrytan.md`.
+
+**Same habit, applied to text volume.** @concepts/agent-prose-audit-protocol.md uses blind grading on instruction files rather than on skill output: three text conditions, blinded artefacts, a separate judge. The shared rule is that the arm which produced the output stays hidden from the grader.

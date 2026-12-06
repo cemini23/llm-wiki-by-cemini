@@ -385,3 +385,9 @@ Catalog of all wiki pages. Updated on each ingest.
 | [daisy — static binary translation with D3D-to-Metal AOT recompilation (PolyForm Noncommercial)](entities/tools/daisy.md) | (added by wiki_finalize_batch) | draft |
 
 - [modern-web-guidance — modern web platform skill for agents (Apache-2.0)](entities/modern-web-guidance.md) — cross-wiki stub routed from ingest — `cross-wiki`
+
+## Link Evaluation v10.15 (2026-12-06)
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/eval-v1015-url-14-stateright.md](sources/eval-v1015-url-14-stateright.md) | source | Context. MIT Rust model checker for deterministic state machines. A genuine design reference for game-time tick, combat, and economy invariants, but the shipped stacks are TypeScript and Python. Harness NONE. |

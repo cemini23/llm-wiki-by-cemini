@@ -3830,3 +3830,65 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - `concepts/agent-training-data-market.md` — **new** stub. Verification price; open questions on terms and durability.
 - `concepts/agent-code-review-economics.md` — **updated** backlink.
 - Routing: CCC primary. Paywalled body; do not cite the wage in a brief until the full post is read.
+
+## [2026-12-06] ingest | eval v10.15 — Image 1, lauren (@poteto) 4-step agent prose audit
+
+- `sources/eval-v1015-image-01-poteto-prose-audit.md` — **new**. X post, 3 Dec 2026, 2M views. Byte inventory, claim classification, prose-to-code conversion, blinded 3-condition ablation, scorecard. Context on Track A; HARNESS_EXTRACT on Track B.
+- `concepts/agent-prose-audit-protocol.md` — **new**. The four steps in full, the two-tier cost split (Tier 1 Steps 1–2 everywhere; Tier 2 Step 3 only above 3 KB), and the cited empirics: arXiv:2602.11988 (>20% average cost penalty; LLM-written files −3% success) and the 288-run ACL REALM 2026 ablation (bounded null, ≤10pp Claude / ≤15pp Codex).
+- `concepts/skill-restate-and-blind-eval.md` — **updated** backlink and one paragraph: same blind-grading habit, applied to text volume.
+- Routing: wiki-only; no distribution (eval v10.15)
+
+## [2026-12-06] ingest | eval v10.15 — URL 2, itsthecsguy/ratchet
+
+- `sources/eval-v1015-url-02-ratchet.md` — **new**. MIT Rust CLI enforcing 4 rule classes at tool-call time across 9 harnesses. 8–9 days old, 1 contributor, 0 merged PRs, 421–610 stars. ~1.8 ms latency CLAIMED and unverified; GitHub fetch blocked. Context / HARNESS_WATCH.
+- `sources/eval-v1014-url-08-ratchet.md` — **updated** backlinks, `updated` bumped.
+- `concepts/agent-harness-tooling-2026-11.md` — **updated** backlink plus one note: mechanism stands, maturity cap holds, prose audit first.
+- `concepts/agent-prose-audit-protocol.md` — **new** backlink target.
+- Routing: wiki-only; no distribution (eval v10.15)
+
+## [2026-12-06] ingest | eval v10.15 — URL 8, weavon/weavon
+
+- `sources/eval-v1015-url-08-weavon.md` — **new**. Dual MIT/Apache-2.0 Rust Pandoc 3.13 replacement; 129 formats; embedded PDF 1.7 engine with zero TeX. 714 stars, 4 days old, single maintainer `dvgyl`, speed and parity self-reported. Watch / HARNESS_WATCH.
+- No concept page: no existing page covers document conversion or PDF tooling. Left as a source page.
+- Routing: wiki-only; no distribution (eval v10.15)
+
+## [2026-12-06] ingest | eval v10.15 — URL 6, stitionai/devika
+
+- `sources/eval-v1015-url-06-devika.md` — **new**. Pass. Abandoned since Sep 25, 2025 with unaddressed reported critical RCE (#711), stored XSS (#713), code injection (#714, #715), state spoofing (#717), incomplete CVE-2024-5752 fix (#712), and path traversal (#707–#709, #716). Safety record: do not install or run.
+- Routing: wiki-only; no distribution (eval v10.15)
+
+## [2026-12-06] ingest | eval v10.15 — URL 9, jellyfin/jellyfin
+
+- `sources/eval-v1015-url-09-jellyfin.md` — **new**. Pass. GPL-2.0 .NET media server, 59,801 stars, v12.4. Copyleft blocks vendor-in; the workspace is zero-copyleft.
+- Routing: wiki-only; no distribution (eval v10.15)
+
+## [2026-12-06] ingest | eval v10.15 — URL 10, TeamNewPipe/NewPipe
+
+- `sources/eval-v1015-url-10-newpipe.md` — **new**. Pass. GPL-3.0-or-later Android streaming client, 41.2k stars, active. Copyleft blocks vendor-in.
+- Routing: wiki-only; no distribution (eval v10.15)
+
+## [2026-12-06] ingest | eval v10.15 — URL 12, Raphire/Win11Debloat
+
+- `sources/eval-v1015-url-12-win11debloat.md` — **new**. Pass. MIT PowerShell debloater, 63,799 stars, last push Nov 15, 2026. Windows-only; the workstation and every pipeline are macOS.
+- Routing: wiki-only; no distribution (eval v10.15)
+
+## [2026-12-06] ingest | eval v10.15 — URL 18, Atharvsinh-codez/ObsidianUI
+
+- `sources/eval-v1015-url-18-obsidianui.md` — **new**. Pass. MIT React 19 / Next.js 16 / Tailwind v4 component pack, 649 stars. Gate #3 bars generic UI packs from the harness; Atlas101 runs Astro.
+- Routing: wiki-only; no distribution (eval v10.15)
+
+## [2026-12-06] ingest | eval v10.15 — URL 13, Jakeschincariol/instagram-agent-skill
+
+- `sources/eval-v1015-url-13-instagram-agent-skill.md` — **new**. 13 MIT Instagram skills plus 5 offline stdlib tools. Unmaintained since Sep 13, 2026; 0 PRs merged in 61 days, 25 waiting. Published ablation: AUC 0.83 on weak hooks, AUC 0.56 on decent hooks. Context.
+- `concepts/skill-vetting.md` — **updated** backlink plus a subsection: record the author's losing number in the audit.
+- Routing: wiki-only; no distribution (eval v10.15)
+
+## [2026-12-06] ingest | eval v10.15 — URL 3, karpathy/llm.c
+
+- `sources/eval-v1015-url-03-llm-c.md` — **new**. MIT pure C/CUDA GPT-2 and GPT-3 pretraining, ~31k stars, 95 open issues, one merge on master in 2025. Context; no product or harness gap.
+- Routing: wiki-only; no distribution (eval v10.15)
+
+## [2026-12-06] ingest | eval v10.15 — URL 17, karpathy/micrograd
+
+- `sources/eval-v1015-url-17-micrograd.md` — **new**. MIT scalar autograd in ~100 lines, 19.3k stars, frozen on master since 2020. Context; teaching artefact only.
+- Routing: wiki-only; no distribution (eval v10.15)

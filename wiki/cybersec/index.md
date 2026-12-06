@@ -1348,3 +1348,15 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | [Drift Monitor (2612.06122)](sources/arxiv-drift-monitor-gated-advisor-2612.06122.md) | draft | 3.35B drift classifier, 90,365 training rows, live Grok 4.7 agent. Unrequested files 2.48 to 0 per session; task checks 84% to 99%; cost 73% below per-turn review. |
 | [tl;dr sec #356](sources/newsletter-rss-tldrsec-2026-12-03-tldr-sec-356---honeypots-that-hack-artex-back-pe.md) | draft | ArtexPot turns ARTEX around (92% of runs); Perplexity's account of an autonomous credential hunter; scanner prompt injection; MCP testing with Burp. Single-source, incidents unverified. |
 | [Packt SecPro 2026-12-04](sources/substack-rss-secpro-2026-12-04-the-headline-isnt-your-threat-model.md) | draft | Editorial on advisory triage, worked through CVE-2026-87887 (Acronis Backup for cPanel/WHM, Plesk extension). Scoped exploitation statement versus product list. |
+
+## v10.15 eval wave (2026-12-06) — Context items, harness verdict NONE
+
+### Sources
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [llamafile (eval v10.15 URL 4)](sources/eval-v1015-url-04-mozilla-llamafile.md) | draft | Apache-2.0 single-file GGUF and whisper runner on Cosmopolitan Libc. 26.8k stars, v0.10.5. Open ~1% macOS SIGBUS startup crash (#1085) and a 4 GB Windows binary ceiling. Context. |
+| [iphone-control (eval v10.15 URL 5)](sources/eval-v1015-url-05-derrors-iphone-control.md) | draft | MIT Rust daemon and MCP server that drives real iOS devices over USB or Wi-Fi without Xcode. Documents that prompt-level confirmation is not enforcement. **Hard-banned for CeminiParlays.** |
+| [quantum-safe (eval v10.15 URL 7)](sources/eval-v1015-url-07-drcintas-quantum-safe.md) | draft | PQC migration skill for Claude Code. Licence NOT FOUND; stars and history NOT FOUND. Do not install. NIST PQC alignment unverified. |
+| [gpt-oss (eval v10.15 URL 16)](sources/eval-v1015-url-16-openai-gpt-oss.md) | draft | Apache-2.0 MoE reasoning weights: 20b in 16 GB VRAM, 120b on one H100. Reference server has open backend bugs; run the weights in vLLM, Ollama or llamafile. Weak non-English output. |
+| StageGate-RSI — gated self-improvement for vulnerability agents | [source](sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md) | 2612.06134 · 2026-12-03 | Context — moved home from seo 2026-12-06; stage-level attribution, 56.9% of post-fix false positives from a Stage-1 topic shift |

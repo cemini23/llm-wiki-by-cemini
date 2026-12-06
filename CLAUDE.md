@@ -182,6 +182,7 @@ gain. The whole `briefs/` tree is gitignored, so briefs are local-only by design
 10. Run lint + **`python3 scripts/ingest_session_gate.py`** + commit + push (wiki only)
 11. **Uncapped discovery, one queue file per project (brief policy).** Any number of sources in a batch that genuinely beat a gap in the shipped stack may be graded `Integrate` or `Extract` — 1 or 10, no cap. Never create a per-URL file in `briefs/`; that is what produced 2,727 files. Append each item to one living rollup per project, `briefs/<project>-upgrade-queue.md` (atto, collectibles, game-time, cemindfs, cemiparlays, guruwatcher), ranked by ROI and linking its `wiki/<domain>/sources/<slug>.md` page. When a project's state changes, **overwrite its single `ROADMAP.md` block in place** — never append a dated block.
 12. A single ingest must touch 3-15 pages. If it touches 0 new pages, ask whether the source is worth ingesting
+13. **Eval documents** (Deep Research / link-eval `.docx`) → `/ingest-eval`: validate, ingest, Phase-0 audit every Integrate/HARNESS item, then emit repo-ready prompts. Never a meta-prompt back to the evaluator. See `.claude/commands/ingest-eval.md`
 
 ### Query (answering a question)
 

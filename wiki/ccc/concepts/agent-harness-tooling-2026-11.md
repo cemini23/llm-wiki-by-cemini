@@ -8,7 +8,8 @@ related:
   - sources/eval-v1014-url-06-parallel-code.md
   - sources/eval-v1014-url-08-ratchet.md
   - sources/eval-v1014-url-19-caveman.md
-updated: 2026-12-03
+  - sources/eval-v1015-url-02-ratchet.md
+updated: 2026-12-06
 maturity: draft
 ---
 
@@ -64,6 +65,12 @@ mechanism, write the mechanism into `AGENTS.md` or `CLAUDE.md`, install nothing.
   VLM.
 - **From `pi-superagent`** — the scaffold shape of a harness superagent, useful as a
   comparison against `subagent-orchestration.md`.
+
+**Later note (v10.15, 2026-12-06).** `ratchet` returned in the next batch at HARNESS_WATCH:
+a single Rust binary that enforces command, path, and pattern rules at tool-call time across
+nine harnesses, 8–9 days old with one contributor. The mechanism stands; the maturity cap holds.
+Run the prose audit first and leave the hook binary as a later step
+(`@sources/eval-v1015-url-02-ratchet.md`, `@concepts/agent-prose-audit-protocol.md`).
 
 ## Snippets
 

@@ -8,6 +8,7 @@ related:
   - concepts/cross-task-no-regression-skill-promotion-gate.md
   - concepts/defensive-sufficiency-feedback-loop.md
   - concepts/psychological-multiturn-jailbreaks.md
+  - sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md
 maturity: draft
 created: 2026-10-09
 updated: 2026-10-09

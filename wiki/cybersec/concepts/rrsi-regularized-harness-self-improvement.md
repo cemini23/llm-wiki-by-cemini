@@ -7,6 +7,7 @@ related:
   - sources/arxiv-2609-24972-rrsi-regularized-harness-self-improvement.md
   - concepts/safeevolve-harness-policy-co-evolution.md
   - concepts/faithful-agent-asr-measurement.md
+  - sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md
 maturity: draft
 created: 2026-09-23
 updated: 2026-09-23

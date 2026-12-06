@@ -2343,3 +2343,21 @@ Cross-wiki stub routed from `@osint-wiki/sources/newsletter-rss-sparktoro-2026-0
 - **Why out of scope.** Security evaluation on source code. Primary home is `cybersecurity-wiki`; secondary note for `ccc-wiki`. This session did not route it, because the task bounds the ingest to `wiki/seo/`.
 - Backlinks: `concepts/corpus-overflow-out-of-scope.md` (bidirectional, with a contents row). Index row added.
 - Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | eval v10.15 — seo-skills/seo-audit-skill (SEOmator, Integrate)
+
+- **Integrate.** `@seomator/seo-audit` v8.0.1, released 19 Nov 2026. TypeScript on Node.js 20.18.1 or later. One local SQLite database at `~/.seomator/audits.db`.
+- **Claimed scope.** 398 audit rules across 20 categories: core SEO, CWV through local Chrome/Chromium/Edge with Playwright, security headers, JSON-LD schema, JS rendering, mobile-first parity, accessibility, AI readiness.
+- **Five interfaces, one of them allowed.** CLI, Electron app, local dashboard on `127.0.0.1:7360`, Claude Code skill, and MCP server. The evaluation says use the stateless CLI only. Do not add the MCP server or the skill globally. Harness verdict NONE.
+- **Differentiators recorded.** Deterministic exit codes (0 pass, 1 gate failed, 2 error). `seomator compare` deploy diffing. Page-score caps (noindex 20, empty page 30, under 20 words 49) with a `--staging` waiver that produces launch checklists. Weight-0 honest unmeasured reporting. SSRF protection that refuses private hosts unless `--allow-private`. Prompt-injection warnings on scraped strings. `--format llm` XML claimed 50–70 percent smaller than JSON.
+- **Gap beaten.** seo-pulse collects GSC/Bing/PSI/Cloudflare/IndexNow telemetry but has no deterministic local on-page, rendered-DOM, mobile-parity, or JSON-LD crawler with deploy diffing. Atlas101 has build-time Zod depth gates but no post-build rendered technical SEO gate.
+- **Phase-0 has not run.** The MIT licence, the 398-rule count, and the `--format llm` reduction are claimed by the evaluation and unverified against the repository. `[NEEDS VERIFICATION 2026-12-06]`
+- **Version discrepancy.** The GitHub short description still says "332 audit rules". The v8.0.1 README, `SKILL.md`, and `AGENTS.md` say 398.
+- Files created: `sources/eval-v1015-url-15-seomator-seo-audit.md`. Updated `concepts/on-page-seo-local.md` and `concepts/schema-markup-local.md` with backlinks.
+- Routing: seo-pulse and flavororigins project rollups. Use the pinned CLI as a read-only subprocess; treat scraped page text as untrusted data.
+
+## [2026-12-06] move | StageGate-RSI routed to its cybersec home
+
+- `arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md` was filed here on 2026-12-06 as SEO overflow. It now lives in `@cybersecurity-wiki/sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md`.
+- The seo page is reduced to a pointer so inbound links from this index and from other seo pages still resolve. It makes no SEO claim.
+- Cross-link is bidirectional: the cybersec page lists the seo pointer as related.

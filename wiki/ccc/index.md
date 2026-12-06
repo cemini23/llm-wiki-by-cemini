@@ -1778,3 +1778,20 @@ Sixteen pages from the 26–27 October inbox. The through-line: **the harness is
 | [agent-training-data-market](concepts/agent-training-data-market.md) | draft | Stub. $150–$250/h expert review as the market price of the verification step. |
 | [grok-bot](entities/tools/grok-bot.md) | draft | Grok Bot 1.0 — team knowledge chat, meeting attendance, Slack thread work, bot-to-bot cloud-agent handoff. |
 | [tokedex](entities/tools/tokedex.md) | draft | Artificial Analysis open-source token router and gateway with a benchmark quality floor. |
+
+## Ingest 2026-12-06 — eval v10.15, items routed to CCC (11 sources, 1 concept)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [eval-v1015-image-01-poteto-prose-audit](sources/eval-v1015-image-01-poteto-prose-audit.md) | draft | @poteto 3 Dec 2026: 4-step agent prose audit — byte inventory, prose-to-code, blinded 3-arm ablation, scorecard. HARNESS_EXTRACT. |
+| [agent-prose-audit-protocol](concepts/agent-prose-audit-protocol.md) | draft | Durable home for the four steps: classify claim, enforce then delete, pre-registered blind ablation, turn failures into lints. |
+| [eval-v1015-url-02-ratchet](sources/eval-v1015-url-02-ratchet.md) | draft | Rust tool-call guardrail enforcer, MIT, 8–9 days old, 1 contributor, ~1.8 ms claim unverified. Context / HARNESS_WATCH. |
+| [eval-v1015-url-08-weavon](sources/eval-v1015-url-08-weavon.md) | draft | Rust Pandoc 3.13 replacement with a zero-TeX PDF engine; MIT/Apache-2.0, 4 days old, 1 author. Watch / HARNESS_WATCH. |
+| [eval-v1015-url-06-devika](sources/eval-v1015-url-06-devika.md) | draft | Pass. Abandoned Sep 2025 with open RCE, XSS, code-injection, path-traversal reports (#707–#709, #711–#717). Do not install. |
+| [eval-v1015-url-09-jellyfin](sources/eval-v1015-url-09-jellyfin.md) | draft | Pass on licence — GPL-2.0 media server; zero-copyleft workspace. |
+| [eval-v1015-url-10-newpipe](sources/eval-v1015-url-10-newpipe.md) | draft | Pass on licence — GPL-3.0 Android streaming client. |
+| [eval-v1015-url-12-win11debloat](sources/eval-v1015-url-12-win11debloat.md) | draft | Pass — Windows PowerShell debloater; the workstation is macOS. |
+| [eval-v1015-url-18-obsidianui](sources/eval-v1015-url-18-obsidianui.md) | draft | Pass — React/Next.js UI pack excluded by Gate #3; Atlas101 runs Astro. |
+| [eval-v1015-url-13-instagram-agent-skill](sources/eval-v1015-url-13-instagram-agent-skill.md) | draft | 13 Instagram skills; honest AUC 0.56 vs 0.83 disclosure; unmaintained since Sep 2026. Context. |
+| [eval-v1015-url-03-llm-c](sources/eval-v1015-url-03-llm-c.md) | draft | MIT C/CUDA GPT-2 pretraining reference, ~31k stars, dormant since 2025. Context. |
+| [eval-v1015-url-17-micrograd](sources/eval-v1015-url-17-micrograd.md) | draft | MIT scalar autograd teaching repo, frozen since 2020. Context. |

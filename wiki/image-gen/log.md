@@ -4442,3 +4442,21 @@ Skipped: `2611.05258`.
 - **Numbers, recorded for the audit trail.** 21 future frames per second on one RTX PRO 6000 Blackwell at 8.7 GB peak. DQS +53.3%; 4.6× fewer training epochs.
 - Files created: `sources/arxiv-2612-04328-aftermath-3d-world-motion.md` only. No concept page, no entity page, no cross-wiki route.
 - Routing: none. Skip.
+
+## [2026-12-06] ingest | eval v10.15 — scrolltide/ai-studio-skill
+
+- **Context.** Claude Code plugin and Claude.ai skill for scroll-driven websites. Skill instructions, a house style from 317 builds, vanilla JS scroll patterns, and a Node + Playwright + Chromium checkpoint QA script. Default stack Vite + React, Tailwind, Lenis, Framer Motion.
+- **Licence is mixed.** MIT for instructions, house style, patterns, and `scripts/scrollshot.mjs`. Proprietary Copyright Scrolltide for the 9 bundled library builds and downloaded assets. The pack cannot be vendored. Only a clean-room reading of the MIT script patterns is possible.
+- **Only reuse value.** `scrollshot.mjs` captures 0/25/50/75/100 percent scroll positions on desktop and mobile and flags stuck pinned stages, sideways scroll, missing fonts, and broken assets. That multi-checkpoint visual regression pattern is a reference.
+- **Verdict carried from the evaluation.** Tier Context, harness NONE. Heavy scroll films conflict with Core Web Vitals. Gate #3 excludes UI style packs. The repository is 13 days old with one contributor and funnels to paid MCP plans.
+- Files created: `sources/eval-v1015-url-01-scrolltide-ai-studio-skill.md`. Updated `@seo-wiki/concepts/on-page-seo-local.md` with a backlink.
+- Routing: wiki-only. No brief. The licence content check is open `[NEEDS VERIFICATION 2026-12-06]`.
+
+## [2026-12-06] ingest | eval v10.15 — upscayl/upscayl
+
+- **Context.** Cross-platform desktop AI image upscaler. TypeScript + Electron + static-exported Next.js wrapping prebuilt NCNN / Real-ESRGAN binaries over Vulkan. Local image processing, no uploads.
+- **Two disqualifiers.** The licence is AGPL-3.0. A Sep 2026 audit (commit `a00d55f`) reported that `posthog.init` and the `app_launched` and `model_selected` events run outside the "Help Improve Upscayl" toggle, so the opt-out did not stop them. Both block vendor-in.
+- **Other audit findings.** 15 committed binary blobs. 182 npm lockfile advisories (6 critical, 99 high; the Next.js server CVEs are not exploitable in a static export). The latest tagged release is v2.15.0 from Dec 2024.
+- **Verdict carried from the evaluation.** Tier Context, harness NONE. If local upscaling is ever needed, use a BSD-3-Clause Real-ESRGAN CLI.
+- Files created: `sources/eval-v1015-url-11-upscayl.md`. Updated `concepts/frozen-dit-video-super-resolution.md` with a backlink.
+- Routing: wiki-only. No brief. Whether main has fixed the telemetry opt-out is open `[NEEDS VERIFICATION 2026-12-06]`.

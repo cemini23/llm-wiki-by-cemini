@@ -121,6 +121,7 @@ related:
   - sources/arxiv-2608-18351-excess-authority-least-privilege.md
   - concepts/task-conditioned-excess-authority.md
   - entities/tools/mcptrace.md
+  - sources/eval-v1015-url-05-derrors-iphone-control.md
 maturity: validated
 created: 2026-06-05
 updated: 2026-12-06
@@ -217,6 +218,12 @@ Attestation blocks **unauthorized tools** before `tools/call`. DCI asks whether 
 
 - **Attestation alone** — does not prove description–code alignment or block SPI writes to agent memory.
 - **Scanner-only posture** — pre-connect scan misses runtime description drift until re-scan cadence enforced.
+
+### Named limitation stated by a server author (2026-12-06)
+
+Rare case: an MCP server author states the enforcement limit in the repository. Derrors/iphone-control is a Rust daemon that drives real iOS devices. Its SECURITY.md says that a prompt-level `iphone_confirm` instruction is **not** hard enforcement, because the agent can skip the step. The same file records that an auto-unlock option writes the passcode in plaintext, and that `iphone_web_eval` can read non-HttpOnly cookies and localStorage.
+
+Read the documented limits before you trust any MCP confirmation flow. The same object shows the blast radius of an over-broad tool: a device-control server turns a prompt injection into a physical action. See @sources/eval-v1015-url-05-derrors-iphone-control.md.
 
 ### K114 addendum (2026-06-13)
 

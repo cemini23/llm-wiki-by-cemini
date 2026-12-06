@@ -26,10 +26,12 @@ related:
   - concepts/passage-evidence-screening-geo.md
   - concepts/scaled-thin-ai-content-risk.md
   - sources/newsletter-rss-sterling-sky-2026-11-22-the-dangers-of-thin-and-scaled-ai-content.md
+  - sources/eval-v1015-url-15-seomator-seo-audit.md
+  - "@image-gen-wiki/sources/eval-v1015-url-01-scrolltide-ai-studio-skill.md"
 
 maturity: validated
 created: 2026-05-07
-updated: 2026-11-25
+updated: 2026-12-06
 
 ---
 

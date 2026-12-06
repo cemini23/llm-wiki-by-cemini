@@ -1051,3 +1051,12 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-16-deep-research-link-e
 - Results: Pareto-dominates GUI-grounded and frontier baselines on success versus efficiency on MobileWorld and MobileGym++; runs on device under memory and latency limits.
 - **Judgement:** no game-dev content. The only transferable idea is a cheap mock-environment training substrate, recorded as not-adopted.
 - Routing: wiki-only; no distribution.
+
+## [2026-12-06] ingest | eval v10.15 — stateright/stateright
+
+- **Context.** MIT Rust model checker and executable actor framework. It checks always safety invariants, sometimes nontriviality, and experimental eventually liveness. It also ships linearizability and sequential-consistency checkers, symmetry reduction, and an Explorer web UI on port 3000.
+- **Difference from TLA+/TLC.** Verified Rust actors run directly over real UDP networks. You do not reimplement the system in a modelling language.
+- **Fit.** A genuine design reference for deterministic state-machine checking in game-time: tick, combat, and economy invariants. The shipped game stacks are TypeScript and Python, so this is Context, not a product integration.
+- **Verdict carried from the evaluation.** Tier Context, harness NONE. Upstream is slow: last commit 27 Jul 2025, and the Rust 1.90 clippy fix is still an open PR.
+- Files created: `sources/eval-v1015-url-14-stateright.md`. Updated `concepts/travian-civ-browser-strategy-design.md` with a backlink.
+- Routing: wiki-only. No brief.

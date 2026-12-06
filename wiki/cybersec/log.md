@@ -2863,3 +2863,54 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-22-deep-research-link-e
 - **Steal.** Prior-compromise review is a separate question from remediation. Corrections need the same audience as the first warning.
 - Updated `concepts/threat-intelligence.md`, `concepts/incident-response.md`, `concepts/patchless-window.md`.
 - Routing: defensive SOC/IR tradecraft — advisory triage, scoped briefings and IR handoff; no distribution.
+
+## [2026-12-06] ingest | eval v10.15 — mozilla-ai/llamafile
+
+- `sources/eval-v1015-url-04-mozilla-llamafile.md` — **new**. Reviewed from the eval document only; `skimmed`.
+- **What it is.** A single-file GGUF and whisper runner on Cosmopolitan Libc. One executable runs offline on macOS, Linux, Windows and BSD. Apache-2.0; upstream llama.cpp and whisper.cpp patches are MIT.
+- **Maturity.** 26.8k stars, 1.7k forks, v0.10.5 in 2026, active daily. 190 open issues, 20 open PRs.
+- **Limits.** A ~1% macOS SIGBUS crash at startup (#1085) and Windows Vulkan failures (#1083, #938). Windows binaries stop at 4 GB, so large models need external weights.
+- **Tier.** Context. Harness verdict NONE. Gap beaten: NONE, the lab already ships a local executor. Pairs with the gpt-oss weights.
+- Updated `concepts/local-abliterated-llm-pentest-stack.md` — new section on portable runners and baseline weights.
+- `[NEEDS VERIFICATION 2026-12-06]` — confirm issue #1085 is resolved before automated lab use.
+- Routing: wiki-only; no distribution (eval v10.15).
+
+## [2026-12-06] ingest | eval v10.15 — Derrors/iphone-control
+
+- `sources/eval-v1015-url-05-derrors-iphone-control.md` — **new**. Reviewed from the eval document only; `skimmed`.
+- **What it is.** A single-binary Rust daemon plus MCP server and bundled Claude Code Agent Skill. It drives real iPhones and iPads over USB or Wi-Fi from macOS or Linux, with no Xcode and no jailbreak. iOS 27+ uses native Accessibility Service and HID; iOS 17–26 falls back to WebDriverAgent. MIT; 400 stars; 2 open issues.
+- **HARD BAN.** Do not use it, or any iOS control daemon, against Projects/CeminiParlays. An app-driving daemon is the auto-fill path that project forbids (no auto-fill or auto-submit of slips; the operator types lines and American odds).
+- **Why it is kept.** SECURITY.md states that a prompt-level `iphone_confirm` step is not hard enforcement, and that an auto-unlock option writes the passcode in plaintext. That is a rare author-stated enforcement limit.
+- **Tier.** Context. Harness verdict NONE. No cross-project leverage.
+- Updated `concepts/mcp-security-posture.md` — new subsection on author-stated enforcement limits. Updated `concepts/mobile-pentest.md` — iOS agent-control note and related edge.
+- Routing: wiki-only; no distribution (eval v10.15).
+
+## [2026-12-06] ingest | eval v10.15 — DrCintas/quantum-safe
+
+- `sources/eval-v1015-url-07-drcintas-quantum-safe.md` — **new**. Reviewed from the eval document only; `skimmed`.
+- **What it is.** A Claude Code Agent Skill and plugin that claims to migrate a codebase to post-quantum cryptography. Install path: `/plugin marketplace add DrCintas/quantum-safe`.
+- **Licence.** NOT FOUND. The repository is live, but no SPDX licence file was indexed. Do not assume a permissive licence. Do not install.
+- **Maturity.** Stars, commits and issues NOT FOUND. Cryptographic correctness not checked against NIST ML-KEM / ML-DSA.
+- **Tier.** Context. Harness verdict NONE. Fails the Gate #3 licence check, the maturity check and the bloat check.
+- Updated `concepts/lattice-pqc-hardness-watch.md` — migration-tooling caution and related edge.
+- `[NEEDS VERIFICATION 2026-12-06]` — SPDX licence, commit history, and NIST PQC alignment.
+- Routing: wiki-only; no distribution (eval v10.15).
+
+## [2026-12-06] ingest | eval v10.15 — openai/gpt-oss
+
+- `sources/eval-v1015-url-16-openai-gpt-oss.md` — **new**. Reviewed from the eval document only; `skimmed`.
+- **What it is.** OpenAI's official open-weight reasoning suite plus a reference inference and eval repository. Apache-2.0. gpt-oss-20b: 21B total, 3.6B active, 16 GB VRAM. gpt-oss-120b: 117B total, 5.1B active, one 80 GB H100. Harmony response format; vLLM, Ollama, Triton and Metal backends.
+- **Caveat.** The eval rates the reference server as buggy: 28–30 open issues, including #271 (Triton CPU KV cache), #313 (broken `abcd_grader` regex) and #314 (silent fabricated `call_1234` tool IDs). Load the weights in a mature runtime instead.
+- **Fit.** local-abliterated-lab only. Weak non-English output rules out Projects/atto/ genealogy work. Tier: Context. Harness verdict NONE.
+- Updated `concepts/local-abliterated-llm-pentest-stack.md` — baseline weights section.
+- `[NEEDS VERIFICATION 2026-12-06]` — Harmony response-format compatibility in the chosen GGUF or vLLM runner.
+- Routing: wiki-only; no distribution (eval v10.15).
+
+## [2026-12-06] ingest | StageGate-RSI moved home from the seo wiki
+
+- **Moved.** `arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md` arrived on 2026-12-06 in the seo ingest on an arXiv category match and has no SEO content. Its primary home is here: LLM agents that find vulnerabilities in source code.
+- **What it builds.** Two paired benchmarks with no leakage (PairVuln-Multi 203 commit pairs, PairVuln-Single 1,241 commit pairs, 2,888 snapshots), a split between hypothesis generation and agentic verification, and a seven-slot RSI outer loop with a pre-registered multi-gate statistical defence.
+- **The finding that generalises.** 56.9% of end-to-end post-fix false positives come from a Stage-1 topic shift (53.1% pooled). Forcing the hypothesis to describe the pre-fix state raises post-fix specificity by +32.36 points to 75.48%. Most of the error sits in the step that decides what the problem is, before any code runs.
+- **Why it matters beyond vuln discovery.** Any gated self-improvement loop can be scored end-to-end and look like it works while the effort lands on the wrong stage.
+- The seo page stays as a pointer so inbound links still resolve. Related concepts: `@concepts/llm-vulnerability-discovery.md`, `@concepts/rrsi-regularized-harness-self-improvement.md`, `@concepts/recursive-safety-improvement-pareto.md`.
+- Routing: wiki-only; no distribution.

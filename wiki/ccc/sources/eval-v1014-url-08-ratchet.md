@@ -5,7 +5,9 @@ related:
   - "@cybersecurity-wiki/concepts/contextual-authorization-agent-benchmark.md"
   - concepts/agent-harness-tooling-2026-11.md
   - briefs/workstation-harness-queue.md
-updated: 2026-12-03
+  - sources/eval-v1015-url-02-ratchet.md
+  - concepts/agent-prose-audit-protocol.md
+updated: 2026-12-06
 read_status: read
 maturity: draft
 ---

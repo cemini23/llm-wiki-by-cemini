@@ -25,12 +25,12 @@ and `@<alias>/<path>` resolves to `wiki/<domain>/<path>`.
 | Domain | Alias | Pages | Sources | Entities | Concepts | Sweeps | Catalog |
 |---|---|---|---|---|---|---|---|
 | osint | `osint-wiki` | 4,439 | 2,258 | 1,107 | 802 | 198 | [catalog](osint/index.md) |
-| ccc | `ccc-wiki` | 1,862 | 726 | 329 | 531 | 182 | [catalog](ccc/index.md) |
-| cybersec | `cybersecurity-wiki` | 1,572 | 782 | 198 | 402 | 187 | [catalog](cybersec/index.md) |
-| image-gen | `image-gen-wiki` | 1,393 | 668 | 320 | 207 | 188 | [catalog](image-gen/index.md) |
-| gambling | `gambling-wiki` | 685 | 342 | 58 | 86 | 190 | [catalog](gambling/index.md) |
-| seo | `seo-wiki` | 645 | 277 | 69 | 106 | 190 | [catalog](seo/index.md) |
-| game-dev | `game-dev-wiki` | 506 | 221 | 44 | 59 | 177 | [catalog](game-dev/index.md) |
+| ccc | `ccc-wiki` | 1,875 | 737 | 329 | 532 | 183 | [catalog](ccc/index.md) |
+| cybersec | `cybersecurity-wiki` | 1,578 | 787 | 198 | 402 | 188 | [catalog](cybersec/index.md) |
+| image-gen | `image-gen-wiki` | 1,395 | 670 | 320 | 207 | 188 | [catalog](image-gen/index.md) |
+| gambling | `gambling-wiki` | 686 | 342 | 58 | 86 | 191 | [catalog](gambling/index.md) |
+| seo | `seo-wiki` | 646 | 278 | 69 | 106 | 190 | [catalog](seo/index.md) |
+| game-dev | `game-dev-wiki` | 507 | 222 | 44 | 59 | 177 | [catalog](game-dev/index.md) |
 | 3d-printing | `3d-printing-wiki` | 378 | 129 | 24 | 36 | 186 | [catalog](3d-printing/index.md) |
 
 ## Which domain holds what

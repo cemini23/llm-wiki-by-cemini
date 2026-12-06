@@ -16,9 +16,10 @@ related:
   - sources/travian-strategy-engine-architecture-2026-11-02.md
   - sources/travian-civ-deep-research-report-2026-11-02.md
   - "@osint-wiki/sources/eval-multi-wiki-link-revenue-v10.11-2026-11-03.md"
+  - sources/eval-v1015-url-14-stateright.md
 maturity: draft
 created: 2026-11-02
-updated: 2026-11-03
+updated: 2026-12-06
 ---
 
 ## Raw Concept

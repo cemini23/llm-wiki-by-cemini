@@ -11,6 +11,18 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-06] ingest | eval v10.15 — 19 items, one Integrate, one harness extract
+
+- **Scope.** `Multi-Wiki Repo and Prompt Evaluation.docx`, batch of 2026-12-06: 18 unique URLs plus 1 uploaded screenshot, 19 items. Filed ccc 11, cybersec 4, image-gen 2, game-dev 1, seo 1.
+- **The batch was mostly noise, and that is recorded rather than smoothed.** 5 Pass, 12 Context, 1 Watch, 1 Integrate. Two Passes are GPL (jellyfin 2.0, NewPipe 3.0). One Pass is a safety record: devika was abandoned in September 2025 with unaddressed critical RCE, XSS and path-traversal issues (#707–#709, #711–#717).
+- **The one Integrate is a local deterministic SEO crawler.** `seo-skills/seo-audit-skill` (`@seomator/seo-audit` v8.0.1, MIT) runs 398 rules across 20 categories with CI exit codes, deploy diffing and page-score caps that stop a bad page scoring well. It closes a real gap twice: seo-pulse collects external telemetry but has no local rendered-DOM crawler, and Atlas101 has build-time Zod depth gates but no post-build rendered gate. Rollups written to the configured `brief_dir` paths.
+- **Track B spent 1 of 2 slots** on the @poteto agent-prose audit protocol. It is the only item in the batch that shrinks the harness instead of adding to it: net-negative bloat, because it deletes instructions. Bake-off is two-tier — Tier 1 targets 40% root-instruction byte reduction and 3 hard bans converted to CI or tests; the blinded ablation runs only for bundles over 3 KB, because the full design is 18 runs per repo.
+- **`ratchet` re-evaluated and unchanged at Watch** — 8–9 days old, one contributor, SPDX still unverified. `weavon` added to Watch at 4 days old.
+- **The @poteto argument is already in this wiki as a measurement.** Prose control escalated in 19 of 25 and 6 of 25 cases; a structured preflight escalated 0 of 25. A rule written in a `CLAUDE.md` is exactly the text this protocol deletes.
+- **StageGate-RSI moved home.** It arrived in the seo ingest on an arXiv category match with no SEO content and now lives in cybersec, with the seo page reduced to a pointer so inbound links still resolve. Its useful finding: 56.9% of post-fix false positives come from a Stage-1 topic shift.
+- **Phase-0 has not run on either winner.** Both pages and both rollups say so, tagged `[NEEDS VERIFICATION 2026-12-06]`. Doc-level Integrates fail Phase-0 roughly 40% of the time here.
+- **gate:** `wiki_lint.py` clean — 0 hard errors, 0 orphans, 0 bidirectional gaps, 0 dangling links. Raw docx archived to egress; all 42 new pages repointed to the cold store.
+
 ## [2026-12-06] ingest | 56 sources — a security property nobody was measuring
 
 - **Scope.** 56 files: ccc 15, osint 9, cybersec 7, seo 6, image-gen 6, gambling 5, 3d-printing 5, game-dev 3. No duplicates ingested.

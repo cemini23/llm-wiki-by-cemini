@@ -9,7 +9,7 @@ related:
   - sources/eval-v1014-url-06-parallel-code.md
 maturity: draft
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 ## Target
@@ -209,6 +209,34 @@ cap failed closed, and a 1-byte cap refused to open the store.
 **Repo:** `johannesjo/parallel-code` · MIT · URL 6. A local git-worktree plus inline diff-review runner. **Defer the pilot until after `caveman` and `design.md`** — the cap for this batch is already spent, and this one is the largest of the four.
 
 **Why it is interesting.** It is a human-in-the-loop diff-review pattern, which is exactly what two measurements from 2026-12-03 argue for: **57% of passing agent fixes were not merge-ready**, and **29.5% of attempts never ask the user**. Both point at a review step that a person actually sees. See @concepts/budget-aware-multi-agent-routing.md.
+
+## Batch 2026-12-06 — 1 of 2 slots spent
+
+Eval v10.15 batch of 2026-12-06, 19 items. One Track B admission, two watches.
+
+### 3. Agent-prose audit — HARNESS_EXTRACT (1/2)
+
+**Source:** lauren (@poteto) X post, 3 Dec 2026 · Image 1. Zero-footprint — a protocol, not a tool.
+
+**The protocol, in four steps.** Inventory every `AGENTS.md`, `CLAUDE.md`, `.cursor/rules` file and skill with its byte size. Classify each claim as (a) restates code or types, delete; (b) mechanically enforceable, convert to a lint, type or test and then delete the prose; (c) irreducible judgment call, keep only if concise. Then run a blinded ablation with three replicates per condition on clean commits that differ only in the text under test, and grade blinded diffs with a separate judge. Delete everything that fails a pre-registered prune rule.
+
+**Why it earns a slot.** It is the only item in the batch that reduces the harness instead of adding to it. Bloat delta is **net-negative**: it deletes bytes across all eight active repos. The empirical backing is external and consistent — a Feb 2026 ETH Zurich preprint reports repository-level context files raising inference cost by over 20% on average, with LLM-generated context files reducing task success by about 3% while adding 3.92 steps and 23% cost on a 138-issue Python benchmark.
+
+**This is the measured form of a rule this wiki already states in prose.** That is the argument: a rule written in a `CLAUDE.md` is exactly the kind of text this protocol deletes. See @concepts/declarative-agent-control-plane.md for the measurement that prose control fails — escalation in 19 of 25 and 6 of 25 cases, against 0 of 25 with a structured preflight.
+
+**Bake-off gate, two tiers.** Tier 1 runs now across Priority #1 repos (atto, Atlas101, seo-pulse, collectibles) targeting **at least 40% root-instruction byte reduction** and **at least 3 hard-ban rules converted to real CI or test assertions**. Tier 2, the blinded ablation, runs **only** before adding or retaining any instruction bundle over 3 KB — the full 3×3×2 design is 18 runs per repo and is not worth the token burn on a small repo.
+
+**Nothing installs.** No hook, plugin, skill or router. The deliverable is a byte-inventory table, the deletions, and tests that fail when a hard ban is broken.
+
+### `weavon` — HARNESS_WATCH
+
+**Repo:** `weavon/weavon` · MIT or Apache-2.0 · URL 8. **Blocker:** four days old, single developer. Wait about 60 days for v0.5+ before testing the `weavon-lint` and `weavon-fmt` pre-commit hooks.
+
+**What it is.** A Rust Pandoc replacement with an embedded PDF engine that needs no TeX. That is the interesting part: TeX is the usual reason a PDF step cannot run in a small container. Product-side it is also a Watch for printable study sheets at Atlas101 and dossiers at atto, blocked on unverified embedded-PDF typography quality.
+
+### `ratchet` — HARNESS_WATCH (carried from the 2026-12-03 batch)
+
+**Repo:** `itsthecsguy/ratchet` · URL 2 in this batch, URL 8 in the last. Re-evaluated and unchanged at Watch. Now 8–9 days old, still one contributor, SPDX licence still unverified. The batch recommends shadow mode on 5 planted hard-ban violations before any adoption.
 
 ## Not in this queue
 
