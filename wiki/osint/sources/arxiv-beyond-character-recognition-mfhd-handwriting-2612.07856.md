@@ -17,7 +17,7 @@ maturity: draft
 | Authors | Mehmet Tutar (Ministry of National Education, Ankara), Serdar Çiftçi (Harran University) |
 | Type | arXiv preprint, cs.CV |
 | arXiv | 2612.07856v1, 4 Dec 2026 |
-| Location | `research to be indexed/osint/arxiv-2612.07856-beyond-character-recognition-a-multi-featured-ha.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2612.07856-beyond-character-recognition-a-multi-featured-ha.pdf` |
 | Pages | 19 |
 | Dataset | https://github.com/mtutar/MFHD |
 | Read status | read |

@@ -15,7 +15,7 @@ maturity: draft
 | Title | WuBlockchain Weekly Outlook \| Fed Decision, Dot Plot and CPI Arrive as Broadcom Reports on AI Demand |
 | Author | Wu Blockchain |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-07-wublockchain-weekly-outlook-fed-decision-dot-plo.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-07-wublockchain-weekly-outlook-fed-decision-dot-plo.md` |
 | URL | https://wublock.substack.com/p/wublockchain-weekly-outlook-fed-decision |
 | Published | 2026-12-07 |
 | Coverage | 2026-12-07 to 2026-12-13, as of 2026-12-05 ET |

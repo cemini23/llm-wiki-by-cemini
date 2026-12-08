@@ -18,7 +18,7 @@ related:
 | Authors | Yi-Chia Chen, Simon Frieder (Fields Model Initiative) |
 | arXiv | 2612.07885 [cs.AI] |
 | File | `arxiv-2612.07885-no-silver-bullets-for-top-ranked-arc-agi-2-3-age.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.07885-no-silver-bullets-for-top-ranked-arc-agi-2-3-age.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.07885-no-silver-bullets-for-top-ranked-arc-agi-2-3-age.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 72 |
 | URL | https://arxiv.org/abs/2612.07885 |

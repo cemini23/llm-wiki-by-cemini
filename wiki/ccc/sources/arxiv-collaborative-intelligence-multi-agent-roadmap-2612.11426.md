@@ -18,7 +18,7 @@ related:
 | Authors | Yuanyu Fu, Ruicheng Ma et al. (Jilin University and co-authors) |
 | arXiv | 2612.11426 [cs.AI] |
 | File | `arxiv-2612.11426-towards-collaborative-intelligence-a-roadmap-of.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.11426-towards-collaborative-intelligence-a-roadmap-of.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.11426-towards-collaborative-intelligence-a-roadmap-of.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 62 |
 | URL | https://arxiv.org/abs/2612.11426 |

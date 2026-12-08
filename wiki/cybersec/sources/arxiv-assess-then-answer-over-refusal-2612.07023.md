@@ -19,7 +19,7 @@ maturity: draft
 | Authors | Maxim Iziumov, Rinat Mullakhmetov, Valentin Malykh, Ivan Titov (Innopolis, MWS AI, Edinburgh) |
 | arXiv | 2612.07023v1 [cs.AI] |
 | Posted | 2026-12-04 |
-| Location | `research to be indexed/cybersec/arxiv-2612.07023-assess-then-answer-limiting-over-refusal-in-mult.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.07023-assess-then-answer-limiting-over-refusal-in-mult.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 20 |
 

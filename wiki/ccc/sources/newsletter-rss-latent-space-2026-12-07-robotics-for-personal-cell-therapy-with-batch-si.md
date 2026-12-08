@@ -16,7 +16,7 @@ related:
 | Author | Latent Space (interview with Fred Parietti, cofounder and CEO, Multiply Labs) |
 | Type | Podcast episode notes |
 | File | `newsletter-rss-latent-space-2026-12-07-robotics-for-personal-cell-therapy-with-batch-si.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-07-robotics-for-personal-cell-therapy-with-batch-si.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-07-robotics-for-personal-cell-therapy-with-batch-si.md` |
 | Retrieved | 2026-12-08 |
 | Published | 2026-12-07T22:44:03Z |
 | URL | https://latent.space/p/multiply/ |

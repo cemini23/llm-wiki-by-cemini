@@ -17,7 +17,7 @@ related:
 | Authors | Renrui Zhang, Siyin Wang et al. (CAS Institute of Automation; Tsinghua University; Wuhan University; Hithink) |
 | arXiv | 2612.11226 [cs.AI] |
 | File | `arxiv-2612.11226-ellsa-bench-towards-omnimodal-benchmarking-of-cl.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.11226-ellsa-bench-towards-omnimodal-benchmarking-of-cl.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.11226-ellsa-bench-towards-omnimodal-benchmarking-of-cl.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 34 |
 | URL | https://arxiv.org/abs/2612.11226 |

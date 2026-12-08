@@ -16,7 +16,7 @@ maturity: draft
 | Author | Wu Blockchain |
 | Type | Substack, RSS |
 | Data source | RootData |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-08-wublockchain-november-vc-monthly-report-deal-cou.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-08-wublockchain-november-vc-monthly-report-deal-cou.md` |
 | URL | https://wublock.substack.com/p/wublockchain-november-vc-monthly |
 | Published | 2026-12-08 |
 | Read status | read |

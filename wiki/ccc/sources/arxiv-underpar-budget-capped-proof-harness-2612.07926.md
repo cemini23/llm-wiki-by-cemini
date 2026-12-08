@@ -19,7 +19,7 @@ related:
 | arXiv | 2612.07926 [cs.AI] |
 | Venue | NeurIPS 2026 Workshop on AI for Verifiable Coding; Lean Refactor Arena, closed-source track |
 | File | `arxiv-2612.07926-underpar-a-budget-capped-llm-agent-harness-for-l.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.07926-underpar-a-budget-capped-llm-agent-harness-for-l.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.07926-underpar-a-budget-capped-llm-agent-harness-for-l.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 15 |
 | URL | https://arxiv.org/abs/2612.07926 |

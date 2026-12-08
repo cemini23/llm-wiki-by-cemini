@@ -15,7 +15,7 @@ maturity: draft
 | Title | Podcasts are for amateurs |
 | Author | Joachim Klement (Klement on Investing) |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-klement-2026-12-08-podcasts-are-for-amateurs.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-12-08-podcasts-are-for-amateurs.md` |
 | URL | https://klementoninvesting.substack.com/p/podcasts-are-for-amateurs |
 | Published | 2026-12-08 |
 | Underlying study | Wecks and Laudi (2026) |

@@ -17,7 +17,7 @@ related:
 | Authors | Michelle Li, Milan Ganai, Marco Pavone (Stanford University; NVIDIA) |
 | arXiv | 2612.10961 [cs.LG] |
 | File | `arxiv-2612.10961-guava-guiding-adaptation-to-virtually-any-modali.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.10961-guava-guiding-adaptation-to-virtually-any-modali.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.10961-guava-guiding-adaptation-to-virtually-any-modali.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 27 |
 | URL | https://arxiv.org/abs/2612.10961 |

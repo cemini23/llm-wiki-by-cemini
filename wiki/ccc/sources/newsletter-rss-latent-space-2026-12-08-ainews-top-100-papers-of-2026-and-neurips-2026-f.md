@@ -20,7 +20,7 @@ related:
 | Author | Latent Space (AINews daily digest; picks from Rehaan Ahmad, Lino Le Van, Daniel Kim, Vibhu Sapra) |
 | Type | Newsletter / daily digest |
 | File | `newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md` |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md` |
 | Retrieved | 2026-12-08 |
 | Published | 2026-12-08T04:26:52Z |
 | URL | https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/ |

@@ -18,7 +18,7 @@ maturity: draft
 | Authors | Phillip Howard, Xin Su, Sungduk Yu (Thoughtworks) |
 | arXiv | 2612.11496v1 [cs.CV] |
 | Posted | 2026-12-07 |
-| Location | `research to be indexed/cybersec/arxiv-2612.11496-culture-dependent-refusal-disparities-in-large-v.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.11496-culture-dependent-refusal-disparities-in-large-v.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 32 |
 

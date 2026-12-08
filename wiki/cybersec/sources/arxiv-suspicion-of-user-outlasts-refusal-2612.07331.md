@@ -21,7 +21,7 @@ maturity: draft
 | Authors | Keuntae Kim, Yong Suk Choi (Hanyang University) |
 | arXiv | 2612.07331v1 |
 | Posted | 2026-12-04 |
-| Location | `research to be indexed/cybersec/arxiv-2612.07331-suspicion-of-the-user-outlasts-a-refused-jailbre.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.07331-suspicion-of-the-user-outlasts-a-refused-jailbre.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 20 |
 

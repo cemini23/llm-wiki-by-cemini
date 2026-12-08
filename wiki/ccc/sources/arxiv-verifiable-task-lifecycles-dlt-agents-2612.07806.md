@@ -18,7 +18,7 @@ related:
 | Authors | Felix Härer (Center for Digital Trust FHNW, University of Applied Sciences and Arts Northwestern Switzerland) |
 | arXiv | 2612.07806 [cs.AI] |
 | File | `arxiv-2612.07806-verifiable-task-lifecycles-for-autonomous-econom.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.07806-verifiable-task-lifecycles-for-autonomous-econom.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.07806-verifiable-task-lifecycles-for-autonomous-econom.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 8 |
 | URL | https://arxiv.org/abs/2612.07806 |

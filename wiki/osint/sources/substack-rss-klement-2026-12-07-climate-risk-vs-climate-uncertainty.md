@@ -15,7 +15,7 @@ maturity: draft
 | Title | Climate risk vs climate uncertainty |
 | Author | Joachim Klement (Klement on Investing) |
 | Type | Substack, RSS |
-| Location | `research to be indexed/substack-rss-klement-2026-12-07-climate-risk-vs-climate-uncertainty.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-12-07-climate-risk-vs-climate-uncertainty.md` |
 | URL | https://klementoninvesting.substack.com/p/climate-risk-vs-climate-uncertainty |
 | Published | 2026-12-07 |
 | Underlying study | Mongelli and Morana (2026) |

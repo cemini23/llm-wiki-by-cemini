@@ -19,7 +19,7 @@ maturity: draft
 | Authors | Hen Davidov, Bat-Sheva Einbinder, Yarin Gal, Yaniv Romano, Yee Whye Teh, Patrick Rebeschini (Oxford, Technion) |
 | arXiv | 2612.11172v1 [cs.LG] |
 | Posted | 2026-12-07 |
-| Location | `research to be indexed/cybersec/arxiv-2612.11172-q-filtered-decoding-tuning-llms-while-retaining.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.11172-q-filtered-decoding-tuning-llms-while-retaining.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 58 |
 

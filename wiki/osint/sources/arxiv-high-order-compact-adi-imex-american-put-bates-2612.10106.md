@@ -16,7 +16,7 @@ maturity: draft
 | Authors | Neda Bagheri Renani, Daniel Ševčovič (Comenius University, Bratislava) |
 | Type | arXiv preprint, q-fin.PR (numerical analysis) |
 | arXiv | 2612.10106v1, 6 Dec 2026 |
-| Location | `research to be indexed/osint/arxiv-2612.10106-a-high-order-compact-adi-imex-penalty-method-for.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2612.10106-a-high-order-compact-adi-imex-penalty-method-for.pdf` |
 | Pages | 22 |
 | Read status | read |
 

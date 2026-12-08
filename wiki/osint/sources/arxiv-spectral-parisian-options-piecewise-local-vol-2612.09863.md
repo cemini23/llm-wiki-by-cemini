@@ -16,7 +16,7 @@ maturity: draft
 | Author | Andrey Itkin (FRE Department, Tandon School of Engineering, NYU) |
 | Type | arXiv preprint, q-fin.PR |
 | arXiv | 2612.09863v1, 6 Dec 2026 |
-| Location | `research to be indexed/osint/arxiv-2612.09863-spectral-pricing-of-parisian-options-under-piece.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2612.09863-spectral-pricing-of-parisian-options-under-piece.pdf` |
 | Pages | 54 |
 | Read status | read |
 

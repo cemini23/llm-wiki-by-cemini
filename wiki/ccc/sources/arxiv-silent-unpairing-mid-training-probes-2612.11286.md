@@ -17,7 +17,7 @@ related:
 | Authors | Mingyu Du, Lu Han, Zhaoqi He, Jingyao Zhang, Junming Huang, Yun Li, Zerun Niu, Nguyen H. Tran, Ken-Tye Yong (UNSW; Sydney; UCL) |
 | arXiv | 2612.11286 [cs.LG] |
 | File | `arxiv-2612.11286-silent-unpairing-how-mid-training-probes-break-s.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.11286-silent-unpairing-how-mid-training-probes-break-s.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.11286-silent-unpairing-how-mid-training-probes-break-s.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 45 |
 | URL | https://arxiv.org/abs/2612.11286 |

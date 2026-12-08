@@ -16,7 +16,7 @@ maturity: draft
 | Authors | Cláudia Nunes, Pedro Teigão (CEMAT, Instituto Superior Técnico, Lisbon) |
 | Type | arXiv preprint, q-fin.MF |
 | arXiv | 2612.09638v1, 6 Dec 2026 |
-| Location | `research to be indexed/osint/arxiv-2612.09638-option-pricing-and-market-calibration-of-merton.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2612.09638-option-pricing-and-market-calibration-of-merton.pdf` |
 | Pages | 33 |
 | Read status | read |
 

@@ -18,7 +18,7 @@ maturity: draft
 | Authors | Hongyi Li, Chu Wang, Yang Yang, Chengxuan Zhou, Yufei Wang, Xinrui Yang, Jiawei Ye, Jie Wu (Fudan; China UnionPay) |
 | arXiv | 2612.07106v1 [cs.CR] |
 | Posted | 2026-12-04 |
-| Location | `research to be indexed/cybersec/arxiv-2612.07106-shiftshield-detecting-jailbreak-attacks-against.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.07106-shiftshield-detecting-jailbreak-attacks-against.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 15 |
 

@@ -21,7 +21,7 @@ maturity: draft
 | Authors | Amos Groß, Daniele Lunghi, Jordan Samhi, Jacques Klein, Tegawendé F. Bissyandé (University of Luxembourg, SnT) |
 | arXiv | 2612.11264v1 |
 | Posted | 2026-12-07 |
-| Location | `research to be indexed/cybersec/arxiv-2612.11264-unguided-automatic-jailbreaking.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.11264-unguided-automatic-jailbreaking.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 22 |
 

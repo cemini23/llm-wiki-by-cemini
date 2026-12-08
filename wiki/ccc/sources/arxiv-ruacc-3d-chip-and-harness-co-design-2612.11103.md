@@ -18,7 +18,7 @@ related:
 | Authors | Dongzhan Zhou, Xinchi Zhou, Ming Yang, Gang Wu, Wanli Ouyang, Weinan Zhang (Shanghai AI Laboratory; LibSemi AI; SJTU; CUHK) |
 | arXiv | 2612.11103 [cs.RO] |
 | File | `arxiv-2612.11103-ruacc-3d-toward-practical-robot-use-agents-via-c.pdf` |
-| Location | `research to be indexed/ccc/arxiv-2612.11103-ruacc-3d-toward-practical-robot-use-agents-via-c.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.11103-ruacc-3d-toward-practical-robot-use-agents-via-c.pdf` |
 | Retrieved | 2026-12-08 |
 | Pages | 35 |
 | URL | https://arxiv.org/abs/2612.11103 |
