@@ -9,7 +9,8 @@ related:
   - concepts/model-vs-harness-performance-variance.md
   - concepts/harness-adapter-frozen-policy-specialization.md
   - sources/eval-gh-v1015-url-19-freehand.md
-updated: 2026-12-06
+  - sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md
+updated: 2026-12-08
 maturity: draft
 ---
 

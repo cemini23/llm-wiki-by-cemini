@@ -1,7 +1,7 @@
 ---
 title: Wiki Index
 type: index
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # Wiki Index
@@ -623,3 +623,28 @@ Two of the six have a real search link. Four are out of scope. Every page says w
 | Page | Type | Note |
 |------|------|------|
 | [sources/eval-gh-v1015-url-18-openaeo.md](sources/eval-gh-v1015-url-18-openaeo.md) | source | **Extract.** MIT (claimed, Phase-0 not run). Zero-dependency Python 3 stdlib AEO/GEO audit framework. Extract `site_check.py` crawlability checks and the AEO JSON scoring schema into a read-only weekly seo-pulse SQLite collector with human-gated Markdown tickets. Strip the Jam SaaS upsell, paste pack, and plugin wrapper. |
+
+## Ingest 2026-12-08 — six-paper arXiv inbox drain
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/arxiv-archaeo-ner-greek-2612.07830.md](sources/arxiv-archaeo-ner-greek-2612.07830.md) | source | Adjacent: catalogue metadata. First NER dataset for Modern Greek archaeological texts; 1,464 sentences, 5,126 entities, 8 categories, 0.89 agreement. Supervised span models 0.75–0.78 micro-F1 beat eight prompted LLMs (≤0.66). |
+| [sources/arxiv-refining-noisy-textual-modifiers-cir-2612.11049.md](sources/arxiv-refining-noisy-textual-modifiers-cir-2612.11049.md) | source | Adjacent: image query text. MLLM-rewritten modifiers beat template text on EUFCC-CIR; typing corruptions have small effect. Gallery retrieval, no web surface. |
+| [concepts/glam-collection-metadata-and-search.md](concepts/glam-collection-metadata-and-search.md) | concept | Two text layers decide collection findability: extraction and query text. States the shared mechanism with SEO and the three limits. `[TENTATIVE]` |
+| [sources/arxiv-agenteos-bench-satellite-scheduling-2612.07180.md](sources/arxiv-agenteos-bench-satellite-scheduling-2612.07180.md) | source | No SEO link. Multi-satellite Earth observation scheduling benchmark; agent writes solvers from evaluator feedback. Record only. |
+| [sources/arxiv-evolutionary-in-context-learning-classification-2612.07400.md](sources/arxiv-evolutionary-in-context-learning-classification-2612.07400.md) | source | No SEO link. Evolutionary prompt-plus-demonstration search for tabular classification; competitive in some settings, worse in others. Record only. |
+| [sources/arxiv-structural-fitness-oisa-lhd-2612.11134.md](sources/arxiv-structural-fitness-oisa-lhd-2612.11134.md) | source | No SEO link. Untuned parameters invert heuristic rankings; OISA keeps a coreset to cut evaluation cost 45.6%. General comparison-design lesson only. |
+| [sources/arxiv-latent-depth-recursion-mllm-2612.11435.md](sources/arxiv-latent-depth-recursion-mllm-2612.11435.md) | source | No SEO link. Post-training spends the layer-recursion budget; oracle gain +23.5 to +60.2 points, no fixed route above +2.7. Model internals only. |
+
+## Link Evaluation 2026-12-08 — Multi-Wiki 20-URL Dual-Track (SEO items)
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/eval-2026-12-08-url-01-agentic-seo-skills.md](sources/eval-2026-12-08-url-01-agentic-seo-skills.md) | source | **Pass.** Evaluation could not reach it. Correction: repository exists, MIT, 1 star, created 2026-12-08, **0 KB**. Pass stands because it is empty. |
+| [sources/eval-2026-12-08-url-02-mcp-geo.md](sources/eval-2026-12-08-url-02-mcp-geo.md) | source | **Extract.** MIT, 59 stars, TypeScript MCP server, two dependencies. Phase-0: needs six provider API keys, so every refresh costs money. Strip `.claude-plugin` and `.cursor-plugin`. |
+| [sources/eval-2026-12-08-url-03-citable.md](sources/eval-2026-12-08-url-03-citable.md) | source | **Pass.** Correction: repository exists, MIT, 1 star, created 2026-12-08, **0 KB**. Pass stands because it is empty. |
+| [sources/eval-2026-12-08-url-04-vantage.md](sources/eval-2026-12-08-url-04-vantage.md) | source | **Pass, corrected.** Real project: 10.3 MB Python, 3 stars, NOASSERTION licence. Pass now rests on the unread licence and unread purpose, not inaccessibility. |
+| [sources/eval-2026-12-08-url-05-crawlwise-dev.md](sources/eval-2026-12-08-url-05-crawlwise-dev.md) | source | **Context.** AI-crawler and JS-rendering audit checklist. The repository is still unverified; the service is verified. |
+| [sources/eval-2026-12-08-url-06-ai-visibility-audit-geo.md](sources/eval-2026-12-08-url-06-ai-visibility-audit-geo.md) | source | **Pass, contested.** Real project: MIT, pure Python stdlib, 18-crawler log parser, upfront API cost ceiling. Better stack and cost fit than the batch Extract. |
+| [sources/eval-2026-12-08-url-07-sagbot.md](sources/eval-2026-12-08-url-07-sagbot.md) | source | **Pass.** No licence at all, which defaults to all rights reserved. 0 stars. The 45/100 trust score is a third-party claim. |
+| [sources/eval-2026-12-08-url-13-distribb-io.md](sources/eval-2026-12-08-url-13-distribb-io.md) | source | **Pass, hard ban.** Proprietary SaaS with AI article publishing and a backlink exchange. Conflicts with the FlavorOrigins ad-free rule and the seo-pulse no-mutation rule. |

@@ -13,7 +13,8 @@ related:
   - sources/arxiv-delta-vega-hedging-deep-rl-2611.32790.md
   - concepts/variance-option-short-maturity-asymptotics.md
   - sources/arxiv-large-deviations-integrated-exponentials-volterra-2611.34567.md
-updated: 2026-11-26
+  - concepts/merton-garman-path-integral-pricing.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept

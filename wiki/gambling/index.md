@@ -600,3 +600,15 @@ Five operator files for NFL Week 13 (6 December 2026). Two stacks stay separate:
 | [operator-parlays-slate-2026-12-06](sources/operator-parlays-slate-2026-12-06.md) | skimmed | CeminiParlays Week 13 packet; 11 games, weather rule, QB tiers, scheme card, Q4 RB checkdown |
 | [operator-week12-recap-2026-12-06](sources/operator-week12-recap-2026-12-06.md) | read | 150-lineup FD recap, contest 137125; median 108.83, max 163.54; cash set UNKNOWN; 9 tool gaps |
 | [operator-paper-tickets-2026-12-06](sources/operator-paper-tickets-2026-12-06.md) | unread-stub | Apple Numbers binary; preview.jpg shows a table, cells not legible; export to CSV needed |
+
+## Ingest 2026-12-08 — Prediction-market regulation wave (Event Horizon) + one off-topic paper
+
+| Page | Read | Summary |
+|------|------|---------|
+| [substack-event-horizon-ep44-nevada-gcb-dreitzer-2026-12-07](sources/substack-event-horizon-ep44-nevada-gcb-dreitzer-2026-12-07.md) | read | CFTC final rule (Reg 40.11 + Appendix F, enumerated activities); proposed retail rule; Utah TRO denied; volume panel. Kalshi 7-day 29.1B USD |
+| [substack-event-horizon-kalshi-scotus-brief-2026-12-08](sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md) | read | Circuit split (3rd vs 6th/9th); Kalshi asks SCOTUS to deny + GVR; Nevada asks SCOTUS to grant Crypto.com cert; no ruling. Spain fine EUR 5m |
+| [arxiv-2612-08681-llm-routing-auctions-specialists-generalists](sources/arxiv-2612-08681-llm-routing-auctions-specialists-generalists.md) | skimmed | **Off-topic shelf.** LLM provider pricing as first-price reverse auction; fictitious-play certified equilibria. No Kalshi/Polymarket link |
+
+Concept:
+
+- [pm-federal-state-jurisdiction-2026-12](concepts/pm-federal-state-jurisdiction-2026-12.md) — Who regulates sports event contracts: CEA or state gambling law. Unresolved on 2026-12-08. Records the circuit split, the CFTC final rule, and the pending SCOTUS petitions. No outcome stated. — `concept, prediction-markets, regulation, cftc, preemption, circuit-split`

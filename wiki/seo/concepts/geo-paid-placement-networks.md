@@ -2,6 +2,7 @@
 title: "GEO paid-placement networks — the supply side of generative-engine ranking"
 type: concept
 related:
+  - sources/eval-2026-12-08-url-13-distribb-io.md
   - sources/arxiv-geohunter-mapping-geo-network-wild-2611.26564.md
   - sources/arxiv-security-deep-research-agents-attack-surface-2611.20045.md
   - concepts/generative-engine-optimization.md
@@ -9,7 +10,7 @@ related:
   - concepts/ai-citation-sourcing-geo.md
   - concepts/evidence-ecosystem-geo.md
   - concepts/citation-building.md
-updated: 2026-11-22
+updated: 2026-12-08
 maturity: draft
 ---
 

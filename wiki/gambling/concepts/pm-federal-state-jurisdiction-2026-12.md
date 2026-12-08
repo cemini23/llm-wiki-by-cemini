@@ -1,0 +1,48 @@
+---
+title: Prediction-market federal vs state jurisdiction (December 2026)
+type: concept
+tags: [concept, prediction-markets, regulation, cftc, preemption, circuit-split]
+keywords: [CEA, preemption, circuit split, Third Circuit, Sixth Circuit, Ninth Circuit, GVR, certiorari, enumerated activities, NRS 463]
+related:
+  - entities/platforms/kalshi.md
+  - entities/platforms/polymarket.md
+  - sources/substack-event-horizon-ep44-nevada-gcb-dreitzer-2026-12-07.md
+  - sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md
+maturity: draft
+created: 2026-12-08
+updated: 2026-12-08
+---
+
+## Raw Concept
+
+The question this page answers: **who regulates sports event contracts — the federal government under the CEA, or the states under their gambling laws?** As of 2026-12-08 the question is **unresolved**. This page records the posture, not an outcome. It synthesizes two Event Horizon issues (2026-12-07 and 2026-12-08).
+
+## Narrative
+
+**The core dispute.** Kalshi and other exchanges say event contracts are **commodity derivatives (swaps)** under the Commodity Exchange Act (CEA), so the CFTC has exclusive jurisdiction. States say sports event contracts are **wagering** under state gaming law, so the exchange must hold a state license. Examples: Nevada cites NRS 463.0193 and 463.01962. Utah cites its constitutional ban on gambling.
+
+**Circuit split.** The **Third Circuit** held that federal jurisdiction is exclusive (Kalshi won against New Jersey). The **Sixth and Ninth Circuits** allowed states to interfere (Kalshi lost there).
+
+**CFTC final rule.** The CFTC amended **Regulation 40.11** and added **Appendix F** to Part 40. The rule sets a framework to decide whether a contract involves an **enumerated activity** — terrorism, assassination, war, **gaming**, or unlawful conduct — and whether it is contrary to the public interest. A contract that fails may not be listed or cleared. The rule does **not** decide preemption: lawyers say it does "a little, but less than the headlines suggest," and the Supreme Court must answer the preemption question.
+
+**CFTC proposed rule.** A separate Notice of Proposed Rulemaking covers retail protections: marketing limits for exchanges, incentive-program standards, and clearing-member protections. It is a proposal with open comment, not law.
+
+**Supreme Court posture (pending).** New Jersey petitioned SCOTUS to review the Third Circuit ruling. Kalshi asked SCOTUS to **deny** that petition and to **GVR** the Sixth and Ninth Circuit petitions, so the new CFTC rules can play out first; Kalshi calls the question **not ripe**. Nevada asked SCOTUS to **grant** certiorari in the Crypto.com / NADEX case, even though Nevada won in the Ninth Circuit. 34 state attorneys general and DC support Nevada's request. **No SCOTUS ruling exists on 2026-12-08.** `[NEEDS VERIFICATION 2026-12-08]`
+
+**What a ruling would settle, and what it would not.** Kalshi suggests SCOTUS could decide **preemption** alone and leave the **"swap" classification** for later. So even a grant would not close every question.
+
+**State-level actions in the same window.** Utah: a federal judge denied a CFTC request for a TRO against state enforcement. California: the state sued Kalshi; Underdog/OG.com sued California. New York: cases with possible large penalties; NYC Council proposed disclosure and health-study bills. Ohio: Webull to exit sports event contracts on 16 December. Abroad: Spain fined Kalshi EUR 5m and barred it for four years.
+
+**Legislative watch.** An FY2027 Intelligence Authorization Act provision would add a federal definition of "prediction markets" that names "swaps" on sports and elections.
+
+## Snippets
+
+> "Whether that contract is contrary to the public interest … may not be listed for trading or accepted for clearing." [Source: @sources/substack-event-horizon-ep44-nevada-gcb-dreitzer-2026-12-07.md]
+
+> "The question is not yet ripe for this Court's review." [Source: @sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md, quoting Kalshi's brief]
+
+## Dead Ends
+
+- Reading any single circuit ruling as national law. The circuits disagree, and only SCOTUS or Congress can settle it.
+- Assuming the CFTC final rule ends the litigation. Lawyers say it does not touch preemption.
+- Treating a GVR request as a decision. It is a procedural ask.

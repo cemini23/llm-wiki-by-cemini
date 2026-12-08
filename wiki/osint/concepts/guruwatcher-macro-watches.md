@@ -4,6 +4,8 @@ type: concept
 tags: [concept, guruwatcher, macro, watches, k233]
 keywords: [guruwatcher, price-watches, inflation-swaps, factor-rotation, alert-only]
 related:
+  - concepts/climate-risk-and-uncertainty-pricing.md
+  - sources/substack-rss-wublock-2026-12-07-wublockchain-weekly-outlook-fed-decision-dot-plo.md
   - concepts/k264-newsletter-macro-wave.md
   - concepts/k264-xsp-atm-wave.md
   - sources/atm-file-day-drops-1b-2026-09-18.md

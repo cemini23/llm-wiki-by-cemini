@@ -14,9 +14,11 @@ related:
   - concepts/etclovg-harness-layers.md
   - entities/tools/claude-mem.md
   - entities/mcp-servers/stash.md
+  - concepts/modality-onboarding-harness.md
+  - sources/arxiv-beyond-brute-force-automl-forecasting-2612.07372.md
 maturity: draft
 created: 2026-06-08
-updated: 2026-06-08
+updated: 2026-12-08
 ---
 
 ## Relations
@@ -63,6 +65,10 @@ arXiv **2606.05404** (TimeClaw, UIUC): generalist LLM agents fail on **contextua
 **Finance benchmarks** (TSAIA, CiK finance slices) → **osint-wiki** (page not yet written).
 
 **Name collision:** arXiv **2605.10038** is a different "TimeClaw" (exploratory execution learning) — do not merge pages.
+
+### Generalisation to any modality (2026-12-08)
+
+The datatype misalignment here is one case of a wider pattern. GUAVA tests five unseen modalities and reaches the same first rule: fix the representation before you tune the method. It also puts an agentic harness in the same comparison table as LoRA and KV-prefix tuning, and finds harnesses competitive for low-data adaptation without weight updates. See `@concepts/modality-onboarding-harness.md`.
 
 ## Snippets
 

@@ -4,6 +4,9 @@ type: concept
 tags: [concept, memory, openclaw, hermes, mem0, k72]
 keywords: [mem0ai, openclaw, hermes-agent, claude-mem, memory-comparison]
 related:
+  - sources/eval-2026-12-08-url-10-siyuan.md
+  - sources/eval-2026-12-08-url-11-logseq.md
+  - sources/eval-2026-12-08-url-12-khoj.md
   - sources/arxiv-memfolder-structure-guided-memory-folding-2611.26427.md
   - concepts/structured-memory-folding.md
   - entities/tools/claude-mem.md
@@ -43,7 +46,7 @@ related:
   - concepts/repeated-correction-mining.md
 maturity: draft
 created: 2026-05-27
-updated: 2026-07-02
+updated: 2026-12-08
 cross-wiki-source: "@osint-wiki/sources/trading-posts-compilation-25-2026-05-27.md"
 ---
 

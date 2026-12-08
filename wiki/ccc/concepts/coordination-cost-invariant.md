@@ -8,7 +8,8 @@ related:
   - concepts/agent-completion-verification-gates.md
   - concepts/progressive-autonomy-incident-resolution.md
   - concepts/ai-systems-engineering-four-bounds.md
-updated: 2026-12-06
+  - sources/arxiv-collaborative-intelligence-multi-agent-roadmap-2612.11426.md
+updated: 2026-12-08
 maturity: draft
 ---
 

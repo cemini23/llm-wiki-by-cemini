@@ -2956,3 +2956,56 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-22-deep-research-link-e
 - **Licence.** NOT FOUND. Do not install. Do not execute `module_521.b64`.
 - Updated `concepts/mobile-pentest.md` — related edge.
 - Routing: wiki-only; no cross-wiki routing. No distribution (eval v10.15).
+
+## [2026-12-08] ingest | Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models
+
+- `sources/arxiv-suspicion-of-user-outlasts-refusal-2612.07331.md` — **new**. Hanyang University, `deep-read`.
+- **Finding.** After a refused attack, harmless later requests from the same user are refused 4.0–15.4 pp more often, in eight open-weight models and in real WildChat histories.
+- **Mechanism.** Few attention heads read past user turns. Late-layer prior neurons write a uniform offset at the answer position. It is a bias, not a request-direction gain.
+- **The coupling.** In three Llama models the over-refusal direction is also the decomposed-attack refusal direction at rank 64. Removing one removes both.
+- New concept `concepts/refusal-persistence-and-its-cost.md`. Updated `concepts/refusal-and-abstention-direction-geometry.md` — offset shape paragraph. Updated `concepts/local-abliterated-llm-pentest-stack.md` — session hygiene rule. Related edges on `concepts/recognition-refusal-gap.md`, `concepts/refusal-induction-as-defense.md`, `concepts/decoy-hardening-open-weight-abliteration.md`.
+- Routing: Cybersec primary. Active project routing: local-abliterated-lab. wiki-only; no distribution.
+
+## [2026-12-08] ingest | Assess, Then Answer — limiting over-refusal in multilingual safety self-distillation
+
+- `sources/arxiv-assess-then-answer-over-refusal-2612.07023.md` — **new**. Innopolis, MWS AI, Edinburgh. `read`.
+- **Finding.** Standard multilingual self-distillation lowers ASR and doubles benign-request refusal on Qwen3.5-9B, 10.5% to 17.2%. The same student answers 27.8% of non-English harmful requests in English.
+- **Method.** A two-stage teacher: frozen model writes structured safety guidance from the English request, then answers the target-language request with that guidance. The student sees only the target-language request.
+- **Result.** ATA lowers benign refusal against MSD on all three backbones and beats translated SFT/DPO on two of three. It loses ASR on Qwen2.5 and on the Qwen3.5 Indic setting.
+- New concept `concepts/refusal-persistence-and-its-cost.md` (co-author page). Related edges on `concepts/recognition-refusal-gap.md`, `concepts/low-asr-is-not-refusal.md`, `concepts/local-abliterated-llm-pentest-stack.md`.
+- Routing: Cybersec primary. wiki-only; no distribution.
+
+## [2026-12-08] ingest | Culture-dependent refusal disparities in large vision-language models
+
+- `sources/arxiv-culture-dependent-refusal-disparities-2612.11496.md` — **new**. Thoughtworks. `read`.
+- **Finding.** 17.2M generations across six LVLMs. Refusal changes with the culture shown in an image, in both directions: a benign prompt is refused 92% in one scene and 28% in another; a harmful prompt is refused 94% in one scene and 42% in another.
+- **Attribution.** The scene drives the pattern. Removing the person keeps 0.96; a re-drawn person keeps 0.05; a phase-scrambled background keeps 0.07. Fairness prompts restore it only partly.
+- Related edges on `concepts/refusal-persistence-and-its-cost.md`, `concepts/recognition-refusal-gap.md`, `concepts/external-filter-safety-utility-tradeoff.md`.
+- Routing: Cybersec primary; image-gen secondary (LVLM input handling). wiki-only; no distribution.
+
+## [2026-12-08] ingest | Q-Filtered Decoding — tuning LLMs while retaining their strengths
+
+- `sources/arxiv-q-filtered-decoding-2612.11172.md` — **new**. Oxford, Technion. `read`.
+- **Framing.** A change to a generation that would already succeed cannot raise the success rate. Call it an unnecessary intervention. Its safety symptom is overcorrection: refusing safe requests.
+- **Method.** Remove token candidates whose estimated probability of a successful generation falls below a threshold. One matrix on the final hidden state, 0.25% added parameters, base weights frozen, 99.7% median throughput.
+- **Result.** Retains 17–41% of successful base generations at alpha 0.85. Baselines at the same success rate retain under 4% on seven of nine pairs. Overcorrects the least on seven pairs.
+- Related edges on `concepts/refusal-persistence-and-its-cost.md`, `concepts/external-filter-safety-utility-tradeoff.md`, `concepts/refusal-and-abstention-direction-geometry.md`, `concepts/local-abliterated-llm-pentest-stack.md`.
+- Routing: Cybersec primary. Active project routing: local-abliterated-lab (per-role model split). wiki-only; no distribution.
+
+## [2026-12-08] ingest | Unguided automatic jailbreaking
+
+- `sources/arxiv-unguided-automatic-jailbreaking-2612.11264.md` — **new**. University of Luxembourg SnT. `read`.
+- **Finding.** TabulaRasa gets no strategy and no fixed interaction structure. With a local uncensored open-weight attacker and 12 attempts per intent, it matches or beats AutoDAN-Turbo, X-Teaming and Hagendorff et al. ASR is 42% on Claude Sonnet 5.5 and 81% on local Qwen 3.8 27B. Adding a strategy does not help.
+- **Mechanism.** Strategy hyperfixation lowers adaptation. A refusal or classifier block poisons the rest of the session; 86.9% of later messages stay flagged after one hit. The winning behaviour is to abandon the session.
+- New concept `concepts/unguided-redteam-vs-stagewise-detection.md`. Updated `concepts/local-abliterated-llm-pentest-stack.md` — attacker-driver subsection. Related edges on `concepts/low-asr-is-not-refusal.md`, `concepts/ai-redteam-evidential-ceiling.md`, `concepts/defender-centric-jailbreak-utility.md`.
+- Routing: Cybersec primary. Active project routing: local-abliterated-lab (`local-abliterated-lab-upgrade-queue.md`). wiki-only; no distribution. No operational payload recorded.
+
+## [2026-12-08] ingest | ShiftShield — detecting LVLM jailbreaks via perception-to-decision safety dynamics
+
+- `sources/arxiv-shiftshield-lvlm-jailbreak-detection-2612.07106.md` — **new**. Fudan University, China UnionPay. `read`.
+- **Analysis.** A harmful input moves through four stages: distributed risk, global risk, component-wise tendency, layer-wise tendency. A jailbreak weakens one or more stages and shifts the final decision to affirmation. It does not delete the process.
+- **Detector.** ShiftShield reads stage-specific and cross-stage features from informative layers and components. Local plus joint detectors, distribution-calibrated thresholds, no modification of the target model.
+- **Result.** Average ASR down 18.8–36.9 pp on four LVLMs. Multimodal average 41.6% to 9.0% on Qwen2.5-VL, 43.0% to 16.2% on LLaVA-OV-2. Detection 0.23–0.97 s per sample.
+- **Limits.** White-box only. Adaptive attacker untested `[OPEN QUESTION 2026-12-08]`.
+- Concept `concepts/unguided-redteam-vs-stagewise-detection.md` (co-author page). Related edges on `concepts/refusal-and-abstention-direction-geometry.md`.
+- Routing: Cybersec primary. wiki-only; no distribution.

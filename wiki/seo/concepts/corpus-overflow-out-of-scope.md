@@ -182,6 +182,10 @@ related:
   - sources/arxiv-spikersi-recursive-self-improvement-2612.05516.md
   - sources/arxiv-bi-ssd-self-speculative-decoding-2612.05672.md
   - sources/arxiv-stagegate-rsi-vulnerability-discovery-2612.06134.md
+  - sources/arxiv-agenteos-bench-satellite-scheduling-2612.07180.md
+  - sources/arxiv-evolutionary-in-context-learning-classification-2612.07400.md
+  - sources/arxiv-latent-depth-recursion-mllm-2612.11435.md
+  - sources/arxiv-structural-fitness-oisa-lhd-2612.11134.md
 maturity: draft
 created: 2026-05-16
 updated: 2026-12-06
@@ -526,3 +530,7 @@ The two papers in this batch with a real SEO edge are not here:
 ## Snippets
 
 *(None — bookkeeping page.)*
+| @sources/arxiv-agenteos-bench-satellite-scheduling-2612.07180.md | AgentEOS-Bench — multi-satellite Earth observation scheduling | Not agentic SEO. The filename caused the misfile; the subject is satellite task scheduling (2026-12-08) |
+| @sources/arxiv-evolutionary-in-context-learning-classification-2612.07400.md | Evolutionary in-context learning for tabular classification | An ML method paper. No web search, ranking or content surface (2026-12-08) |
+| @sources/arxiv-latent-depth-recursion-mllm-2612.11435.md | Latent depth recursion in multimodal LLMs | Model internals and training dynamics. No SEO surface (2026-12-08) |
+| @sources/arxiv-structural-fitness-oisa-lhd-2612.11134.md | OISA — LLM heuristic-design methodology | A search-methodology paper, not a search-visibility finding. No SERP, crawl or citation surface (2026-12-08) |

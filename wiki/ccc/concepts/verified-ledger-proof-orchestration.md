@@ -7,11 +7,12 @@ related:
   - sources/arxiv-cogentic-verified-ledger-proof-orchestration-2609.40324.md
   - concepts/phase1-adopt-wire.md
   - briefs/2026-10-01_ccc-k411-k415-sip-ready.md
+  - sources/arxiv-verifiable-task-lifecycles-dlt-agents-2612.07806.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-10-01
-updated: 2026-10-01
+updated: 2026-12-08
 ---
 
 ## Relations

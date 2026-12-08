@@ -1603,3 +1603,34 @@ Cross-wiki stub routed from `@image-gen-wiki/sources/arxiv-2607-28520-cs-rnr-opp
 - **Index** — 2026-12-06 section row.
 - Not archived.
 - Routing: CeminiDFS.
+
+## [2026-12-08] ingest | Event Horizon ep. 44 — Nevada GCB chairman Dreitzer (2026-12-07)
+
+- `sources/substack-event-horizon-ep44-nevada-gcb-dreitzer-2026-12-07.md` — **new**. Free RSS teaser. CFTC final rule amends Reg 40.11 and adds Appendix F to Part 40 (enumerated activities; public-interest screen). Separate CFTC proposed retail rule (marketing, incentives) is open for comment, not law.
+- Records state actions: Judge Shelby denied a CFTC/DOJ TRO against Utah enforcement; California sued Kalshi; Webull exits Ohio sports event contracts on 16 December. Volume panel: Kalshi 7-day 29.1B USD.
+- The final rule does **not** resolve preemption; lawyers say SCOTUS must. Tagged `[NEEDS VERIFICATION 2026-12-08]`.
+- **Updated** `entities/platforms/kalshi.md`, `entities/platforms/polymarket.md` — reciprocal links.
+- **Index** — 2026-12-08 section row.
+- Not archived. No file moved.
+- Routing: wiki-only. Reference for the regulatory state. No brief.
+
+## [2026-12-08] ingest | Event Horizon — Kalshi opposes SCOTUS review, Nevada seeks it (2026-12-08)
+
+- `sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md` — **new**. Public post. Circuit split: Third Circuit = federal exclusive; Sixth and Ninth = states may interfere.
+- Kalshi filed a brief asking SCOTUS to deny New Jersey's petition and GVR the Sixth and Ninth Circuit petitions as not yet ripe. Nevada urged SCOTUS to grant cert in the Crypto.com/NADEX case; 34 state AGs plus DC support it.
+- **No SCOTUS ruling exists on 2026-12-08.** All Supreme Court content is briefs and requests. Tagged `[NEEDS VERIFICATION 2026-12-08]`.
+- New concept `concepts/pm-federal-state-jurisdiction-2026-12.md` — **new**. Consolidates the circuit split, CFTC rules, and pending petitions.
+- **Updated** `entities/platforms/kalshi.md`, `entities/platforms/polymarket.md` — reciprocal links.
+- **Index** — 2026-12-08 section row.
+- Not archived. No file moved.
+- Routing: wiki-only. Reference. No brief.
+
+## [2026-12-08] ingest | Specialists Hold, Generalists Discount — LLM routing auctions (arXiv 2612.08681)
+
+- `sources/arxiv-2612-08681-llm-routing-auctions-specialists-generalists.md` — **new**. **Off-topic shelf entry.** Studies LLM provider pricing as a sealed-bid first-price reverse auction over routing, not prediction markets.
+- Verdict: no Kalshi/Polymarket link. Task leaders hold own-task bids, weaker substitutes discount in the tested markets. Fictitious-play equilibria certified by deviation enumeration.
+- The one transferable element is method: certify equilibria, do not trust IBR cycle averages.
+- No concept page and no entity page created. `related: []`, so no reciprocal edits.
+- **Index** — 2026-12-08 section row.
+- Not archived. No file moved.
+- Routing: none. Skip.

@@ -144,6 +144,7 @@ related:
   - entities/benchmarks/persistent-identity-preservation.md
   - sources/arxiv-2609-04151-persistent-identity-preservation.md
   - sweeps/2026-09-11-daily.md
+  - sources/arxiv-2612-07762-vlir-identity-reranking-tipr.md
 title: Persona consistency methods (umbrella)
 type: concept
 tags: [persona-consistency, methods, taxonomy, identity-injection]

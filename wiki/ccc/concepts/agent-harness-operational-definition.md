@@ -28,6 +28,7 @@ related:
   - sources/arxiv-autorsp-radar-pipeline-agent-2611.34754.md
   - sources/arxiv-agent-control-as-code-cross-plane-governance-2612.03493.md
   - concepts/declarative-agent-control-plane.md
+  - concepts/modality-onboarding-harness.md
 maturity: draft
 created: 2026-06-10
 updated: 2026-12-06

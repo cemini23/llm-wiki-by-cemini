@@ -4,7 +4,8 @@ type: concept
 maturity: draft
 related:
   - sources/arxiv-simulation-reasoning-real-robots-2611.18562.md
-updated: 2026-11-16
+  - sources/arxiv-ellsa-bench-omnimodal-human-robot-interaction-2612.11226.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept

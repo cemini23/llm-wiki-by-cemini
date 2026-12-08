@@ -8,7 +8,10 @@ related:
   - concepts/low-asr-is-not-refusal.md
   - concepts/certified-selective-prediction-guardrails.md
   - concepts/guardrail-construct-validity-agent-eval.md
-updated: 2026-11-10
+  - concepts/refusal-persistence-and-its-cost.md
+  - sources/arxiv-q-filtered-decoding-2612.11172.md
+  - sources/arxiv-culture-dependent-refusal-disparities-2612.11496.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept

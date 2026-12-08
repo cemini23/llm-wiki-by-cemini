@@ -4,6 +4,9 @@ type: concept
 tags: [concept, mcp, multi-agent, local-first, hitl, skill-dag, k234]
 keywords: [2607.28841, CyberNeuro, Planner, Validator, Dispatcher, Reporter, pinned execution]
 related:
+  - sources/eval-2026-12-08-url-15-clove.md
+  - sources/eval-2026-12-08-url-16-kandev.md
+  - sources/eval-2026-12-08-url-18-atuin.md
   - sources/arxiv-cyberneuro-privacy-agentic-neuroimaging-2607.28841.md
   - entities/tools/cyberneuro.md
   - concepts/mcp-app-hitl-approval-gap.md
@@ -17,7 +20,7 @@ related:
   - entities/tools/deja-vu.md
 maturity: draft
 created: 2026-08-03
-updated: 2026-08-15
+updated: 2026-12-08
 ---
 
 ## Relations

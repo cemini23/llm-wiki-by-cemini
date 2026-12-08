@@ -11,6 +11,40 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-08] ingest | 41 research sources plus a 20-URL eval — three misfiles and a cost nobody counted
+
+**Research sources: 41.** ccc 13, seo 6, cybersec 6, osint 8, gambling 3, image-gen 3, 3d-printing 2. Plus the eval document, 20 items across seo 8, ccc 11, 3d-printing 1.
+
+### The eval failed at retrieval again, and five verdicts were artifacts of it
+
+The 20-URL dual-track batch graded **five repositories Pass because it could not reach them**. All five exist and are public. Two (`agentic-seo-skills`, `citable`) are genuinely 0 KB and hours old, so Pass stands — **but the reason is emptiness, not inaccessibility**, and every affected page now records both verdicts. Two others (`VANTAGE`, 10.3 MB; `DesignFirst-Pro`, 23 stars) are real projects and were wrongly Pass'd.
+
+### The Extract has a recurring cost the evaluation did not mention
+
+`AKzar1el/mcp-geo` is the batch's only product Extract, MIT, and Phase-0 passed. But `.dev.vars.example` requires **six provider keys** — OpenAI, Anthropic, Gemini, Perplexity, xAI, SerpAPI — and the README states that live scans may incur charges. **It would be the first seo-pulse collector that costs money per run**; GSC, Bing, PSI, Cloudflare and IndexNow are all free. That is a budget decision and it now sits in the queue rather than in a commit message three weeks from now.
+
+### And the better base was the one Pass'd by mistake
+
+`errer441122/ai-visibility-audit-geo` is MIT, **pure Python standard library with zero third-party packages**, and does live `robots.txt` and `llms.txt` auditing, log parsing for 18 AI crawlers, and multi-run GEO audits that **compute an API cost ceiling before executing**. On language fit and cost control it beats the Extract'd TypeScript tool. Recorded on both pages as an open choice, not a reversal.
+
+### Three misfiles, all by filename
+
+- `AgentEOS-Bench` in the SEO inbox is **multi-satellite Earth observation scheduling**. Not agentic SEO.
+- The "formatting instructions" image-gen paper is an **LLM interpretability** paper.
+- `2612.08681`, filed under gambling, is **LLM routing auctions** — a sealed-bid first-price reverse auction where task leaders hold high own-task bids and weaker substitutes discount. It has no prediction-market content and is now cross-linked to `@ccc-wiki/concepts/budget-aware-multi-agent-routing.md`, where it belongs.
+
+### Research worth keeping
+
+- **UnderPar** (`2612.07926`): a model-free pre-pass scores trajectories *before* any model call, 33.2 to 39.8, and delta conversations cut uncached input from **5,793 to 175 tokens per call**. The gate sits outside the proposer. Three candidate ideas for the harness lane.
+- **Silent Unpairing** (`2612.11286`): **22 of 28 codebases exposed**, and agent-relaunch behaviour causes it by default.
+- **ARC Prize 2026** (`2612.07885`): a negative-results table, seven retracted conclusions, and a silent-failure catalogue — method worth borrowing more than the results.
+- **Handwriting paper does not bear on Atto.** Fixed off-the-shelf classifiers, no architecture search, so it neither violates nor tests the LLM-NAS HTR ban; isolated glyph crops only, no line, layout or reading order. Education inference stays wrong more than half the time.
+- **Prediction-market legal posture stated without inventing an outcome:** CFTC approved a final rule on enumerated-activity screening but did not decide preemption; a retail-protection rule is only proposed; Third Circuit federal-exclusive against Sixth and Ninth allowing state interference; SCOTUS petitions pending with 34 state AGs supporting Nevada. **No ruling exists.**
+- **A real duplicate caught, not a re-slug:** the two 2026-12-07 biotech newsletters are one episode with an identical publish timestamp and the same guest. One page, both slugs recorded. The 2026-12-08 NeurIPS item is genuinely a different article and got its own page.
+- **The November crypto VC report has the one number worth keeping:** deals −38%, dollars −76%. Large rounds stopped; deal flow did not.
+
+- **gate:** `wiki_lint.py` clean — 0 hard errors, **0 orphans**, 0 bidirectional gaps, 0 dangling links.
+
 ## [2026-12-06] ingest | a failed eval run, completed — and two items the quarantine hid
 
 - **The document failed at retrieval and said so.** `Deep Multi-Wiki URL Evaluation.docx`, 20 items: **0 of 19 GitHub root pages read**, nine direct fetches blocked. It then applied the right anti-hallucination rule — never infer a stack from a slug — and quarantined 17.

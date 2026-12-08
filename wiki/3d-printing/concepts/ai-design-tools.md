@@ -4,6 +4,7 @@ type: concept
 tags: [AI, generative-3D, text-to-3D, image-to-3D, 3MF, AMS, MakerWorld, Etsy, content-pipeline]
 keywords: [Meshy, RodinAI, 3DAIStudio, generative AI 3D model, text-to-3D, image-to-3D, 3MF format, AMS color mapping, MakerWorld publishing, AI slop, geometric fidelity, manifold geometry, decorative-only]
 related:
+  - sources/eval-2026-12-08-url-09-layerling.md
   - concepts/fdm-printing.md
   - concepts/bambu-ecosystem-closed-loop.md
   - concepts/vlm-in-manufacturing.md
@@ -38,7 +39,7 @@ related:
   - concepts/inverse-design-am-parts.md
 maturity: draft
 created: 2026-05-07
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ## Relations

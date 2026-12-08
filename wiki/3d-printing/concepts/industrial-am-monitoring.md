@@ -25,9 +25,10 @@ related:
   - sources/arxiv-bulk-cmsx-4-single-crystal-lded-2611.16535.md
   - sources/arxiv-ded-agent-agentic-thermal-simulation-2611.32822.md
   - sources/arxiv-predictive-reactive-digital-twin-waam-2612.04040.md
+  - sources/arxiv-macrosegregation-dissimilar-metal-welding-2612.06976.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ## Relations
@@ -83,6 +84,14 @@ The transferable point for a farm is not the metal process. It is the failure mo
 On a 12-part, three-geometry order the predicted plan was 881 min against 897 min measured, 55% shorter than fabricating every part alone. Batching gave most of the gain; offline optimisation added 8% and 14% over two baselines.
 
 The hardware is metal WAAM, outside a Bambu farm. The pattern that transfers to a print farm is the two-layer loop: an offline model sets the batch plan, and an online rule reacts to sensor data. That is the same shape as the control loops above, moved up one level from the melt pool to the job queue. [TENTATIVE — one order, one machine]
+
+### Multi-metal interfaces — segregation as a composition problem (2026-12-08)
+
+@sources/arxiv-macrosegregation-dissimilar-metal-welding-2612.06976.md models what happens when copper and steel melt together. Incomplete mixing in the pool sets the interface composition, and that composition is a material property, not a geometry. A quasi-2D thermal-fluid model with CALPHAD liquid fractions reproduces the iron-rich peninsula and copper-rich beach seen in one earlier weld. The controlling variable is the Marangoni flow strength: at 10% stress a peninsula forms; at 1% the steel mixes where it melted; at 100% the flow mixes it before it freezes.
+
+For this page the value is the **failure mode**, not the process. Multi-metal AM parts fail at the interface through segregation and cracks. A composition model is the QA analog of the geometry and microstructure loops above.
+
+The second value is methodological. The authors benchmark nine advection schemes before they trust a run, and find that upwind smears sharp fronts while sharpening schemes overshoot. Any thermal model on any machine should do the same check. [TENTATIVE — one simulation, checked against one earlier experiment]
 
 ## Snippets
 

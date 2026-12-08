@@ -1392,3 +1392,17 @@ Entities:
 ## GitHub Repo Evaluation batch (2026-12-06)
 
 - [python-interpreter-node — unsandboxed exec() ComfyUI node](sources/eval-gh-v1015-url-15-python-interpreter-node.md) — Pass. ComfyUI-adjacent, but no lane needs inline Python in a graph. [UNSAFE] in ComfyUI Manager, no LICENSE file, broken on ComfyUI 0.3.43, stale. Harness NONE. — `eval-gh-v10.15, pass, comfyui, custom-node, exec, no-licence`
+
+## Ingest 2026-12-08 — CodeV, VLIR, and one off-topic paper
+
+- [CodeV — video generation via agentic coding](sources/arxiv-2612-07890-codev-agentic-coding-video.md) — Executable Three.js proxy written by an agent, then a diffusion renderer (MiniMax-H3 base) adds realism. CodeVid-Bench: code 0.870 action and 0.891 camera accuracy vs Seedance 2.5 0.819/0.847. No weights or code stated. — `paper, video-generation, agentic-coding, code-proxy, camera-control, tencent, ingest-2026-12-08`
+- [VLIR — identity reranking for text-to-image person retrieval](sources/arxiv-2612-07762-vlir-identity-reranking-tipr.md) — Retrieval, not generation. One VLM gives a match score and an identity embedding; identity-conditioned pooling copies the best view's score to same-person views. 9.5× GPU saving on top-10 recall. Peripheral. — `paper, retrieval, person-reid, vlm, identity, peripheral, ingest-2026-12-08`
+- [LLM introspection via verbalization — off-topic](sources/arxiv-2612-07921-llm-introspection-verbalization-workshop.md) — Off-topic for image-gen. Despite the "formatting instructions" title, it is an LLM interpretability paper: verbalized introspection collapses under a prompt/direction decorrelation test. Recorded and skipped. — `paper, interpretability, llm, off-topic, skip, ingest-2026-12-08`
+
+Concepts:
+
+- [Code-proxy video control](concepts/code-proxy-video-control.md) — Code carries structure, the diffusion model carries appearance. The proxy is verifiable before render compute. More exact on motion and camera than prompt-level structure injection. — `concept, video-generation, code, agentic-coding, control, camera-control`
+
+Entities:
+
+- [CodeV](entities/models/codev.md) — Tencent agentic-coding video system. Three.js proxies, hierarchical agents, MiniMax-H3 renderer. WATCH; no weights or code stated. — `entity, model, video-generation, agentic-coding, code-proxy, tencent`

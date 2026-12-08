@@ -4,6 +4,8 @@ type: concept
 tags: [geo-aeo, measurement, statistics, playbook]
 keywords: [citation share, citation prevalence, bootstrap CI, AI visibility measurement, repeated sampling, SearchGPT, Perplexity, Gemini]
 related:
+  - sources/eval-2026-12-08-url-02-mcp-geo.md
+  - sources/eval-2026-12-08-url-06-ai-visibility-audit-geo.md
   - concepts/ai-assistant-usage-buyer-journey-share.md
   - sources/arxiv-geohunter-mapping-geo-network-wild-2611.26564.md
   - sources/newsletter-rss-sparktoro-2026-11-17-we-analyzed-11800-chatgpt-prompts-from-12000-use.md
@@ -84,7 +86,7 @@ related:
   - sources/arxiv-rag-competitive-programming-2611.09791.md
 maturity: validated
 created: 2026-06-10
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ## Relations

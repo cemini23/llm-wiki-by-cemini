@@ -18,7 +18,10 @@ related:
   - concepts/benchmark-maintenance-debt.md
   - concepts/harness-as-eval-artifact.md
   - concepts/agent-trace-tampering-audit-gap.md
-updated: 2026-11-14
+  - sources/arxiv-silent-unpairing-mid-training-probes-2612.11286.md
+  - sources/arxiv-arc-prize-2026-no-silver-bullets-2612.07885.md
+  - sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept
@@ -45,6 +48,20 @@ Four checks follow for any score Cemini cites:
 Anthropic published 10 recommendations for designing, running, and reporting safety evaluations. METR clarified that labs may approve which staff talk to its assessors, if the approvals are disclosed. These are disclosure norms, and they are the minimum.
 
 For Cemini: cite the benchmark version, the harness, and the author. If one is missing, tag the claim `[TENTATIVE]`.
+
+### Update 2026-12-08 — three failure modes that are not disclosure failures
+
+Three sources landed in one batch, and none of them is about a vendor hiding a number. They are about numbers that are wrong even when everything is published.
+
+**The pairing is gone and nobody noticed.** A same-seed A/B assumes both arms see the same random stream and the same data order. An arm-specific probe — a progress check, an eval, a hyperparameter search — advances a shared cursor and quietly unpairs the run. In an audit of 28 codebases, 22 were exposed. Selecting on the affected quantity then adds expected reporting optimism, measured at 4.01 points in one campaign. Repair: isolate probe state, keep execution deterministic, repeat the check on each distinct path, and declare the verification scope. See `@sources/arxiv-silent-unpairing-mid-training-probes-2612.11286.md`.
+
+**The control that should show nothing.** The ARC Prize 2026 technical report records seven retracted conclusions. In each, the first number was real and the attribution was wrong; four were instrument faults, one a confounded flag, two measured the wrong quantity. Their common fix is stated as a procedure: run an identity rewrite, change only the suspect flag, or run a microbenchmark at production shape. A benchmark report that shows no null-control result has not shown that its measurement is sound. See `@sources/arxiv-arc-prize-2026-no-silver-bullets-2612.07885.md`.
+
+**Benchmarks with impossible tasks.** A review of about 20 cited benchmarks found impossible tasks and grader errors. Finance Last Exam shows the size: hard gates cut average scores from 49.8 to 27.6. See `@sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md`.
+
+The disclosure norms above still apply. These three add a procedural layer: a released benchmark can be complete, versioned and honestly authored, and still fail a null control, a pairing check or a solvability check. Add a fifth check to the four above:
+
+5. **Show the null control.** What did the instrument measure when nothing should have changed?
 
 ## Snippets
 

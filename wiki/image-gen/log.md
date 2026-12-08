@@ -4468,3 +4468,31 @@ Skipped: `2611.05258`.
 - **Why the ComfyUI adjacency does not save it.** The ComfyUI lane is real here, but no shipped stack needs inline Python inside a graph. Collectibles uses Python 3.12 stdlib plus RunPod Qwen2.5-VL, Atlas101 uses Astro/MapLibre/PMTiles, and Game-Time uses permissive sprite pipelines.
 - Files created: `sources/eval-gh-v1015-url-15-python-interpreter-node.md`. Updated `runbooks/runpod-comfyui-setup.md` with a backlink.
 - Routing: wiki-only. No brief. Dead End.
+
+## [2026-12-08] ingest | CodeV — video generation via agentic coding (arXiv 2612.07890)
+
+- `sources/arxiv-2612-07890-codev-agentic-coding-video.md` — **new**. On-topic. An agent writes an executable Three.js program, runs it to a clay proxy, and a diffusion renderer (MiniMax-H3 base) adds realism. Hierarchical agents (Parser, Director, Choreographer, Coder) plus constraint-aware refinement.
+- New concept `concepts/code-proxy-video-control.md` — **new**. Code carries structure, the generator carries appearance. Compares to knowledge-graph and code-plans approaches.
+- New entity `entities/models/codev.md` — **new**. WATCH; no weights or code stated at ingest `[NEEDS VERIFICATION 2026-12-08]`.
+- CodeVid-Bench: 60 requests, 5 to 18 s, five constraint families. Code 0.870 action and 0.891 camera accuracy vs Seedance 2.5 0.819/0.847.
+- **Updated** `concepts/camera-controlled-video-generation.md`, `concepts/knowledge-graph-structured-video-control.md`, `entities/models/code-plans-diffusion-renders.md` — reciprocal links.
+- **Index** — 2026-12-08 section row.
+- Routing: wiki-only. No brief.
+
+## [2026-12-08] ingest | VLIR — identity reranking for text-to-image person retrieval (arXiv 2612.07762)
+
+- `sources/arxiv-2612-07762-vlir-identity-reranking-tipr.md` — **new**. **Peripheral.** Retrieval, not generation. NVIDIA. TIPR: given a text description, rank gallery images of the person.
+- One VLM gives a match score and a query-independent identity embedding; identity-conditioned pooling copies the best view's score to same-person views. Efficient variant scores top 10 of 100 at about 9.5× less GPU time.
+- Transferable idea for persona work: propagate best-view score through an identity embedding across views. Not a generation or consistency method.
+- **Updated** `concepts/persona-consistency-methods.md` — reciprocal link.
+- **Index** — 2026-12-08 section row.
+- Routing: none. Peripheral record.
+
+## [2026-12-08] ingest | LLM introspection via verbalization (arXiv 2612.07921) — skip
+
+- `sources/arxiv-2612-07921-llm-introspection-verbalization-workshop.md` — **new**. **Off-topic.** The title says "formatting instructions"; the body is a real LLM interpretability paper.
+- Claims that models verbalize an edited concept direction are tested by a prompt/direction decorrelation test. Direction-following falls to 0% under conflict; the verbalization channel is non-causal.
+- No relevance to image or video generation. Recorded for the audit trail.
+- No concept page and no entity page created. `related: []`, so no reciprocal edits.
+- **Index** — 2026-12-08 section row.
+- Routing: none. Skip.

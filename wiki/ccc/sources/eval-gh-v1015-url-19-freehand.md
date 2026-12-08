@@ -5,7 +5,8 @@ related:
   - concepts/minimal-single-tool-agent-harness.md
   - concepts/harness-de-bloat-4x4-pattern.md
   - briefs/workstation-harness-queue.md
-updated: 2026-12-06
+  - sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md
+updated: 2026-12-08
 read_status: skimmed
 maturity: draft
 ---
@@ -97,5 +98,7 @@ Pass condition: at least 25% net token or cost reduction at parity pass rate.
 ### Relation to existing wiki pages
 
 @concepts/minimal-single-tool-agent-harness.md already records the headline result from a newsletter. This page adds the source, the safety facts, and the extract gate. The de-bloat framing is @concepts/harness-de-bloat-4x4-pattern.md.
+
+**Corroborating digest, 2026-12-08.** The Latent Space AINews digest reports the same figures from the paper: +5.1 points on average, 49% lower cost, across 11 settings in 5 domains, and weaker models do better with more structure. It is a second carrier of one origin, not a second independent measurement. See `@sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md`.
 
 Routing: Track A is wiki-only. Track B sends it to the workstation-harness rollup as HARNESS_EXTRACT, second of two slots. No cross-wiki route.

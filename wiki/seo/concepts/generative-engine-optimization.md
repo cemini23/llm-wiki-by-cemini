@@ -1,6 +1,10 @@
 ---
 type: concept
 related:
+  - sources/eval-2026-12-08-url-01-agentic-seo-skills.md
+  - sources/eval-2026-12-08-url-02-mcp-geo.md
+  - sources/eval-2026-12-08-url-03-citable.md
+  - sources/eval-2026-12-08-url-07-sagbot.md
   - concepts/geo-paid-placement-networks.md
   - concepts/ai-assistant-usage-buyer-journey-share.md
   - sources/arxiv-geohunter-mapping-geo-network-wild-2611.26564.md
@@ -163,7 +167,7 @@ related:
   - sources/arxiv-query-fanout-external-audit-2612.03698.md
 maturity: validated
 created: 2026-05-07
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ## Relations

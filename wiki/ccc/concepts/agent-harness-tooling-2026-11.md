@@ -2,6 +2,7 @@
 title: "Agent harness tooling, November 2026 — four Context-grade items and what they encode"
 type: concept
 related:
+  - sources/eval-2026-12-08-url-17-designfirst-pro.md
   - "@osint-wiki/sources/2026-11-22-deep-research-link-eval-abliterated-harness.md"
   - "@osint-wiki/concepts/agent-link-evaluation-gates-v1013.md"
   - concepts/repeated-correction-mining.md
@@ -9,7 +10,7 @@ related:
   - sources/eval-v1014-url-08-ratchet.md
   - sources/eval-v1014-url-19-caveman.md
   - sources/eval-v1015-url-02-ratchet.md
-updated: 2026-12-06
+updated: 2026-12-08
 maturity: draft
 ---
 

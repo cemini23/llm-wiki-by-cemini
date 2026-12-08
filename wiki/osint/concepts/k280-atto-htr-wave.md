@@ -7,9 +7,10 @@ related:
   - concepts/k281-basgiath-wave.md
   - concepts/k278-atto-htr-wave.md
   - sources/eval-htr-repos-2026-10-03.md
+  - sources/arxiv-beyond-character-recognition-mfhd-handwriting-2612.07856.md
 maturity: draft
 created: 2026-10-03
-updated: 2026-10-04
+updated: 2026-12-08
 harness_verb: FILE
 wire_status: policy_wired
 ---

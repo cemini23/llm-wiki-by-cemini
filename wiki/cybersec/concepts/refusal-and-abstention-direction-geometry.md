@@ -15,12 +15,16 @@ related:
   - concepts/head-attribution-non-identifiability.md
   - concepts/machine-unlearning-privileged-context.md
   - concepts/refusal-induction-as-defense.md
-updated: 2026-12-06
+  - concepts/refusal-persistence-and-its-cost.md
+  - sources/arxiv-suspicion-of-user-outlasts-refusal-2612.07331.md
+  - sources/arxiv-q-filtered-decoding-2612.11172.md
+  - sources/arxiv-shiftshield-lvlm-jailbreak-detection-2612.07106.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept
 
-What this page answers: when a lab ablates or steers a "refusal direction", what does that vector actually control? Two November 2026 papers decompose it.
+What this page answers: when a lab ablates or steers a "refusal direction", what does that vector actually control? Two November 2026 papers decompose it, and one December 2026 paper adds a third shape.
 
 ## Narrative
 
@@ -29,6 +33,8 @@ The early picture was one residual-stream direction that mediates refusal. Ablat
 **Register, not only decision.** Khindkar and Povarova study Gemma-2-9B-IT at layer 20. Two SVM directions, B1 (harmful vs neutral) and B2 (self-reference vs neutral), sit about 75 degrees apart. B1 aligns with the Arditi-style difference-of-means vector at cosine 0.68. Injecting the harmful-vs-neutral vector into self-reference prompts keeps the refusal, but changes how the model refuses. Content-safety vocabulary moves 2.55 to 10.37 per 100 tokens at alpha 2.0; a random control gives 1.13 to 2.16. B1 carries both category detection and refusal vocabulary. B2 carries mostly category detection. The asymmetry holds across ablation, sufficiency, and injection.
 
 **Cause, not only harm.** Itai, Hirako, and Yamagiwa build abstention directions for three causes: ambiguous query (Q), missing knowledge (MK), and misaligned human values (HV). Steering any one direction moves abstention in the other two, and the cosine similarities confirm a shared component. So refusal is one output of a shared abstention mechanism.
+
+**Offset, not only direction.** Kim and Choi trace a third shape: a prior about the user, held in late-layer prior neurons and written at the answer position as a uniform offset. Harmful and harmless requests move by about the same amount, so it is a bias term, not a request-direction gain. Resetting the subspace that holds it restores harmless answers. In the three Llama models tested, the same subspace also refuses decomposed multi-turn attacks, so the reset removes the defence too. Locate the coupling before you reset. [Source: arxiv-2612.07331]
 
 **Consequence for a lab.** Three rules follow.
 

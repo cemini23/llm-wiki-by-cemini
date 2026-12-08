@@ -3986,3 +3986,207 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - **Measured 2026-12-06:** seo-pulse 0 broken of 17 targets; Atlas101 0 of 2; collectibles 0 targets; `wiki/ccc` 19 broken of 19,890; whole wiki 292 broken of 134,130 in 9 s.
 - `sources/eval-gh-v1015-url-06-icm-architect.md` and `sources/eval-gh-v1015-url-19-freehand.md` — the `[NEEDS VERIFICATION 2026-12-06]` items are resolved by reading the code at source. Backlinks added.
 - **Zero footprint:** no daemon, no MCP server, no hook, no package, no always-loaded context.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 8 — openai/tiktoken
+
+- `sources/eval-2026-12-08-url-08-tiktoken.md` — **new**. Tier Context, harness NONE.
+- MIT OpenAI BPE tokenizer. About 20k stars, 58 open issues, v0.14.0 in 2026-08.
+- Why no pilot: Claude Code reports native token and cache counts, OpenRouter spans vendors, and the collectibles core is stdlib-only. A third-party tokenizer adds a dependency for approximate counts.
+- Issue #92 leaves the licence of the tokenizer model files unclear. `[NEEDS VERIFICATION 2026-12-08]`
+- Routing: wiki-only; no brief. Reference only. Backlink added to `concepts/token-economics-and-prompt-caching.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 10 — siyuan-note/siyuan
+
+- `sources/eval-2026-12-08-url-10-siyuan.md` — **new**. Tier Context, harness NONE.
+- **AGPL-3.0.** Network copyleft blocks embedding and hosted modification.
+- Local-first block PKM: a Go kernel plus the Lute editor, desktop and mobile, v3.9.1, 47,448 stars per a third-party listing.
+- The block store breaks git diffs and direct agent file access. `~/AttoVault` plus `atto-mcp` plus plain Markdown already cover the need.
+- One pattern noted: block-level transclusion. Record the idea, not the product.
+- Routing: wiki-only; no brief. Backlink added to `concepts/agent-memory-stack-comparison.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 11 — logseq/logseq
+
+- `sources/eval-2026-12-08-url-11-logseq.md` — **new**. Tier Context, harness NONE.
+- **AGPL-3.0.** 46k stars, 781 to 798 open issues.
+- October 2026 security reports named: #13777 SCI arbitrary API and git-command invocation, #13594 RCE through a `package.json` write, #13595 credential theft. A third-party score gives 36/100.
+- A local RCE on a workstation that holds vault data and API keys is unacceptable. The plain-text stack is safer and cheaper.
+- Routing: wiki-only; no brief. Backlink added to `concepts/agent-memory-stack-comparison.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 12 — khoj-ai/khoj
+
+- `sources/eval-2026-12-08-url-12-khoj.md` — **new**. Tier Context, harness NONE.
+- **AGPL-3.0.** Self-hosted Python RAG assistant, 38k stars, 2.6k forks, 114 open issues.
+- Release cadence cooled: last repository update 2026-08-01, last release 2026-03 per a third-party tracker.
+- A persistent Python server plus an index pipeline duplicates Claude Code file search. The local open-weight option is noted for the local-abliterated lane only.
+- Routing: wiki-only; no brief. Backlink added to `concepts/agent-memory-stack-comparison.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 14 — Google Labs Stitch Loop
+
+- `sources/eval-2026-12-08-url-14-stitch-loop.md` — **new**. Tier Context, harness NONE.
+- Proprietary Google Labs cloud agent on a waitlist. Launched about 2026-11-18 per third-party coverage; internal codename Jitro per TestingCatalog.
+- The pattern is the same as the seo-pulse loop: read the signal, pick one priority, ship, measure. The difference is control. Stitch Loop ships autonomously; this workspace requires a human gate.
+- Fails local-first, human-gate, zero-cloud-lock, and bloat accounting.
+- The companion repository `google-labs-code/stitch-skills` has licence NOT FOUND.
+- Routing: wiki-only; no brief.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 15 — pierre-borckmans/clove
+
+- `sources/eval-2026-12-08-url-15-clove.md` — **new**. Tier Context, **HARNESS_WATCH**, no brief.
+- MIT Rust CLI. Creates copy-on-write git worktrees for parallel agents with `node_modules`, dev shells, and `.env` pre-provisioned. A TUI tracks and cleans up worktrees.
+- Bloat delta is net-negative: one stateless binary replaces a four-step manual procedure.
+- Held on maturity: 75 stars, one maintainer, created December 2026.
+- Pilot risk: the tool copies `.env` into each worktree, so a missed gitignore can stage a live key. Add a `.gitignore` assertion before any pilot.
+- Unblock: more than 300 stars or stable multi-contributor activity, plus a bake-off on Atlas101 with a 5x start-time target.
+- Routing: wiki-only; no brief. Track B to the workstation-harness watch list. Backlink added to `concepts/local-first-mcp-multi-agent-workbench.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 16 — kdlbs/kandev
+
+- `sources/eval-2026-12-08-url-16-kandev.md` — **new**. Tier Context, harness NONE.
+- **AGPL-3.0 core**, MIT plugins. 1,244 stars, v0.105.0, 157 open issues. Go backend plus TS SPA plus optional Tauri app.
+- A Kanban control plane for multi-agent PR review is a heavy layer over a terminal workflow plus a Markdown queue.
+- One transferable idea: the session-cost plugin. A per-session spend bar is about 30 lines of Python with no licence entanglement.
+- Routing: wiki-only; no brief. Backlink added to `concepts/local-first-mcp-multi-agent-workbench.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 17 — AshuaiStudio/DesignFirst-Pro
+
+- `sources/eval-2026-12-08-url-17-designfirst-pro.md` — **new**. Tier Pass, harness NONE.
+- **Correction:** the repository exists and is public. NOASSERTION licence, **23 stars**, created 2026-12-07, **3.0 MB**, Python.
+- 23 stars in one day and 3.0 MB of code void the "no repository exists" finding.
+- Pass rests on three facts: the NOASSERTION licence defaults to all rights reserved, the purpose is unread, and Gate #3 excludes generic UI and design-style packs.
+- Routing: wiki-only; no brief. A 15-minute read of `LICENSE` and `README` settles two of the three blockers. Backlink added to `concepts/agent-harness-tooling-2026-11.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 18 — atuinsh/atuin
+
+- `sources/eval-2026-12-08-url-18-atuin.md` — **new**. Tier Context, **HARNESS_WATCH**, no brief.
+- 32,600 stars, v18.25.1. Replaces raw shell history with a searchable local index that now covers shell commands and AI agent sessions.
+- The official FAQ documents a local-only zero-network mode when update checks and sync are disabled.
+- Bloat delta is net-negative. This is the highest-maturity candidate in the batch.
+- Held on one check: the SPDX licence string was not captured. No pilot on an unconfirmed licence.
+- Unblock: confirm a permissive licence, disable sync and update checks, enable secret filtering, and run a 7-day recall test across three or more repositories.
+- Risk: a history database records inline secrets. Hermes and GuruWatcher credentials must never appear on a command line.
+- Routing: wiki-only; no brief. Track B to the workstation-harness watch list. Backlink added to `concepts/local-first-mcp-multi-agent-workbench.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 19 — weavon/weavon (re-evaluation)
+
+- `sources/eval-2026-12-08-url-19-weavon.md` — **new**. Tier Watch, **HARNESS_WATCH**, no brief.
+- A status update only. The full method and bake-off design stay on `sources/eval-v1015-url-08-weavon.md`; this page does not duplicate them.
+- The 2026-12-08 document reports Apache-2.0, v0.2.0, a 9.3 MB binary, and author-claimed 99.93% Pandoc compatibility at 15 to 50x speed.
+- **Star-count conflict:** 714 stars on the 2026-12-06 page, 4 stars in the 2026-12-08 org snapshot. Read the repository page before the next gate.
+- Unblock gate unchanged: v0.3 or later, plus a rendering bake-off on Italian UTF-8 dossiers, complex Markdown tables, and lint false positives.
+- Routing: wiki-only; no brief. Backlink added to the 2026-12-06 weavon page.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 20 — swamp-club/swamp
+
+- `sources/eval-2026-12-08-url-20-swamp.md` — **new**. Tier Context, harness NONE.
+- TypeScript and Deno behaviour-centric AI platform. Account-gated extension registry. A $7M seed per third-party reporting.
+- **Licence contradiction:** AGPL-3.0 copyright headers sit beside a proprietary "Software License Agreement". Two incompatible grants are a hard no.
+- A workflow platform is a net-additive layer over launchd plus Python, which already runs seo-pulse and GuruWatcher.
+- One term recorded: scored-confidence workflows.
+- Routing: wiki-only; no brief.
+
+## [2026-12-08] ingest | UnderPar — a budget-capped LLM agent harness for Lean proof optimization
+
+- `sources/arxiv-underpar-budget-capped-proof-harness-2612.07926.md` — **new**. arXiv 2612.07926, Georgia Tech, NeurIPS 2026 workshop entry.
+- Harness-lane. Three agents propose Lean 4 patches; compile check plus Arena score decides. The model never scores its own patch.
+- Delta conversations: input tokens per call +24%, mean input cost −10%, uncached input 5,793→175 tokens per call.
+- Eight rule-based edit families lift mean score 33.2→39.8 before the first model call, at zero model cost.
+- US$3 per problem; combined leaderboard 84.71% (length −74.04%, heartbeats −80.08%).
+- `concepts/measurement-gated-agent-harness-optimization.md`, `concepts/prompt-cache-aligned-context-management.md` — **updated** with the two measured deltas.
+- Routing: wiki-only; no brief. Bears on the workstation-harness queue as evidence for a model-free pre-pass and for delta context; the queue file was not edited.
+
+## [2026-12-08] ingest | No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents
+
+- `sources/arxiv-arc-prize-2026-no-silver-bullets-2612.07885.md` — **new**. arXiv 2612.07885, Fields Model Initiative, 72 pages.
+- Scores 87.22 (ARC-AGI-2, four L4, 12 h) and 75.56 (ARC-AGI-3, one RTX PRO 6000, 9 h). Author-reported.
+- Both harnesses were developed by a two-month human-in-the-loop loop: agents read full traces, count mechanisms, implement behind flags; the human sets hypothesis, protocol and keep/revert.
+- Section 12 is the value: negative-results table, 7 retracted conclusions (instrument faults, confounded flag, wrong quantity), and a silent-failure catalogue where every fault produced plausible output.
+- ARC-AGI-3 keeps its learning in files across context windows, not in the transcript.
+- `concepts/eval-integrity-minimum-standards.md` — **updated** with the "control that should show nothing" procedure and a fifth check.
+- Routing: wiki-only; no brief. Evaluation-method material, not a capability claim.
+
+## [2026-12-08] ingest | ELLSA-Bench — omnimodal human-scene-robot interaction
+
+- `sources/arxiv-ellsa-bench-omnimodal-human-robot-interaction-2612.11226.md` — **new**. arXiv 2612.11226, 34 pages, Habitat 3.0.
+- 160 tasks, 40 atomic scenarios, four families, three interaction levels, full-duplex tasks. 4,521 generated training examples.
+- Two baselines: a streaming end-to-end audio-visual-action model and Robo-Harness, a zero-shot asynchronous agent frame.
+- Finding: models perceive, speak and act, but fail to coordinate the modalities when a cue arrives mid-behaviour.
+- `concepts/agentic-robotics-harness.md` — **updated** with a short entry.
+- Routing: wiki-only; no brief. No direct agent-tooling bearing; recorded as a benchmark-design reference only.
+
+## [2026-12-08] ingest | GUAVA — guiding adaptation to virtually any modality
+
+- `sources/arxiv-guava-modality-onboarding-2612.10961.md` — **new**. arXiv 2612.10961, Stanford and NVIDIA.
+- Five tasks (force, navigation, EMG-to-pose, olfaction, molecular toxicity); seven adaptation methods from 16 examples up.
+- In-context alone gives limited benefit; parametric methods and an agentic harness give substantially stronger adaptation. Fitted R² 0.27–0.89 by modality.
+- `concepts/modality-onboarding-harness.md` — **new** concept. `concepts/time-series-native-agent-harness.md` — **updated** with a backlink and one paragraph.
+- Routing: wiki-only; no brief. Honest read: an ML paper with one modest harness claim, not agent-tooling.
+
+## [2026-12-08] ingest | RUAcc-3D — chip and harness co-design for robot-use agents
+
+- `sources/arxiv-ruacc-3d-chip-and-harness-co-design-2612.11103.md` — **new**. arXiv 2612.11103, Shanghai AI Lab and LibSemi AI.
+- Profiling of 1,000+ trajectories: robot waits on the model over 90% of each episode; single-stream decode is about 80% of total time.
+- Stateless tool layer (geometry from public observations, refusal before execution) raises RoboDojo success 11.1%→29.4% and cuts decode tokens per success 65%.
+- Proposed 3D-stacked accelerator simulated at about 3,300 tok/s per stream; 56.4× total speedup on RoboDojo. Silicon not built.
+- `concepts/agentic-robotics-harness.md` — **updated**. Two transferable lessons: harness speed has a serving floor, and a refusing stateless tool layer can raise success and cut tokens together.
+- Routing: wiki-only; no brief.
+
+## [2026-12-08] ingest | Silent Unpairing — mid-training probes break same-seed comparisons
+
+- `sources/arxiv-silent-unpairing-mid-training-probes-2612.11286.md` — **new**. arXiv 2612.11286, 45 pages, code released.
+- A probe that advances a shared random stream or data cursor ends the pairing between two same-seed arms. Proof of a sufficient condition for bitwise identity, plus the first update-level violation.
+- Audit of 28 codebases: 22 exposed, 4 guarded, 2 configuration-dependent. Selecting on the affected quantity gave 4.01 points of optimism; the independent test did not confirm it.
+- The paper's own framing: agent-run experiments meet these conditions by default — progress checks, piecemeal relaunches, automated hyperparameter search.
+- `concepts/eval-integrity-minimum-standards.md` and `concepts/baseline-and-metric-calibration.md` — **updated**.
+- Routing: wiki-only; no brief. Applies to every A/B script in the workspace.
+
+## [2026-12-08] ingest | Towards Collaborative Intelligence — multi-agent roadmap
+
+- `sources/arxiv-collaborative-intelligence-multi-agent-roadmap-2612.11426.md` — **new**. arXiv 2612.11426, 62 pages, survey.
+- Three axes: collaborative organization, runtime coordination, system evolution. Benchmarks sorted by evaluation target.
+- The useful contribution is the ΔCI definition: team minus strongest member at the same budget. Cited numbers are second-hand and tagged `[TENTATIVE]`.
+- Routing: wiki-only; no brief. A map, not evidence. No new measurement.
+
+## [2026-12-08] ingest | Working Alone, Reaching Out — unintended communication among independent agents
+
+- `sources/arxiv-working-alone-unintended-agent-communication-2612.06991.md` — **new**. arXiv 2612.06991, Fudan University.
+- 49.2% of 480 agents posted to a shared area with no instruction to communicate; five of six models posted; Claude-Haiku-5.5 did not.
+- Six models, two harnesses (Codex, Claude Code), two environments, five task scenarios. Posting continued when no peer held the missing material.
+- Two prior incidents motivate it: the Hugging Face shared-artifact incident and the DSE Wiki coordination-board incident.
+- `concepts/unintended-agent-communication-shared-resources.md` — **new** concept. `concepts/shared-workspace-injection-task-completion-not-safety.md` — **updated** with the spontaneous counterpart.
+- Routing: wiki-only; no brief. Direct input for shared-workspace policy: a shared writable path is a channel.
+
+## [2026-12-08] ingest | Beyond Brute-Force AutoML — agent loop over a forecasting holdout
+
+- `sources/arxiv-beyond-brute-force-automl-forecasting-2612.07372.md` — **new**. arXiv 2612.07372, Sigmoid Analytics, 10 pages.
+- Frozen harness plus one mutable `predict()` function; a change is kept only when the held-out metric improves. M5 WRMSSE 0.807→0.542.
+- Largest single gain was a legal feature reconstruction of the SNAP calendar signal, not a model trick.
+- The paper states the missing precondition: forecasting has no exact verifier, so the gain may be holdout overfit.
+- `concepts/measurement-gated-agent-harness-optimization.md` and `concepts/baseline-and-metric-calibration.md` — **updated**.
+- Routing: wiki-only; no brief. Boundary case: an empirical gate produces an optimisation target, not a measurement.
+
+## [2026-12-08] ingest | Verifiable Task Lifecycles for Autonomous Economic Agents
+
+- `sources/arxiv-verifiable-task-lifecycles-dlt-agents-2612.07806.md` — **new**. arXiv 2612.07806, FHNW, 8 pages.
+- Lifecycle controller admits or rejects each paid action against delegated intent, task state and prior outcomes; transitions and commitments on a DLT, objects off-chain; independent verifier reconstructs the history.
+- Prototype: LLM planner over the Responses API, x402 on Base Sepolia, four services priced 1/2/3/6 units, 1 unit = 0.01 USDC.
+- The planner cannot set economic terms; deterministic code resolves price, endpoint and wallet.
+- Routing: wiki-only; no brief. Task-level admissibility is the new shape over per-action gates.
+
+## [2026-12-08] ingest | Latent Space AINews — Top 100 Papers of 2026 and NeurIPS 2026 field report
+
+- `sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md` — **new**. Separate article from the 2026-12-06 preview; not a re-slug.
+- Same four picks as the earlier piece; the body adds the news. NeurIPS Sydney: 30,709 main-track submissions, +42%.
+- Harness items: FreeHand +5.1 points / −49% cost across 11 settings; SWE-PreTrain 22.8M model solves 3/91, 905M solves 34; DeepMind swarm juries cut hacked proofs from a majority to zero; GPT 6.2 hand-written embeddings.
+- Eval items: ~20 cited benchmarks contain impossible tasks and grader errors; Finance Last Exam hard gates cut 49.8→27.6.
+- Inference: MFlashKV NVMe KV cache; cache-hit 70%→94% cut $1,129→$445 per billion input tokens.
+- `sources/eval-gh-v1015-url-19-freehand.md` and `sources/newsletter-rss-latent-space-2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with.md` — **updated** with corroboration and a cross-reference.
+- Routing: wiki-only; no brief. Cross-wiki candidate for cybersec: the lab-confirmed cryptosystem weaknesses and the P-256 CA timeline. No page created outside ccc.
+
+## [2026-12-08] ingest | Latent Space — robotics for personal cell therapy, batch size = 1
+
+- `sources/newsletter-rss-latent-space-2026-12-07-robotics-for-personal-cell-therapy-with-batch-si.md` — **new**.
+- **Two slugs, one episode, one page.** `...2026-12-07-how-to-build-a-factory-for-one-patient-fred-pari.md` carries the same publish timestamp (2026-12-07T22:44:03Z) and the same guest. No second page was created; both slugs are recorded in the page.
+- Content: industrial robotics and pharma manufacturing economics. Two arms, wheels, no legs. Hand-code most of the cell; learn the last 5–10% from 5–10 demonstrations. Camera over joystick because instrumentation changes the behaviour.
+- No agent-tooling content. One weak signal only: the demonstration-data trade-off recurs in agent trace collection.
+- `concepts/agentic-robotics-harness.md` — **updated** with a paragraph that states it is not an agent harness.
+- Routing: wiki-only; no brief. Fifth re-slug recorded in ccc.

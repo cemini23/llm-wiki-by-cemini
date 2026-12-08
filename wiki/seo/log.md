@@ -2371,3 +2371,117 @@ Cross-wiki stub routed from `@osint-wiki/sources/newsletter-rss-sparktoro-2026-0
 - **Phase-0 has not run.** The MIT claim, the stdlib-only claim, and the AEO scoring schema details are `[NEEDS VERIFICATION 2026-12-06]`. The user-agent/rate-limit and zero-mutation proof is `[OPEN QUESTION 2026-12-06]`. The repository is young (created 29 Nov 2026, 3 contributors, no tagged releases) and is Jam lead-gen.
 - Files created: `sources/eval-gh-v1015-url-18-openaeo.md`. Updated `concepts/generative-engine-optimization.md` and `concepts/geo-visibility-measurement.md` with backlinks.
 - Routing: seo-pulse upgrade queue (stage into `seo-pulse/briefs/seo-pulse-upgrade-queue.md`). Read-only and human-gated; no auto-mutation.
+
+## [2026-12-08] ingest | Archaeo-NER-Greek — entity extraction in Greek archaeological texts
+
+- Created `sources/arxiv-archaeo-ner-greek-2612.07830.md`. Seventeen pages. Alexandropoulou and Prokopidis.
+- Created `concepts/glam-collection-metadata-and-search.md` — the hub for collection record quality; two text layers, extraction and query text.
+- Dataset: 1,464 sentences, 5,126 entities, 99 publications, eight categories (ARTEFACT, CONTEXT, PERIOD and others), double annotation of 195 sentences at 0.89 micro-F1.
+- Results: SpanMarker 0.78 and GLiNER2 0.77 micro-F1; GreekBERT and LoRA-Qwen 3 8B in the 0.75 range; eight prompted open-weight LLMs at or below 0.66.
+- **Judgement:** adjacent, not SEO. The shared mechanism is typed attribute extraction under term variation. There is no crawler, index or ranking. Use it as precedent for a supervised tagger over a prompt chain on a narrow vocabulary. [TENTATIVE — single source]
+- Routing: wiki-only; no distribution.
+
+## [2026-12-08] ingest | Refining noisy textual modifiers for cultural heritage composed image retrieval
+
+- Created `sources/arxiv-refining-noisy-textual-modifiers-cir-2612.11049.md`. Twenty pages. Xu and Leiva, University of Luxembourg.
+- Updated `concepts/glam-collection-metadata-and-search.md` — query-text layer, with the corpus and limits.
+- Method: a multimodal LLM compares each reference image with up to three true targets, writes the smallest clear shared change, then reviews outliers. The dataset is EUFCC-CIR, whose template modifiers are often false of the images.
+- Results: rewritten modifiers alone give the best retrieval on in-distribution and out-of-distribution splits across three runs; seven simulated typing corruptions change scores little. Code and data at `RefinedGLAM4CIR`.
+- **Judgement:** adjacent, marginal. The transferable claim is that text quality governs image retrieval and a bad record is a ground-truth defect. Gallery search only; no SERP, no click data, no crawl. Do not cite as a ranking finding. [TENTATIVE — single source]
+- Routing: wiki-only; no distribution.
+
+## [2026-12-08] ingest | AgentEOS-Bench — LLM agents for multi-satellite Earth observation scheduling
+
+- Created `sources/arxiv-agenteos-bench-satellite-scheduling-2612.07180.md`. Twenty-two pages. Yan, Sun, Zhang and Wang.
+- Result: the best agent holds the top mean reward across six problem scales using one to four formal evaluations per scale, about 0.54 hours per scale; more than ten times fewer evaluations than an evolutionary baseline.
+- **Judgement:** no SEO link. The topic is satellite scheduling and automated algorithm design. The file arrived in the SEO batch by filename. The only general item is the evaluator-feedback code loop, which belongs to agent-harness work. Record only. [TENTATIVE — single source]
+- Routing: wiki-only; no distribution.
+
+## [2026-12-08] ingest | Evolutionary in-context learning for tabular classification
+
+- Created `sources/arxiv-evolutionary-in-context-learning-classification-2612.07400.md`. Twenty-seven pages. Peñasco and Jiménez, University of Murcia.
+- Method: a hybrid genome holds a text instruction plus a binary mask over labelled demonstrations; LLM-driven operators mutate the text, binary operators mutate the subset; fitness caching and batch classification control cost.
+- Results: competitive with seven conventional classifiers in some settings and inferior in others, under nested cross-validation. The authors call it a first step.
+- **Judgement:** no SEO link. Tabular classification has no crawl, index or rank surface. Record only. [TENTATIVE — single source]
+- Routing: wiki-only; no distribution.
+
+## [2026-12-08] ingest | Evaluation fidelity in LLM-driven heuristic design (OISA)
+
+- Created `sources/arxiv-structural-fitness-oisa-lhd-2612.11134.md`. Twenty-five pages. Hu, Tong, Yuan and Zhang, CityU and Huawei Noah's Ark Lab.
+- Finding: untuned default parameters distort candidate scores and invert rankings, so the search chases the wrong structure. Online Instance Space Analysis keeps a representative coreset and makes in-the-loop parameter tuning affordable.
+- Results: final heuristic quality holds across three LHD methods and three tasks; evaluation cost falls up to 45.6%. Code at `QingL2000/OISA`.
+- **Judgement:** no SEO link. The topic is optimization-algorithm design. The general lesson — tune before you rank — is about comparison design, not search. Record only. [TENTATIVE — single source]
+- Routing: wiki-only; no distribution.
+
+## [2026-12-08] ingest | Latent depth recursion across the post-training pipeline of multimodal LLMs
+
+- Created `sources/arxiv-latent-depth-recursion-mllm-2612.11435.md`. Thirty-three pages. Kim, Sakalyan, Schwinn, Bouniot and Akata.
+- Finding: the recursion budget is large in pretrained models and shrinks during continual pretraining, SFT and RL, because post-training internalizes part of the recursive structure.
+- Numbers: across 21 checkpoints from 8 MLLM families, a per-instance oracle route gains +23.5 to +60.2 points over the default path; no fixed route gains more than +2.7. Proposed: recursion-aware post-training with one fixed route per category.
+- **Judgement:** no SEO link. The paper covers model internals and training dynamics, not retrieval or ranking. Record only. [TENTATIVE — single source]
+- Routing: wiki-only; no distribution.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 1 — agentfirsthq/agentic-seo-skills
+
+- `sources/eval-2026-12-08-url-01-agentic-seo-skills.md` — **new**. Tier Pass, harness NONE.
+- The evaluation could not reach the repository. **Correction:** it exists and is public. MIT, 1 star, created 2026-12-08, **0 KB**, Python.
+- Pass stands. The reason is emptiness, not inaccessibility. An empty repository has nothing to extract.
+- The evaluation's name confusion is noted: `agencia-conversion/agentic-seo-skills` is a different, populated plugin. Audit that project separately.
+- Routing: wiki-only; no brief. Backlink added to `concepts/generative-engine-optimization.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 2 — AKzar1el/mcp-geo (Extract)
+
+- `sources/eval-2026-12-08-url-02-mcp-geo.md` — **new**. Tier Extract, harness NONE.
+- TypeScript MCP server measuring brand citations across seven AI surfaces, with a local runtime and a Cloudflare Workers plus D1 runtime.
+- **Phase-0 passed.** MIT confirmed by the GitHub API. Dependencies are `@modelcontextprotocol/sdk` and `zod` only; no copyleft. The extraction is a clean-room port, so the no-TypeScript-in-seo-pulse rule holds.
+- **Cost finding the evaluation missed.** `.dev.vars.example` requires six provider keys: OpenAI, Anthropic, Gemini, Perplexity, xAI, SerpAPI. The README warns of charges. Every refresh spends money at up to six providers, and no other seo-pulse collector does.
+- Strip `.claude-plugin/` and `.cursor-plugin/` wrappers, the EUR 99 audit handoff, and the 12 MCP tool schemas.
+- Comparison recorded on the page: URL 6 fits the Python stack better and computes an API cost ceiling. The inversion is logged, and the extraction-base choice stays open.
+- Routing: seo-pulse upgrade queue. Paid, capped per run, read-only, human-gated.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 3 — aijacob/citable
+
+- `sources/eval-2026-12-08-url-03-citable.md` — **new**. Tier Pass, harness NONE.
+- **Correction:** the repository exists and is public. MIT, 1 star, created 2026-12-08, **0 KB**, Python.
+- Pass stands. The reason is emptiness, not inaccessibility. Re-check after the first commit.
+- Routing: wiki-only; no brief. Backlink added to `concepts/generative-engine-optimization.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 4 — dipakjad1993/VANTAGE
+
+- `sources/eval-2026-12-08-url-04-vantage.md` — **new**. Tier Pass, harness NONE.
+- **Correction:** the repository exists and is public. NOASSERTION licence, 3 stars, created 2026-08-19, **10.3 MB**, Python.
+- 10.3 MB of code voids the "inaccessible" finding. Pass now rests on two facts: NOASSERTION defaults to all rights reserved, and the purpose is unread.
+- The evaluation routed this item to the CCC wiki. This ingest files it in the SEO wiki per the operator's assignment.
+- Routing: wiki-only; no brief. Re-check the licence file before any read of the code.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 5 — crawlwise-dev/crawlwise-dev
+
+- `sources/eval-2026-12-08-url-05-crawlwise-dev.md` — **new**. Tier Context, harness NONE.
+- The service `crawlwise.dev` is verified by three sources: AI-crawler access and JavaScript-rendering audit for public pages.
+- The repository is still unverified. It was not in the 2026-12-08 correction pass.
+- Atlas101 ships static Astro with Markdown twins, and seo-pulse collects Cloudflare edge telemetry, so the gap is closed.
+- Routing: wiki-only; no brief. Backlink added to `concepts/ai-agent-traffic-identification.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 6 — errer441122/ai-visibility-audit-geo
+
+- `sources/eval-2026-12-08-url-06-ai-visibility-audit-geo.md` — **new**. Tier Pass as the evaluation graded it; the page argues for a review.
+- **Correction:** the repository exists and is public. MIT, 0 stars, created 2026-11-20, **1.8 MB**, Python.
+- Code audit: pure Python standard library, zero third-party packages. Live robots.txt and `/llms.txt` audit. Server-log parser for **18 AI crawlers**. Multi-run GEO runner that computes an **upfront API cost ceiling** before execution.
+- **The inversion:** the evaluation Extract'd the TypeScript tool and Pass'd the Python one. On language fit and cost control, the Pass'd repository is the better base. The comparison is recorded; the operator's Extract is not overruled.
+- Routing: wiki-only; no brief. Input to the seo-pulse upgrade queue decision. Backlinks added to `concepts/geo-visibility-measurement.md` and `concepts/ai-agent-traffic-identification.md`.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 7 — Sagbot-Apps/sagbot
+
+- `sources/eval-2026-12-08-url-07-sagbot.md` — **new**. Tier Pass, harness NONE.
+- **No licence at all.** The GitHub API licence field is empty and no licence file is detected. This defaults to all rights reserved.
+- 0 stars, created 2026-10-28, 181 KB, no detected language.
+- The "45 checks" and the "45/100 trust score" both come from a third-party directory. Tagged as third-party claims, not facts.
+- Routing: wiki-only; no brief. Re-check only if a licence appears and traction grows.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 13 — distribb.io
+
+- `sources/eval-2026-12-08-url-13-distribb-io.md` — **new**. Tier Pass, hard ban, harness NONE.
+- A web page, not a repository. Proprietary SaaS with automated AI article publishing and an automated backlink exchange.
+- Three rules forbid it: the FlavorOrigins ad-free rule, the seo-pulse no-mutation rule, and the local-first zero-cloud-lock rule.
+- A link scheme puts a domain-level penalty on high-trust domains. The expected revenue is negative.
+- Routing: wiki-only; no brief. Named rejection. Backlink added to `concepts/geo-paid-placement-networks.md`.

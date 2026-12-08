@@ -6,7 +6,8 @@ related:
   - sources/arxiv-pirannn-random-feature-pricing-2611.19792.md
   - concepts/options-derivatives.md
   - concepts/local-stochastic-volatility-calibration.md
-updated: 2026-11-22
+  - concepts/merton-garman-path-integral-pricing.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept

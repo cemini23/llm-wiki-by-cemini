@@ -14,9 +14,10 @@ related:
   - concepts/tool-argument-privacy-minimization.md
   - concepts/shared-workspace-injection-task-completion-not-safety.md
   - sources/arxiv-apex-harm-shared-workspace-agent-safety-2610.13623.md
+  - sources/arxiv-verifiable-task-lifecycles-dlt-agents-2612.07806.md
 maturity: draft
 created: 2026-08-25
-updated: 2026-10-12
+updated: 2026-12-08
 ---
 
 ## Relations

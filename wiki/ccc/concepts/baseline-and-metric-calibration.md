@@ -12,7 +12,10 @@ related:
   - concepts/auto-researcher-human-similarity.md
   - concepts/expert-data-rl-environments.md
   - concepts/task-efficient-eval-cached-traces.md
-updated: 2026-11-10
+  - sources/arxiv-silent-unpairing-mid-training-probes-2612.11286.md
+  - sources/arxiv-beyond-brute-force-automl-forecasting-2612.07372.md
+  - sources/arxiv-arc-prize-2026-no-silver-bullets-2612.07885.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept
@@ -43,6 +46,14 @@ Four sources, one pattern.
 ### Why it belongs in ccc
 
 Most Cemini evals are self-built. A `run_*_backtest.sh` report and a sweep claim both depend on a metric that nobody attacked. The cheapest improvement is to state the trivial baseline next to every result.
+
+### Two additions, 2026-12-08
+
+**The control can be broken without a metric defect.** A same-seed paired run looks self-verifying: same seed, same initialisation, same data order, so any gap must be the method. An arm-specific probe — an eval, a progress check, a sweep for hyperparameters — advances a shared random stream or data cursor and ends the pairing. From then on the two arms see different data. Nothing in the metric is wrong; the comparison is. Audit of 28 codebases: 22 exposed, 4 guarded, 2 configuration-dependent. A 4.01-point uplift appeared in one campaign purely from selecting on the affected quantity, and the independent test could not confirm it. This matters here because the workspace runs many A/B scripts, and an LLM operator that relaunches them piecemeal supplies exactly these conditions. See `@sources/arxiv-silent-unpairing-mid-training-probes-2612.11286.md`.
+
+**A holdout is not a verifier.** An agent loop can keep a change whenever a frozen holdout metric improves and still overfit that one window. No rule breaks; the search simply walks toward the window. The M5 forecasting run improved WRMSSE from 0.807 to 0.542 this way, and its authors state the gain needs validation across more windows and datasets before it is trusted. When the metric is an empirical holdout rather than an exact check, report how many windows were used. See `@sources/arxiv-beyond-brute-force-automl-forecasting-2612.07372.md`.
+
+Both fit the checking order. Item 1 says run the trivial baseline. These say also run the *pairing* check and count the *windows*.
 
 ## Snippets
 

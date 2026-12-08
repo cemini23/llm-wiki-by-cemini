@@ -8,6 +8,9 @@ related:
   - sources/arxiv-conditional-gamma-letf-options-2611.22604.md
   - sources/arxiv-x-hedging-tree-ensembles-2611.25870.md
   - concepts/random-feature-option-pricing.md
+  - concepts/merton-garman-path-integral-pricing.md
+  - concepts/parisian-options-occupation-time.md
+  - concepts/american-option-pide-numerical-methods.md
   - concepts/leveraged-etf-options-pricing.md
   - concepts/explainable-tree-ensemble-hedging.md
   - concepts/deep-rl-delta-vega-hedging.md

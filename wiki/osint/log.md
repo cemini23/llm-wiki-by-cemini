@@ -12128,3 +12128,67 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - **`check_licenses.py` passes: 857 packages, 0 copyleft.** Run as `uv run python scripts/check_licenses.py` in atto's managed project environment — npm 334/0, cargo 520/0, python 3/0, `license gate: pass`. An earlier run against the bare system interpreter reported `missing argon2-cffi` and failed; that was an environment artifact, not a licence finding, since the package is MIT upstream and declared in `pyproject.toml`. The rule that follows: run the gate in the project's own environment, and treat a red gate as unexplained rather than as a false alarm until the reason is known.
 - **RSS lane now dedups on title and date as well as URL.** Three double-captures in two waves came from Substack re-slugging posts. `scripts/macro_charts_common.py` gains `title_date_key`, `post_already_exported_title` and `inbox_has_title_date`; `scripts/substack_rss_poller.py` checks both before exporting and records the key on export. Tokens are sorted, so a reordered title collides correctly. A dry run over 21 feeds returns exported=0 skipped=366 with no regression.
 - **Known limit of the fix:** exact token match catches re-slug and reorder, not an editorial re-wording that adds or removes a word. The NeurIPS pair differs by one "with" and would still pass through.
+
+## [2026-12-08] ingest | Option Pricing and Market Calibration of Merton–Garman Stochastic Volatility via Feynman Path Integrals and Neural Surrogates (2612.09638)
+
+- Nunes and Teigão (CEMAT, IST Lisbon). Path integral integrates out the asset price, leaving a lower-dimensional problem in the variance process alone.
+- 3.7x to 15x speedup over Monte Carlo at comparable statistical accuracy, about 50% less memory. Best in deep OTM and long maturities.
+- Calibration on 16 trading days of S&P 500 index options under four objectives (market maker, risk manager, structurer, exotics with a smile-convexity penalty). The objective decides which part of the surface fits.
+- Known failure: fixed integration domain loses probability mass in heavy tails, and Put–Call parity residual does not converge with grid refinement.
+- Files created: `sources/arxiv-merton-garman-path-integral-neural-surrogate-2612.09638.md`, `concepts/merton-garman-path-integral-pricing.md`. Updated `concepts/options-derivatives.md`, `concepts/random-feature-option-pricing.md`, `concepts/local-stochastic-volatility-calibration.md`.
+- Routing: wiki-only. No project runs a Merton–Garman pricer. Method reference next to the LSV and random-feature pages.
+
+## [2026-12-08] ingest | Spectral pricing of Parisian options under piecewise-constant local volatility (2612.09863)
+
+- Andrey Itkin (NYU Tandon). Two conventions: consecutive (clock resets at the barrier) and cumulative or Parasian (clock keeps counting).
+- Cumulative: Fourier transform in occupation time plus multi-domain Chebyshev, giving banded one-dimensional systems. Consecutive: spectral first-passage representations give a scalar Volterra equation. About second-order temporal convergence.
+- Proves a comparison principle; for zero drift proves well-posedness and identifies the unique solution with the probabilistic barrier value.
+- Files created: `sources/arxiv-spectral-parisian-options-piecewise-local-vol-2612.09863.md`, `concepts/parisian-options-occupation-time.md`. Updated `concepts/options-derivatives.md`, `concepts/fourier-block-ctmc-american-option-pricing.md`.
+- Routing: wiki-only. Pricing building block, not a production pricer. No Parisian benchmark on this wiki.
+
+## [2026-12-08] ingest | A High-Order Compact ADI–IMEX Penalty Method for American Put Option Pricing under the Bates Model (2612.10106)
+
+- Renani and Ševčovič (Comenius University). Fourth-order compact finite differences, Douglas ADI splitting, explicit jump term, Moreau–Yosida penalty.
+- **Judgement: real pricing application, method-first paper, incomplete evidence.** The target is live (American put under stochastic volatility plus jumps). The contribution is numerical, with zero economic content.
+- The authors prove conditional ε-convergence only for an auxiliary one-step penalised fixed-data problem under an M-matrix assumption. They state that this does not establish a convergence order for the full recursive scheme.
+- Files created: `sources/arxiv-high-order-compact-adi-imex-american-put-bates-2612.10106.md`, `concepts/american-option-pide-numerical-methods.md`.
+- Routing: wiki-only. Do not quote an accuracy figure from it.
+
+## [2026-12-08] ingest | Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis (2612.07856)
+
+- Tutar and Çiftçi. MFHD: 20,000 forms, 200,000 digit samples, 1,160,000 Turkish character samples, balanced across gender and four education levels. Digits reach 98.97% recognition.
+- Demographic inference from a single glyph gains about 11 points over chance for gender and about 20 for education. Education is still wrong for more than half the samples.
+- **Atto verdict: the paper does not bear on the LLM-NAS HTR ban.** It trains fixed off-the-shelf CNNs and transformers and runs no architecture search. It is also not a document-transcription method: isolated glyphs only, Turkish alphabet only, no line, layout or language model.
+- Files created: `sources/arxiv-beyond-character-recognition-mfhd-handwriting-2612.07856.md`. Updated `concepts/k280-atto-htr-wave.md` and `concepts/computational-genealogy-archival-automation.md` with backlinks.
+- Routing: Atto (genealogy) — note only, no adoption. No brief.
+
+## [2026-12-08] ingest | Klement on Investing — Climate risk vs climate uncertainty
+
+- One secondary summary of Mongelli and Morana (2026). Climate risk is the rise in mean temperature; climate uncertainty is the rise in temperature variability.
+- The study reports no market reaction to climate risk and an increased risk premium for climate uncertainty, which lifted value-factor performance in the fastest-uncertainty countries.
+- Objection recorded: higher variance is not obviously more salient than a higher mean, and an ordinary volatility premium could produce the same result. The causal reading stays unverified.
+- Files created: `sources/substack-rss-klement-2026-12-07-climate-risk-vs-climate-uncertainty.md`, `concepts/climate-risk-and-uncertainty-pricing.md`.
+- Routing: wiki-only. No project lane. No GuruWatcher alert — the post names no measurable threshold.
+
+## [2026-12-08] ingest | Klement on Investing — Podcasts are for amateurs
+
+- **Thin post, thin page.** One result, cleanly stated. Wecks and Laudi parsed podcast transcripts for more than 100,000 stock discussions.
+- Discussion days raise turnover and absolute return, and raise retail turnover and ownership. Podcast sentiment follows the past 13 weeks of market return and adds no forecast. Following it does not beat the market.
+- Files created: `sources/substack-rss-klement-2026-12-08-podcasts-are-for-amateurs.md`, `concepts/podcast-sentiment-and-retail-attention.md`. Updated `concepts/market-structure-efficiency-and-edge-decay.md`.
+- Routing: wiki-only. The reusable artefact is the test, not the finding: check any sentiment series against lagged returns before calling it a signal.
+
+## [2026-12-08] ingest | WuBlockchain Weekly Outlook — Fed decision, dot plot and CPI
+
+- Calendar for 7-13 December 2026. Fed at 3.75%-4.00%, held 10-2 in October with two members favouring a hike. November payrolls -6,000, unemployment 4.0%. Chair Kevin Warsh.
+- Other priors: September trade deficit $105bn and October preliminary goods deficit +10.7% to $149.5bn; China October CPI +0.7% y/y and PPI +5.7%; Broadcom revenue +86% to $29.6bn with AI semis +221% to $16.7bn; Adobe +13% to $6.76bn; October CPI +0.4% m/m.
+- Files created: `sources/substack-rss-wublock-2026-12-07-wublockchain-weekly-outlook-fed-decision-dot-plo.md`. Updated `concepts/guruwatcher-macro-watches.md`.
+- Routing: wiki-only. **No GuruWatcher alert parameter.** A calendar entry is not a threshold; the only defensible watch would be a reading task, not a trigger.
+
+## [2026-12-08] ingest | WuBlockchain November VC Monthly Report
+
+- RootData data. 43 deals, down 37.7% m/m and 44.2% y/y. Disclosed funding about $515M, down 75.5% m/m and 96.5% y/y.
+- **The gap is the finding.** Deal count fell 38% and dollars fell 76%, so the average disclosed round went from about $30M to about $12M. The large rounds stopped, not the deal flow.
+- Sector split: DeFi 28%, CeFi 19%, AI 19%, RWA/DePIN 19%, Tool/Wallet 12%, L1/L2 5%. Top rounds are infrastructure: Variational $110M, Sky ~$103M, Index Industries $50M, Alta $47.5M, JPYC ~$42M.
+- Caveat recorded: undisclosed amounts count in deal totals and not in dollar totals, so a heavy undisclosed month looks worse than it is and later revisions move the number up.
+- Files created: `sources/substack-rss-wublock-2026-12-08-wublockchain-november-vc-monthly-report-deal-cou.md`, `concepts/crypto-vc-funding-cycle-2026.md`. Updated `concepts/venture-capital-random-benchmark.md`.
+- Routing: wiki-only. **No GuruWatcher alert.** A monthly funding total has no tradeable threshold and the wiki holds no crypto-VC position.

@@ -9,7 +9,8 @@ related:
   - concepts/printed-photonics-background.md
   - sources/arxiv-gradient-free-inverse-design-3d-nanophotonics-2611.15656.md
   - sources/arxiv-2611.04251-differentiable-topology-acoustic-holography-2026-11-05.md
-updated: 2026-11-14
+  - sources/arxiv-density-bridged-level-set-topology-optimization-2612.07382.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept
@@ -48,6 +49,12 @@ A printed part must be buildable. Some buildability rules are smooth (a minimum 
 - **Applies** — photonic and acoustic devices made by 2PP or by resin processes (@concepts/printed-photonics-background.md is the neighbour page; see also the acoustic lens work at @sources/arxiv-2611.04251-differentiable-topology-acoustic-holography-2026-11-05.md).
 - **Does not apply to a hobby FDM farm.** The variables are the internal shape of an optical or acoustic part at the micron scale. A P1S prints at 0.4 mm nozzle width. Cost is hours per design on a workstation-grade CPU. There is no turnkey path from either paper to a Bambu print.
 - **The transferable rule** — if a DFM rule cannot be differentiated, test it directly rather than approximating it. That rule holds for any optimizer, including a slicer-adjacent one.
+
+### A third route — density-bridged level set (2026-12-08)
+
+@sources/arxiv-density-bridged-level-set-topology-optimization-2612.07382.md adds a hybrid that is not in the two-family table above. DB-LSM maps a density field to a level-set field through a differentiable bridge with an embedded volume constraint. The density side gives the fast global search of SIMP; the level-set side gives a clean boundary. An adaptive scheduler switches between the two. The paper's stated motive is additive manufacturing: staircase edges and grey transition regions force post-processing and cause stress concentrations.
+
+Read it as a **boundary-quality** method, not a new optimizer class. It is still gradient-based, so the hard-rule limit in the previous section still applies. No part is printed in the paper, and the examples are numerical. Test it on a real lattice or bracket before you rely on the smoothness claim.
 
 ### Contrast with generative design
 

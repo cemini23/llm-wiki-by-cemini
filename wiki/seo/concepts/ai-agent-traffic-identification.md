@@ -2,11 +2,13 @@
 title: "AI agent traffic identification — model fingerprinting and the cloaking risk"
 type: concept
 related:
+  - sources/eval-2026-12-08-url-05-crawlwise-dev.md
+  - sources/eval-2026-12-08-url-06-ai-visibility-audit-geo.md
   - sources/arxiv-capta-identifying-llms-behind-ai-agents-2611.32686.md
   - concepts/generative-engine-optimization.md
   - concepts/agent-ready-website-local-bm.md
   - concepts/retrieval-vs-citation-visibility-geo.md
-updated: 2026-11-25
+updated: 2026-12-08
 maturity: draft
 ---
 

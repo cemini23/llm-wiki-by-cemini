@@ -6,7 +6,8 @@ related:
   - concepts/agent-completion-verification-gates.md
   - concepts/evidence-grounded-debate-stopping.md
   - concepts/self-verification-failure-taxonomy.md
-updated: 2026-11-25
+  - sources/arxiv-verifiable-task-lifecycles-dlt-agents-2612.07806.md
+updated: 2026-12-08
 maturity: draft
 ---
 

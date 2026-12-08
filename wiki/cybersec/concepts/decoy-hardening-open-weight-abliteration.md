@@ -15,9 +15,11 @@ related:
   - entities/tools/abliterated-out-of-the-box.md
   - sources/arxiv-token-tells-steering-direction-2611.36832.md
   - concepts/steering-direction-dependence-prompt-slots.md
+  - concepts/refusal-persistence-and-its-cost.md
+  - sources/arxiv-suspicion-of-user-outlasts-refusal-2612.07331.md
 maturity: draft
 created: 2026-08-20
-updated: 2026-12-06
+updated: 2026-12-08
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-lab-redteam.mdc (K295)"
 ---

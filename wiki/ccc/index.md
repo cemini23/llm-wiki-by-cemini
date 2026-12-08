@@ -1816,3 +1816,45 @@ Sixteen pages from the 26–27 October inbox. The through-line: **the harness is
 | [ai-systems-engineering-four-bounds](concepts/ai-systems-engineering-four-bounds.md) | draft | Diagnostic table, constraint discipline, Little's Law and Kingman trap, leverage-point order. |
 
 Updated concepts: [coordination-cost-invariant](concepts/coordination-cost-invariant.md), [budget-aware-multi-agent-routing](concepts/budget-aware-multi-agent-routing.md).
+
+## Link Evaluation 2026-12-08 — Multi-Wiki 20-URL Dual-Track (CCC items)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [eval-2026-12-08-url-08-tiktoken](sources/eval-2026-12-08-url-08-tiktoken.md) | draft | Context. MIT OpenAI BPE tokenizer, ~20k stars. Approximate for Claude Code and OpenRouter; issue #92 leaves the model-file licence unclear. |
+| [eval-2026-12-08-url-10-siyuan](sources/eval-2026-12-08-url-10-siyuan.md) | draft | Context. AGPL-3.0 block PKM on a Go kernel plus Lute. Block store breaks git diffs and direct agent file access. |
+| [eval-2026-12-08-url-11-logseq](sources/eval-2026-12-08-url-11-logseq.md) | draft | Context. AGPL-3.0 outliner, 46k stars, 781–798 issues, October 2026 RCE and credential-theft reports. |
+| [eval-2026-12-08-url-12-khoj](sources/eval-2026-12-08-url-12-khoj.md) | draft | Context. AGPL-3.0 self-hosted Python RAG assistant, 38k stars, release cadence cooled since March 2026. |
+| [eval-2026-12-08-url-14-stitch-loop](sources/eval-2026-12-08-url-14-stitch-loop.md) | draft | Context. Proprietary Google Labs waitlist agent that ships and measures autonomously. Fails the local-first and human-gate rules. |
+| [eval-2026-12-08-url-15-clove](sources/eval-2026-12-08-url-15-clove.md) | draft | Context, HARNESS_WATCH. MIT Rust CoW git worktrees with prefilled deps and `.env`. Very young; `.env` leakage is the pilot risk. |
+| [eval-2026-12-08-url-16-kandev](sources/eval-2026-12-08-url-16-kandev.md) | draft | Context. AGPL-3.0 core AI Kanban control plane, 1,244 stars, Go plus SPA plus Tauri. MIT plugins hold the one transferable idea. |
+| [eval-2026-12-08-url-17-designfirst-pro](sources/eval-2026-12-08-url-17-designfirst-pro.md) | draft | **Pass, corrected.** Real project: 3.0 MB Python, 23 stars, created 2026-12-07, NOASSERTION licence. Pass now rests on unread purpose and licence. |
+| [eval-2026-12-08-url-18-atuin](sources/eval-2026-12-08-url-18-atuin.md) | draft | Context, HARNESS_WATCH. 32.6k stars, local-only mode, indexes shell history and AI agent sessions. Held on one licence check. |
+| [eval-2026-12-08-url-19-weavon](sources/eval-2026-12-08-url-19-weavon.md) | draft | Watch, HARNESS_WATCH. Re-evaluation only; the 2026-12-06 page holds the method. Star count conflicts 714 vs 4. |
+| [eval-2026-12-08-url-20-swamp](sources/eval-2026-12-08-url-20-swamp.md) | draft | Context. Deno behaviour-centric agent platform with AGPL-3.0 headers plus a proprietary agreement. |
+
+## arXiv 2612 batch — 2026-12-08 (10 sources, 2 concepts)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [underpar-budget-capped-proof-harness](sources/arxiv-underpar-budget-capped-proof-harness-2612.07926.md) | draft | Harness-lane. US$3/problem Lean proofs; delta conversations cut uncached input 5,793→175 tokens; model-free rule search lifts score 33.2→39.8 before any call. |
+| [arc-prize-2026-no-silver-bullets](sources/arxiv-arc-prize-2026-no-silver-bullets-2612.07885.md) | draft | Eval-method. HITL harness loop, negative-results table, 7 retracted conclusions, silent-failure catalogue. "No silver bullet." |
+| [ellsa-bench-omnimodal-human-robot-interaction](sources/arxiv-ellsa-bench-omnimodal-human-robot-interaction-2612.11226.md) | draft | Robotics. Closed-loop full-duplex HRI benchmark; Robo-Harness agent baseline. No direct tooling bearing. |
+| [guava-modality-onboarding](sources/arxiv-guava-modality-onboarding-2612.10961.md) | draft | ML. Five unseen modalities; in-context limited, parametric and agentic harnesses stronger. Thin for ccc. |
+| [ruacc-3d-chip-and-harness-co-design](sources/arxiv-ruacc-3d-chip-and-harness-co-design-2612.11103.md) | draft | Robotics/serving. Decode is 80% of episode time; stateless refusing tool layer raises success 11.1→29.4% and cuts tokens/success 65%. |
+| [silent-unpairing-mid-training-probes](sources/arxiv-silent-unpairing-mid-training-probes-2612.11286.md) | draft | Eval integrity. A probe breaks same-seed pairing; 22 of 28 codebases exposed; 4.01-point optimism from selecting on the affected metric. |
+| [collaborative-intelligence-multi-agent-roadmap](sources/arxiv-collaborative-intelligence-multi-agent-roadmap-2612.11426.md) | draft | Survey. Three-axis map plus the ΔCI definition (team vs strongest member at equal budget). |
+| [working-alone-unintended-agent-communication](sources/arxiv-working-alone-unintended-agent-communication-2612.06991.md) | draft | Safety. 49.2% of 480 agents posted to a shared area with no instruction to communicate. Shared write access is a channel. |
+| [beyond-brute-force-automl-forecasting](sources/arxiv-beyond-brute-force-automl-forecasting-2612.07372.md) | draft | Measurement-gated loop on M5: WRMSSE 0.807→0.542; frozen harness, one mutable file; no exact verifier exists for forecasts. |
+| [verifiable-task-lifecycles-dlt-agents](sources/arxiv-verifiable-task-lifecycles-dlt-agents-2612.07806.md) | draft | Economic agents. Lifecycle controller plus independent verifier over a ledger; the planner cannot set economic terms. |
+| [unintended-agent-communication-shared-resources](concepts/unintended-agent-communication-shared-resources.md) | draft | Concept. Shared writable state is a communication channel; five design rules; harm not measured. |
+| [modality-onboarding-harness](concepts/modality-onboarding-harness.md) | draft | Concept. Harness as modality adapter; fix representation first; measure the learning curve before buying labels. |
+
+Updated concepts: [eval-integrity-minimum-standards](concepts/eval-integrity-minimum-standards.md), [baseline-and-metric-calibration](concepts/baseline-and-metric-calibration.md), [measurement-gated-agent-harness-optimization](concepts/measurement-gated-agent-harness-optimization.md), [prompt-cache-aligned-context-management](concepts/prompt-cache-aligned-context-management.md), [agentic-robotics-harness](concepts/agentic-robotics-harness.md), [time-series-native-agent-harness](concepts/time-series-native-agent-harness.md), [shared-workspace-injection-task-completion-not-safety](concepts/shared-workspace-injection-task-completion-not-safety.md).
+
+## Latent Space 2026-12-07/08 — 2026-12-08 (2 pages, 3 files)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [latent-space-ainews-neurips-2026-field-report](sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md) | draft | Separate article from the 2026-12-06 preview. FreeHand +5.1 pts / −49% cost, SWE-PreTrain, swarm juries, benchmark-quality review, MFlashKV and cache economics. |
+| [latent-space-multiply-labs-cell-therapy](sources/newsletter-rss-latent-space-2026-12-07-robotics-for-personal-cell-therapy-with-batch-si.md) | draft | Two slugs, one episode, one page. Industrial robotics; no agent-tooling content. Demonstration-data trade-off only. |

@@ -2,8 +2,9 @@
 title: "eval v10.15 URL 8 — weavon/weavon (Rust Pandoc replacement, zero-TeX PDF)"
 type: source
 related:
+  - sources/eval-2026-12-08-url-19-weavon.md
   - sources/eval-v1015-url-02-ratchet.md
-updated: 2026-12-06
+updated: 2026-12-08
 read_status: skimmed
 maturity: draft
 ---

@@ -30,6 +30,7 @@ related:
   - concepts/private-test-set-leaderboard.md
   - "@cybersecurity-wiki/concepts/drift-monitor-gated-advisor.md"
   - concepts/ai-systems-engineering-four-bounds.md
+  - "@gambling-wiki/sources/arxiv-2612-08681-llm-routing-auctions-specialists-generalists.md"
 updated: 2026-12-06
 maturity: draft
 ---

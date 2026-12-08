@@ -1018,3 +1018,30 @@ Re-delivered and already filed: `2611.02850`, `2611.03216`.
 - Created `concepts/printable-educational-models.md` — the pattern for models whose acceptance test is a person rather than a fit.
 - Routing: wiki-only; no distribution. No Cemini project ships educational models.
 - Note: the evaluation document that surfaced this item had quarantined it as unverifiable. The repository was publicly readable throughout.
+
+## [2026-12-08] ingest | Density-bridged level-set framework for smooth-boundary topology optimization
+
+- Created `sources/arxiv-density-bridged-level-set-topology-optimization-2612.07382.md`. Forty-two pages. Xue, Yang, Zhao and Chen.
+- Method: DB-LSM maps a density field to a level-set field through a differentiable bridge with an embedded volume constraint. The threshold projection filter is generalized from the usual 0.5 cutoff to an arbitrary interface threshold, which the volume-constrained mapping needs. An adaptive scheduler switches between density-bridged exploration and level-set boundary refinement.
+- Results: smooth geometries inside a range of iteration budgets without strict convergence. Examples are numerical, including a heterogeneous lattice connection. No part is printed. Code at `FRIEDparrot/DB-LSM`.
+- Updated `concepts/inverse-design-am-parts.md` — a third route beside the two-family table, with the gradient-based hard-rule limit restated.
+- **Judgement:** genuine but indirect. The stated motive is additive manufacturing: staircase edges and grey regions force post-processing and cause stress. The fit is design for AM, not a print process, and the paper is not FDM-specific. Test on a real part before relying on the smoothness claim. [TENTATIVE — single source]
+- Routing: wiki-only; no distribution.
+
+## [2026-12-08] ingest | Modeling macrosegregation in dissimilar-metal welding and additive manufacturing
+
+- Created `sources/arxiv-macrosegregation-dissimilar-metal-welding-2612.06976.md`. Eleven pages. Kanak and Gan, Arizona State University. ASME MSEC 2027 preprint.
+- Method: a quasi-2D plan-view thermal-fluid model (PHOENIX) of a Cu–steel gas tungsten arc weld. Solves heat transfer, Marangoni flow and Fe species transport, with CALPHAD liquid fractions. Nine advection schemes are benchmarked first; WENO5-Z with flux-corrected transport keeps sharp and smooth fronts closest to the analytical answer.
+- Results: mixing number rises from 8 to 125 as Marangoni stress goes 1% to 100%, and steel superheat falls from 2.1 to 0.9. A steady Fe-rich peninsula forms at 10% stress. Forward torch jumps are not required. The authors suggest oxygen and sulphur lowered the Marangoni stress in the measured weld.
+- Updated `concepts/industrial-am-monitoring.md` — a multi-metal interface subsection and a backlink.
+- **Judgement:** weak fit. Welding metallurgy and metal AM; no FDM transfer at all. Two items carry over: interface composition as a QA target for multi-metal parts, and the advection-scheme check as a general rule for thermal models. Record only for a hobby printer. [TENTATIVE — single source]
+- Routing: wiki-only; no distribution.
+
+## [2026-12-08] ingest | eval 2026-12-08 URL 9 — henmedia/layerling
+
+- `sources/eval-2026-12-08-url-09-layerling.md` — **new**. Tier Context, harness NONE.
+- **AGPL-3.0**, recorded plainly. Self-hostable browser 3D CAD for 3D printing: Docker image `ghcr.io/henmedia/layerling:latest` on port 3000.
+- Features: STL mesh import, cell and layout webbing, printer profiles including Bambu Lab. Version v1.184.0, active 2026-12-03 per third-party trackers.
+- Why Context: a CAD front end solves no software gap in a project pipeline. The one use is a hardware jig, such as a card-scanning rig for collectibles.
+- Its distinguishing property: it runs locally with no account and no model upload. That is the reason to name it beside Tinkercad and the generative 3D tools.
+- Routing: wiki-only; no distribution. Backlinks added to `concepts/novice-cad-workflows.md` and `concepts/ai-design-tools.md`.

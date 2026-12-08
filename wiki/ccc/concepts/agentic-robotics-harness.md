@@ -14,7 +14,12 @@ related:
   - sources/arxiv-2610.35832-profiling-a-frontier-agent-with-ebench-from-dire-2026-10-27.md
   - sources/arxiv-ruibench-robot-use-interface-2611.31115.md
   - sources/arxiv-self-upgrading-embodied-agents-2611.31117.md
-updated: 2026-11-25
+  - sources/arxiv-ruacc-3d-chip-and-harness-co-design-2612.11103.md
+  - sources/arxiv-ellsa-bench-omnimodal-human-robot-interaction-2612.11226.md
+  - sources/newsletter-rss-latent-space-2026-12-07-robotics-for-personal-cell-therapy-with-batch-si.md
+  - sources/arxiv-guava-modality-onboarding-2612.10961.md
+  - concepts/modality-onboarding-harness.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept
@@ -45,6 +50,14 @@ Claims 1 to 4 map onto `@concepts/model-harness-six-responsibilities.md`: the ha
 ### Why it sits in ccc
 
 Cemini has no robot. The value is the control experiment design. Hold the executor fixed, vary the harness, then report both. WorkflowArena uses the same trick with a fixed executor. See `@concepts/workflow-orchestration-as-capability.md`.
+
+### Three more, 2026-12-08
+
+**A stateless tool layer that refuses early (RUAcc-3D).** The tool layer computes geometry from public observations only, rejects unsafe or unreachable actions before execution, and stabilises motion inside the executor. Result on RoboDojo: success 11.1% → 29.4%, decode tokens per success −65%. The wider claim is the important one: profiling showed the robot waits on the model for over 90% of each episode, and single-stream decode is about 80% of total time. Harness work alone cannot buy speed past that floor. See `@sources/arxiv-ruacc-3d-chip-and-harness-co-design-2612.11103.md`.
+
+**Coordination failure in full duplex (ELLSA-Bench).** Closed-loop simulated benchmark, 160 tasks across four families, with humans modelled on speech, gesture and lip movement. Two baselines: a streaming end-to-end model and Robo-Harness, an asynchronous agent frame. Current models perceive, speak and act, but fail to coordinate the three when a new cue arrives mid-behaviour. See `@sources/arxiv-ellsa-bench-omnimodal-human-robot-interaction-2612.11226.md`.
+
+**Demonstration data (Multiply Labs, industrial).** Not an agent harness. It is the clearest statement of the data trade-off in this batch: instrument the expert with a joystick and you change the behaviour you meant to learn; use a camera and capture less. Their answer is to hand-code most of the cell and learn the last 5–10% from 5–10 demonstrations. Recorded here because the same trade appears when collecting agent traces. No claim that it transfers. See `@sources/newsletter-rss-latent-space-2026-12-07-robotics-for-personal-cell-therapy-with-batch-si.md`.
 
 ## Snippets
 

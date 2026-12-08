@@ -7,11 +7,12 @@ related:
   - sources/arxiv-agensh-decentralized-multi-agent-scaling-2609.26781.md
   - concepts/phase1-adopt-wire.md
   - briefs/2026-09-23_ccc-k376-k384-sip-ready.md
+  - sources/arxiv-collaborative-intelligence-multi-agent-roadmap-2612.11426.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-09-23
-updated: 2026-09-23
+updated: 2026-12-08
 ---
 
 ## Relations

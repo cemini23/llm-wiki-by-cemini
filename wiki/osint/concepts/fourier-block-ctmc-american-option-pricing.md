@@ -5,7 +5,9 @@ maturity: draft
 related:
   - sources/arxiv-fourier-block-ctmc-american-futures-options-2611.35557.md
   - concepts/options-derivatives.md
-updated: 2026-12-03
+  - concepts/parisian-options-occupation-time.md
+  - concepts/american-option-pide-numerical-methods.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept

@@ -8,11 +8,13 @@ related:
   - concepts/phase1-adopt-wire.md
   - briefs/2026-10-05_ccc-k421-k425-sip-ready.md
   - sources/newsletter-rss-pragmatic-engineer-2026-11-12-the-pulse-what-can-we-learn-from-the-railway-hac.md
+  - concepts/unintended-agent-communication-shared-resources.md
+  - sources/arxiv-working-alone-unintended-agent-communication-2612.06991.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-10-05
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ## Relations

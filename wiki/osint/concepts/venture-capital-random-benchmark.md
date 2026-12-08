@@ -6,7 +6,8 @@ related:
   - sources/substack-rss-klement-2026-11-17-do-venture-capitalists-beat-a-random-benchmark.md
   - sources/substack-rss-klement-2026-11-18-what-the-last-two-bubbles-tell-us-about-the-ai-b.md
   - concepts/ai-industry-trends-2026.md
-updated: 2026-11-22
+  - concepts/crypto-vc-funding-cycle-2026.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept

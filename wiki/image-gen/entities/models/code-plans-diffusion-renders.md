@@ -9,6 +9,8 @@ related:
   - sweeps/2026-09-23-daily.md
   - entities/models/code-plans-diffusion-renders.md
   - concepts/world-models-video-generation.md
+  - concepts/code-proxy-video-control.md
+  - entities/models/codev.md
 maturity: draft
 created: 2026-09-23
 updated: 2026-09-23

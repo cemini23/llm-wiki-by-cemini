@@ -68,9 +68,12 @@ related:
   - sources/rss-pm-legal-2026-10-07-09.md
   - sources/substack-rss-event-horizon-2026-07-07-north-carolinas-prediction-market-budget-process.md
   - sources/substack-rss-klement-2026-07-02-a-fundamental-flaw-of-prediction-markets.md
+  - sources/substack-event-horizon-ep44-nevada-gcb-dreitzer-2026-12-07.md
+  - sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md
+  - concepts/pm-federal-state-jurisdiction-2026-12.md
 maturity: draft
 created: 2026-05-31
-updated: 2026-10-25
+updated: 2026-12-08
 ---
 
 ## Relations

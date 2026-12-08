@@ -5372,3 +5372,24 @@ Two Pass rows from the Multi-Wiki GitHub Repo Evaluation (batch 2026-12-06). Bot
 | [wacrm](sources/eval-gh-v1015-url-07-wacrm.md) | Pass. MIT WhatsApp CRM template on Next.js + Supabase. Cloud lock plus two 2026 CVEs; no WhatsApp lane. | draft |
 
 | Deep multi-wiki URL eval 2026-12-06 | [source](sources/deep-multi-wiki-url-eval-2026-12-06.md) | 20 items; evaluator read 0 of 19 GitHub pages, all 19 were public. 18 Pass, 2 Context, 0 winners |
+
+### Ingest 2026-12-08 (osint inbox wave — 4 arXiv papers, 4 newsletters)
+
+Four pricing and method papers, one handwriting dataset, and four macro or funding notes. Three papers build on the existing options cluster. The handwriting dataset is character-level only and does not touch the Atto document-transcription lane. Two newsletters are thin and say so.
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [merton-garman-path-integral](sources/arxiv-merton-garman-path-integral-neural-surrogate-2612.09638.md) | Path integral removes the price dimension; 3.7x-15x over MC; four calibration objectives change the fit | draft |
+| [merton-garman concept](concepts/merton-garman-path-integral-pricing.md) | Reduce the dimension before you discretise it; surrogate turns calibration into inference | draft |
+| [parisian-options-spectral](sources/arxiv-spectral-parisian-options-piecewise-local-vol-2612.09863.md) | Fourier in occupation time for cumulative; Volterra for consecutive; second-order in time | draft |
+| [parisian concept](concepts/parisian-options-occupation-time.md) | Consecutive versus cumulative clocks; transform before adding a grid axis | draft |
+| [adi-imex-american-bates](sources/arxiv-high-order-compact-adi-imex-american-put-bates-2612.10106.md) | Fourth-order compact ADI-IMEX with penalty; authors disclaim a convergence order | draft |
+| [american PIDE methods](concepts/american-option-pide-numerical-methods.md) | Three families compared; a consistency check is not validation | draft |
+| [mfhd-handwriting](sources/arxiv-beyond-character-recognition-mfhd-handwriting-2612.07856.md) | 200k digits, 20k writers, Turkish letters; demographic inference 11-20 pts over chance | draft |
+| [klement-climate](sources/substack-rss-klement-2026-12-07-climate-risk-vs-climate-uncertainty.md) | Markets price climate uncertainty, not climate risk; one secondary summary | draft |
+| [climate concept](concepts/climate-risk-and-uncertainty-pricing.md) | Level versus variance, and why the causal reading stays unverified | draft |
+| [klement-podcasts](sources/substack-rss-klement-2026-12-08-podcasts-are-for-amateurs.md) | Podcast sentiment tracks past returns over 13 weeks; no alpha | draft |
+| [podcast concept](concepts/podcast-sentiment-and-retail-attention.md) | Test any sentiment series against lagged returns first | draft |
+| [wublock-fed-outlook](sources/substack-rss-wublock-2026-12-07-wublockchain-weekly-outlook-fed-decision-dot-plo.md) | Week of Dec 7-13: Fed at 3.75-4.00%, payrolls -6,000, Broadcom AI revenue +221% | draft |
+| [wublock-november-vc](sources/substack-rss-wublock-2026-12-08-wublockchain-november-vc-monthly-report-deal-cou.md) | 43 deals, $515M, -75.5% m/m and -96.5% y/y; capital to stablecoins and RWA | draft |
+| [crypto VC concept](concepts/crypto-vc-funding-cycle-2026.md) | Deal count fell 38%, dollars 76%: the large rounds stopped | draft |

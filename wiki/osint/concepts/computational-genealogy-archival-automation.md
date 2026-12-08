@@ -4,6 +4,7 @@ type: concept
 tags: [genealogy, archival, automation, italy, antenati, draft]
 keywords: [stato civile, parish, Trent 1563, notarial, IIIF, HTR, GEDCOM, Double Metaphone, kinship graph]
 related:
+  - sources/arxiv-beyond-character-recognition-mfhd-handwriting-2612.07856.md
   - sources/arxiv-genealogical-reinforcement-2611.08548.md
   - concepts/genealogical-reinforcement-branching.md
   - sources/arxiv-2608.22316-arabic-handwriting-warmup-ocr.md

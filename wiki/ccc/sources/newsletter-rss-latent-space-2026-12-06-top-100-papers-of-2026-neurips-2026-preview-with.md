@@ -5,7 +5,8 @@ related:
   - concepts/rlm-continual-harness.md
   - concepts/agent-harness-patterns-2026-11.md
   - concepts/frozen-policy-harness-evolution.md
-updated: 2026-12-06
+  - sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md
+updated: 2026-12-08
 read_status: read
 maturity: draft
 ---
@@ -66,3 +67,13 @@ The same article was captured a second time under a different Substack slug late
 No second page was created. One article gets one page. The revision is kept on egress because the wording changed, which makes it a distinct artefact even though the facts did not.
 
 This is the third episode in two waves to arrive twice under different slugs — after the Outlier Weekly "874 expressions" piece and the Latent Space Grok Bot and ODE pairs. The publication appears to re-slug posts after first publication, so a repeated episode is expected rather than exceptional.
+
+## Related article — AINews field report, 2026-12-08
+
+A **different article** repeats the same four picks: `newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md`. Do not treat it as a re-slug.
+
+- Different URL (`/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/`), different intro, and a long daily-news body that this page does not carry.
+- The picks paragraph is the only substantial overlap. Rehaan Ahmad, Lino Le Van, Daniel Kim and Vibhu Sapra, same four papers.
+- The field report adds the harness items (FreeHand comparison numbers, SWE-PreTrain, swarm governance, benchmark-quality review) and the Sydney attendance figure: 30,709 main-track submissions, up 42%.
+
+It has its own page because the body is different. One article, one page still holds.

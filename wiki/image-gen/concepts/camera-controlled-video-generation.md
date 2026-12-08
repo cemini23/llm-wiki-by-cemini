@@ -57,6 +57,9 @@ related:
   - sources/arxiv-2612-04354-rover-interaction-preserving-video-reshooting.md
   - concepts/interaction-preserving-video-reshooting.md
   - entities/models/rover.md
+  - sources/arxiv-2612-07890-codev-agentic-coding-video.md
+  - concepts/code-proxy-video-control.md
+  - entities/models/codev.md
 title: Camera-Controlled Video Generation
 type: concept
 tags: [concept, video-generation, camera-control, 6-dof, conditioning]

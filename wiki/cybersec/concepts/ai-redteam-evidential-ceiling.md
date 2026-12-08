@@ -39,9 +39,11 @@ related:
   - concepts/security-agent-authority-auditability-slr.md
   - concepts/conformal-prediction-offensive-security.md
   - concepts/multi-conversation-persuasion-factual-robustness.md
+  - concepts/unguided-redteam-vs-stagewise-detection.md
+  - sources/arxiv-unguided-automatic-jailbreaking-2612.11264.md
 maturity: draft
 created: 2026-07-29
-updated: 2026-10-09
+updated: 2026-12-08
 ---
 
 ## Relations

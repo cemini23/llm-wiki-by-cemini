@@ -4,6 +4,7 @@ type: concept
 tags: [concept, tokens, cost, prompt-caching, cache-ttl, claude-code]
 keywords: [prompt caching, cache TTL, 5 minute cache, ScheduleWakeup, cache amortization, token economics, cost discipline]
 related:
+  - sources/eval-2026-12-08-url-08-tiktoken.md
   - sources/arxiv-timeout-cascades-coding-agent-inference-cost-2611.24324.md
   - sources/newsletter-rss-pragmatic-engineer-2026-11-17-inference-engineering-for-software-engineers.md
   - sources/newsletter-rss-latent-space-2026-11-17-ainews-perplexity-hits-a-1b-revenue-run-rate-up.md
@@ -60,9 +61,10 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-10-ainews-fable-52-retakes-world-1-llm-spot-as-ant.md
   - entities/models/claude-fable-5-2.md
   - concepts/control-flow-tax-agent-routing.md
+  - sources/arxiv-underpar-budget-capped-proof-harness-2612.07926.md
 maturity: validated
 created: 2026-05-13
-updated: 2026-11-25
+updated: 2026-12-08
 ---
 
 ## Relations

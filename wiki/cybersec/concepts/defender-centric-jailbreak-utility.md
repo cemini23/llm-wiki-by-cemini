@@ -16,9 +16,11 @@ related:
   - concepts/pair-prompt-pattern.md
   - concepts/datashield-risky-finetune-data-filtering.md
   - concepts/ai-for-cybersecurity.md
+  - concepts/unguided-redteam-vs-stagewise-detection.md
+  - sources/arxiv-unguided-automatic-jailbreaking-2612.11264.md
 maturity: draft
 created: 2026-07-21
-updated: 2026-11-29
+updated: 2026-12-08
 ---
 
 ## Relations

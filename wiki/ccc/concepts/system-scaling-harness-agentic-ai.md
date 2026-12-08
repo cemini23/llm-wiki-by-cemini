@@ -23,9 +23,11 @@ related:
   - sources/arxiv-xcientist-research-harness-claim-drift-2606.18874.md
   - concepts/model-harness-six-responsibilities.md
   - sources/arxiv-2610.41350-operon-s1-decision-controller-2026-11-03.md
+  - sources/arxiv-arc-prize-2026-no-silver-bullets-2612.07885.md
+  - sources/arxiv-ruacc-3d-chip-and-harness-co-design-2612.11103.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-06-24
+updated: 2026-12-08
 ---
 
 ## Relations

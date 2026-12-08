@@ -16,9 +16,10 @@ related:
   - concepts/exact-stateful-tokenization-agentic-serving.md
   - sources/arxiv-toktier-exact-stateful-tokenization-2607.29678.md
   - entities/tools/toktier.md
+  - sources/arxiv-underpar-budget-capped-proof-harness-2612.07926.md
 maturity: draft
 created: 2026-06-21
-updated: 2026-08-03
+updated: 2026-12-08
 ---
 
 ## Relations
@@ -61,6 +62,20 @@ How do we shrink agent context without destroying prompt-cache continuity?
 ### K238 TokTier (2026-08-03)
 
 At ~94% prompt-cache hit rates, **re-tokenization** (not KV miss) can dominate TTFT — up to 64% per K238. Stateful exact incremental tokenization preserves cache-continuity *and* avoids full re-tokenize on append. See `@concepts/exact-stateful-tokenization-agentic-serving.md`.
+
+### Delta conversations — the bill follows uncached tokens (2026-12-08)
+
+UnderPar measures the trade directly. Instead of resending the turn in full, each later turn appends only new information and reuses the cached prefix. Two successive runs on the same 47 Lean problems:
+
+| Metric | Full resend | Delta conversation |
+|--------|-------------|--------------------|
+| Input tokens per call | baseline | +24% |
+| Mean input cost per call | baseline | about −10% |
+| Uncached input billed at standard rate | 5,793 tokens per call | 175 tokens per call |
+
+The token count went up and the bill went down. That is the rule this page exists to state: **optimise uncached tokens, not context length.** A policy that looks worse on total tokens can be cheaper, and a policy that looks better on total tokens can cost more if it disturbs the prefix.
+
+Same rule, different mechanism from TokenPilot. TokenPilot avoids cache misses by not mutating boundaries. The delta conversation avoids them by construction: the history never moves, only the tail grows. See `@sources/arxiv-underpar-budget-capped-proof-harness-2612.07926.md`.
 
 ## Snippets
 

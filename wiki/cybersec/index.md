@@ -1371,3 +1371,23 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | [Infisical (eval v10.15 URL 5)](sources/eval-gh-v1015-url-05-infisical-infisical.md) | draft | Open-core secrets and identity platform. MIT core, proprietary `ee/`. Custom-role RBAC now sits behind a paid tier. Context only; the stack needs Docker plus Postgres and Redis. |
 | [Decepticon (eval v10.15 URL 8)](sources/eval-gh-v1015-url-08-bittersecurity-decepticon.md) | draft | Apache-2.0 autonomous red-team orchestrator. **Extract** five executor patterns into the local-abliterated-lab. Phase-0 has not run; licence, sandbox isolation and the CVE-2026-61732 reference are unverified. |
 | [google-ai (eval v10.15 URL 10)](sources/eval-gh-v1015-url-10-hoangsvit-google-ai.md) | draft | Pass. Frida and ADB hook on Google One billing with an embedded Base64 DEX payload. ToS-gray, already failing in open issues, root-level opaque code. Dead End. |
+
+## Ingest wave (2026-12-08) — refusal persistence, over-refusal cost, unguided red-team, stage-wise detection
+
+### Concepts
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [refusal-persistence-and-its-cost](concepts/refusal-persistence-and-its-cost.md) | draft | **A refusal is a state transition, not a reply.** A refused attack raises refusal of later harmless requests by 4.0–15.4 pp across eight models. Over-refusal appears as multilingual ORR doubling, as 92%-vs-28% scene spread, and as under-4% retention for tuners that match on success. |
+| [unguided-redteam-vs-stagewise-detection](concepts/unguided-redteam-vs-stagewise-detection.md) | draft | **The attack needs no strategy; the defence needs the target's stages.** A strategy-free attacker on a consumer laptop reaches 42% on a classifier-guarded Sonnet. A stage-wise detector cuts ASR by 18.8–36.9 pp at 0.23 s per sample. |
+
+### Sources
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [Suspicion of the user outlasts a refused jailbreak (2612.07331)](sources/arxiv-suspicion-of-user-outlasts-refusal-2612.07331.md) | draft | Eight open-weight models. Refused attacks raise later harmless refusal 4.0–15.4 pp through late-layer prior neurons that write a uniform offset at the answer position. In three Llama models that offset is also the decomposed-attack defence. |
+| [Assess, Then Answer over-refusal (2612.07023)](sources/arxiv-assess-then-answer-over-refusal-2612.07023.md) | draft | Multilingual safety transfer. Standard distillation cuts ASR 3.3% to 1.0% on Qwen3.5 and raises benign refusal 10.5% to 17.2%. A two-stage teacher with structured guidance recovers most of the cost. |
+| [Culture-dependent refusal disparities (2612.11496)](sources/arxiv-culture-dependent-refusal-disparities-2612.11496.md) | draft | 17.2M LVLM generations across six models on counterfactual image sets. Refusal spread median 0.12–0.48 by scene. Scene drives it (retention 0.96); the person does not (0.05). |
+| [Q-Filtered Decoding (2612.11172)](sources/arxiv-q-filtered-decoding-2612.11172.md) | draft | Frames tuning as controlling unnecessary intervention. Keeps 17–41% of good generations where baselines at the same success keep under 4%. Adds 0.25% parameters, keeps 99.7% throughput. |
+| [Unguided automatic jailbreaking (2612.11264)](sources/arxiv-unguided-automatic-jailbreaking-2612.11264.md) | draft | TabulaRasa: no strategy, no fixed interaction structure, 12 attempts, local uncensored attacker. 42% on Sonnet 5.5. Strategies do not help. A blocked session stays blocked at 86.9%. |
+| [ShiftShield LVLM jailbreak detection (2612.07106)](sources/arxiv-shiftshield-lvlm-jailbreak-detection-2612.07106.md) | draft | White-box detector on perception-to-decision safety stages. ASR down 18.8–36.9 pp on four LVLMs. Without the joint detector text ASR rises 2.0% to 32.2%. Adaptive attacker untested. |

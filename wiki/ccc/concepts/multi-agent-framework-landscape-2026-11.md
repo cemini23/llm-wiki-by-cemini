@@ -11,7 +11,8 @@ related:
   - sources/eval-v1014-url-17-dify.md
   - sources/eval-v1014-url-18-smolagents.md
   - sources/eval-v1014-url-20-autogen.md
-updated: 2026-12-03
+  - sources/arxiv-collaborative-intelligence-multi-agent-roadmap-2612.11426.md
+updated: 2026-12-08
 maturity: draft
 ---
 

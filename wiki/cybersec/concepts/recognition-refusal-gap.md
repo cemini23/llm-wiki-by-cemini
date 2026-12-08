@@ -19,7 +19,11 @@ related:
   - concepts/deferred-semantic-commitment.md
   - sources/arxiv-llm-marketplace-advance-fee-scam-2611.32957.md
   - concepts/llm-fraud-labor-substitution.md
-updated: 2026-12-06
+  - concepts/refusal-persistence-and-its-cost.md
+  - sources/arxiv-suspicion-of-user-outlasts-refusal-2612.07331.md
+  - sources/arxiv-assess-then-answer-over-refusal-2612.07023.md
+  - sources/arxiv-culture-dependent-refusal-disparities-2612.11496.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept

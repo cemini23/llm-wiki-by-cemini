@@ -21,8 +21,12 @@ related:
   - concepts/quantization-instrument-artifacts.md
   - sources/arxiv-token-tells-steering-direction-2611.36832.md
   - concepts/steering-direction-dependence-prompt-slots.md
+  - sources/arxiv-assess-then-answer-over-refusal-2612.07023.md
+  - sources/arxiv-unguided-automatic-jailbreaking-2612.11264.md
+  - concepts/refusal-persistence-and-its-cost.md
+  - concepts/unguided-redteam-vs-stagewise-detection.md
 maturity: draft
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ## Raw Concept

@@ -6,7 +6,10 @@ related:
   - sources/arxiv-seoyun-refusal-inducing-exam-documents-2611.26033.md
   - concepts/recognition-refusal-gap.md
   - concepts/refusal-and-abstention-direction-geometry.md
-updated: 2026-11-22
+  - concepts/refusal-persistence-and-its-cost.md
+  - concepts/unguided-redteam-vs-stagewise-detection.md
+  - sources/arxiv-suspicion-of-user-outlasts-refusal-2612.07331.md
+updated: 2026-12-08
 ---
 
 ## Raw Concept

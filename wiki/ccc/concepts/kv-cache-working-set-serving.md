@@ -9,11 +9,13 @@ related:
   - concepts/phase1-adopt-wire.md
   - briefs/2026-09-24_ccc-k385-k389-sip-ready.md
   - sources/eval-gh-v1015-url-04-omlx.md
+  - sources/arxiv-ruacc-3d-chip-and-harness-co-design-2612.11103.md
+  - sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-09-24
-updated: 2026-09-25
+updated: 2026-12-08
 ---
 
 ## Relations

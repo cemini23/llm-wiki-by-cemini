@@ -268,3 +268,14 @@ Sources are ingested research material (PDFs, articles, GitHub READMEs, YouTube 
 
 | Tactile Math Atlas | [source](sources/tactile-math-atlas.md) | MIT + model licence; 28 plates for blind and low-vision maths students; untested by the author's own statement |
 | Printable educational and accessible models | [concept](concepts/printable-educational-models.md) | A render is not evidence; the acceptance test is a person |
+
+## Ingest 2026-12-08 — two-paper inbox drain
+
+- [density-bridged-level-set-topology-optimization](sources/arxiv-density-bridged-level-set-topology-optimization-2612.07382.md) — DB-LSM couples a density field to a level-set field through a differentiable bridge; smooth AM-friendly boundaries inside a range of iteration budgets; numerical examples only, no part printed. Indirect fit: design for AM. — `paper, topology-optimization, level-set, DFAM, ingest-2026-12-08`
+- [macrosegregation-dissimilar-metal-welding](sources/arxiv-macrosegregation-dissimilar-metal-welding-2612.06976.md) — Cu–steel GTAW melt-pool model with CALPHAD liquid fractions; mixing number 8 to 125 as Marangoni stress rises 1% to 100%; peninsula forms at 10% stress. No FDM content. Weak fit: metal AM interface. — `paper, welding, metal-AM, CALPHAD, segregation, weak-fit, ingest-2026-12-08`
+
+## Link Evaluation 2026-12-08 — Multi-Wiki 20-URL Dual-Track (3D-printing item)
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/eval-2026-12-08-url-09-layerling.md](sources/eval-2026-12-08-url-09-layerling.md) | source | Context. AGPL-3.0 self-hosted browser 3D CAD for 3D printing, Docker on port 3000, v1.184.0. Copyleft; local jigs only. |

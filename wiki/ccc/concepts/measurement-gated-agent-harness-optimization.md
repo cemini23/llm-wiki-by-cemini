@@ -16,9 +16,11 @@ related:
   - sources/arxiv-chill-harness-counterfactual-learning-2607.25825.md
   - sources/arxiv-spatialdarwin-harness-evolution-spatial-reasoning-2612.04338.md
   - concepts/frozen-policy-harness-evolution.md
+  - sources/arxiv-underpar-budget-capped-proof-harness-2612.07926.md
+  - sources/arxiv-beyond-brute-force-automl-forecasting-2612.07372.md
 maturity: draft
 created: 2026-07-21
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ## Relations
@@ -43,6 +45,16 @@ K200 FlashRT: guide coding agents from a simple reference to optimized deploys v
 5. FlashRT code: **NO-GO** (GitHub 404 at Phase-0).
 
 | Verdict | **ADOPT** measurement-gated harness checklist; **NO-GO** install |
+
+### Two more instances, 2026-12-08
+
+Both keep the gate outside the proposer. They differ in what the gate is.
+
+**Lean proofs, US$3 per problem (UnderPar).** Three agents propose proof patches; a compile check on every listed toolchain plus the Arena score formula decides. Before any model call, eight families of deterministic text edits run and are kept only if Lean accepts them and the score rises: mean score on 47 problems goes 33.2 → 39.8 at zero model cost. The gate is exact, so the loop can run unattended. See `@sources/arxiv-underpar-budget-capped-proof-harness-2612.07926.md`.
+
+**Forecasting, frozen holdout (M5).** One mutable `predict()` function, one frozen evaluation harness. The agent edits only the model; the scorer cannot be edited. WRMSSE 0.807 → 0.542. The gate here is empirical, not exact, so the authors state the gain needs more windows before it is trusted. See `@sources/arxiv-beyond-brute-force-automl-forecasting-2612.07372.md`.
+
+The pair gives the useful boundary. An exact gate permits an unattended loop and a repeatable number. An empirical gate still works, but the number it produces is an optimisation target, not a measurement.
 
 ## Snippets
 

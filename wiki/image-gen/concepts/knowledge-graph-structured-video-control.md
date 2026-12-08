@@ -12,6 +12,8 @@ related:
   - entities/models/hunyuanvideo-1-5.md
   - entities/models/wan-2-2.md
   - concepts/albedo-guided-instance-video-editing.md
+  - sources/arxiv-2612-07890-codev-agentic-coding-video.md
+  - concepts/code-proxy-video-control.md
 maturity: draft
 created: 2026-06-04
 updated: 2026-06-06

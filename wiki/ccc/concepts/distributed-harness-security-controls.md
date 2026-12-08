@@ -12,9 +12,11 @@ related:
   - concepts/agent-vm-sandboxing.md
   - concepts/safeclawbench-staged-security-endpoints.md
   - sources/brief-k221-k229-mcp-harness-security-ingest-2026-07-30.md
+  - concepts/unintended-agent-communication-shared-resources.md
+  - sources/arxiv-working-alone-unintended-agent-communication-2612.06991.md
 maturity: draft
 created: 2026-07-30
-updated: 2026-07-30
+updated: 2026-12-08
 ---
 
 ## Relations
