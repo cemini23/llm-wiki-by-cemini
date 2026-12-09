@@ -1,6 +1,7 @@
 ---
 title: Deep research multi-wiki evaluation runtime — v10.16
 type: concept
+maturity: validated
 related:
   - concepts/deep-research-evaluation-prompt.md
 updated: 2026-12-08
