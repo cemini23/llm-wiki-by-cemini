@@ -1,5 +1,5 @@
 ---
-title: "eval 2026-12-08 URL 18 — atuinsh/atuin (shell and agent-session history, HARNESS_WATCH)"
+title: "eval 2026-12-08 URL 18 — atuinsh/atuin (shell history, MIT, HARNESS_PILOT bounded)"
 type: source
 related:
   - concepts/local-first-mcp-multi-agent-workbench.md
@@ -17,10 +17,10 @@ maturity: draft
 | Title | atuinsh/atuin |
 | Source type | URL — GitHub repository, evaluated in the Multi-Wiki 20-URL Dual-Track Evaluation (batch 2026-12-08) |
 | URL | https://github.com/atuinsh/atuin |
-| License | NOT FOUND in the retrieved pages. The SPDX string was not captured. `[NEEDS VERIFICATION 2026-12-08]` |
-| Stars / commits / issues | 32,600 stars, 1.1k forks (official docs header). v18.25.1. Exact commit date NOT FOUND; the docs page is dated July 2026 |
+| License | **MIT** — `gh api repos/atuinsh/atuin/license` returned `MIT` on 2026-12-08 |
+| Stars / commits / issues | 32,965 stars. Latest release **v18.27.0**, published 2026-12-09. Pushed 2026-12-09 |
 | Tier | **Context** |
-| Harness verdict | **HARNESS_WATCH** — no brief |
+| Harness verdict | **HARNESS_PILOT** — bounded, daemon-free scope (1 of 2 slots for the 2026-12-08 batch) |
 | Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/Multi-Wiki 20-URL Dual-Track Evaluation.docx` — this item is a section inside that document |
 | Retrieved | 2026-12-08 |
 | Read status | skimmed (evaluation document only) |
@@ -44,16 +44,33 @@ The official FAQ states that the tool runs local-only, with zero external networ
 
 The evaluation calls it the highest-maturity workstation candidate in the batch. The judgement is sound.
 
-### Why HARNESS_WATCH and not a pilot
+### License unblock — 2026-12-08
 
-One reason only: **the SPDX licence string was not captured.** The anti-hallucination rule forbids a pilot on an unconfirmed licence. This is a 10-second check, not a design problem.
+`gh api repos/atuinsh/atuin/license --jq '.license.spdx_id'` returned **MIT**. The one blocker on the page is gone.
 
-### The unblock gate
+The offline claim is also documented at source. The FAQ states that with `update_check` off and sync not configured, Atuin makes no network requests of its own. The config reference confirms `update_check`, `auto_sync` and `sync_address`. Secret filtering is a real config surface: `history_filter`, `cwd_filter`, `command_filter`, `sensitive_files`, `redact_patterns` and `capture_tools`.
 
-1. Read `LICENSE` and confirm a permissive SPDX licence.
-2. Disable update checks and sync. Confirm zero network traffic.
-3. Enable secret filtering, so an API key passed inline on a command line never persists in the index.
-4. Run a 7-day recall test on Claude Code agent sessions across three or more repositories.
+### The daemon conflict — the bound this pilot must carry
+
+The headline feature — indexing Claude Code, Codex and OpenCode agent sessions — **needs the Atuin daemon**: `atuin setup --only --threads --daemon`. Output capture needs the daemon plus `pty-proxy`. MCP access needs the daemon.
+
+The pilot guardrail says *no background daemon*. Those two requirements cannot both hold. The resolution:
+
+- **In scope:** the local shell-history index only. Search, resume, stats, and the MIT binary itself.
+- **Out of scope until a separate decision:** agent-thread capture, output capture, the MCP server, and therefore `atuin resume` across machines.
+- **Consequence for the recall check:** it measures shell-history recall across three or more repos, not agent-session recall. The agent-session claim stays `[NEEDS VERIFICATION]` until a daemon decision is made.
+
+### Pilot gate — bounded
+
+| # | Gate | Pass condition |
+|---|---|---|
+| 1 | Licence | MIT confirmed — **PASS 2026-12-08** |
+| 2 | Offline | `update_check = false`, `auto_sync = false`, sync unconfigured. Confirm zero network traffic over one recorded session |
+| 3 | Secret filter | `redact_patterns` covers inline `*_KEY`, `*_TOKEN`, `*_SECRET` values; `history_filter` blocks `--password`, `Authorization:`, `-H "X-Api-Key`. Prove with a planted fake key that never reaches the index |
+| 4 | No daemon | No `atuin daemon` process, no launchd plist, no autostart |
+| 5 | Recall | 7 days across `atto`, `seo-pulse` and `collectibles`: ≥10 known commands retrieved by query, zero misses on a fixed 10-command list |
+
+Stop rule: any network request, any secret in the index, or a daemon process → uninstall and record the failure here.
 
 ### The risk that needs a rule now
 
@@ -61,8 +78,8 @@ A shell history database captures every command. Inline secrets become permanent
 
 ### Open questions
 
-- `[NEEDS VERIFICATION 2026-12-08]` Confirm the licence file at source.
-- `[NEEDS VERIFICATION 2026-12-08]` Confirm the Claude Code session index format in v18.25.1.
+- `[NEEDS VERIFICATION 2026-12-08]` Confirm the Claude Code session index format in v18.27.0. Blocked: thread capture needs the daemon, which this pilot excludes.
 - `[OPEN QUESTION 2026-12-08]` Measure the index size after 30 days across the full repository set.
+- `[OPEN QUESTION 2026-12-08]` Decide whether a foreground-only daemon mode is acceptable. If not, the agent-session feature stays out of scope.
 
 See `@concepts/local-first-mcp-multi-agent-workbench.md`. The other watch item is `@sources/eval-2026-12-08-url-15-clove.md`.

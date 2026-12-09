@@ -20,9 +20,10 @@ related:
   - "@osint-wiki/concepts/active-project-research-routing.md"
   - "@osint-wiki/concepts/tool-evaluation-framework.md"
   - entities/tools/awesome-agent-engineering.md
+  - prompts/deep-research-multi-wiki-eval-v10.16-gemini-runtime.md
 maturity: validated
 created: 2026-05-21
-updated: 2026-10-05
+updated: 2026-12-08
 ---
 
 ## Relations
@@ -60,11 +61,20 @@ Bulk tool evaluation uses **ten surfaces** (Cemini **active prod bots** — XSP 
 | v7 | 2026-06-13 | 9 (+ `game-dev-wiki` surface 8) | `prompts/deep-research-multi-wiki-eval-v7-2026-06-13.md` | Frozen after K120; game-dev surface |
 | **v8** | **2026-06-21** | **9 (same surfaces)** | **`prompts/deep-research-multi-wiki-eval-v8-2026-06-21.md`** | Frozen after 2026-06-27 batches; librarian offline |
 | **v9** | **2026-06-28** | **10 (+ TipDrop.io surface 10)** | **`prompts/deep-research-multi-wiki-eval-v9-2026-06-28.md`** | Frozen after 2026-06-28 batches; license-first lens |
-| **v10** | **2026-07-06** (+v10.7 2026-10-05) | **10 (TipDrop→local abliterated lab)** | **`prompts/deep-research-multi-wiki-eval-v10-2026-07-06.md`** | **Current default** — revenue-first; **Atto #1** · **GuruWatcher + Basgiath #2** · **CeminiDFS #3** · **CeminiParlays #4** · then wikis; poker + TipDrop retired |
+| **v10** | **2026-07-06** (+v10.7 2026-10-05) | **10 (TipDrop→local abliterated lab)** | **`prompts/deep-research-multi-wiki-eval-v10-2026-07-06.md`** | **Current canon** — revenue-first; **Atto #1** · **GuruWatcher + Basgiath #2** · **CeminiDFS #3** · **CeminiParlays #4** · then wikis; poker + TipDrop retired |
+| **v10.16** | **2026-12-08** | **10 (same surfaces)** | **`prompts/deep-research-multi-wiki-eval-v10.16-gemini-runtime.md`** | **Current default runtime** — adds Gate #5 retrieval-failure routing, Gate #6 seo-pulse free-API & cost ceiling, Gate #7 citation & metric consistency |
 
 **First v6 production batch:** K90 (2026-05-31, 41 URLs) — `@sources/multi-wiki-tool-eval-v6-k90-2026-05-31.md` (adds gambling-wiki surface).
 
 **First v7 note:** K115 (2026-06-13) — `@game-dev-wiki` bootstrap; no bulk URL batch yet.
+
+### v10.16 delta (2026-12-08) [CONFIRMED]
+
+1. **Gate #5 — Retrieval failure routing.** Split `UNVERIFIED_RETRIEVAL` from `Pass` and `UNAVAILABLE`. A fetch that fails without an HTTP 404/410, and with no primary metadata confirmed (source tree, LICENSE, README), grades `UNVERIFIED_RETRIEVAL` with Brief action `RETRY_LOCAL_PREFETCH`. These items do not go to Dead Ends; they go to a `Retry Queue (Local Pre-Fetch Required)` section in the Aggregate Summary with exact `gh repo view` commands.
+2. **Gate #5 — gh pre-fetch manifest is ground truth.** When a local `gh` pre-fetch manifest ships with the batch, its `size`, `license`, `stargazers_count`, `pushed_at`, and env-var scan fields override third-party web snippets. A repo confirmed at `size == 0 KB` grades `Pass (empty repo)`.
+3. **Gate #6 — seo-pulse free-API & cost ceiling.** Every shipped collector in `Projects/seo-pulse/` must run on free APIs. Before any `Integrate` or `Extract` verdict, check `.env.example`, `.dev.vars.example`, or the README for paid provider keys or metered inference. If billing is paid, or still `NEEDS VERIFICATION`, cap Tier at `Watch`, set flag `BUDGET_DECISION_REQUIRED`, and list every required key/provider. Prefer pure Python 3.12 stdlib with pre-execution cost ceilings over multi-runtime ports.
+4. **Gate #7 — Citation & metric consistency.** Cross-check stars, release versions, and SPDX licenses against the Works Cited list before finalizing a Tier or `HARNESS_WATCH` cap. Reject any metric snippet whose URL points at a different repository slug. If two sources conflict (org snapshot vs later post), note the discrepancy; do not anchor a cap on the lower unverified figure.
+5. Runtime paste recreated at `prompts/deep-research-multi-wiki-eval-v10.16-gemini-runtime.md`.
 
 ### v10.7 delta (2026-10-05) [CONFIRMED]
 
@@ -163,7 +173,7 @@ Bulk tool evaluation uses **ten surfaces** (Cemini **active prod bots** — XSP 
 
 ### Runtime workflow
 
-1. Paste **`prompts/deep-research-multi-wiki-eval-v10-gemini-runtime.md`** + **≤20 URLs** (or a pre-split file under `prompts/batches/`) into **Gemini Deep Research**. Do **not** paste the full v10 canon with large URL lists — Deep Research often blanks before producing a plan.
+1. Paste **`prompts/deep-research-multi-wiki-eval-v10.16-gemini-runtime.md`** + **≤20 URLs** (or a pre-split file under `prompts/batches/`) into **Gemini Deep Research**. Do **not** paste the full v10 canon with large URL lists — Deep Research often blanks before producing a plan.
 2. On return, open **OSINT WORKSPACE** in Cursor; validate Integrate/Extract revenue hypotheses + project paths (license spot-check optional).
 3. Ingest per `OSINT WORKSPACE/CLAUDE.md` ingest ops; cross-wiki briefs land in sibling `briefs/` folders; gambling-primary stubs → `@gambling-wiki/`; game-dev-primary stubs → `python3 scripts/cross_wiki_route.py --target-wiki game-dev-wiki` from OSINT.
 
@@ -173,7 +183,7 @@ Gemini's `NO LICENSE FOUND` layer was unreliable on 9–22% of URLs in two v3 ba
 
 ## Snippets
 
-- **v10 Gemini runtime (paste this into Deep Research):** `../prompts/deep-research-multi-wiki-eval-v10-gemini-runtime.md`
+- **v10.16 Gemini runtime (paste this into Deep Research):** `../prompts/deep-research-multi-wiki-eval-v10.16-gemini-runtime.md`
 - **v10 full canon (Cursor spot-check only):** `../prompts/deep-research-multi-wiki-eval-v10-2026-07-06.md`
 - **v9 frozen:** `../prompts/deep-research-multi-wiki-eval-v9-2026-06-28.md`
 - **v9 Gemini runtime (frozen):** `../prompts/deep-research-multi-wiki-eval-v9-gemini-runtime.md`

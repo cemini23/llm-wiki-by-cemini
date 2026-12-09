@@ -11,7 +11,7 @@ related:
   - sources/eval-gh-v1015-url-06-icm-architect.md
 maturity: draft
 created: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ## Target
@@ -19,7 +19,7 @@ updated: 2026-12-06
 | Field | Value |
 |---|---|
 | Scope | Local workstation coding harness — hooks, skills, plugins, routers, rules |
-| Batches | Eval v10.14 of 2026-12-03 (2/2 spent) · eval v10.15 GitHub batch of 2026-12-06 (2/2 spent) |
+| Batches | Eval v10.14 of 2026-12-03 (2/2 spent) · eval v10.15 GitHub batch of 2026-12-06 (2/2 spent) · eval 2026-12-08 batch (1/2 spent) |
 | Cap | **2 HARNESS_PILOT or HARNESS_EXTRACT per batch.** Both batches spend both slots. Five items admitted so far, four of them extracts. |
 
 ## Summary
@@ -504,6 +504,53 @@ Tests principle 2 from the FreeHand extract: minimal rails for frontier models, 
 | New always-loaded context | **0 bytes.** The tools are read on demand, and this brief is a page, not a rule file |
 
 The net effect is negative on prompt weight and zero on runtime weight. Nothing here needs a rollback step: delete the two files and the footprint is gone.
+
+## Batch 2026-12-08 — 1 of 2 slots spent
+
+Eval 2026-12-08, 20 URLs. One Track B admission, no watches added.
+
+### 6. `atuin` — HARNESS_PILOT (1/2) — **OPEN**
+
+**Repo:** `atuinsh/atuin` · MIT · URL 18 · v18.27.0 (2026-12-09) · 32,965 stars.
+
+**Phase-0: PASS, bounded.**
+
+| Check | Result |
+|---|---|
+| LICENSE | **MIT** — `gh api repos/atuinsh/atuin/license --jq '.license.spdx_id'` |
+| Offline mode | Documented in the FAQ: with `update_check` off and sync unconfigured, no network requests of its own |
+| Config surface | `update_check`, `auto_sync`, `sync_address`, `daemon.enabled`, `daemon.autostart` all exposed |
+| Secret filters | `history_filter`, `cwd_filter`, `command_filter`, `sensitive_files`, `redact_patterns`, `capture_tools` |
+| Bloat delta | **Net-negative**: one Rust binary replaces Ctrl-R hunting and ad-hoc terminal-log digging |
+| Daemon conflict | **The agent-session and MCP features need the daemon.** This pilot runs without it |
+
+**Mandatory guardrails. All land in the same commit as the install.**
+
+```toml
+update_check = false
+auto_sync = false
+# no sync_address configured
+[daemon]
+enabled = false
+autostart = false
+```
+
+Secret filtering:
+
+```toml
+history_filter = ["--password", "Authorization:", "-H \"X-Api-Key", "--token"]
+redact_patterns = [
+  '(?i)(sk-[A-Za-z0-9]{20,})',
+  '(?i)(ghp_[A-Za-z0-9]{20,})',
+  '(?i)((?:api[_-]?key|token|secret)\s*[=:]\s*)\S+',
+]
+```
+
+**Scope.** Shell-history index only. No daemon, no thread capture, no output capture, no MCP server, no sync. If any of those is wanted later, it is a separate pilot with its own decision.
+
+**Bake-off gate.** 7-day recall across `atto`, `seo-pulse` and `collectibles`: a fixed 10-command list, each retrieved by query. Pass needs ≥10/10 recall, zero network traffic in a recorded session, no daemon process, and a planted fake key that never appears in the index or the database.
+
+**Nothing installs until the operator approves the pilot.** The entry is a spec, not an install record.
 
 ## Not in this queue
 
