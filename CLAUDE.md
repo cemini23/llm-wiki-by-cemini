@@ -186,7 +186,7 @@ gain. The whole `briefs/` tree is gitignored, so briefs are local-only by design
 
 ### Query (answering a question)
 
-1. Read `wiki/index.md` (the cross-domain catalog) first, then the relevant `wiki/<domain>/index.md`
+1. Read `wiki/index.md` (the cross-domain catalog) first. For the domain catalog, run `python3 -I scripts/wiki_catalog_slice.py "<question>" --index wiki/<domain>/index.md` — it emits up to 30 verbatim rows with a measured token reduction. Read the full `wiki/<domain>/index.md` only when the slice returns zero rows, the question is broad, or the query spans several domains.
 2. Read those pages; follow `@relations` where useful
 3. Synthesize the answer with inline citations to source pages and raw sources
 4. **OOD signal**: if the wiki doesn't contain a real answer, say so explicitly. Don't fabricate from tangential matches. Offer to ingest sources that would fill the gap
