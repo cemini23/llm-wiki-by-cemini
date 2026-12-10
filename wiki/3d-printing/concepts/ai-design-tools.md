@@ -37,9 +37,10 @@ related:
   - entities/tools/printanything.md
   - sources/arxiv-geometric-texture-mesh-segmentation-2611.08897.md
   - concepts/inverse-design-am-parts.md
+  - sources/arxiv-taskpart-downstream-part-decomposition-2612.11164.md
 maturity: draft
 created: 2026-05-07
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 ## Relations
@@ -149,6 +150,20 @@ Separate from Meshy/image-to-STL decorative pipelines:
 - **AgentsCAD (arXiv:2607.02448)** [@sources/2026-george-agentscad-fdm-dfm.md] — multi-agent **FDM DFM** on STEP (overhang → reorient / teardrop) with **MCP geometry tools**. Ablation: without MCP tools the LLM hallucinates rotations confidently. **REFERENCE / no public repo.**
 
 Both **NO-GO** for day-1 friend / Etsy decorative path; AgentsCAD's MCP-grounding result is the steal for agent harness briefs (CCC).
+
+### Task-based part splitting for print (2026-12-10)
+
+@sources/arxiv-taskpart-downstream-part-decomposition-2612.11164.md is the research answer to the split problem that Hi3D sells as "Print by Parts". Meshy AI and CUHK-Shenzhen make the **downstream task** choose the parts. The task is written as split rules, a language model plans named parts under those rules, an image model segments six rendered views, and two flow models lift the views to one surface segmentation and then complete each part.
+
+On 135 PartObjaverse-Tiny objects, name accuracy is .840 against .734 for CubePart and .643 for PartLLM. The number that matters for printing is support volume. On 20 objects the print flow cut support volume by **45%** (38.6 against 70.5 cm³ at a 45° overhang and a 150 mm print) by printing pieces instead of the whole object. It also put **68%** of its cut line in concave creases, where a seam hides, against 14% for greedy plane cuts.
+
+Three rules transfer to a hobby pipeline without the model:
+
+1. Put seams in concave creases, not on flat faces.
+2. Choose the bed pose that minimises support and keeps support marks off front-facing surfaces.
+3. Split the asset before export, not after a failed print.
+
+The scope limit is real: the system never slices, never checks wall thickness against a nozzle, and never models a material. A slicer still decides whether a piece prints, and no printed joint was load-tested. [TENTATIVE — no physical print validation in the paper]
 
 ### Cross-link to VLM-in-manufacturing cluster
 

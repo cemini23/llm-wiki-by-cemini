@@ -8,9 +8,11 @@ related:
   - entities/platforms/polymarket.md
   - sources/substack-event-horizon-ep44-nevada-gcb-dreitzer-2026-12-07.md
   - sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md
+  - sources/substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a.md
+  - concepts/pm-hedging-cost-and-liquidity.md
 maturity: draft
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 ## Raw Concept
@@ -34,6 +36,16 @@ The question this page answers: **who regulates sports event contracts — the f
 **State-level actions in the same window.** Utah: a federal judge denied a CFTC request for a TRO against state enforcement. California: the state sued Kalshi; Underdog/OG.com sued California. New York: cases with possible large penalties; NYC Council proposed disclosure and health-study bills. Ohio: Webull to exit sports event contracts on 16 December. Abroad: Spain fined Kalshi EUR 5m and barred it for four years.
 
 **Legislative watch.** An FY2027 Intelligence Authorization Act provision would add a federal definition of "prediction markets" that names "swaps" on sports and elections.
+
+### The defense-bill text conflict (2026-12-09 to 2026-12-10)
+
+The definition moved from the **Intelligence Authorization Act** into the **National Defense Authorization Act**, and the two chambers disagree on it. The House-published NDAA text **omits** the definition. The Senate-published text **retains** it. Both were presented as negotiated legislation. The insider-trading restriction remains in both chambers' text and uses a modified CEA swap definition, so it names neither sports nor elections. [Source: @sources/substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a.md]
+
+**What the definition would and would not do.** It would **not** amend the Commodity Exchange Act. It would supply prediction-market operators with an argument in litigation with state and tribal regulators, by showing that Congress described sports and election contracts as "swaps" over "non-financial future events". It settles neither preemption nor the swap classification.
+
+**The state objection, stated plainly.** Pennsylvania Gaming Control Board Executive Director Kevin F. O'Toole wrote that "Stopping intelligence personnel from misusing classified information does not require Congress to write into federal law that sporting events and elections are 'swaps.'" He warns operators and possibly the CFTC could cite the statute as proof that Congress treats those contracts as federally regulated swaps.
+
+**Procedural status.** The defense policy bill was tied to a spending patch needed by 2026-12-11 to prevent a partial government shutdown. On 2026-12-10 the House had begun to bring its version to the floor, and there was still no reconciled text. **No enactment exists on 2026-12-10.** `[NEEDS VERIFICATION 2026-12-10 — which text survives, and whether the definition is enacted]`
 
 ## Snippets
 

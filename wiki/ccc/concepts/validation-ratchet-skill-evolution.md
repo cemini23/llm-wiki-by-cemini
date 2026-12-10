@@ -11,9 +11,11 @@ related:
   - concepts/evaluation-first-rubric-induction.md
   - concepts/vague-goal-self-evolution.md
   - sources/arxiv-autoscirub-rubric-induction-2608.31076.md
+  - sources/arxiv-reference-free-skill-evolution-2612.13587.md
+  - concepts/reference-free-skill-evolution.md
 maturity: draft
 created: 2026-08-28
-updated: 2026-09-01
+updated: 2026-12-10
 ---
 
 ## Relations

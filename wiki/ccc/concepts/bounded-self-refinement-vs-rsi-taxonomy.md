@@ -4,6 +4,8 @@ type: concept
 tags: [concept, self-improvement, rsi, verification, taxonomy, harness, k162]
 keywords: [2607.07663, verification hierarchy, bounded refinement, recursive self-improvement, self-evaluation, loop closure]
 related:
+  - sources/arxiv-rsi-exam-hidden-input-generalization-2612.12838.md
+  - concepts/sealed-hidden-input-generalization-eval.md
   - sources/arxiv-recursive-self-improvement-survey-2607.07663.md
   - concepts/continual-harness-online-self-improvement.md
   - concepts/agent-completion-verification-gates.md
@@ -71,7 +73,7 @@ related:
   - sources/arxiv-safeevolve-harness-policy-co-evolution-2609.02786.md
 maturity: draft
 created: 2026-07-14
-updated: 2026-09-03
+updated: 2026-12-10
 ---
 
 ## Relations

@@ -6,7 +6,9 @@ related:
   - sources/substack-rss-moontower-2026-11-29-my-thoughts-on-the-market-if-you-insist.md
   - sources/substack-rss-moontower-2026-11-29-moontower-338.md
   - concepts/capital-cycle-theory.md
-updated: 2026-12-03
+  - concepts/bubble-detection-methods.md
+  - sources/substack-rss-klement-2026-12-10-identifying-bubbles-in-real-time.md
+updated: 2026-12-10
 ---
 
 ## Raw Concept
@@ -40,6 +42,10 @@ Voters approved restrictions in 40 of 41 local data-center ballot measures in th
 ### The equity point
 
 The selling concentrates in tech: SMH closed about 34 percent below its 22 June peak, RACK about 32 percent below. The author's separate valuation point: being right about the future is not enough if you overpay. Zoom revenue grew about 8x and an investor still lost more than 80 percent; Cisco took more than 25 years to regain its March 2000 peak.
+
+### Where a bubble reading sits
+
+Klement's 2026-12-10 post puts AI in a bubble on three separate measures. The most usable is the state/timing split in `@concepts/bubble-detection-methods.md`: a 2 SD price level is a state flag, the change in a tone-based probability is the timing input, and the break condition is a slowdown in capex growth. The capex series on this page is what that break condition moves first.
 
 ### Read
 

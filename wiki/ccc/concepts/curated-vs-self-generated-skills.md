@@ -13,11 +13,13 @@ related:
   - briefs/2026-10-05_k282-ccc-agent-eval-route.md
   - concepts/harness-repair-skill-consolidation.md
   - sources/arxiv-roboevo2-harness-policy-co-evolution-2611.34675.md
+  - sources/arxiv-reference-free-skill-evolution-2612.13587.md
+  - concepts/reference-free-skill-evolution.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-12-10
 ---
 
 ## Relations

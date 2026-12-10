@@ -14,9 +14,11 @@ related:
   - sources/arxiv-2606-01362-albedoedit-video-editing.md
   - sources/arxiv-2606-08260-tide-unified-video-editing.md
   - sources/video-generation-survey-2026.md
+  - sources/arxiv-2612-11698-revelio-sparse-edit-maps.md
+  - concepts/sparse-edit-map-local-generation.md
 maturity: draft
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-12-10
 ---
 
 ## Relations
@@ -52,6 +54,9 @@ Composite final clip
 | AlbedoEdit | Intrinsic decomposition + harmonization |
 | PermaVid | Disentangled edit memory |
 | **Vera** | Explicit alpha compositing layers |
+| Revelio | Token-level copy: only predicted edit-map tokens are denoised |
+
+Revelio (arXiv:2612.11698) preserves content in latent space, before decode. Vera preserves it in RGB, after decode. Revelio also cuts compute with the edit area; Vera still pays full generation cost. See @concepts/sparse-edit-map-local-generation.md.
 
 ### Build-track note
 

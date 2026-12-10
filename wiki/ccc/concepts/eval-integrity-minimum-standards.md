@@ -21,7 +21,9 @@ related:
   - sources/arxiv-silent-unpairing-mid-training-probes-2612.11286.md
   - sources/arxiv-arc-prize-2026-no-silver-bullets-2612.07885.md
   - sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md
-updated: 2026-12-08
+  - sources/arxiv-rsi-exam-hidden-input-generalization-2612.12838.md
+  - concepts/sealed-hidden-input-generalization-eval.md
+updated: 2026-12-10
 ---
 
 ## Raw Concept

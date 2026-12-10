@@ -24,14 +24,14 @@ and `@<alias>/<path>` resolves to `wiki/<domain>/<path>`.
 
 | Domain | Alias | Pages | Sources | Entities | Concepts | Sweeps | Catalog |
 |---|---|---|---|---|---|---|---|
-| osint | `osint-wiki` | 4,465 | 2,274 | 1,107 | 810 | 200 | [catalog](osint/index.md) |
-| ccc | `ccc-wiki` | 1,917 | 772 | 329 | 537 | 185 | [catalog](ccc/index.md) |
-| cybersec | `cybersecurity-wiki` | 1,592 | 797 | 198 | 404 | 190 | [catalog](cybersec/index.md) |
-| image-gen | `image-gen-wiki` | 1,403 | 674 | 321 | 208 | 190 | [catalog](image-gen/index.md) |
-| gambling | `gambling-wiki` | 692 | 345 | 58 | 87 | 193 | [catalog](gambling/index.md) |
-| seo | `seo-wiki` | 665 | 293 | 69 | 107 | 193 | [catalog](seo/index.md) |
-| game-dev | `game-dev-wiki` | 512 | 223 | 44 | 60 | 180 | [catalog](game-dev/index.md) |
-| 3d-printing | `3d-printing-wiki` | 385 | 133 | 24 | 37 | 188 | [catalog](3d-printing/index.md) |
+| osint | `osint-wiki` | 4,482 | 2,286 | 1,107 | 813 | 202 | [catalog](osint/index.md) |
+| ccc | `ccc-wiki` | 1,945 | 790 | 330 | 544 | 186 | [catalog](ccc/index.md) |
+| cybersec | `cybersecurity-wiki` | 1,596 | 800 | 198 | 404 | 191 | [catalog](cybersec/index.md) |
+| image-gen | `image-gen-wiki` | 1,411 | 678 | 321 | 210 | 192 | [catalog](image-gen/index.md) |
+| gambling | `gambling-wiki` | 696 | 347 | 58 | 88 | 194 | [catalog](gambling/index.md) |
+| seo | `seo-wiki` | 669 | 296 | 69 | 107 | 194 | [catalog](seo/index.md) |
+| game-dev | `game-dev-wiki` | 515 | 225 | 44 | 60 | 181 | [catalog](game-dev/index.md) |
+| 3d-printing | `3d-printing-wiki` | 391 | 137 | 24 | 37 | 190 | [catalog](3d-printing/index.md) |
 
 ## Which domain holds what
 

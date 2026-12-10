@@ -8,6 +8,8 @@ related:
   - concepts/authorization-to-effect-closure.md
   - concepts/execution-bound-evidence-certification.md
   - concepts/verified-ledger-proof-orchestration.md
+  - sources/newsletter-rss-latent-space-2026-12-08-the-state-of-agentic-commerce-jan-urn-ceo-of-ap.md
+  - concepts/agent-payments-tool-marketplace.md
 ---
 
 ## Raw Concept

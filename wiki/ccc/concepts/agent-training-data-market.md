@@ -4,7 +4,9 @@ type: concept
 related:
   - sources/newsletter-rss-pragmatic-engineer-2026-12-03-the-pulse-new-gig-offers-devs-150-250ph-to-train.md
   - concepts/agent-code-review-economics.md
-updated: 2026-12-06
+  - sources/newsletter-rss-latent-space-2026-12-08-how-web-time-travel-helps-post-train-models-in-f.md
+  - concepts/point-in-time-web-search-rl-environment.md
+updated: 2026-12-10
 maturity: draft
 ---
 

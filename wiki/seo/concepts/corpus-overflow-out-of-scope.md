@@ -186,6 +186,9 @@ related:
   - sources/arxiv-evolutionary-in-context-learning-classification-2612.07400.md
   - sources/arxiv-latent-depth-recursion-mllm-2612.11435.md
   - sources/arxiv-structural-fitness-oisa-lhd-2612.11134.md
+  - sources/arxiv-2612-12509-videofs-agentic-video-file-system.md
+  - sources/arxiv-2612-12709-leap-label-efficient-evidence-prompting.md
+  - sources/arxiv-2612-13589-retrace-hallucination-trajectory-search.md
 maturity: draft
 created: 2026-05-16
 updated: 2026-12-06
@@ -534,3 +537,6 @@ The two papers in this batch with a real SEO edge are not here:
 | @sources/arxiv-evolutionary-in-context-learning-classification-2612.07400.md | Evolutionary in-context learning for tabular classification | An ML method paper. No web search, ranking or content surface (2026-12-08) |
 | @sources/arxiv-latent-depth-recursion-mllm-2612.11435.md | Latent depth recursion in multimodal LLMs | Model internals and training dynamics. No SEO surface (2026-12-08) |
 | @sources/arxiv-structural-fitness-oisa-lhd-2612.11134.md | OISA — LLM heuristic-design methodology | A search-methodology paper, not a search-visibility finding. No SERP, crawl or citation surface (2026-12-08) |
+| @sources/arxiv-2612-12509-videofs-agentic-video-file-system.md | VideoFS — agentic long-form video understanding | Video QA over a local text workspace. No web index, ranking or citation surface (2026-12-10) |
+| @sources/arxiv-2612-12709-leap-label-efficient-evidence-prompting.md | LEAP — label-efficient evidence-augmented prompting | In-context classification. It scores query-label pairs, not documents (2026-12-10) |
+| @sources/arxiv-2612-13589-retrace-hallucination-trajectory-search.md | ReTrace — hallucination trajectory search in dLLMs | Diffusion-LM decoding search with no external knowledge. Only the word "hallucination" overlaps (2026-12-10) |

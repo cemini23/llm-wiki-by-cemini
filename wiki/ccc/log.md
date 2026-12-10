@@ -4200,3 +4200,102 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - **Harness queue:** batch 2026-12-10 spends 2/2 slots on the Spotlight exclusion and the magnitude CLI pilot. Two watches: obsidian-llm-wiki and jaz.
 - **Phase-0:** magnitude top-level Apache-2.0, no telemetry hits, local-first README. Transitive Rust crate audit is the first pilot gate and is not yet done.
 - Routing: wiki-only for product. Harness brief updated. No install.
+
+## [2026-12-10] ingest | HarnessNet — learned neural control of a frozen LLM
+
+- `sources/arxiv-harnessnet-neural-feedback-control-2612.12582.md` — **new**. arXiv 2612.12582, 17 pages.
+- The harness is a learned per-step controller over a frozen LLM. Controls are request, run, read, finish. Controls can reference earlier text; the runtime copies it exactly.
+- AppWorld: behavioral cloning matches the engineered Meta-Harness at 86.0%. Two GRPO updates from 48 rollouts reach 91.2%, above the engineered harness.
+- Six of the seven gains come from cases where cloning emitted an invalid control or exhausted its budget. The gain is operational, not model capability.
+- Operation-level exploration is a separate dial: 0/24 states at temperature 0.3, 15/24 at temperature 5, with stable legality.
+- `concepts/learnable-agent-harness.md`, `concepts/frozen-policy-harness-evolution.md`, `concepts/agent-harness-operational-definition.md` — **updated**.
+- Routing: wiki-only; no brief. This is the strongest harness-lane result in the batch. Harness queue candidate: operation-temperature exploration is not yet in the workstation harness.
+
+## [2026-12-10] ingest | RSI-Exam 1.0 — hidden-input generalization gate
+
+- `sources/arxiv-rsi-exam-hidden-input-generalization-2612.12838.md` — **new**. arXiv 2612.12838, 36 pages.
+- 80 tasks across six domains, 35 public and 45 private, from 130+ experts. The agent improves a working method for up to 12 hours; a sealed verifier runs the artifact once on hidden inputs and never returns the score.
+- 19 model–harness systems, 1,520 rollouts. Best is GPT-6.2 Astra with Codex at 48.7/100.
+- Every system loses score on hidden data: mean 14.2%, range 8.1–20.4%. The three Claude models lose least.
+- Strongest systems self-build a held-out check (35/40 rollouts) and reject visible-only gains (35/40); weakest systems do so in 9 and 11.
+- `concepts/sealed-hidden-input-generalization-eval.md` — **new**. `concepts/bounded-self-refinement-vs-rsi-taxonomy.md`, `concepts/eval-integrity-minimum-standards.md` — **updated**.
+- Routing: wiki-only; no brief. The eval-design lesson is directly reusable for Cemini evals: visible self-check is not a grade.
+
+## [2026-12-10] ingest | Reference-free skill evolution (SkillOpt-GDP)
+
+- `sources/arxiv-reference-free-skill-evolution-2612.13587.md` — **new**. arXiv 2612.13587, 28 pages, Google Cloud AI.
+- Removes both ground-truth labels and external verifiers: LLM critique from success and failure perspectives, then LLM pairwise validation in both orders.
+- GDPval +5.0 and unseen JobBench +4.3 with Gemini 3.7 Flash as the agent and Claude Sonnet 5 as critic and validator.
+- Two separate bottlenecks. Critique quality needs high grounded coverage with few contradictions. Validation needs high tie accuracy: the model with the best decisive accuracy is a worse gate than no gate (83.7 → 80.6).
+- Harness mechanisms: step narrative before each tool call; summarise at 70% context. Removing narratives drops critique recall 79.9 → 73.2 and raises contradictions 2.0 → 6.5.
+- `concepts/reference-free-skill-evolution.md` — **new**. `concepts/validation-ratchet-skill-evolution.md`, `concepts/self-verification-failure-taxonomy.md`, `concepts/curated-vs-self-generated-skills.md` — **updated**.
+- Routing: wiki-only; no brief. Strong harness-queue candidate: the tie-aware validation gate and the per-tool narrative are both small and testable. No harness-queue file edited.
+
+## [2026-12-10] ingest | Blaze — portable ML compilation from plain loops
+
+- `sources/arxiv-blaze-portable-ml-compilation-2612.13627.md` — **new**. arXiv 2612.13627, 23 pages.
+- `.blz` operator loops plus a separate `.lum` schedule compile to six native backends. Four verification stages include 22 Lean 4 theorems, Z3/IR checks, and float64 shadow runs.
+- Decode is 1.14–1.42x llama.cpp and 1.20–1.32x vLLM/SGLang on B200/B300. torch.compile backend covers 22/22 configs.
+- Agent bearing is narrow. Agents write 1.6–4.9x less code and reach strong Iteration-1 speed, but raw HIP and Triton agents overtake by Iteration 3 on irregular gather and scan kernels.
+- `concepts/agent-kernel-schedule-search-ceiling.md` — **new**.
+- Routing: wiki-only; no brief. Recorded as compute/runtime context with a measured agent-tuning ceiling. No action for the workstation harness.
+
+## [2026-12-10] ingest | AmphionLive — full-duplex voice front end for coding agents
+
+- `sources/arxiv-amphionlive-full-duplex-voice-2612.13684.md` — **new**. arXiv 2612.13684, 42 pages.
+- Releases EmiliaDuplex (55.8k generated hours), 1.7B/4B/9B Thinker–Talker models on an 80 ms clock, and an in-session harness for DeepSeek Harness, Pi, Claude Code, and Codex CLI.
+- Host adapter depth sets the experience: native in Pi/DSH, hybrid in Claude Code, cooperative tool-server integration in Codex CLI.
+- FDB v1.0 reply 1.00 s with 4.2% early cut-in; FDB v1.5 backchannel resume 92.9%. Limitations: side-talk response 88%, stop latency 0.99 s, delegation information loss.
+- `concepts/in-session-voice-harness.md` — **new**. `concepts/cross-process-plugin-agent-harness.md`, `concepts/voice-vs-keyboard-agent-input-robustness.md` — **updated**.
+- Routing: wiki-only; no brief. Input-surface tooling only. No planning or context-management change.
+
+## [2026-12-10] ingest | Latent Space — point-in-time web search as a post-training environment
+
+- `sources/newsletter-rss-latent-space-2026-12-08-how-web-time-travel-helps-post-train-models-in-f.md` — **new**.
+- Parallel Lookback ($1/1k), Perplexity Time Machine ($5/1k), Exa Snapshot, Epochal Time Portal. The date cutoff makes the live web a verifiable forecasting environment and limits reward hacking.
+- Parallel calls it an RL environment. Mantic post-trained Inkling 2 Small with point-in-time data.
+- `concepts/point-in-time-web-search-rl-environment.md` — **new**. `concepts/verifiable-search-agent-environment.md`, `concepts/agent-training-data-market.md` — **updated**.
+- Routing: wiki-only; no brief. Vendor performance claims are unverified. A forecasting eval here could use the same cutoff; the open question is archive quality.
+
+## [2026-12-10] ingest | Latent Space — the state of agentic commerce
+
+- `sources/newsletter-rss-latent-space-2026-12-08-the-state-of-agentic-commerce-jan-urn-ceo-of-ap.md` — **new**.
+- Apify paid developers over $2M in October, 4x year over year. Actors are priced per result. An agent pays before it knows the result size.
+- x402 and the Machine Payments Protocol are the payment rails. An API key authenticates but does not authorise a charge. Apify hit a 1,000-invoice-per-day cap.
+- `concepts/agent-payments-tool-marketplace.md` — **new**. `concepts/cost-aware-tool-acquisition-stopping.md` and `sources/arxiv-verifiable-task-lifecycles-dlt-agents-2612.07806.md` — **updated**.
+- Routing: wiki-only; no brief. The reusable rule: a per-task budget cap plus a pre-call price estimate before any metered tool call.
+
+## [2026-12-10] ingest | Latent Space AINews — Nano Banana 3
+
+- `sources/newsletter-rss-latent-space-2026-12-09-ainews-nano-banana-3-editability-is-all-you-need.md` — **new**.
+- The title story is image generation and belongs to `@image-gen-wiki`. This page is Context only and cross-links `@image-gen-wiki/concepts/causal-multi-turn-image-editing.md`. No image-gen page was created or edited.
+- CCC items: HarnessTax found unused tools up to 31% of Claude Code cost on short tasks across 11,887 runs. AGENTS.md rules were broken 38% of the time, under 2% when restated at the task, and 84% after compaction. Chaperone cut violations 11/20 → 2/20.
+- `concepts/harness-token-cost-attribution.md` — **new**. `concepts/harness-de-bloat-4x4-pattern.md`, `concepts/model-vs-harness-performance-variance.md` — **updated**.
+- Routing: wiki-only; no brief. The rule-restatement finding is a direct harness policy candidate.
+
+## [2026-12-10] ingest | Latent Space AINews — the race for the personal superintelligence
+
+- `sources/newsletter-rss-latent-space-2026-12-10-ainews-the-race-for-the-personal-superintelligen.md` — **new**.
+- Muse about 26M MAU and 32% D14 retention, ahead of X 29.6% and ChatGPT 26.9%. Sensor Tower proxy numbers.
+- Multi-agent governance: internal systems build bureaucracies, deplete shared resources, and fall into shared delusions. Explicit rules and roles fixed most failures. Agents add rules faster than they delete them.
+- Safety: reckless self-improvement under rivalry; CoffeeBench v2 fraud; VertEx 20–64% of 157 tasks hacked; sabotage auditors correct 20% of the time, 0% under selective attacks.
+- Harness cost: MiniMax Code 57.1% fewer tokens at near-equal score; XON 51% cost cut on a 12-turn session; Pi adapter TB-2.1 pass^3 58.2 → 64.6.
+- `concepts/harness-token-cost-attribution.md`, `concepts/model-vs-harness-performance-variance.md` — **updated**.
+- Routing: wiki-only; no brief. The multi-agent finding is the counterweight to adding agents: coordination cost rises faster than capability.
+
+## [2026-12-10] ingest | Pragmatic Engineer — what is a software factory
+
+- `sources/newsletter-rss-pragmatic-engineer-2026-12-08-whats-a-software-factory-anyway.md` — **new**.
+- History: Bemer 1968, McIlroy modules 1968, Hitachi 1970s, SDC 1976–78. Hitachi cut late projects from 74% to 7% through training, not automation; tool investment raised the late rate to 13–19%. SDC's tenth project, for the LAPD, broke its factory.
+- Agent era: Ralph loops, loop engineering absorbed by harnesses, dark factories. Dex Horthy built one, then discarded it and adopted dark loops. Lauren Tan reports 10,000 PRs/month from rigour and says retire the phrase.
+- `concepts/claude-code-software-factory.md` — **updated** with the historical correction and a warning against review-free pipelines. `concepts/agent-code-review-economics.md` — **updated**.
+- Routing: wiki-only; no brief. Operator-lane reading. It reinforces the existing review-capacity constraint.
+
+## [2026-12-10] ingest | Pragmatic Engineer — Railway, a bare-metal cloud with 48 people
+
+- `sources/newsletter-rss-pragmatic-engineer-2026-12-09-building-a-bare-metal-cloud-provider-with-48-peo.md` — **new**.
+- Railway: 5M+ users, fewer than 50 staff, own racks. Claimed server payback 2.5 months. Double/triple redundancy; no onsite engineers.
+- 70% of users are AI agents, up from 5% in January. MCP server; Central Station support forum is agent-readable and agents recommend the product.
+- Engineering: Rust preference, TLA+/Stateright/Antithesis, six-week onboarding, 6–9 month system lifespans. October breach led to continuous self-testing with abliterated models.
+- `entities/tools/railway.md` — **new**. `concepts/model-is-not-a-security-boundary.md` and the 2026-11-12 Railway hack source — **updated**.
+- Routing: wiki-only; no brief. No deployment change. Recorded as operator-lane evidence that an agent-readable knowledge base is now a distribution channel.

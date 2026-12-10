@@ -77,6 +77,9 @@ related:
   - concepts/vig-and-hold.md
   - sources/arxiv-2606.21013-agentic-time-machine-forecasting-2026-06-23.md
   - sources/arxiv-2607.01198-liquidity-tail-risk-large-trades-2026-07-09.md
+  - sources/substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a.md
+  - sources/substack-rss-event-horizon-2026-12-10-hedging-on-the-mlb-lockout-makes-sense-but-is-it.md
+  - concepts/pm-hedging-cost-and-liquidity.md
   - sources/brief-k135-pm-settlement-macro-beliefs-steals-2026-07-01.md
   - sources/substack-rss-event-horizon-2026-07-06-episode-23-silliness-in-prediction-markets-about.md
   - sources/substack-rss-event-horizon-2026-07-07-north-carolinas-prediction-market-budget-process.md
@@ -86,7 +89,7 @@ related:
   - concepts/pm-federal-state-jurisdiction-2026-12.md
 maturity: draft
 created: 2026-05-31
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 ## Relations
@@ -327,6 +330,16 @@ Event Horizon: Kalshi **$2.42B** notional Sat 12 Sep (record); **parlays 60.9%**
 - **Second Ninth Circuit loss (CA tribes win appeal)** — stacks tribal/state pressure on western sports-contract access (pairs Aug 2026 9th Circuit swap ruling).
 - **Missouri AG** ordered prediction markets to stop operating — Midwest AG lane distinct from CFTC federal thread.
 - Hub: `@sources/daily-digest-rss-pm-regulatory-2026-09-23.md`. **No pm scp.**
+
+### Dec 2026 — product expansion and a thin hedging book [TENTATIVE — EH]
+
+**Indices.** S&P Dow Jones Indices and Kalshi launched the first indices built on Kalshi basketball event contracts, on Databricks: an Implied Power series and a Power Signal series across 30 professional teams. Kalshi is still deciding whether tradable products on the indices will be perpetuals or an ETF.
+
+**Volume.** 2026-12-07: 3.16B USD, parlays 63.8%. 2026-12-08: 3.79B USD, parlays 70.7%, sports 10.1%, crypto 15.9%. Seven-day trailing total: 28.8B to 29B USD. Parlays now carry about seven of every ten dollars.
+
+**Hedging depth.** The MLB lockout markets are the test case. The displayed price on "season does not start before 30 June" was 51 cents; at the size a small business needs, the effective price was about 96 cents per dollar of payout. Kalshi's response is maker rewards plus block trades for oversized orders. Canon: @concepts/pm-hedging-cost-and-liquidity.md.
+
+**Geofencing posture.** Kalshi told the CFTC that federal law must override state geofencing orders, and argued for a strict application of the new impartial-access interpretation rather than an exemption for court-ordered geofences. Reported reading: Kalshi may be inviting an order that would return it to states where courts banned its contracts.
 
 ## Snippets
 

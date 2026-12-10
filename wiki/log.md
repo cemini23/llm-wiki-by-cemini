@@ -11,6 +11,51 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-10] ingest | 32 sources — a harness result with a number, and three honest dead ends
+
+**Scope:** 32 sources. ccc 11, osint 7, seo 3, image-gen 4, 3d-printing 3, cybersec 2, gambling 2. 45 new pages, 47 updates.
+
+### The strongest harness result in either wiki
+
+**HarnessNet** (`2612.12582`) runs a **frozen LLM under a learned per-step controller**. Behavioural cloning matches an engineered harness at **86.0%**, and two GRPO updates from **48 rollouts** reach **91.2%**. The gain comes from fewer invalid controls and fewer exhausted budgets — not from a better model. That is the harness-lane claim this wiki has been circling for weeks, with a number attached.
+
+**AGENTS.md rules are broken 38% of the time.** Restated at the point of use, that drops under **2%**. After context compaction it rises to **84%**. Same rules, same model, three placements, three compliance rates. This is the measured case for putting a rule where it is needed rather than compiling it into a preamble, and it sits directly beside the agent-prose finding that a ban a test enforces beats a ban a reader remembers.
+
+**XON** cuts a 12-turn session cost by **51%** through harness changes alone. **HarnessTax** puts unused tools at up to **31%** on short tasks.
+
+**SkillOpt-GDP** carries a counter-intuitive warning: a good ranker can be a **worse gate than no gate**, because it cannot score ties. Critique and validation are separate capacities.
+
+**RSI-Exam** finds every system loses **8.1–20.4%** on hidden inputs after a 12-hour self-improvement loop. Stronger systems build their own held-out checks.
+
+### Three SEO papers, three dead ends, stated plainly
+
+VideoFS is video QA over a local text workspace. LEAP scores query-label pairs, not documents. ReTrace is dLLM decoding search with no external knowledge; the only overlap is the word "hallucination". Filed through the overflow hub rather than padded into concept pages.
+
+### Image generation
+
+**Revelio** edits only predicted edit-map tokens for **2.8–3.9× less DiT compute** with exact preservation and drift-free multi-turn editing. **Test-time scaling** gives a usable budget table and finds **verifier quality is the bottleneck**, not compute. **Program2Video** compiles a DSL to a control video that a LoRA-tuned DiT follows.
+
+### Manufacturing
+
+**The bellows paper answers an open question.** TPU 82A on a **Bambu A1** came out airtight under both positive and negative pressure with **no added sealing**. Print settings and the leak-test method are absent, so they stay open.
+
+**TaskPart** puts seams in concave creases at **68% against 14%**, and cuts support volume **45%**. No slicing, no wall-thickness check — use the rules, not the model.
+
+**OpenWAAM** ranks fixture heat loss at **57 K** against robot timing at **2 K or less**, and admits it fails on porosity and distortion.
+
+### Regulation and macro
+
+- **Defence bill:** the FY2027 act carried a prediction-market definition over "non-financial future events"; the **House text omits it, the Senate text retains it**; it would **not amend the Commodity Exchange Act** and would only give operators an argument in state and tribal litigation. **No reconciled text on 2026-12-10.**
+- **Bubbles:** GMO's 2 SD above trend, LPPL with no calibration given, and Grotteria et al.'s 5.7% base rate with 74% beat-random over 170 years. No invented coefficients.
+- **Crypto:** the November mining report contradicts itself on all-time hashrate, **1,038 EH/s against 1,082–1,100** elsewhere. Flagged, not smoothed.
+- **No newsletter produced an alert parameter.** Breakevens at $86k and ~$100k are slow series, not triggers. Recorded as no-forcing rather than invented.
+
+### Other
+
+- **The Outlier Weekly piece is FlavorOrigins material** — culinary chemistry and food-database engineering. Filed and labelled; no print or materials content.
+- **A parallel session's eval 2026-12-10 batch** was sitting uncommitted in the tree and is committed separately from this wave.
+- **gate:** lint clean — 0 hard errors, **0 orphans**, 0 bidirectional gaps, 0 dangling links.
+
 ## [2026-12-08] ingest | 41 research sources plus a 20-URL eval — three misfiles and a cost nobody counted
 
 **Research sources: 41.** ccc 13, seo 6, cybersec 6, osint 8, gambling 3, image-gen 3, 3d-printing 2. Plus the eval document, 20 items across seo 8, ccc 11, 3d-printing 1.

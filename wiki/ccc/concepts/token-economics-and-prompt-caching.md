@@ -28,6 +28,7 @@ related:
   - entities/patterns/cpr-context-compression.md
   - entities/tools/repomix.md
   - concepts/local-llm-mechanics-primer.md
+  - concepts/harness-token-cost-attribution.md
   - concepts/tools-we-dont-use.md
   - entities/tools/openevolve.md
   - concepts/agent-token-discipline-openclaw-hermes.md
@@ -64,7 +65,7 @@ related:
   - sources/arxiv-underpar-budget-capped-proof-harness-2612.07926.md
 maturity: validated
 created: 2026-05-13
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 ## Relations

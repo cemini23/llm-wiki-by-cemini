@@ -9,9 +9,10 @@ related:
   - concepts/camera-controlled-video-generation.md
   - concepts/knowledge-graph-structured-video-control.md
   - entities/models/code-plans-diffusion-renders.md
+  - sources/arxiv-2612-13678-program2video-visual-programs-dsl.md
 maturity: draft
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 ## Raw Concept
@@ -33,6 +34,8 @@ The question this page answers: **can executable code carry video control better
 **What it costs.** A full agent stack (parse, direct, choreograph, code, verify) plus a renderer fine-tuned across proxy granularities. That is heavier than a single diffusion call. The renderer must also avoid copying proxy appearance, which cross-granularity training addresses.
 
 **Relation to neighbours.** Knowledge-graph control (KGEdit) injects structure through the prompt and is training-free. Code-proxy control injects structure through an executable artifact and needs a trained renderer. The first is cheaper; the second is more exact on motion and camera. Code-plans-to-diffusion work is the same instinct applied to world models.
+
+**The 2026-12 extension — Program2Video.** Program2Video (arXiv:2612.13678) narrows the artifact from general code to a compiler-backed DSL. A short program declares entities, camera, time and physics; a compiler resolves one world-time schedule and rasterizes a control video; a LoRA-tuned DiT follows that video. The difference from CodeV is the source of supervision: CodeV uses an agent that writes and runs Three.js, while Program2Video learns from motion-graphics templates with exact geometry and timing. Both share the core claim: author structure in an artifact you can preview and revise, then let the generator supply appearance.
 
 **Open question.** Does the proxy-renderer generalize past clay proxies to real footage, meshes and sketches? CodeV shows low/mid/high-poly coverage; other proxy types are untested here. `[OPEN QUESTION 2026-12-08]`
 

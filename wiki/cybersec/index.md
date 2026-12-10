@@ -1397,3 +1397,10 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | Page | Maturity | Summary |
 |------|----------|---------|
 | [locally-uncensored](sources/eval-2026-12-10-url-05-locally-uncensored.md) | draft | Context. AGPL-3.0-only Tauri local AI studio, 6.8k stars, macOS Beta. Front end only; headless Apache-2.0 inference wins. Harness NONE. |
+
+## Ingest 2026-12-10 — two-paper measurement and retrieval drain
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [NeuroLens — evidence-grounded RAG (2612.12791)](sources/arxiv-neurolens-evidence-grounded-rag-2612.12791.md) | draft | Parkinson's literature workbench. Hybrid dense + BM25 with RRF and a cross-encoder; every claim binds to one passage. Top-3 retrieval 87%, MRR 0.74. Abstention caught 7/7 unanswerable, refused 1/23 answerable. No threat model. |
+| [Outcome-grounded agent persuasion eval (2612.13673)](sources/arxiv-agent-persuasion-negotiation-outcome-eval-2612.13673.md) | draft | Judge–rater agreement is convergent evidence only. Theory rubric cuts held-out prediction error 39.3% in negotiation and 27.0% for donation; generic rubric 4.3% and base rate. Sign flips across the interaction. |

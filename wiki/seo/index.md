@@ -1,7 +1,7 @@
 ---
 title: Wiki Index
 type: index
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 # Wiki Index
@@ -648,3 +648,11 @@ Two of the six have a real search link. Four are out of scope. Every page says w
 | [sources/eval-2026-12-08-url-06-ai-visibility-audit-geo.md](sources/eval-2026-12-08-url-06-ai-visibility-audit-geo.md) | source | **Pass, contested.** Real project: MIT, pure Python stdlib, 18-crawler log parser, upfront API cost ceiling. Better stack and cost fit than the batch Extract. |
 | [sources/eval-2026-12-08-url-07-sagbot.md](sources/eval-2026-12-08-url-07-sagbot.md) | source | **Pass.** No licence at all, which defaults to all rights reserved. 0 stars. The 45/100 trust score is a third-party claim. |
 | [sources/eval-2026-12-08-url-13-distribb-io.md](sources/eval-2026-12-08-url-13-distribb-io.md) | source | **Pass, hard ban.** Proprietary SaaS with AI article publishing and a backlink exchange. Conflicts with the FlavorOrigins ad-free rule and the seo-pulse no-mutation rule. |
+
+## Ingest 2026-12-10 — three arXiv category matches, all Dead Ends
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/arxiv-2612-12509-videofs-agentic-video-file-system.md](sources/arxiv-2612-12509-videofs-agentic-video-file-system.md) | source | **No SEO link.** Long-form video QA over a time-named text workspace; the agent searches, reads, and reopens frames to verify. Retrieval target is one local video. No web index, rank or citation. Dead End. |
+| [sources/arxiv-2612-12709-leap-label-efficient-evidence-prompting.md](sources/arxiv-2612-12709-leap-label-efficient-evidence-prompting.md) | source | **No SEO link.** Two-stage in-context classification: recall a candidate label set, then discriminate inside it. 28–451 labels, +1.79 to +3.52 points. Scores query-label pairs, not documents. Dead End. |
+| [sources/arxiv-2612-13589-retrace-hallucination-trajectory-search.md](sources/arxiv-2612-13589-retrace-hallucination-trajectory-search.md) | source | **No SEO link.** Hallucination mitigation in diffusion language models by trajectory search. Uses internal denoising evidence and no external knowledge; accuracy 2.66 to 9.35 percent on SimpleQA. Only the word "hallucination" overlaps. Dead End. |

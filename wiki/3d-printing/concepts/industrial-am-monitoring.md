@@ -26,9 +26,10 @@ related:
   - sources/arxiv-ded-agent-agentic-thermal-simulation-2611.32822.md
   - sources/arxiv-predictive-reactive-digital-twin-waam-2612.04040.md
   - sources/arxiv-macrosegregation-dissimilar-metal-welding-2612.06976.md
+  - sources/arxiv-openwaam-open-source-framework-waam-2612.12145.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 ## Relations
@@ -92,6 +93,16 @@ The hardware is metal WAAM, outside a Bambu farm. The pattern that transfers to 
 For this page the value is the **failure mode**, not the process. Multi-metal AM parts fail at the interface through segregation and cracks. A composition model is the QA analog of the geometry and microstructure loops above.
 
 The second value is methodological. The authors benchmark nine advection schemes before they trust a run, and find that upwind smears sharp fronts while sharpening schemes overshoot. Any thermal model on any machine should do the same check. [TENTATIVE — one simulation, checked against one earlier experiment]
+
+### WAAM — one framework for pool, part and robot (2026-12-10)
+
+@sources/arxiv-openwaam-open-source-framework-waam-2612.12145.md answers the question the papers above leave open: how much of the observed error comes from the melt pool, how much from the part, and how much from the machine. OpenWAAM couples a free-surface melt-pool solver, a part-scale thermal and inherent-strain model, and a robot planner with flexible-joint dynamics in one MIT-licensed Python package with one description of process, material, toolpath and time.
+
+The contribution is the **error budget**, not a headline accuracy figure. On the same 32-layer walls, changing the fixture heat-loss term moved the mean plate-temperature error by 57 K, while replaying the recorded robot timing moved it by 2 K or less. Both figures rest on one thermocouple of uncertain position, so they rank the terms rather than bound the total.
+
+The scope statement is equally useful. The framework is suited to comparative studies of process timing and thermal history in steel. It did **not** identify the two walls that radiography rejected for porosity, and it matched distortion magnitude only after per-geometry calibration. An impeller simulated in three alloys shows one toolpath producing different interpass waits per alloy.
+
+**Method, not process, transfers.** Three habits apply to any thermal model on any printer: fix inputs before looking at data; publish a ranked error budget instead of one number; check the solver against an analytic case before a coupled run. [TENTATIVE — one steel geometry, eight comparison studies]
 
 ## Snippets
 

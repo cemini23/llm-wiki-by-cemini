@@ -12,9 +12,11 @@ related:
   - sources/brief-k221-k229-mcp-harness-security-ingest-2026-07-30.md
   - concepts/active-abstraction-programmatic-world-models.md
   - sources/arxiv-tycho-active-abstraction-world-models-2607.28287.md
+  - sources/newsletter-rss-latent-space-2026-12-08-the-state-of-agentic-commerce-jan-urn-ceo-of-ap.md
+  - concepts/agent-payments-tool-marketplace.md
 maturity: draft
 created: 2026-07-30
-updated: 2026-07-31
+updated: 2026-12-10
 ---
 
 ## Relations

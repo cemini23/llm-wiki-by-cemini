@@ -1406,3 +1406,17 @@ Concepts:
 Entities:
 
 - [CodeV](entities/models/codev.md) — Tencent agentic-coding video system. Three.js proxies, hierarchical agents, MiniMax-H3 renderer. WATCH; no weights or code stated. — `entity, model, video-generation, agentic-coding, code-proxy, tencent`
+
+## Ingest 2026-12-10 — four arXiv papers (sparse editing, world dataset, test-time scaling, program control)
+
+Sources:
+
+- [Revelio — sparse edit maps](sources/arxiv-2612-11698-revelio-sparse-edit-maps.md) — A map predictor marks the tokens an edit will change; a sparse editor denoises only those and copies the rest. 2.8 to 3.9× less DiT compute, exact preservation, drift-free multi-turn. No code stated. — `paper, image-editing, video-editing, sparse-tokens, multi-turn, uiuc, pixocial, ingest-2026-12-10`
+- [WorldRender — proxy world-model dataset](sources/arxiv-2612-11702-worldrender-proxy-world-model-dataset.md) — 461 game maps, 3,699 revisit trajectories, RGB plus fine/medium/coarse proxies, depth, normals, flow, material buffers. Adds a geometry-guided memory step and an appearance-memory benchmark. Serves both training and evaluation. — `paper, dataset, world-model, video-generation, memory, revisit-consistency, tencent, ingest-2026-12-10`
+- [Test-time scaling for visual generation](sources/arxiv-2612-11710-test-time-scaling-visual-generation.md) — Compares sampler depth, parallel breadth, step-by-step construction, iterative refinement and hybrid policies under fixed budgets. Breadth for simple prompts, refinement for many bindings, hybrid for correctness. Verifier quality is the bottleneck. — `paper, inference, test-time-scaling, verifier, compute-cost, cmu, ingest-2026-12-10`
+- [Program2Video — visual-program DSL control](sources/arxiv-2612-13678-program2video-visual-programs-dsl.md) — A DSL program compiles to one world-time schedule and a control video; a LoRA-tuned DiT follows it. Trained only on motion-graphics templates. +12 points over Wan 2.2 on Physics-IQ Verified. Code at acceptance. — `paper, video-generation, control, dsl, program, camera-control, adobe, ingest-2026-12-10`
+
+Concepts:
+
+- [Sparse edit maps](concepts/sparse-edit-map-local-generation.md) — Compute follows the edit region. Unedited tokens are copied, not regenerated, so preservation is exact and multi-turn chains do not drift. Complementary to caching and layered compositing. — `concept, image-editing, sparsity, content-preservation, inference-cost`
+- [Test-time scaling for visual generation](concepts/test-time-scaling-visual-generation.md) — Breadth, depth, construction, refinement, hybrid. Match the policy to prompt complexity and deployment bottleneck. Every strategy except depth needs a reliable verifier. — `concept, inference, test-time-scaling, verifier, compute-economics`

@@ -29,6 +29,8 @@ related:
   - concepts/video-generation-energy-scaling-laws.md
   - entities/hardware/gpu-guide.md
   - entities/inference/chitu-diffusion.md
+  - concepts/test-time-scaling-visual-generation.md
+  - concepts/sparse-edit-map-local-generation.md
   - entities/models/flux-1-dev.md
   - entities/models/hunyuanvideo-1-5.md
   - entities/models/progressive-seed-pruning.md
@@ -71,7 +73,7 @@ related:
   - entities/models/liteca.md
 maturity: draft
 created: 2026-06-07
-updated: 2026-12-06
+updated: 2026-12-10
 ---
 
 ## Relations

@@ -3017,3 +3017,23 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-22-deep-research-link-e
 - An independent review confirms it is a front end: it does not abliterate or alter model moderation.
 - Why Context: copyleft blocks any pilot, and a headless Apache-2.0 engine is the better local-lab path. Backlink added to `concepts/local-abliterated-llm-pentest-stack.md`.
 - Routing: wiki-only. No brief.
+
+## [2026-12-10] ingest | NeuroLens — claim-level traceability in a self-updating RAG workbench
+
+- `sources/arxiv-neurolens-evidence-grounded-rag-2612.12791.md` — **new**. Kumar and Bej, IISER Thiruvananthapuram. arXiv 2612.12791v1, 22 pages. `read`.
+- **Domain.** Parkinson's disease literature. PMC open-access full texts, section- and table-aware chunking, dense (`bge-small-en-v1.5` in Qdrant) plus BM25, Reciprocal Rank Fusion, ONNX cross-encoder rerank, hosted LLM with a numbered citation on every claim. Each citation resolves to one exact passage and opens the source there. CPU-only on one VM.
+- **Retrieval.** On 30 questions: expected paper first for 61%, top three for 87%, MRR 0.74. Beat BM25-only and dense-only. Comparison-style questions hardest.
+- **Guardrail.** Abstention declined all seven unanswerable items before generation, at one false refusal among 23 answerable items.
+- **Judgement:** not a security paper and it has no threat model. It is the cheap shipped instance of the provenance boundary: display-level claim-to-passage binding plus retrieval-stage abstention. It does not hash or pin the corpus, so tamper detection stays open. [TENTATIVE — single source, small evaluation]
+- Updated `concepts/committee-certified-rag-provenance.md` — the cheap-version subsection.
+- Routing: Cybersec primary. wiki-only; no distribution.
+
+## [2026-12-10] ingest | Measuring how AI agents persuade and negotiate
+
+- `sources/arxiv-agent-persuasion-negotiation-outcome-eval-2612.13673.md` — **new**. Vasilescu and Gupta (PlythosAI / Edinburgh), Andreadis (Edinburgh). NeurIPS 2026 workshop "AI and the Self". 48 pages. `read`.
+- **Question.** Do an LLM judge's reply-level and trajectory-level rubric scores predict the final decision, stage by stage? Judge–rater agreement supplies convergent evidence only, not criterion evidence.
+- **Result.** In negotiation under a strong reasoning judge, the theory rubric cut held-out prediction error by **39.3%** in the final quartile; a generic NLG-quality rubric cut it by 4.3% and added nothing beyond stated agreements and refusals. Swapping only the rubric transferred the instrument to donation persuasion at **27.0%**, where the generic rubric did no better than the base rate.
+- **The load-bearing detail.** The same behaviours predict success early and failure late. Whole-conversation scoring averages the effect away. A judge that correlates with an outcome without measuring its causes is gamed under optimisation.
+- **Judgement:** genuine extension of the construct-validity contract, adding an outcome-linked slice the earlier checks lacked. No attacker is tested and no defence is measured. [TENTATIVE — two domains, authors' own outcome data]
+- Updated `concepts/guardrail-construct-validity-agent-eval.md` — check 8 with the two-domain table.
+- Routing: Cybersec primary. wiki-only; no distribution.

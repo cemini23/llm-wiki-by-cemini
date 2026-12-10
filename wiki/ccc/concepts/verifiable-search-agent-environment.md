@@ -17,9 +17,11 @@ related:
   - concepts/bounded-self-refinement-vs-rsi-taxonomy.md
   - concepts/searchos-socm-explicit-search-state.md
   - sources/arxiv-searchos-v1-open-domain-agent-collaboration-2607.15257.md
+  - sources/newsletter-rss-latent-space-2026-12-08-how-web-time-travel-helps-post-train-models-in-f.md
+  - concepts/point-in-time-web-search-rl-environment.md
 maturity: draft
 created: 2026-07-13
-updated: 2026-07-17
+updated: 2026-12-10
 ---
 
 ## Relations

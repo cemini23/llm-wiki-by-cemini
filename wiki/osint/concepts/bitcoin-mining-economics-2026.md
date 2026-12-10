@@ -7,7 +7,9 @@ related:
   - sources/substack-rss-wublock-2026-11-13-wublockchain-weekly-goldman-citi-launch-joint-us.md
   - concepts/osint-inbox-wave-2026-11-14.md
   - sources/eval-gh-v1015-url-03-bitcoin-core.md
-updated: 2026-12-06
+  - sources/substack-rss-wublock-2026-12-10-global-crypto-mining-news-in-november-bitcoin-ha.md
+  - concepts/osint-newsletter-wave-2026-12-10.md
+updated: 2026-12-10
 ---
 
 ## Raw Concept
@@ -93,6 +95,35 @@ US share slipped 1.1 points and Russia gained. Pool concentration over 30 days: 
 1. Fee share back above 1%. That is the only sign that on-chain activity is contributing again.
 2. Hashprice against the S21 electricity line. That is the fleet-retirement threshold.
 3. The capex-to-electricity split of any miner announcing an AI conversion.
+
+### November 2026 update
+
+The November wave confirms the squeeze and adds the first year-on-year hashrate decline since 2021.
+
+| Metric | Value | Date |
+|---|---|---|
+| Network hashrate, y/y | about −8% | November 2026 |
+| Difficulty, after the +7.61% adjustment | 145.09 T | 2026-11-27 |
+| Difficulty versus the 155.97 T peak | −4.9% | late November |
+| Days without a new difficulty all-time high | 374, the longest on record | late November |
+| Hashprice | all-time low | November 2026 |
+| Miner holdings | 1,190,112 BTC, lowest since October 2009 | 2026-11-28 |
+| October miner revenue | $1.215bn, an 11-month high | October |
+| Hashprice, 10-01 to 11-01 | $40.24 → $33.18 per PH/s/day (−17.54%) | October |
+| JPMorgan estimated production cost | $86,000 per BTC | November |
+
+Two breakeven references sit above spot:
+
+- JPMorgan puts the production cost at $86,000.
+- VanEck puts the S21 XP break-even at about $100,000 average to the April 2028 halving, and about $116,000 for full payback by end-2028, against a spot near $77,500.
+
+The West Texas episode is the cleanest demonstration of the fleet-retirement mechanism. Spot power at $64-122/MWh passed the $54/MWh breakeven for a 25 J/TH rig, and Luxor attributes about **71%** of the network hashrate fall to Texas downtime. That is the electricity line doing exactly what the table above says it does.
+
+The pivot is now explicit at the largest miner: **Core Scientific** stops mining in Q4 2026 and becomes an HPC host only. **Riot** signed a 15-year, 910 MW AI lease at about $28bn. **MARA** sold 13,597 BTC in October at about $81,039 to clear loans.
+
+Listed miners have now sold nearly half of their BTC since January. That reverses the "sold into the year and still added to holdings" reading above: by November the reserves were falling, and holdings hit a 17-year low. [TENTATIVE: one vendor's aggregate]
+
+Full source: `@sources/substack-rss-wublock-2026-12-10-global-crypto-mining-news-in-november-bitcoin-ha.md`.
 
 ## Snippets
 

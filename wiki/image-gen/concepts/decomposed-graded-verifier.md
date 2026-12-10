@@ -8,10 +8,12 @@ related:
   - concepts/k292-image-gen-wave.md
   - concepts/outcome-supervised-block-regeneration.md
   - sources/arxiv-2611.17320-divr-diffusion-verifier-regeneration.md
+  - concepts/test-time-scaling-visual-generation.md
+  - sources/arxiv-2612-11710-test-time-scaling-visual-generation.md
 maturity: draft
 read_status: read
 created: 2026-10-16
-updated: 2026-11-14
+updated: 2026-12-10
 ---
 
 ## Relations

@@ -29,9 +29,11 @@ related:
   - sources/arxiv-agent-control-as-code-cross-plane-governance-2612.03493.md
   - concepts/declarative-agent-control-plane.md
   - concepts/modality-onboarding-harness.md
+  - sources/arxiv-harnessnet-neural-feedback-control-2612.12582.md
+  - sources/newsletter-rss-latent-space-2026-12-10-ainews-the-race-for-the-personal-superintelligen.md
 maturity: draft
 created: 2026-06-10
-updated: 2026-12-06
+updated: 2026-12-10
 ---
 
 ## Relations

@@ -2485,3 +2485,30 @@ Cross-wiki stub routed from `@osint-wiki/sources/newsletter-rss-sparktoro-2026-0
 - Three rules forbid it: the FlavorOrigins ad-free rule, the seo-pulse no-mutation rule, and the local-first zero-cloud-lock rule.
 - A link scheme puts a domain-level penalty on high-trust domains. The expected revenue is negative.
 - Routing: wiki-only; no brief. Named rejection. Backlink added to `concepts/geo-paid-placement-networks.md`.
+
+## [2026-12-10] ingest | VideoFS — agentic long-form video understanding (arXiv 2612.12509)
+
+- `sources/arxiv-2612-12509-videofs-agentic-video-file-system.md` — **new**. **Dead End for SEO.**
+- The method materializes one video into a text workspace of time-named files. An agent searches it, reads a range, and reopens source frames for visual verification. It beats the strongest baseline by 8.4 points on LVBench.
+- The retrieval target is one local video. There is no web index, no ranking function and no citation claim. The agent-searches-then-verifies pattern is already recorded in this wiki.
+- No concept page and no entity page created. `related: []`.
+- **Index** — 2026-12-10 section row.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-10] ingest | LEAP — label-efficient evidence-augmented prompting (arXiv 2612.12709)
+
+- `sources/arxiv-2612-12709-leap-label-efficient-evidence-prompting.md` — **new**. **Dead End for SEO.**
+- Two-stage in-context classification: a query-label retriever recalls a compact candidate label set, then the model discriminates inside the reduced set with demonstrations and label cards. Seven datasets, 28 to 451 labels, eight LLMs, +1.79 to +3.52 points.
+- The retriever scores query-label pairs, not query-document pairs. The output is a label, not a page or a citation. No search, rank or content surface.
+- No concept page and no entity page created. `related: []`.
+- **Index** — 2026-12-10 section row.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-10] ingest | ReTrace — hallucination mitigation by trajectory search (arXiv 2612.13589)
+
+- `sources/arxiv-2612-13589-retrace-hallucination-trajectory-search.md` — **new**. **Dead End for SEO.**
+- The paper treats hallucination in diffusion language models as selective trajectory search. 15.04 percent of default errors stay latently reachable at depth 20. ReTrace uses late-stage evidence to guide early intervention in later runs. Accuracy on SimpleQA with Dream rises from 2.66 to 9.35 percent.
+- The correction signal is internal to denoising. The method does not access external knowledge at inference. Only the word "hallucination" overlaps with the SEO wiki's factuality pages.
+- No concept page and no entity page created. `related: []`.
+- **Index** — 2026-12-10 section row.
+- Routing: wiki-only; no distribution. Not citable for AI Overviews factuality.

@@ -12200,3 +12200,63 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - **Three of the five were `UNVERIFIED_RETRIEVAL` in the document.** Local pre-fetch resolved all three: poi-atlas, atlas-suisse and RaceAtlas exist, are MIT, and are active on 2026-12-10.
 - **No product rollup.** None beats a named gap in Atto, FlavorOrigins or family-tree. OldMapsOnline is a finding aid only; final map images must come from the upstream public-domain library.
 - Routing: wiki-only. No brief.
+
+## [2026-12-10] ingest | Capital Flows — FOMC Is The Clearing Event For 2027
+
+- Free teaser. Frames the 2026-12-10 FOMC as a macro clearing event: hedges build into the meeting and unwind after it.
+- Levels given: 2-year yield +136 bp YTD, 10-year +86 bp YTD, high beta −35% from the June 2026 peak, inflation expectations falling six weeks.
+- Structural claim: China's surplus is absorbed by deficits outside a recession, which holds long-end yields up. Policy-error claim: September hike, October hold at 10-2, December hike expected.
+- Files created: `sources/substack-rss-capital-flows-2026-12-09-fomc-is-the-clearing-event-for-2027.md`, `concepts/fomc-clearing-event-2027-macro-trades.md`. Updated `concepts/capital-flows-sofr-conviction-framework.md`.
+- Routing: wiki-only. **No GuruWatcher alert.** The post gives YTD levels, not a trigger, and both figures are unchecked against FRED.
+
+## [2026-12-10] ingest | Capital Flows — New Macro Trades After The Clearing Event
+
+- Free teaser. Reports the second 25 bp hike of 2026. Equities sold off on the decision, sold off in the press conference, and were bought back both times. Gold and silver closed higher. The dollar spiked and gave all of it back.
+- The YTD set moved between posts: 2-year +136 → +132 bp, 10-year +86 → +78 bp. Both yields fell across the decision date, which fits the hedge-unwind story the first post sets up. The author does not state the link, so it stays an observation.
+- Files created: `sources/substack-rss-capital-flows-2026-12-10-new-macro-trades-after-the-clearing-event.md`; updated `concepts/fomc-clearing-event-2027-macro-trades.md` and `concepts/capital-flows-sofr-conviction-framework.md`.
+- Routing: wiki-only. **No GuruWatcher alert.** The trade list is paywalled and no threshold is named.
+
+## [2026-12-10] ingest | Klement on Investing — Do rich people leave when confronted with wealth taxes?
+
+- One secondary summary of Jacobsen et al. (2026), covering Danish wealth-tax changes in the 1980s-1990s and Sweden until the 2006 repeal.
+- Headline elasticity: a 1 pp wealth-tax rise cuts wealthy taxpayers by about 2 pp. The mechanism is departure abroad. Business relocation is stated as not statistically significant in aggregate.
+- **The hidden term is the finding.** Revenue lost to tax optimisation is up to 5x the loss from outmigration, so a rate rise is not a revenue estimate.
+- Files created: `sources/substack-rss-klement-2026-12-09-do-rich-people-leave-when-confronted-with-wealth.md`. Updated `concepts/high-earner-tax-migration-elasticity.md` with a wealth-tax section beside the existing Dutch income-tax case.
+- Routing: wiki-only. No project lane, no alert. The study covers two Nordic tax systems and does not transfer without new evidence.
+
+## [2026-12-10] ingest | Klement on Investing — Identifying bubbles in real time
+
+- Three detection methods, each with published numbers. GMO: inflation-adjusted price more than 2 SD above trend. LPPL (Sornette): bubble state plus a critical-time estimate, with no calibration given. Grotteria et al. (2026): an AI model scores the full Economist archive from the 1860s for speculative tone.
+- Base rate makes the raw tone signal weak: historic collapse-within-six-months is about 5.7%, a warning article implies at least 12%, and a speculative-episode article appears about monthly. The **change** in probability is the informative part: better than random in 74% of cases over 170 years.
+- Current reading at end-September 2026: dynamic model about 97% that AI is in a bubble, the other two about 60%. Authors place it above dot-com and below housing.
+- Klement's break condition: capex growth slows and AI revenue growth cannot pay for the investment. Falsifiable, and not measurable from public data at the needed cadence.
+- Files created: `sources/substack-rss-klement-2026-12-10-identifying-bubbles-in-real-time.md`, `concepts/bubble-detection-methods.md`. Updated `concepts/ai-capex-financing-cycle-2026.md`.
+- Routing: wiki-only. **No GuruWatcher alert.** A bubble probability is not a price or level trigger, and the 2 SD rule has no stated lookback.
+
+## [2026-12-10] ingest | Outlier Weekly — Rethinking Heat, Coumarin, and Color (World Spice & Chili Atlas)
+
+- **Not a finance source.** A culinary reference tool at flavororigins.com/spices/. Filed for inventory because it arrived in this inbox.
+- Numbers kept: 65 expressions, 35 blends, 35 milestones; 26 CORPUS_VERIFIED, 39 PARTIAL_VERIFIED, 0 PENDING. ASTA Method 21.3 was revised in 2026; every 2004 figure converts with 0.9431 (−5.69%) through April 2031. Codex CXS 353-2022 classes: paprika ≤480 SHU, hot paprika 481-899, chili ≥900. ISO 3632-1:2025 adds saffron Extra Class. EFSA coumarin TDI 0.1 mg/kg bw/day.
+- Two data-engineering rules worth copying: specificity ranks above the umbrella, and no border is drawn without a source (all 65 regions stay `PENDING_SOURCING`).
+- Files created: `sources/substack-rss-outlier-weekly-2026-12-08-rethinking-heat-coumarin-and-color-inside-the-wo.md`, `concepts/osint-newsletter-wave-2026-12-10.md`.
+- Routing: wiki-only inventory. **FlavorOrigins candidate; queue decision left to the operator.** No `@3d-printing-wiki` cross-link — the post contains no print or materials content. No alert.
+
+## [2026-12-10] ingest | Wu Blockchain — KBW and TOKEN2049 Recap
+
+- AI-generated transcript of a five-guest panel. All figures are their reports.
+- Concrete numbers: TOKEN2049 startup booth $4,900 list, cut to $2,500 during KBW, against about $14,900 the previous year; Ethereum side event about one-third occupied; eight events in one day; Singapore hotels 3x-5x during TOKEN2049, F1 and China National Day.
+- Consensus: fewer sponsors, more DEX projects, fewer early-stage projects, more job seekers, KOLs moving into market making and US-equity content, esports-style live trading competitions.
+- **The number that matters here:** a guest relays an estimate that organic demand is only 30-40% of Polymarket volume once airdrop incentives are removed. Second-hand, no method. `[NEEDS VERIFICATION 2026-12-10]`.
+- Files created: `sources/substack-rss-wublock-2026-12-09-kbw-and-token2049-recap-is-the-real-action-outsi.md`, `concepts/osint-newsletter-wave-2026-12-10.md`. Updated `concepts/crypto-vc-funding-cycle-2026.md` with the floor view of the same contraction.
+- Routing: wiki-only. **No GuruWatcher alert.** An estimate with no method is not a threshold.
+
+## [2026-12-10] ingest | Wu Blockchain — Global Crypto Mining News in November
+
+- Teaser with 31 numbered items, each truncated. November network state: difficulty −9.13% on 11-14 to 134.82 T, then +7.61% on 11-27 to 145.09 T at block 977,760; hashrate about −8% y/y, the first annual fall since 2021; hashprice at an all-time low; 374 days without a difficulty all-time high, the longest on record.
+- **West Texas is the mechanism, cleanly measured.** Average power $64-122/MWh against a $54/MWh breakeven for a 25 J/TH rig; Luxor attributes about 71% of the network hashrate fall to Texas downtime.
+- Where the marginal miner sits: JPMorgan production cost $86,000, VanEck break-even about $100,000 to the April 2028 halving, spot near $77,500.
+- Balance sheets: miner holdings 1,190,112 BTC on 11-28, lowest since October 2009; listed miners sold nearly half their BTC since January. Core Scientific stops mining in Q4 2026 and becomes an HPC host only; Riot signs a 15-year, 910 MW AI lease at about $28bn.
+- Security: Stratum V1 hashrate hijack (Braiins) and the Luxor Commander incident, about 64,000 machines and 13 EH/s for two hours. Both share one root cause, an unauthenticated pool protocol.
+- Source inconsistency recorded: one item calls the hashrate all-time high 1,038 EH/s while other items report 1,082, 1,100 and 1 ZH/s. `[NEEDS VERIFICATION 2026-12-10]`.
+- Files created: `sources/substack-rss-wublock-2026-12-10-global-crypto-mining-news-in-november-bitcoin-ha.md`, `concepts/osint-newsletter-wave-2026-12-10.md`. Updated `concepts/bitcoin-mining-economics-2026.md` with a November section.
+- Routing: wiki-only. **No GuruWatcher alert.** Breakeven prices are slow series. The one watch worth naming is a reading task, not a trigger: track hashprice against the 25 J/TH electricity line.

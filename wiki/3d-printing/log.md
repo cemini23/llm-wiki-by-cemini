@@ -1053,3 +1053,33 @@ Re-delivered and already filed: `2611.02850`, `2611.03216`.
 - **Practical limits:** no Python 3.12 wheel (needs 3.13/`bpy` 5.2 or 3.11/`bpy` 4.5), vendor-only speed claims, and an STL metre-to-millimetre scaling trap.
 - **Layerling re-evaluated 2026-12-10.** Licence reconfirmed as AGPL-3.0-only in CONTRIBUTING. Build numbers conflict (v1.184.0 vs v1.129.0); neither is verified.
 - Routing: wiki-only. No brief.
+
+## [2026-12-10] ingest | OpenWAAM — one framework for melt pool, part thermal history and robot motion
+
+- `sources/arxiv-openwaam-open-source-framework-waam-2612.12145.md` — **new**. Chandrasekhar and Barati Farimani, Carnegie Mellon. arXiv 2612.12145v1, 38 pages. `read`.
+- **MIT licence**, about 8,600 lines of Python, `github.com/BaratiLab/openwaam`. Couples a free-surface melt-pool solver, a part-scale thermal and inherent-strain model, and a robot planner with flexible-joint dynamics in one description of process, material, toolpath and time.
+- **Error budget, not accuracy.** First-layer plate temperatures within 14 K at four thermocouples; arc current MAE 5.9 A on a held-out torch-height ramp, but fast height changes under-predicted by an order of magnitude. On 32-layer walls, fixture heat loss moved mean plate error by 57 K; replayed robot timing moved it by 2 K or less. Both from one thermocouple of uncertain position.
+- **Fails on defects.** The indicators did not catch the two walls that radiography rejected for porosity. Distortion matched in magnitude only, after per-geometry calibration.
+- **Judgement:** weak fit for FDM and weak fit for a hobby printer — GMAW wire arc on a robot cell. The transferable part is method: pre-registered inputs, a ranked error budget, and an analytic check before a coupled run. [TENTATIVE — one steel geometry, eight comparison studies]
+- Updated `concepts/industrial-am-monitoring.md` — WAAM subsection with the error budget and the scope statement.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-10] ingest | TaskPart — the downstream task decides the part split
+
+- `sources/arxiv-taskpart-downstream-part-decomposition-2612.11164.md` — **new**. Meshy AI and CUHK-Shenzhen. arXiv 2612.11164v1, 26 pages. `read`.
+- Split rules come from the task. An LLM plans named parts, an image model segments six views, TexFuse lifts the views to one surface segmentation, PartFill completes each part.
+- **Headline.** Name accuracy .840 against .734 for CubePart and .643 for PartLLM; F@2% .785 against .677 for CubePart. Two blinded LLM judges prefer its parts in 26 of 35 comparisons against CubePart.
+- **Print flow.** On 20 objects it put 68% of the cut line in concave creases against 14% for plane cuts, cut faces at 15% of surface against 52%, and reduced support volume 45% (38.6 against 70.5 cm³) at a 45° overhang and a 150 mm print. Output is per-piece STL plus a coloured 3MF.
+- **Judgement:** genuine design-for-manufacture and print-preparation result. Not a process paper: no slicing, no wall-thickness check, no material, no load test on a joint. Three rules transfer without the model — seams in concave creases, a bed pose that minimises support, split before export. [TENTATIVE — no physical print validation]
+- Updated `concepts/ai-design-tools.md` and `entities/tools/meshy.md`. A code release is not stated in the paper; tagged `[NEEDS VERIFICATION 2026-12-10]`.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-10] ingest | Printed TPU bellows arm — airtight on a Bambu A1 with no sealing
+
+- `sources/arxiv-bellows-task-space-control-2612.09247.md` — **new**. Mei, Yuan and Tan, Michigan State University. arXiv 2612.09247, 17 pages. `read`.
+- **The fabrication line is the finding.** TPU 82A (Filaflex, Recreus) printed on a **Bambu Lab A1**. The bellows are airtight under both positive and negative pressure **without additional sealing**. PLA end plates. Three bellows per segment at 120°, radial offset 20 mm.
+- **Measured per segment (50 g).** Length 87/110/34 mm at 0/200/−90 kPa, ratio 3.2. Bending 92.9°. Axial payload 49.8 N, ratio 101.
+- **Control.** Extended piecewise-constant-curvature model with axial extensibility and pressure-dependent stiffness; configuration estimated from tip measurements and pressure feedback, with no internal shape sensor. LTV-MPC cuts open-loop tracking error by up to 29%. With more segments the nonlinear MPC exceeds the 20 ms period; the single-anchor LTV-MPC stays real-time, up to 47 times faster and up to 53% lower error.
+- **Judgement:** partly relevant, and the relevant part is the hardware datapoint. A stock consumer printer and a stock 82A filament produced a pressure-tight bellows, which moves the airtight-TPU row out of "lab window" by hardware class. Print settings and the leak-test procedure are not in the main text `[OPEN QUESTION 2026-12-10]`.
+- Updated `concepts/soft-robotics-fdm-diw.md` — Pass 36 table and commentary.
+- Routing: wiki-only; no distribution.

@@ -13,7 +13,9 @@ related:
   - sources/newsletter-rss-pragmatic-engineer-2026-10-30-the-pulse-anthropic-kills-the-coding-interview.md
   - sources/newsletter-rss-pragmatic-engineer-2026-11-03-tenfold-prs-2026-11-03.md
   - sources/newsletter-rss-pragmatic-engineer-2026-11-10-correctness-supply-chain-2026-11-11.md
-updated: 2026-11-14
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-09-building-a-bare-metal-cloud-provider-with-48-peo.md
+  - entities/tools/railway.md
+updated: 2026-12-10
 read_status: read
 ---
 

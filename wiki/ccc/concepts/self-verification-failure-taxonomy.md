@@ -8,7 +8,9 @@ related:
   - concepts/agent-completion-verification-gates.md
   - concepts/llm-verification-layer-accept-escalate-reject.md
   - concepts/execution-bound-evidence-certification.md
-updated: 2026-11-25
+  - sources/arxiv-reference-free-skill-evolution-2612.13587.md
+  - concepts/reference-free-skill-evolution.md
+updated: 2026-12-10
 maturity: draft
 ---
 

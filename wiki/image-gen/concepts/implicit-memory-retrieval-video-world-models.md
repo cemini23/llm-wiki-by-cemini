@@ -12,13 +12,14 @@ related:
   - concepts/lightweight-video-history-embeddings.md
   - concepts/mid-horizon-kv-memory-video.md
   - sources/arxiv-2610.42146-hierarchical-world-models-implicit-dynamics-2026-11-03.md
+  - sources/arxiv-2612-11702-worldrender-proxy-world-model-dataset.md
 title: Implicit memory retrieval for video world models
 type: concept
 tags: [concept, world-model, video-generation, memory, camera-control]
 keywords: [CaR, retrieval attention, context compression, SceneFly, hard-cut, viewpoint encoding, long-horizon memory]
 maturity: draft
 created: 2026-06-24
-updated: 2026-06-25
+updated: 2026-12-10
 ---
 
 

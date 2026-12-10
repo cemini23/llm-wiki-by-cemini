@@ -14,9 +14,10 @@ related:
   - concepts/albedo-guided-instance-video-editing.md
   - sources/arxiv-2612-07890-codev-agentic-coding-video.md
   - concepts/code-proxy-video-control.md
+  - sources/arxiv-2612-13678-program2video-visual-programs-dsl.md
 maturity: draft
 created: 2026-06-04
-updated: 2026-06-06
+updated: 2026-12-10
 ---
 
 ## Relations

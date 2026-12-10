@@ -9,9 +9,10 @@ related:
   - entities/tools/tripo-ai.md
   - sources/2026-bambu-toolchain-audit.md
   - sources/2026-hi3d-maker-toolkit-phase0.md
+  - sources/arxiv-taskpart-downstream-part-decomposition-2612.11164.md
 maturity: draft
 created: 2026-06-25
-updated: 2026-07-15
+updated: 2026-12-10
 ---
 
 ## Relations
@@ -40,6 +41,12 @@ Meshy (`meshy.ai`) — text-to-3D and image-to-3D with Bambu Studio / MakerWorld
 ### Differentiator vs Hi3D / Tripo
 
 Meshy's **MakerWorld / Bambu** integration is the ecosystem hook Hi3D lacks (per @sources/2026-hi3d-maker-toolkit-phase0.md competitive note). Hi3D leads on **auto segmentation**; Tripo on speed + rigging/texturing depth.
+
+### Research arm — TaskPart (2026-12-10)
+
+Meshy AI published @sources/arxiv-taskpart-downstream-part-decomposition-2612.11164.md with CUHK-Shenzhen on 2026-12-07. The paper makes the downstream task choose the part split, instead of a fixed granularity parameter or a text name. Its print flow cuts support volume by 45% on 20 test objects and puts 68% of its cut line in concave creases.
+
+Two readings. First, it is the research direction of the Hi3D "Print by Parts" feature, so the same product gap is now documented from the vendor side. Second, it is a paper, not a shipped feature: no code repository is stated in the text, and the export path is per-piece STL plus a coloured 3MF. Treat the method as a reference and the product claim as unchanged. [NEEDS VERIFICATION 2026-12-10 — whether TaskPart code is released]
 
 ## Snippets
 

@@ -10,9 +10,10 @@ related:
   - sources/substack-rss-klement-2026-08-17-national-living-wage.md
   - concepts/prediction-market-regulation-2026.md
   - sources/substack-rss-wublock-2026-08-18-miners-power.md
+  - sources/substack-rss-klement-2026-12-09-do-rich-people-leave-when-confronted-with-wealth.md
 maturity: draft
 created: 2026-08-13
-updated: 2026-08-17
+updated: 2026-12-10
 ---
 
 ## Relations

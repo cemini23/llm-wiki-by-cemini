@@ -8,9 +8,11 @@ related:
   - sources/arxiv-hive-voice-keyboard-input-perturbation-2608.03970.md
   - sources/brief-k244-k248-urban-gui-mcp-hive-turnsight-2026-08-05.md
   - briefs/2026-08-05_ccc-handoff-k244-k248-ingest.md
+  - sources/arxiv-amphionlive-full-duplex-voice-2612.13684.md
+  - concepts/in-session-voice-harness.md
 maturity: draft
 created: 2026-08-05
-updated: 2026-08-25
+updated: 2026-12-10
 ---
 
 ## Relations

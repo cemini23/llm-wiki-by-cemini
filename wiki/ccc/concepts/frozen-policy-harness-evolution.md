@@ -8,7 +8,8 @@ related:
   - concepts/harnessx-composable-evolution-foundry.md
   - concepts/geospatial-computation-vs-parametric-knowledge.md
   - concepts/model-vs-harness-performance-variance.md
-updated: 2026-12-06
+  - sources/arxiv-harnessnet-neural-feedback-control-2612.12582.md
+updated: 2026-12-10
 maturity: draft
 ---
 
@@ -41,3 +42,5 @@ The best evolved harness reaches 69.3% mean on MMSI-Bench over three runs, again
 **Cost caveat.** The token saving is measured against the baseline, not against a fixed budget. A cheaper harness that runs more attempts can still cost more per completed task. See `@concepts/model-vs-harness-performance-variance.md`.
 
 **Related methods.** Compare with the measurement gate (`@concepts/measurement-gated-agent-harness-optimization.md`) and the composable foundry (`@concepts/harnessx-composable-evolution-foundry.md`).
+
+**Second form: a neural controller.** HarnessNet (`@sources/arxiv-harnessnet-neural-feedback-control-2612.12582.md`) keeps the LLM frozen and learns a per-step control policy instead of editing harness text. It imitates an engineered harness, then applies two GRPO updates from 48 rollouts. AppWorld success rises from 82.5% to 91.2%, above the engineered harness at 86.0%. This is the strongest frozen-policy number in the 2026-12-10 batch. It also sharpens the claim: the gain comes from fewer invalid controls and fewer budget exhaustions, not from new model capability.

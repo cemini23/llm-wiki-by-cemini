@@ -18,7 +18,8 @@ related:
   - concepts/skill-restate-and-blind-eval.md
   - concepts/ai-services-firm-model-is-platform.md
   - concepts/agent-training-data-market.md
-updated: 2026-12-06
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-08-whats-a-software-factory-anyway.md
+updated: 2026-12-10
 maturity: draft
 ---
 

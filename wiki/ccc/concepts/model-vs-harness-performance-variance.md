@@ -35,7 +35,10 @@ related:
   - concepts/frozen-policy-harness-evolution.md
   - concepts/backward-compatible-migration-benchmark.md
   - concepts/private-test-set-leaderboard.md
-updated: 2026-12-06
+  - sources/newsletter-rss-latent-space-2026-12-10-ainews-the-race-for-the-personal-superintelligen.md
+  - sources/newsletter-rss-latent-space-2026-12-09-ainews-nano-banana-3-editability-is-all-you-need.md
+  - concepts/harness-token-cost-attribution.md
+updated: 2026-12-10
 maturity: draft
 ---
 

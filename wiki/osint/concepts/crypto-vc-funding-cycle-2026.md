@@ -3,8 +3,10 @@ title: Crypto VC funding cycle — the November 2026 collapse
 type: concept
 related:
   - sources/substack-rss-wublock-2026-12-08-wublockchain-november-vc-monthly-report-deal-cou.md
+  - sources/substack-rss-wublock-2026-12-09-kbw-and-token2049-recap-is-the-real-action-outsi.md
   - concepts/venture-capital-random-benchmark.md
-updated: 2026-12-08
+  - concepts/osint-newsletter-wave-2026-12-10.md
+updated: 2026-12-10
 maturity: draft
 ---
 
@@ -38,6 +40,10 @@ Three cautions apply before treating this as a macro signal.
 1. **Disclosure lag.** Deals with no announced amount count in the deal total and not in the dollar total. A month with many undisclosed rounds looks worse than it is, and later revisions move the number up.
 2. **One month is noise.** The y/y comparison is more reliable than the m/m one. The five-month trend would settle it, and the wiki holds only this month.
 3. **Funding totals are not returns.** A drop in new capital does not say anything about the performance of capital already deployed. The random-benchmark result on `@concepts/venture-capital-random-benchmark.md` warns that venture selection is close to random, so a smaller allocation is not automatically a worse one.
+
+### The floor view
+
+One anecdote matches the series. The TOKEN2049/KBW panel on `@sources/substack-rss-wublock-2026-12-09-kbw-and-token2049-recap-is-the-real-action-outsi.md` reports fewer sponsors, fewer early-stage projects, more job seekers, and a startup booth package cut from $4,900 to $2,500. It also reports KOLs moving into market making because project marketing budgets shrank. That is the same contraction seen from the ground, in a form that cannot be measured. [TENTATIVE: one panel's reports]
 
 ### Use here
 

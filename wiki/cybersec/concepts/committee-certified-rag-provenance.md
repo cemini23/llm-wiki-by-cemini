@@ -12,9 +12,10 @@ related:
   - concepts/codepoisonrag-racg-knowledge-poisoning.md
   - concepts/ai-for-cybersecurity.md
   - concepts/rag-safety-bench-evaluation.md
+  - sources/arxiv-neurolens-evidence-grounded-rag-2612.12791.md
 maturity: draft
 created: 2026-08-21
-updated: 2026-09-11
+updated: 2026-12-10
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K299 RAG integrity boundary)"
 ---
@@ -54,6 +55,18 @@ Question this page answers: **when can we trust what a RAG system retrieved, and
 **Name collision:** this is the Fudan committee TrustRAG (2608.20097), **not** Zhou/HuichiZhou TrustRAG (2501.00879) and not gomate-community/TrustRAG. Do not adopt those repos as this paper's artifact.
 
 **Phase-0:** REFERENCE / no clone. [TENTATIVE] single paper; protocol unverified independently.
+
+### The cheap version, in production (2026-12-10)
+
+@sources/arxiv-neurolens-evidence-grounded-rag-2612.12791.md is the low-cost instance of this boundary, deployed for Parkinson's disease literature. It has no hashes, no committee and no zero-knowledge proof. It has three properties worth copying:
+
+1. **Claim-to-passage binding.** Every claim in an answer carries a numbered citation that resolves to one exact retrieved passage, and one click opens the source at that passage.
+2. **Abstain at retrieval, not at output.** When the evidence does not support an answer, the system declines before generation. That is cheaper to audit than a post-hoc output filter.
+3. **Incremental, idempotent ingest with a separate "new arrivals" list.** A re-run must not duplicate a document, and a new document must be visibly new.
+
+Measured on a 30-question benchmark: expected paper first for 61% of answerable questions, top three for 87%, MRR 0.74. The abstention guardrail declined all seven unanswerable items and refused one of 23 answerable ones.
+
+**The gap this leaves open.** NeuroLens provenance is **display-level**. It shows the passage; it does not prove the passage was unmodified between ingest and retrieval. There is no threat model and no tamper check. So it satisfies steal #2 (pin provenance metadata) and miss #3 (corpus integrity). Read the two pages as a pair: NeuroLens is what you can ship this week, TrustRAG is what the high-stakes case needs.
 
 ## Snippets
 

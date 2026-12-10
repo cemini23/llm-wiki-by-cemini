@@ -5394,6 +5394,25 @@ Four pricing and method papers, one handwriting dataset, and four macro or fundi
 | [wublock-november-vc](sources/substack-rss-wublock-2026-12-08-wublockchain-november-vc-monthly-report-deal-cou.md) | 43 deals, $515M, -75.5% m/m and -96.5% y/y; capital to stablecoins and RWA | draft |
 | [crypto VC concept](concepts/crypto-vc-funding-cycle-2026.md) | Deal count fell 38%, dollars 76%: the large rounds stopped | draft |
 
+### Ingest 2026-12-10 (osint inbox wave — 7 newsletters)
+
+Two Capital Flows posts on the December FOMC as a clearing event, two Klement posts on wealth taxes and bubble detection, one culinary atlas, and two Wu Blockchain posts on conference sentiment and November mining. One item is outside finance and says so.
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [wave hub](concepts/osint-newsletter-wave-2026-12-10.md) | Wave hub — 7 sources, two threads, one honest negative | draft |
+| [capital-flows-fomc-clearing](sources/substack-rss-capital-flows-2026-12-09-fomc-is-the-clearing-event-for-2027.md) | Event frame: 2y +136 bp, 10y +86 bp YTD; high beta −35% from June | draft |
+| [capital-flows-after-event](sources/substack-rss-capital-flows-2026-12-10-new-macro-trades-after-the-clearing-event.md) | Second hike of 2026; equities bought back twice, dollar round-trip | draft |
+| [fomc clearing concept](concepts/fomc-clearing-event-2027-macro-trades.md) | Hedges build into the catalyst and unwind after it; yields fell 4-8 bp | draft |
+| [klement-wealth-tax](sources/substack-rss-klement-2026-12-09-do-rich-people-leave-when-confronted-with-wealth.md) | 1 pp tax rise to 2 pp fewer wealthy taxpayers; optimisation 5x migration | draft |
+| [tax migration concept](concepts/high-earner-tax-migration-elasticity.md) | Dutch income tax and Nordic wealth tax: mobility sets the size | draft |
+| [klement-bubbles](sources/substack-rss-klement-2026-12-10-identifying-bubbles-in-real-time.md) | GMO 2 SD, LPPL, Economist-tone model at 97% for AI | draft |
+| [bubble detection concept](concepts/bubble-detection-methods.md) | State versus timing; base rate 5.7%, warning 12%, 74% beat random | draft |
+| [outlier-spice-atlas](sources/substack-rss-outlier-weekly-2026-12-08-rethinking-heat-coumarin-and-color-inside-the-wo.md) | Culinary database; ASTA factor 0.9431; no finance lane | draft |
+| [wublock-kbw-token2049](sources/substack-rss-wublock-2026-12-09-kbw-and-token2049-recap-is-the-real-action-outsi.md) | Fewer sponsors; booth $4,900 to $2,500; PM organic volume 30-40% | draft |
+| [wublock-nov-mining](sources/substack-rss-wublock-2026-12-10-global-crypto-mining-news-in-november-bitcoin-ha.md) | Hashrate −8% y/y; difficulty 145.09 T; Core Scientific exits mining | draft |
+| [bitcoin mining concept](concepts/bitcoin-mining-economics-2026.md) | November update: Texas power above breakeven, holdings at 2009 low | draft |
+
 ## Multi-Wiki Batch Resource Evaluation 2026-12-10 (5 pages)
 
 | Page | Summary | Maturity |

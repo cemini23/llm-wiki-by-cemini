@@ -26,9 +26,10 @@ related:
   - sources/newsletter-rss-pragmatic-engineer-2026-11-25-how-anthropic-builds-software-in-2026-with-katel.md
   - sources/newsletter-rss-latent-space-2026-11-25-the-revolution-vs-the-renaissance-thariq-shihipa.md
   - concepts/coordination-cost-invariant.md
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-08-whats-a-software-factory-anyway.md
 maturity: draft
 created: 2026-05-26
-updated: 2026-11-26
+updated: 2026-12-10
 cross-wiki-source: "@osint-wiki/sources/trading-posts-compilation-38-2026-05-26.md"
 ---
 
@@ -79,9 +80,20 @@ The last point is the constraint this page should carry. The factory did **not**
 It added machine review and machine on-call on top of an unchanged team shape. Planning time did not
 fall either: see `@concepts/coordination-cost-invariant.md`.
 
+### The historical correction (2026-12-08)
+
+Orosz's history (`@sources/newsletter-rss-pragmatic-engineer-2026-12-08-whats-a-software-factory-anyway.md`) is a useful brake on the current metaphor.
+
+- Hitachi's first software factory cut late projects from 74% to 7% by 1974. It did this with training and standard practice, not automation. When tools arrived, the late rate rose to 13-19%.
+- SDC's factory delivered nine of ten projects on time. The tenth, a police system, broke it through domain ignorance and scope creep. SDC returned to dedicated teams.
+- Dex Horthy built an agent "dark factory" for months, then threw it away when the codebase became too complex to understand. His replacement is **dark loops, not a dark factory**: automate review-to-fix, keep a human in the loop.
+- Lauren Tan reports 10,000 PRs per month from rigour, static analysis, verification, and formal methods, and says the phrase should be retired.
+
+The pattern is stable across 50 years. A factory programme fails when it assumes that process plus automation replaces domain understanding. It works when it improves tools and training and keeps a feedback loop. An agent factory that removes the human review step repeats the SDC failure.
+
 ### Verdict
 
-**REFERENCE** — vocabulary for CCC orchestration docs and `/goal` envelopes spanning multiple git roots.
+**REFERENCE** — vocabulary for CCC orchestration docs and `/goal` envelopes spanning multiple git roots. Do not use it to justify a fully autonomous, review-free pipeline.
 
 ## Snippets
 

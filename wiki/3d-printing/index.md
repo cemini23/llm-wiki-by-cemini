@@ -285,3 +285,11 @@ Sources are ingested research material (PDFs, articles, GitHub READMEs, YouTube 
 | Page | Type | Note |
 |------|------|------|
 | [sand3d](sources/eval-2026-12-10-url-10-sand3d.md) | source | Context. Apache-2.0 LLM-native Python 3D CAD plus CC BY 4.0 corpus. No Python 3.12 wheel; use an isolated 3.13 uv env. Harness NONE. |
+
+## Ingest 2026-12-10 — three-paper inbox drain
+
+| Page | Type | Note |
+|------|------|------|
+| [OpenWAAM](sources/arxiv-openwaam-open-source-framework-waam-2612.12145.md) | source | MIT Python framework coupling melt pool, part thermal history and robot motion for wire arc AM. First-layer temps within 14 K; fixture heat loss moves plate error by 57 K, robot timing by 2 K or less. No FDM content; the error-budget method transfers. |
+| [TaskPart](sources/arxiv-taskpart-downstream-part-decomposition-2612.11164.md) | source | The downstream task chooses the part split. Name accuracy .840 against .734 for CubePart. Print flow cuts support volume 45% and puts 68% of cut line in concave creases. Design-for-manufacture, no slicing. |
+| [Printed TPU bellows arm](sources/arxiv-bellows-task-space-control-2612.09247.md) | source | TPU 82A on a **Bambu A1**, airtight under positive and negative pressure with no added sealing. 3.2 length ratio, 101 payload-to-weight. Control paper; print settings not reported. |

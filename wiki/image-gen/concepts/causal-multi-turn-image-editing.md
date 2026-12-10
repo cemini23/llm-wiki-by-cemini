@@ -19,9 +19,12 @@ related:
   - sources/arxiv-2609-01479-cameraeditor.md
   - sweeps/2026-09-02-daily.md
   - sources/arxiv-2610-06831-unislider.md
+  - sources/arxiv-2612-11698-revelio-sparse-edit-maps.md
+  - concepts/sparse-edit-map-local-generation.md
+  - "@ccc-wiki/sources/newsletter-rss-latent-space-2026-12-09-ainews-nano-banana-3-editability-is-all-you-need.md"
 maturity: draft
 created: 2026-06-15
-updated: 2026-07-01
+updated: 2026-12-10
 ---
 
 ## Relations
@@ -56,6 +59,8 @@ Ingest 2026-06-15 from AnchorEdit (arXiv:2606.11751) — why bidirectional video
 @entities/adapters/flux-kontext.md excels at **one-shot** prompt edits (hair, props, background). Multi-turn causal editing is the missing layer for **long img2img persona refinement sessions** without re-running PuLID each turn.
 
 **VRAM reality:** Wan-14B-class finetunes need datacenter GPUs — concept is build-track **watch**, not deploy today.
+
+**A second route to the same goal.** Revelio (arXiv:2612.11698) removes drift by construction instead of by causal memory. It copies every unedited latent token from the input and denoises only a predicted edit map. Multi-turn chains then cannot accumulate drift, because each turn starts from an exact copy. See @concepts/sparse-edit-map-local-generation.md. The cost is different: Revelio needs latent-level access to the editor, and a missed map region stays unedited.
 
 ## Snippets
 

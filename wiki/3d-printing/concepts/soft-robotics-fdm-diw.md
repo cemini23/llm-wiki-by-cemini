@@ -27,9 +27,10 @@ related:
   - sources/2026-qin-cosserat-trimmed-helicoid.md
   - entities/printers/bambu-h2d.md
   - sources/2026-zhong-pneutac-mpm-gaussian-tactile.md
+  - sources/arxiv-bellows-task-space-control-2612.09247.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-10-03
+updated: 2026-12-10
 ---
 
 ## Relations
@@ -110,6 +111,28 @@ The transferable result is not the simulator. It is what the **comparison table*
 3. **A weak simulator punishes reinforcement learning harder than imitation learning.** PPO scored **10.0%** on card pulling where behaviour cloning scored 66.7%. The cause is the simulator's poor fidelity for **card-on-card contact** — and because PPO explores by reward, it finds and exploits that error, while a BC policy stays anchored on real demonstrations. **If your simulator is wrong about a contact mode, RL will discover it and you will not like what it does.**
 
 Two practical caveats from the same paper: calibration does **not** transfer between sensor units (a second Digit unit scored RMSE 8.12 re-calibrated but **22.96** when reusing the original calibration), and the real-to-sim step still needed only **one** image per device — a genuinely light calibration burden.
+
+### Pass 36 (2026-12-10) — an airtight TPU bellows on a Bambu A1
+
+@sources/arxiv-bellows-task-space-control-2612.09247.md is the clearest answer so far to the airtightness question that @sources/2026-abboodi-airtight-spa-fdm.md and @sources/2026-huang-mfps-monolithic-force-proprioception.md both leave open.
+
+| Item | Value |
+|---|---|
+| Hardware | **Bambu Lab A1**, desktop FDM |
+| Material | **TPU 82A**, Filaflex (Recreus) |
+| Sealing | **none** — airtight under positive and negative pressure as printed |
+| Rigid parts | PLA end plates |
+| Geometry | three bellows per segment at 120°, radial offset 20 mm |
+| Segment mass | 50 g |
+| Length | 87 / 110 / 34 mm at 0 / 200 / −90 kPa |
+| Bending | 92.9° maximum |
+| Axial payload | 49.8 N, ratio 101 |
+
+The paper's own subject is control, not fabrication. It builds an extended piecewise-constant-curvature model with axial extensibility and pressure-dependent stiffness, estimates configuration from tip measurements alone, and runs LTV-MPC in real time. With more segments the nonlinear MPC exceeds the 20 ms control period, while the single-anchor LTV-MPC stays real-time, up to 47 times faster and with up to 53% lower error. [Source: arxiv-2612.09247 abstract]
+
+**What this changes for the wiki.** The airtight-TPU row in the table above is no longer "research only — lab window" by hardware class. A stock consumer printer and a stock 82A filament produced a pressure-tight bellows. The missing part is the process record: layer height, wall count, nozzle and the leak-test method are not in the main text, so the result is a feasibility datapoint, not yet a recipe. [OPEN QUESTION 2026-12-10 — print parameters and leak-test procedure not reported]
+
+**What does not change.** This is one brand, one shore hardness, one machine. The paper does not compare wall-line architectures and does not test cyclic fatigue. Treat it as an existence proof, not a setting to copy.
 
 ## Snippets
 

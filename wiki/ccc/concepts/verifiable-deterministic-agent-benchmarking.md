@@ -28,13 +28,14 @@ related:
   - concepts/meta-harness-optimization-hitl-eval-contract.md
   - entities/patterns/treatment-blind-endpoint-integrity.md
   - entities/tools/marc-v1.md
+  - concepts/sealed-hidden-input-generalization-eval.md
   - sources/arxiv-labels-not-endpoints-treatment-leakage-2608.12880.md
   - sources/arxiv-marc-v1-clinical-multi-agent-2608.13476.md
   - concepts/headless-claude-code-controlled-eval-lane.md
   - concepts/schema-free-cli-tool-eval.md
 maturity: draft
 created: 2026-07-22
-updated: 2026-08-14
+updated: 2026-12-10
 
 ---
 

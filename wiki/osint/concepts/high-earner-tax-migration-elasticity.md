@@ -4,8 +4,10 @@ type: concept
 maturity: draft
 related:
   - sources/substack-rss-klement-2026-11-19-what-happens-when-a-country-increases-taxes-on-t.md
+  - sources/substack-rss-klement-2026-12-09-do-rich-people-leave-when-confronted-with-wealth.md
   - concepts/labor-vs-capital-wealth-culture.md
-updated: 2026-11-22
+  - concepts/osint-newsletter-wave-2026-12-10.md
+updated: 2026-12-10
 ---
 
 ## Raw Concept
@@ -33,3 +35,21 @@ Against 2019 income-tax receipts of almost €67bn, the authors call the reform 
 **Operator relevance.** Indirect. It is a prior for reading fiscal policy as a market factor: a headline rate rise is not a revenue estimate. Klement also cites Chris Rokos moving to Greece with about £330m of annual UK tax at stake [TENTATIVE].
 
 **Caution.** The Dutch scheme applied to a specific expatriate population, so the result should not be generalised to a broad wealth tax without new evidence.
+
+### The wealth-tax case (Klement, 2026-12-09)
+
+Jacobsen et al. (2026) examine the Danish wealth-tax changes of the 1980s and 1990s and Sweden until its 2006 repeal. Both countries give about the same elasticity: **a 1 pp rise in the wealth tax cuts wealthy taxpayers by about 2 pp**. The mechanism is departure, not death — the leavers move abroad.
+
+The visible losses are smaller than the hidden one:
+
+| Channel | Size |
+|---|---|
+| Outmigration, tax and housing | visible; the paper reports charts, not a single number here |
+| Business relocation | stated as not statistically significant in aggregate |
+| Tax optimisation | up to **5x** the outmigration loss |
+
+So the revenue arithmetic turns on a term that no return measures. Klement's conclusion is that a wealth tax does not collect what its rate implies.
+
+The two studies differ in instrument and in population: this is a wealth tax, the Dutch case is an income-tax threshold. Both point the same way, that mobility sets the size of the effect, not the rate. [TENTATIVE: two secondary summaries of different studies]
+
+Full source: `@sources/substack-rss-klement-2026-12-09-do-rich-people-leave-when-confronted-with-wealth.md`.

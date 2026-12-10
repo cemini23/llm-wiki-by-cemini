@@ -11,9 +11,11 @@ related:
   - briefs/2026-08-31_ccc-k325-k327-sip-ready.md
   - concepts/harness-component-lifecycle-reasoning.md
   - sources/arxiv-cordisbench-component-lifecycle-2609.01600.md
+  - sources/arxiv-amphionlive-full-duplex-voice-2612.13684.md
+  - concepts/in-session-voice-harness.md
 maturity: draft
 created: 2026-08-31
-updated: 2026-09-02
+updated: 2026-12-10
 ---
 
 ## Relations

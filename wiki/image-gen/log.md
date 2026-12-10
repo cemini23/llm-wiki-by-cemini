@@ -4496,3 +4496,40 @@ Skipped: `2611.05258`.
 - No concept page and no entity page created. `related: []`, so no reciprocal edits.
 - **Index** — 2026-12-08 section row.
 - Routing: none. Skip.
+
+## [2026-12-10] ingest | Revelio — fast, faithful editing with sparse edit maps (arXiv 2612.11698)
+
+- `sources/arxiv-2612-11698-revelio-sparse-edit-maps.md` — **new**. **On-topic.** A map predictor marks the tokens that an edit changes in one forward step. A sparse editor denoises only those tokens and copies every other token from the input.
+- 2.8 to 3.9× less DiT compute. Exact preservation of unedited regions. Map-guided editing and drift-free multi-turn editing. Applies to image and video editors.
+- New concept `concepts/sparse-edit-map-local-generation.md` — **new**. Compute follows the edit region; preservation is exact by construction.
+- **Updated** `concepts/causal-multi-turn-image-editing.md`, `concepts/layered-diffusion-content-preserving-video-editing.md`, `concepts/budget-aware-diffusion-caching.md` — reciprocal links.
+- Phase-0: WATCH. Code release is unverified `[NEEDS VERIFICATION 2026-12-10]`.
+- **Index** — 2026-12-10 section rows.
+- Routing: wiki-only. No brief.
+
+## [2026-12-10] ingest | WorldRender — multi-fidelity proxy dataset for world models (arXiv 2612.11702)
+
+- `sources/arxiv-2612-11702-worldrender-proxy-world-model-dataset.md` — **new**. **On-topic.** Tencent ARC Lab IEG. 461 game maps, 3,699 revisit trajectories. RGB paired with fine, medium and coarse white-box proxies, plus depth, normals, flow and material buffers.
+- The paper also ships a geometry-guided memory step (visibility-tested retrieval of historical views) and an appearance-memory benchmark. It serves training and evaluation.
+- **Updated** `concepts/world-models-video-generation.md`, `concepts/latent-spatial-memory-video-world-models.md`, `concepts/implicit-memory-retrieval-video-world-models.md` — reciprocal links.
+- Honest limit: game-rendered scenes only. Licence and release terms are unverified.
+- **Index** — 2026-12-10 section row.
+- Routing: wiki-only. No brief.
+
+## [2026-12-10] ingest | How should we scale visual generation at test time (arXiv 2612.11710)
+
+- `sources/arxiv-2612-11710-test-time-scaling-visual-generation.md` — **new**. **On-topic.** CMU + Lambda. Compares sampler depth, parallel breadth, step-by-step construction, iterative refinement and hybrid policies under fixed budgets.
+- Findings: breadth is competitive for simple prompts and throughput; refinement wins as bindings grow; step-by-step does not inherit chain-of-thought gains; hybrid gives the best accuracy-cost tradeoff; refinement is bottlenecked by verifier and editor quality.
+- New concept `concepts/test-time-scaling-visual-generation.md` — **new**. A decision table for inference budget allocation.
+- **Updated** `concepts/decomposed-graded-verifier.md`, `concepts/video-generation-energy-scaling-laws.md`, `concepts/budget-aware-diffusion-caching.md` — reciprocal links.
+- **Index** — 2026-12-10 section rows.
+- Routing: wiki-only. No brief.
+
+## [2026-12-10] ingest | Program2Video — visual programs as a control vocabulary (arXiv 2612.13678)
+
+- `sources/arxiv-2612-13678-program2video-visual-programs-dsl.md` — **new**. **On-topic.** Adobe Research + UCL. A DSL program declares entities, camera, time and physics. A compiler resolves one world-time schedule and rasterizes a control video. A LoRA-tuned video DiT follows it.
+- Trained only on augmented motion-graphics templates with exact geometry and timing. Also extracts a program from real video, so the user can edit and regenerate.
+- +12 points over Wan 2.2 on Physics-IQ Verified `[TENTATIVE]`. Code and benchmarks are stated to release upon acceptance.
+- **Updated** `concepts/code-proxy-video-control.md`, `concepts/knowledge-graph-structured-video-control.md` — reciprocal links and a Program2Video paragraph.
+- **Index** — 2026-12-10 section row.
+- Routing: wiki-only. No brief. This is the strongest form of code-proxy control in the wiki so far.

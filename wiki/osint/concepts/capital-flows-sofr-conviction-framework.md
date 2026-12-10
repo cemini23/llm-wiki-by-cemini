@@ -31,9 +31,12 @@ related:
   - sources/substack-rss-capital-flows-2026-11-29-macro-trades-alpha-generation.md
   - sources/substack-rss-capital-flows-2026-12-02-the-great-monetary-reset-structurally-higher-rat.md
   - sources/substack-rss-capital-flows-2026-12-03-video---trade-update-macro-fomc-robotics-and-sem.md
+  - sources/substack-rss-capital-flows-2026-12-09-fomc-is-the-clearing-event-for-2027.md
+  - sources/substack-rss-capital-flows-2026-12-10-new-macro-trades-after-the-clearing-event.md
+  - concepts/fomc-clearing-event-2027-macro-trades.md
 maturity: draft
 created: 2026-07-10
-updated: 2026-12-06
+updated: 2026-12-10
 ---
 
 ## Relations

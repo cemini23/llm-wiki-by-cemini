@@ -10,11 +10,13 @@ related:
   - sources/newsletter-rss-pragmatic-engineer-2026-11-12-the-pulse-what-can-we-learn-from-the-railway-hac.md
   - concepts/unintended-agent-communication-shared-resources.md
   - sources/arxiv-working-alone-unintended-agent-communication-2612.06991.md
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-09-building-a-bare-metal-cloud-provider-with-48-peo.md
+  - entities/tools/railway.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-10-05
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 ## Relations

@@ -46,9 +46,10 @@ related:
   - concepts/quantization-instrument-artifacts.md
   - sources/arxiv-token-tells-steering-direction-2611.36832.md
   - concepts/steering-direction-dependence-prompt-slots.md
+  - sources/arxiv-agent-persuasion-negotiation-outcome-eval-2612.13673.md
 maturity: draft
 created: 2026-09-02
-updated: 2026-12-06
+updated: 2026-12-10
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K321)"
 ---
@@ -102,6 +103,17 @@ The three sources below add two failure modes to the contract.
 **6. Score recognition and refusal separately (2026-11-22).** On SciIntBench, models identified misconduct requests at 91% and refused only 34%. A refusal-only metric cannot see the gap. See @concepts/recognition-refusal-gap.md.
 
 **7. An optimizer finds the instrument's blind spot (2026-12-03).** Token Tells searches against a refusal metric and produces the replies the metric miscounts. A substring check reads 0.65 to 0.80 on declines for missing information; a harm-grounded judge reads at most 0.004. A harm-word check reads 0.97 on replies that decline injected material. The judge itself over-counts that class by 0.364 against hand labels. Report the instrument and keep a hand-labelled slice beside any judge. See @concepts/steering-direction-dependence-prompt-slots.md.
+
+**8. Judge–rater agreement is convergent evidence, not criterion evidence (2026-12-10).** The standard validation of an LLM judge is agreement with human raters. That shows the judge applies the rubric as a person would. It does not show the rubric measures anything that drives the outcome. @sources/arxiv-agent-persuasion-negotiation-outcome-eval-2612.13673.md tests the missing link directly: do reply-level and trajectory-level rubric scores predict the final decision, stage by stage?
+
+| Instrument | Negotiation, error cut in final quartile | Donation persuasion |
+|---|---|---|
+| Theory-grounded rubric, strong reasoning judge | 39.3% | 27.0% |
+| Generic NLG-quality rubric, same judge | 4.3%, and adds nothing beyond stated agreements and refusals | no better than base rate |
+
+Two lessons. First, **the sign changes across the interaction**: the same behaviours predict success early and failure late, and a whole-conversation score averages that away. Report the stage, not one pooled number. Second, a judge whose scores correlate with an outcome without measuring its causes **will be gamed under optimisation** — the agent learns the correlates. That is the same failure as items 7 and 5, moved from a refusal substring to a welfare rubric.
+
+Practical rule for this wiki's guardrail work: keep one outcome-linked slice in the eval. Human agreement alone does not license a policy claim.
 
 ## Snippets
 

@@ -1634,3 +1634,26 @@ Cross-wiki stub routed from `@image-gen-wiki/sources/arxiv-2607-28520-cs-rnr-opp
 - **Index** — 2026-12-08 section row.
 - Not archived. No file moved.
 - Routing: none. Skip.
+
+## [2026-12-10] ingest | Event Horizon — House and Senate defense-bill texts disagree on a prediction-market definition
+
+- `sources/substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a.md` — **new**. Free RSS teaser, full body readable. Published 2026-12-09.
+- **Legal posture.** The FY2027 IAA carried a prediction-market definition naming "swaps" over "non-financial future events, such as sports, military actions, and elections" in both House (HR 9624) and Senate (S 4615) versions. In the **NDAA** texts released 2026-12-08 the **House version omits** the definition and the **Senate version retains** it, though both were presented as negotiated.
+- **What it would not do.** It would not amend the Commodity Exchange Act. It would give operators an argument in state and tribal litigation, not a preemption ruling. The insider-trading provision is separate, uses a modified CEA swap definition, and names neither sports nor elections.
+- **State objection.** PGCB Executive Director Kevin F. O'Toole wrote to two senators and 17 members of Congress opposing the language as creating "serious legal risk".
+- **Status.** No reconciled bill and no enactment on 2026-12-10. Tied to a spending patch needed by 2026-12-11. `[NEEDS VERIFICATION 2026-12-10]`
+- Updated `concepts/pm-federal-state-jurisdiction-2026-12.md` — defense-bill subsection. Updated `entities/platforms/kalshi.md`.
+- **Index** — 2026-12-10 section row.
+- Not archived. No file moved.
+- Routing: wiki-only. Reference for the regulatory state. No brief.
+
+## [2026-12-10] ingest | Event Horizon — hedging the MLB lockout at 96 cents per dollar of payout
+
+- `sources/substack-rss-event-horizon-2026-12-10-hedging-on-the-mlb-lockout-makes-sense-but-is-it.md` — **new**. Free RSS teaser, full body readable. Published 2026-12-10.
+- **Arithmetic recorded as given.** "Season does not start before 30 June" at a displayed 51 cents. A 10,000 USD stake returns about 450 USD. Thin liquidity gives an **effective cost of about 96 cents per 1 USD of payout**. A business covering a 10,000 USD loss must put up more than 10,000 USD, and loses it if the trade is wrong. The "no games played in 2027" leg trades at 26% with more depth but a long lockup.
+- **Kalshi answer.** Maker rewards plus block trades at or near current prices. The post accepts the mechanism and still rejects the capital-efficiency claim for small businesses.
+- **Judgement.** A market can be economically meaningful and still unusable as a hedge. The hedging arithmetic is the reusable content. **No lockout and no season start has occurred on 2026-12-10** `[NEEDS VERIFICATION 2026-12-10]`.
+- New concept `concepts/pm-hedging-cost-and-liquidity.md` — displayed versus effective price, premium-to-exposure ratio, pre-trade checklist. Updated `entities/platforms/kalshi.md` — Dec 2026 product and volume subsection.
+- **Index** — 2026-12-10 section row.
+- Not archived. No file moved.
+- Routing: wiki-only. Reference. No brief.

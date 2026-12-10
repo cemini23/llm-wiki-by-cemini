@@ -14,9 +14,11 @@ related:
   - entities/models/m4v.md
   - sources/arxiv-2506-10915-m4v-multimodal-mamba-t2v.md
   - sweeps/2026-07-09-daily.md
+  - concepts/test-time-scaling-visual-generation.md
+  - sources/arxiv-2612-11710-test-time-scaling-visual-generation.md
 maturity: draft
 created: 2026-07-09
-updated: 2026-07-14
+updated: 2026-12-10
 ---
 
 ## Relations

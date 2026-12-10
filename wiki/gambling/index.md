@@ -612,3 +612,14 @@ Five operator files for NFL Week 13 (6 December 2026). Two stacks stay separate:
 Concept:
 
 - [pm-federal-state-jurisdiction-2026-12](concepts/pm-federal-state-jurisdiction-2026-12.md) — Who regulates sports event contracts: CEA or state gambling law. Unresolved on 2026-12-08. Records the circuit split, the CFTC final rule, and the pending SCOTUS petitions. No outcome stated. — `concept, prediction-markets, regulation, cftc, preemption, circuit-split`
+
+## Ingest 2026-12-10 — two Event Horizon issues
+
+| Page | Read | Summary |
+|------|------|---------|
+| [substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a](sources/substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a.md) | read | FY2027 NDAA texts conflict: House omits the prediction-market definition, Senate retains it. The definition would not amend the CEA; it would supply a litigation argument. No enactment on 2026-12-10 |
+| [substack-rss-event-horizon-2026-12-10-hedging-on-the-mlb-lockout-makes-sense-but-is-it](sources/substack-rss-event-horizon-2026-12-10-hedging-on-the-mlb-lockout-makes-sense-but-is-it.md) | read | MLB lockout hedging. 51c displayed, about 96c effective at size; 10,000 USD stake returns about 450 USD. Kalshi 7-day 29B USD; parlays 70.7% |
+
+Concept:
+
+- [pm-hedging-cost-and-liquidity](concepts/pm-hedging-cost-and-liquidity.md) — When an event-contract position is a hedge and when it is a second bet. Works the displayed-price versus effective-price gap and adds a pre-trade checklist. — `concept, prediction-markets, hedging, liquidity, capital-efficiency`
