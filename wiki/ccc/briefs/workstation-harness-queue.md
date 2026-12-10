@@ -571,6 +571,18 @@ Eval "Multi-Wiki Batch Resource Evaluation", 20 items. Two Track B admissions, t
 
 **Bake-off gate.** `mdfind -onlyin /Users/claudiobarone/Projects "README.md"` returns empty. During a parallel 3-agent Claude Code run, `mds_stores` stays under 15% CPU and disk reads stay idle. Roll back by removing the privacy entry.
 
+**Result — 2026-12-10.** Applied through System Settings → Spotlight → Search Privacy.
+
+| Check | Before | After |
+|---|---:|---:|
+| `mdfind -onlyin ~/Projects "README.md"` | 1,393 | **0** |
+| `mdfind -onlyin ~/Projects "kMDItemFSName == '*'"` | n/a | **0** |
+| `mds_stores` CPU at idle | n/a | **0.0%** |
+| `/Applications` still indexed | 1 match | 1 match |
+| `mdutil -s /` | enabled | **enabled** |
+
+Scope confirmed: the exclusion applies to `Projects` only; the volume index stays on. No `.noindex` rename was made because no dedicated ephemeral worktree parent exists, and renaming `.claude/worktrees` would break active git worktrees. The loaded 3-agent concurrency measurement is still open; the idle figure is not proof of the loaded gain.
+
 ### 8. `magnitude` — HARNESS_PILOT (2/2) — **OPEN**
 
 **Repo:** `magnitudedev/magnitude` · Apache-2.0 · URL 1 · 15,761 stars · pushed 2026-12-10.
