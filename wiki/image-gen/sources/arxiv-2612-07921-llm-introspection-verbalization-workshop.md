@@ -9,7 +9,7 @@ maturity: draft
 read_status: skimmed
 created: 2026-12-08
 updated: 2026-12-08
-location: research to be indexed/image-gen/arxiv-2612.07921-formatting-instructions-for-workshop-on-neural-n.pdf
+location: cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.07921-formatting-instructions-for-workshop-on-neural-n.pdf
 verdict: OFF-TOPIC — LLM interpretability; no image or video generation
 ---
 

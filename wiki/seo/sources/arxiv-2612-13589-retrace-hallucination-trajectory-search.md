@@ -16,7 +16,7 @@ updated: 2026-12-10
 | Title | Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models |
 | Authors | Sike Xiang, Yuqicheng Zhu, Bohang Sun, Amir Atapour-Abarghouei, Jialin Yu (Durham + Oslo + Cambridge + Bath + Oxford) |
 | Type | arXiv:2612.13589v1 [cs.CL], 17 pages; AAAI 2027 extended version |
-| Location | `research to be indexed/seo/arxiv-2612.13589-not-all-errors-are-final-hallucination-mitigatio.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/seo/arxiv-2612.13589-not-all-errors-are-final-hallucination-mitigatio.pdf` |
 | URL | https://arxiv.org/abs/2612.13589 |
 | Retrieved | 2026-12-10 |
 | Read status | skimmed (abstract, introduction) |

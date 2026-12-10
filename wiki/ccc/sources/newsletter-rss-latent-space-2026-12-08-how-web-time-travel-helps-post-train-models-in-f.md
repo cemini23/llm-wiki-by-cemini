@@ -17,7 +17,7 @@ maturity: draft
 | Title | How Web Time Travel Helps Post-Train Models in Forecasting |
 | Publisher | Latent Space |
 | Type | Newsletter (free RSS) |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-08-how-web-time-travel-helps-post-train-models-in-f.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-08-how-web-time-travel-helps-post-train-models-in-f.md` |
 | URL | https://latent.space/p/time-travel/ |
 | Retrieved | 2026-12-10 (published 2026-12-08) |
 | Read status | read |

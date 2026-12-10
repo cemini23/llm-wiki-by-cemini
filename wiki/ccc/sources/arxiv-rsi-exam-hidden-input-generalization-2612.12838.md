@@ -17,7 +17,7 @@ maturity: draft
 | Title | RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research |
 | Authors | Xinyu Ye, Kaiwen Xiong, Haoqin Tu, and 130+ domain experts; Scientific Advisory Group includes Peter Glynn, Tengyu Ma, Yejin Choi, James Zou |
 | Type | arXiv preprint 2612.12838v1 [cs.AI] |
-| Location | `research to be indexed/ccc/arxiv-2612.12838-rsi-exam-1-0-benchmarking-recursive-self-improve.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.12838-rsi-exam-1-0-benchmarking-recursive-self-improve.pdf` |
 | Retrieved | 2026-12-10 |
 | Pages | 36 |
 | Read status | deep-read |

@@ -9,7 +9,7 @@ maturity: draft
 read_status: read
 created: 2026-12-10
 updated: 2026-12-10
-location: research to be indexed/substack-rss-event-horizon-2026-12-10-hedging-on-the-mlb-lockout-makes-sense-but-is-it.md
+location: cemini-egress-fi:/opt/cemini-bulk/research/gambling/substack-rss-event-horizon-2026-12-10-hedging-on-the-mlb-lockout-makes-sense-but-is-it.md
 verdict: REFERENCE — hedging arithmetic on a thin book; the lockout itself is unresolved
 ---
 

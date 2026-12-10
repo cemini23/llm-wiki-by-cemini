@@ -18,7 +18,7 @@ maturity: draft
 | Title | FOMC Is The Clearing Event For 2027 |
 | Author | Capital Flows (Capital Flows Research) |
 | Type | Substack, RSS teaser |
-| Location | `research to be indexed/substack-rss-capital-flows-2026-12-09-fomc-is-the-clearing-event-for-2027.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-capital-flows-2026-12-09-fomc-is-the-clearing-event-for-2027.md` |
 | URL | https://www.capitalflowsresearch.com/p/fomc-is-the-clearing-event-for-2027 |
 | Published | 2026-12-09 |
 | Read status | skimmed — free teaser only; the rate levels and stance sections sit behind the paywall |

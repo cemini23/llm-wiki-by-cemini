@@ -16,7 +16,7 @@ maturity: draft
 | Authors | Yu Mei, Shangyuan Yuan, Xiaobo Tan (Michigan State University) |
 | Type | IEEE journal article preprint, with three supplementary videos |
 | arXiv | 2612.09247v1 |
-| Location | `research to be indexed/3d-printing/arxiv-2612.09247-efficient-task-space-control-of-bellows-actuated.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/3d-printing/arxiv-2612.09247-efficient-task-space-control-of-bellows-actuated.pdf` |
 | Retrieved | 2026-12-10 |
 | Pages | 17 |
 

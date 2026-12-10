@@ -16,7 +16,7 @@ maturity: draft
 | Author | Outlier Weekly |
 | Type | Substack, RSS (complete post) |
 | Subject | flavororigins.com/spices/ — spice data atlas |
-| Location | `research to be indexed/substack-rss-outlier-weekly-2026-12-08-rethinking-heat-coumarin-and-color-inside-the-wo.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-outlier-weekly-2026-12-08-rethinking-heat-coumarin-and-color-inside-the-wo.md` |
 | URL | https://outlierweekly.substack.com/p/world-spice-chili-atlas |
 | Published | 2026-12-08 |
 | Read status | read |

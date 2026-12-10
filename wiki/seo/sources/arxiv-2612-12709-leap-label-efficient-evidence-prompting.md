@@ -16,7 +16,7 @@ updated: 2026-12-10
 | Title | LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning |
 | Authors | Ruixuan Sun, Fausto Giunchiglia, Yingji Li, Rui Song, Hao Xu (Jilin University + University of Trento) |
 | Type | arXiv:2612.12709v1 [cs.AI], 14 pages; AAAI 2027 |
-| Location | `research to be indexed/seo/arxiv-2612.12709-leap-label-efficient-evidence-augmented-promptin.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/seo/arxiv-2612.12709-leap-label-efficient-evidence-augmented-promptin.pdf` |
 | URL | https://arxiv.org/abs/2612.12709 |
 | Retrieved | 2026-12-10 |
 | Read status | skimmed (abstract, introduction) |

@@ -15,7 +15,7 @@ maturity: draft
 | Title | Blaze: Portable ML Compilation From Plain Loops for Humans and Agents |
 | Author | Manjeet Singh |
 | Type | arXiv preprint 2612.13627v1 [cs.PL] |
-| Location | `research to be indexed/ccc/arxiv-2612.13627-blaze-portable-ml-compilation-from-plain-loops-f.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.13627-blaze-portable-ml-compilation-from-plain-loops-f.pdf` |
 | Retrieved | 2026-12-10 |
 | Pages | 23 |
 | Read status | read |

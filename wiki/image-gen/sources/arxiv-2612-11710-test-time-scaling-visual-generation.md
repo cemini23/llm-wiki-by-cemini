@@ -18,7 +18,7 @@ updated: 2026-12-10
 | Title | How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies |
 | Authors | Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj, Zheyang Qin, Amir Zadeh, Chuan Li, Katerina Fragkiadaki, Deepak Pathak (CMU + Lambda) |
 | Type | arXiv:2612.11710v1 [cs.CV], 40 pages; NeurIPS 2026 Evaluations and Datasets track |
-| Location | `research to be indexed/image-gen/arxiv-2612.11710-how-should-we-scale-visual-generation-at-test-ti.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.11710-how-should-we-scale-visual-generation-at-test-ti.pdf` |
 | URL | https://arxiv.org/abs/2612.11710 · https://tts-eval-visgen.github.io |
 | Retrieved | 2026-12-10 |
 | Read status | skimmed (abstract, introduction) |

@@ -17,7 +17,7 @@ updated: 2026-12-10
 | Title | Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation |
 | Authors | Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser (Adobe Research + UCL) |
 | Type | arXiv:2612.13678v1 [cs.CV], 41 pages |
-| Location | `research to be indexed/image-gen/arxiv-2612.13678-program2video-visual-programs-as-a-unified-vocab.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.13678-program2video-visual-programs-as-a-unified-vocab.pdf` |
 | URL | https://arxiv.org/abs/2612.13678 · https://program2video.github.io |
 | Retrieved | 2026-12-10 |
 | Read status | skimmed (abstract, introduction) |

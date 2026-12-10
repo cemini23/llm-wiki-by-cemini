@@ -16,7 +16,7 @@ maturity: draft
 | Authors | Achuth Chandrasekhar, Amir Barati Farimani (Carnegie Mellon University) |
 | Type | arXiv preprint, cs.CE |
 | arXiv | 2612.12145v1 (7 Dec 2026) |
-| Location | `research to be indexed/3d-printing/arxiv-2612.12145-openwaam-an-open-source-framework-linking-melt-p.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/3d-printing/arxiv-2612.12145-openwaam-an-open-source-framework-linking-melt-p.pdf` |
 | Retrieved | 2026-12-10 |
 | Pages | 38 |
 | Code | MIT licence, about 8,600 lines of Python, `github.com/BaratiLab/openwaam` |

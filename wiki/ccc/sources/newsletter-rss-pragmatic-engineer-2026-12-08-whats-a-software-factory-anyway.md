@@ -17,7 +17,7 @@ maturity: draft
 | Author | Gergely Orosz |
 | Publisher | The Pragmatic Engineer |
 | Type | Newsletter (free RSS teaser; full post may be paywalled) |
-| Location | `research to be indexed/newsletter-rss-pragmatic-engineer-2026-12-08-whats-a-software-factory-anyway.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-pragmatic-engineer-2026-12-08-whats-a-software-factory-anyway.md` |
 | URL | https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory |
 | Retrieved | 2026-12-10 (published 2026-12-08) |
 | Read status | read (teaser) |

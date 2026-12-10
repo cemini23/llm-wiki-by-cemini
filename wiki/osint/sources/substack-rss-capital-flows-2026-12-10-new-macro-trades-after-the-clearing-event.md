@@ -18,7 +18,7 @@ maturity: draft
 | Title | New Macro Trades: After The Clearing Event |
 | Author | Capital Flows (Capital Flows Research) |
 | Type | Substack, RSS teaser |
-| Location | `research to be indexed/substack-rss-capital-flows-2026-12-10-new-macro-trades-after-the-clearing-event.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-capital-flows-2026-12-10-new-macro-trades-after-the-clearing-event.md` |
 | URL | https://www.capitalflowsresearch.com/p/new-macro-trades-after-the-clearing |
 | Published | 2026-12-10 |
 | Read status | skimmed — free teaser only; the trades, levels and models are paywalled |

@@ -16,7 +16,7 @@ maturity: draft
 | Authors | Harshit Kumar, Saptarshi Bej (IISER Thiruvananthapuram) |
 | Type | Preprint, cs.AI |
 | arXiv | 2612.12791v1 (8 Dec 2026) |
-| Location | `research to be indexed/cybersec/arxiv-2612.12791-neurolens-an-evidence-grounded-self-updating-ret.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.12791-neurolens-an-evidence-grounded-self-updating-ret.pdf` |
 | Retrieved | 2026-12-10 |
 | Pages | 22 |
 | Live system | https://neurolens.duckdns.org/ |

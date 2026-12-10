@@ -16,7 +16,7 @@ maturity: draft
 | Authors | Laurentiu-Georgian Vasilescu, Ritvik Gupta (PlythosAI / University of Edinburgh), Pavlos Andreadis (University of Edinburgh) |
 | Type | Workshop paper, NeurIPS 2026, "AI and the Self" |
 | arXiv | 2612.13673v1 (8 Dec 2026) |
-| Location | `research to be indexed/cybersec/arxiv-2612.13673-measuring-how-ai-agents-persuade-and-negotiate-o.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.13673-measuring-how-ai-agents-persuade-and-negotiate-o.pdf` |
 | Retrieved | 2026-12-10 |
 | Pages | 48 |
 

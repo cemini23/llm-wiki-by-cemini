@@ -17,7 +17,7 @@ maturity: draft
 | Title | AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent |
 | Authors | Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu (Amphion Technology; CUHK-Shenzhen) |
 | Type | arXiv preprint 2612.13684v1 [cs.CL] |
-| Location | `research to be indexed/ccc/arxiv-2612.13684-amphionlive-an-open-source-full-duplex-voice-int.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.13684-amphionlive-an-open-source-full-duplex-voice-int.pdf` |
 | Retrieved | 2026-12-10 |
 | Pages | 42 |
 | Read status | read |

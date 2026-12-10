@@ -12,7 +12,7 @@ maturity: draft
 read_status: read
 created: 2026-12-08
 updated: 2026-12-08
-location: research to be indexed/substack-rss-event-horizon-2026-12-08-kalshi-doesnt-want-scotus-to-take-case-yet-but-n.md
+location: cemini-egress-fi:/opt/cemini-bulk/research/gambling/substack-rss-event-horizon-2026-12-08-kalshi-doesnt-want-scotus-to-take-case-yet-but-n.md
 verdict: REFERENCE — circuit split and SCOTUS posture; no ruling yet
 ---
 

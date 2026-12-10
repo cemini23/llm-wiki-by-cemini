@@ -18,7 +18,7 @@ updated: 2026-12-10
 | Title | WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling |
 | Authors | Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang (Tencent ARC Lab IEG + Tsinghua + SJTU) |
 | Type | arXiv:2612.11702v1 [cs.CV], 22 pages |
-| Location | `research to be indexed/image-gen/arxiv-2612.11702-worldrender-a-multi-modal-and-multi-fidelity-dat.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.11702-worldrender-a-multi-modal-and-multi-fidelity-dat.pdf` |
 | URL | https://arxiv.org/abs/2612.11702 · https://luocfprime.github.io/WorldRender/ |
 | Retrieved | 2026-12-10 |
 | Read status | skimmed (abstract, introduction) |

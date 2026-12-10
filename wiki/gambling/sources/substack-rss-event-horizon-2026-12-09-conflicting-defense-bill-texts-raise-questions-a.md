@@ -9,7 +9,7 @@ maturity: draft
 read_status: read
 created: 2026-12-10
 updated: 2026-12-10
-location: research to be indexed/substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a.md
+location: cemini-egress-fi:/opt/cemini-bulk/research/gambling/substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a.md
 verdict: REFERENCE — a statutory definition is in one chamber's text and not the other; no enactment
 ---
 

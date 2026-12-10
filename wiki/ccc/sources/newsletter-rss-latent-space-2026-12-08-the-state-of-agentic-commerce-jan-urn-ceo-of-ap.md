@@ -18,7 +18,7 @@ maturity: draft
 | Guest | Jan Curn (cofounder and CEO, Apify) |
 | Publisher | Latent Space (AI Engineer CODE lightning pod) |
 | Type | Newsletter (free RSS) |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-08-the-state-of-agentic-commerce-jan-čurn-ceo-of-ap.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-08-the-state-of-agentic-commerce-jan-čurn-ceo-of-ap.md` |
 | URL | https://latent.space/p/apify/ |
 | Retrieved | 2026-12-10 (published 2026-12-08) |
 | Read status | read (episode notes) |

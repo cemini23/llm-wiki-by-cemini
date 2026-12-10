@@ -9,7 +9,7 @@ maturity: draft
 read_status: skimmed
 created: 2026-12-08
 updated: 2026-12-08
-location: research to be indexed/gambling/arxiv-2612.08681-specialists-hold-generalists-discount-asymmetric.pdf
+location: cemini-egress-fi:/opt/cemini-bulk/research/gambling/arxiv-2612.08681-specialists-hold-generalists-discount-asymmetric.pdf
 verdict: OFF-TOPIC — LLM API supplier pricing; no Kalshi/Polymarket link
 ---
 

@@ -16,7 +16,7 @@ maturity: draft
 | Title | Global Crypto Mining News in November: Bitcoin Hashrate Falls About 8% YoY, Core Scientific Plans to Exit Mining by Year-End, etc |
 | Author | Wu Blockchain |
 | Type | Substack, RSS teaser (31 numbered items, each truncated with a "Read More" link) |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-10-global-crypto-mining-news-in-november-bitcoin-ha.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-10-global-crypto-mining-news-in-november-bitcoin-ha.md` |
 | URL | https://wublock.substack.com/p/global-crypto-mining-news-in-november |
 | Published | 2026-12-10 |
 | Read status | skimmed — each item keeps its first paragraph and loses its detail |

@@ -12,7 +12,7 @@ maturity: draft
 read_status: read
 created: 2026-12-08
 updated: 2026-12-08
-location: research to be indexed/image-gen/arxiv-2612.07890-codev-taming-video-generation-via-agentic-coding.pdf
+location: cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.07890-codev-taming-video-generation-via-agentic-coding.pdf
 verdict: WATCH — strong method; no weights or code stated at ingest
 ---
 

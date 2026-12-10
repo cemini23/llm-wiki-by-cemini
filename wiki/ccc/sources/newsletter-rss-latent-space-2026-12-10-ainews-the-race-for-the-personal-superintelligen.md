@@ -17,7 +17,7 @@ maturity: draft
 | Title | [AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention |
 | Publisher | Latent Space |
 | Type | Newsletter (free RSS) |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-10-ainews-the-race-for-the-personal-superintelligen.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-10-ainews-the-race-for-the-personal-superintelligen.md` |
 | URL | https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/ |
 | Retrieved | 2026-12-10 |
 | Read status | read |

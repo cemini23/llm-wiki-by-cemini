@@ -18,7 +18,7 @@ maturity: draft
 | Author | Joachim Klement (Klement on Investing) |
 | Type | Substack, RSS (complete post) |
 | Study named | Grotteria et al. (2026), Cambridge University — textual analysis of The Economist |
-| Location | `research to be indexed/substack-rss-klement-2026-12-10-identifying-bubbles-in-real-time.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-12-10-identifying-bubbles-in-real-time.md` |
 | URL | https://klementoninvesting.substack.com/p/identifying-bubbles-in-real-time |
 | Published | 2026-12-10 |
 | Read status | read |

@@ -17,7 +17,7 @@ maturity: draft
 | Title | HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control |
 | Authors | ZiYi Dong, Hao Li, Weijian Deng, Yunhe Su, Liang Lin, Pengxu Wei |
 | Type | arXiv preprint 2612.12582v1 [cs.LG] |
-| Location | `research to be indexed/ccc/arxiv-2612.12582-harnessnet-from-engineered-harnesses-to-unified.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.12582-harnessnet-from-engineered-harnesses-to-unified.pdf` |
 | Retrieved | 2026-12-10 |
 | Pages | 17 |
 | Read status | deep-read |

@@ -18,7 +18,7 @@ maturity: draft
 | Author | Joachim Klement (Klement on Investing) |
 | Type | Substack, RSS (complete post) |
 | Study | Jacobsen et al. (2026) — Danish wealth-tax changes in the 1980s and 1990s; Sweden until repeal in 2006 |
-| Location | `research to be indexed/substack-rss-klement-2026-12-09-do-rich-people-leave-when-confronted-with-wealth.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-12-09-do-rich-people-leave-when-confronted-with-wealth.md` |
 | URL | https://klementoninvesting.substack.com/p/do-rich-people-leave-when-confronted |
 | Published | 2026-12-09 |
 | Read status | read |

@@ -18,7 +18,7 @@ maturity: draft
 | Title | [AINews] Nano Banana 3: Editability is All You Need |
 | Publisher | Latent Space |
 | Type | Newsletter (free RSS) |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-09-ainews-nano-banana-3-editability-is-all-you-need.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-09-ainews-nano-banana-3-editability-is-all-you-need.md` |
 | URL | https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/ |
 | Retrieved | 2026-12-10 (published 2026-12-09) |
 | Read status | read |

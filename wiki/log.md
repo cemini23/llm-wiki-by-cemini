@@ -54,6 +54,8 @@ VideoFS is video QA over a local text workspace. LEAP scores query-label pairs, 
 
 - **The Outlier Weekly piece is FlavorOrigins material** — culinary chemistry and food-database engineering. Filed and labelled; no print or materials content.
 - **A parallel session's eval 2026-12-10 batch** was sitting uncommitted in the tree and is committed separately from this wave.
+- **A cold-store placement defect found and fixed.** The previous wave archived two Event Horizon newsletters into the **osint** store instead of **gambling**, because the archive helper maps every `substack-rss-*` file to osint and the archive script accepts a valid wiki-id without complaint. Both files were moved to `research/gambling/` and their `location:` fields corrected. The archive script's own "expected <wiki-id>" guard caught this correct for this wave, but not for the earlier one. **Rule that follows:** a file whose domain is not its filename prefix must be archived with an explicit `--wiki-id`, and a valid-but-wrong id fails silently.
+- **A repointing gap found:** the repoint helper only rewrote `| Location |` table rows, not frontmatter `location:` fields. Six pages were stale after the first pass and were fixed on a second sweep. Both forms must be handled.
 - **gate:** lint clean — 0 hard errors, **0 orphans**, 0 bidirectional gaps, 0 dangling links.
 
 ## [2026-12-08] ingest | 41 research sources plus a 20-URL eval — three misfiles and a cost nobody counted

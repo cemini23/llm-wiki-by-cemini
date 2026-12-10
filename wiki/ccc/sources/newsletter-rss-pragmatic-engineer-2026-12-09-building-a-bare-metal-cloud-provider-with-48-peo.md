@@ -19,7 +19,7 @@ maturity: draft
 | Author | Gergely Orosz |
 | Publisher | The Pragmatic Engineer (podcast) |
 | Type | Newsletter (free RSS) |
-| Location | `research to be indexed/newsletter-rss-pragmatic-engineer-2026-12-09-building-a-bare-metal-cloud-provider-with-48-peo.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-pragmatic-engineer-2026-12-09-building-a-bare-metal-cloud-provider-with-48-peo.md` |
 | URL | https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider |
 | Retrieved | 2026-12-10 (published 2026-12-09) |
 | Read status | read (episode notes) |

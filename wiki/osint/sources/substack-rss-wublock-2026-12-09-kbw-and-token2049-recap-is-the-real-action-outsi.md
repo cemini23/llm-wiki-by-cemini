@@ -16,7 +16,7 @@ maturity: draft
 | Title | KBW and TOKEN2049 Recap: Is the Real Action Outside the Conference? |
 | Author | Wu Blockchain (WuBlockchain Space; host Maodi, five guests) |
 | Type | Substack, RSS (conference round-table transcript) |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-09-kbw-and-token2049-recap-is-the-real-action-outsi.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-09-kbw-and-token2049-recap-is-the-real-action-outsi.md` |
 | URL | https://wublock.substack.com/p/kbw-and-token2049-recap-is-the-real |
 | Published | 2026-12-09 |
 | Read status | read — AI-generated transcript; the post warns it may contain errors |

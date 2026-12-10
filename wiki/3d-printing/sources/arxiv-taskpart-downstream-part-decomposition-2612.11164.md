@@ -17,7 +17,7 @@ maturity: draft
 | Authors | Jiahao Chang, Chongjie Ye, Chuanyu Pan, Bowen Zhao, Hieu T. Nguyen, Yuanming Hu (Meshy AI), Xiaoguang Han (CUHK-Shenzhen) |
 | Type | arXiv preprint, cs.CV |
 | arXiv | 2612.11164v1 (7 Dec 2026) |
-| Location | `research to be indexed/3d-printing/arxiv-2612.11164-taskpart-downstream-oriented-part-decomposition.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/3d-printing/arxiv-2612.11164-taskpart-downstream-oriented-part-decomposition.pdf` |
 | Retrieved | 2026-12-10 |
 | Pages | 26 |
 | Project page | https://jiahao620.github.io/TaskPart/ |

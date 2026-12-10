@@ -16,7 +16,7 @@ updated: 2026-12-10
 | Title | VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces |
 | Authors | Zetong Zhao, Pengyu Wang, Benfeng Xu, Shaohan Wang, Zheren Fu, Licheng Zhang (USTC + CASIA + Metastone) |
 | Type | arXiv:2612.12509v1 [cs.CV], 9 pages; AAAI 2027 |
-| Location | `research to be indexed/seo/arxiv-2612.12509-videofs-agentic-long-form-video-understanding-vi.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/seo/arxiv-2612.12509-videofs-agentic-long-form-video-understanding-vi.pdf` |
 | URL | https://arxiv.org/abs/2612.12509 · https://github.com/zhaozetong/videofs |
 | Retrieved | 2026-12-10 |
 | Read status | skimmed (abstract, introduction, method overview) |

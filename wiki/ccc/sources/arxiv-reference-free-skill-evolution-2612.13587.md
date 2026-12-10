@@ -18,7 +18,7 @@ maturity: draft
 | Title | Reference-Free Skill-Based Self-Evolution for Professional Work |
 | Authors | Ziru Chen, Ramya Sree Boppana, Linfeng Song, Mehran Khodabandeh, Nanyun Peng, Huan Sun, Florian Luisier, Honglong Cai (Google Cloud AI, Google DeepMind, Ohio State) |
 | Type | arXiv preprint 2612.13587v1 [cs.AI] |
-| Location | `research to be indexed/ccc/arxiv-2612.13587-reference-free-skill-based-self-evolution-for-pr.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.13587-reference-free-skill-based-self-evolution-for-pr.pdf` |
 | Retrieved | 2026-12-10 |
 | Pages | 28 |
 | Read status | read |

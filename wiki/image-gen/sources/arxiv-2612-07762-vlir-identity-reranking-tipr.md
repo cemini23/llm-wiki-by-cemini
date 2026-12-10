@@ -9,7 +9,7 @@ maturity: draft
 read_status: skimmed
 created: 2026-12-08
 updated: 2026-12-08
-location: research to be indexed/image-gen/arxiv-2612.07762-vision-language-identity-reranking-for-text-to-i.pdf
+location: cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.07762-vision-language-identity-reranking-for-text-to-i.pdf
 verdict: PERIPHERAL — retrieval, not generation; one transferable identity idea
 ---
 

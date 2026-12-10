@@ -18,7 +18,7 @@ updated: 2026-12-10
 | Title | Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps |
 | Authors | Chih-Hao Lin, Jin Huang, Haoxiang Li, Shenlong Wang (UIUC + Pixocial) |
 | Type | arXiv:2612.11698v1 [cs.CV], 17 pages |
-| Location | `research to be indexed/image-gen/arxiv-2612.11698-fantastic-tokens-and-where-to-edit-them-fast-fai.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/image-gen/arxiv-2612.11698-fantastic-tokens-and-where-to-edit-them-fast-fai.pdf` |
 | URL | https://arxiv.org/abs/2612.11698 |
 | Retrieved | 2026-12-10 |
 | Read status | skimmed (abstract, introduction, related work) |
