@@ -1858,3 +1858,18 @@ Updated concepts: [eval-integrity-minimum-standards](concepts/eval-integrity-min
 |------|----------|---------|
 | [latent-space-ainews-neurips-2026-field-report](sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md) | draft | Separate article from the 2026-12-06 preview. FreeHand +5.1 pts / −49% cost, SWE-PreTrain, swarm juries, benchmark-quality review, MFlashKV and cache economics. |
 | [latent-space-multiply-labs-cell-therapy](sources/newsletter-rss-latent-space-2026-12-07-robotics-for-personal-cell-therapy-with-batch-si.md) | draft | Two slugs, one episode, one page. Industrial robotics; no agent-tooling content. Demonstration-data trade-off only. |
+
+## Multi-Wiki Batch Resource Evaluation 2026-12-10 (7 pages + 3 re-evaluations)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [magnitude](sources/eval-2026-12-10-url-01-magnitude.md) | draft | Context + HARNESS_PILOT. Rust local MoE inference, Apache-2.0, 15.7k stars, CLI-only bounded bake-off. Transitive crate audit is the first gate. |
+| [ai-money-maker-handbook](sources/eval-2026-12-10-url-02-ai-money-maker-handbook.md) | draft | Pass. Chinese AI side-hustle list; no tooling, no moat, bot-inflated commits. |
+| [elasticsearch](sources/eval-2026-12-10-url-04-elasticsearch.md) | draft | Pass. AGPL/SSPL/Elastic triple licence and JVM cluster weight; no gap against SQLite and static stacks. |
+| [obsidian-llm-wiki](sources/eval-2026-12-10-url-11-obsidian-llm-wiki.md) | draft | Context + HARNESS_WATCH. Apache-2.0, 872 stars, mirrors this wiki layout; bloat accounting fails. |
+| [desktop-kit](sources/eval-2026-12-10-url-17-desktop-kit.md) | draft | Context. MIT Remotion desktop mockups for demo videos; recovered by pre-fetch; no Gate #3 leverage axis. |
+| [jaz](sources/eval-2026-12-10-url-18-jaz.md) | draft | Context + HARNESS_WATCH. Apache-2.0 minimalist agent framework; LiteLLM issue #4 blocks. Keep the parallelism-3 cache finding. |
+| [Spotlight exclusion](sources/eval-2026-12-10-image-01-spotlight-exclusion.md) | draft | Context + HARNESS_EXTRACT. Zero-footprint macOS runbook: Spotlight privacy, `.noindex`, no `mdutil` global off. |
+| [tiktoken](sources/eval-2026-12-08-url-08-tiktoken.md) | draft | **Re-evaluated 2026-12-10.** 19,727 stars, 161 open issues; Context stands. |
+| [siyuan](sources/eval-2026-12-08-url-10-siyuan.md) | draft | **Re-evaluated 2026-12-10.** 47.6k stars confirmed; AGPL-3.0; Context stands. |
+| [logseq](sources/eval-2026-12-08-url-11-logseq.md) | draft | **Re-evaluated 2026-12-10.** v2.0 graph-DB storage and 966 open items move the tier from Context to Pass. |

@@ -12192,3 +12192,11 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - Caveat recorded: undisclosed amounts count in deal totals and not in dollar totals, so a heavy undisclosed month looks worse than it is and later revisions move the number up.
 - Files created: `sources/substack-rss-wublock-2026-12-08-wublockchain-november-vc-monthly-report-deal-cou.md`, `concepts/crypto-vc-funding-cycle-2026.md`. Updated `concepts/venture-capital-random-benchmark.md`.
 - Routing: wiki-only. **No GuruWatcher alert.** A monthly funding total has no tradeable threshold and the wiki holds no crypto-VC position.
+
+## [2026-12-10] ingest | Multi-Wiki Batch Resource Evaluation — OSINT items
+
+- Document: `cemini-egress-fi:/opt/cemini-bulk/research/osint/Multi-Wiki Batch Resource Evaluation.docx`.
+- **Pages created (5):** worldmonitor (Context, AGPL-3.0 dashboard), poi-atlas (Context, MIT offline POI PWA), atlas-suisse (Context, MIT zero-dependency Python atlas), oldmapsonline (Context, proprietary discovery index), RaceAtlas (Context, MIT cycling atlas).
+- **Three of the five were `UNVERIFIED_RETRIEVAL` in the document.** Local pre-fetch resolved all three: poi-atlas, atlas-suisse and RaceAtlas exist, are MIT, and are active on 2026-12-10.
+- **No product rollup.** None beats a named gap in Atto, FlavorOrigins or family-tree. OldMapsOnline is a finding aid only; final map images must come from the upstream public-domain library.
+- Routing: wiki-only. No brief.

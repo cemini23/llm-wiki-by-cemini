@@ -397,3 +397,10 @@ Catalog of all wiki pages. Updated on each ingest.
 | Page | Type | Note |
 |------|------|------|
 | [sources/eval-gh-v1015-url-12-ppsspp.md](sources/eval-gh-v1015-url-12-ppsspp.md) | source | Pass. GPL-2.0-or-later PSP emulator. No overlap with Game-Time; copyleft triggers Gate #4 and the zero-copyleft ban. Harness NONE. |
+
+## Multi-Wiki Batch Resource Evaluation 2026-12-10 (2 pages)
+
+| Page | Type | Note |
+|------|------|------|
+| [atlas-2023](sources/eval-2026-12-10-url-06-atlas-2023.md) | source | Pass. AGPL-3.0 Reddit r/place pixel archive; the word "atlas" is not geospatial. No fit. |
+| [AntiqueAtlas](sources/eval-2026-12-10-url-07-antiqueatlas.md) | source | Pass. GPL-3.0 Java Minecraft map mod; copyleft and no browser/TS transfer. |

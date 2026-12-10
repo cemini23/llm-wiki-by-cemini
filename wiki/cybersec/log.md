@@ -3009,3 +3009,11 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-22-deep-research-link-e
 - **Limits.** White-box only. Adaptive attacker untested `[OPEN QUESTION 2026-12-08]`.
 - Concept `concepts/unguided-redteam-vs-stagewise-detection.md` (co-author page). Related edges on `concepts/refusal-and-abstention-direction-geometry.md`.
 - Routing: Cybersec primary. wiki-only; no distribution.
+
+## [2026-12-10] ingest | Multi-Wiki Batch Resource Evaluation — locally-uncensored
+
+- `sources/eval-2026-12-10-url-05-locally-uncensored.md` — **new**. Tier Context, harness NONE.
+- **AGPL-3.0-only.** Tauri + React + Rust desktop studio bundling chat, a coding agent and one-click ComfyUI generation. 6.8k stars. macOS Apple Silicon is Beta.
+- An independent review confirms it is a front end: it does not abliterate or alter model moderation.
+- Why Context: copyleft blocks any pilot, and a headless Apache-2.0 engine is the better local-lab path. Backlink added to `concepts/local-abliterated-llm-pentest-stack.md`.
+- Routing: wiki-only. No brief.

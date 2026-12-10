@@ -5393,3 +5393,13 @@ Four pricing and method papers, one handwriting dataset, and four macro or fundi
 | [wublock-fed-outlook](sources/substack-rss-wublock-2026-12-07-wublockchain-weekly-outlook-fed-decision-dot-plo.md) | Week of Dec 7-13: Fed at 3.75-4.00%, payrolls -6,000, Broadcom AI revenue +221% | draft |
 | [wublock-november-vc](sources/substack-rss-wublock-2026-12-08-wublockchain-november-vc-monthly-report-deal-cou.md) | 43 deals, $515M, -75.5% m/m and -96.5% y/y; capital to stablecoins and RWA | draft |
 | [crypto VC concept](concepts/crypto-vc-funding-cycle-2026.md) | Deal count fell 38%, dollars 76%: the large rounds stopped | draft |
+
+## Multi-Wiki Batch Resource Evaluation 2026-12-10 (5 pages)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [worldmonitor](sources/eval-2026-12-10-url-03-worldmonitor.md) | Context. AGPL-3.0 global intelligence dashboard, 92k stars; reference architecture only, outside GuruWatcher | draft |
+| [poi-atlas](sources/eval-2026-12-10-url-08-poi-atlas.md) | Context. MIT offline POI PWA with per-fact provenance; recovered by pre-fetch; no terroir fit | draft |
+| [atlas-suisse](sources/eval-2026-12-10-url-09-atlas-suisse.md) | Context. MIT zero-dependency Python news-infrastructure atlas, local-only; strong dependency-ripple reference | draft |
+| [oldmapsonline](sources/eval-2026-12-10-url-12-oldmapsonline.md) | Context. Proprietary historical map discovery; finding aid only, pull originals from upstream libraries | draft |
+| [raceatlas](sources/eval-2026-12-10-url-19-raceatlas.md) | Context. MIT cycling atlas with MapLibre terrain; recovered by pre-fetch; map/calendar filter reference | draft |

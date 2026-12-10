@@ -4190,3 +4190,13 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - No agent-tooling content. One weak signal only: the demonstration-data trade-off recurs in agent trace collection.
 - `concepts/agentic-robotics-harness.md` — **updated** with a paragraph that states it is not an agent harness.
 - Routing: wiki-only; no brief. Fifth re-slug recorded in ccc.
+
+## [2026-12-10] ingest | Multi-Wiki Batch Resource Evaluation (v10.16, 20 items)
+
+- Document: `cemini-egress-fi:/opt/cemini-bulk/research/osint/Multi-Wiki Batch Resource Evaluation.docx`. Valid v10.16 eval: 20 items, verdicts, rollups declared.
+- **CCC pages created (7):** magnitude (Context + HARNESS_PILOT), ai-money-maker-handbook (Pass), elasticsearch (Pass), obsidian-llm-wiki (Context + HARNESS_WATCH), desktop-kit (Context), jaz (Context + HARNESS_WATCH), Spotlight exclusion (Context + HARNESS_EXTRACT).
+- **Re-evaluations (3):** tiktoken and siyuan stay Context with updated counts; logseq moves Context → **Pass** because v2.0 moved storage to a graph database, with 966 open items and two releases in 12 months.
+- **Pre-fetch unblocked 4 `UNVERIFIED_RETRIEVAL` items.** All four exist and are MIT: poi-atlas, atlas-suisse, desktop-kit, RaceAtlas.
+- **Harness queue:** batch 2026-12-10 spends 2/2 slots on the Spotlight exclusion and the magnitude CLI pilot. Two watches: obsidian-llm-wiki and jaz.
+- **Phase-0:** magnitude top-level Apache-2.0, no telemetry hits, local-first README. Transitive Rust crate audit is the first pilot gate and is not yet done.
+- Routing: wiki-only for product. Harness brief updated. No install.

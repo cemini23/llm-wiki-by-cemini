@@ -5,7 +5,7 @@ related:
   - concepts/agent-memory-stack-comparison.md
   - sources/eval-2026-12-08-url-11-logseq.md
   - sources/eval-2026-12-08-url-12-khoj.md
-updated: 2026-12-08
+updated: 2026-12-10
 read_status: skimmed
 maturity: draft
 ---
@@ -57,3 +57,9 @@ Block-level transclusion: one block can appear in two places, and an edit propag
 
 - `[NEEDS VERIFICATION 2026-12-08]` The 47,448 star count is from a third-party listing. Read the GitHub count directly before quoting it.
 - `[OPEN QUESTION 2026-12-08]` Does block transclusion solve a real problem in the Atto vault, or does a link plus a build step already cover it?
+
+### Re-evaluated — 2026-12-10
+
+Batch 2026-12-10, item 15. GitHub reports 47.6k stars and 3.2k forks. The document records v3.8.6 on 2026-09-29; this page records v3.9.1 from a third-party tracker. Licence unchanged at AGPL-3.0. Verdict unchanged: **Context, Harness NONE**.
+
+The star count is now confirmed at source. The version still has two conflicting third-party figures, so it is not a maturity anchor.

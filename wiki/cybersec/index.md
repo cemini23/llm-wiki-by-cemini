@@ -1391,3 +1391,9 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | [Q-Filtered Decoding (2612.11172)](sources/arxiv-q-filtered-decoding-2612.11172.md) | draft | Frames tuning as controlling unnecessary intervention. Keeps 17–41% of good generations where baselines at the same success keep under 4%. Adds 0.25% parameters, keeps 99.7% throughput. |
 | [Unguided automatic jailbreaking (2612.11264)](sources/arxiv-unguided-automatic-jailbreaking-2612.11264.md) | draft | TabulaRasa: no strategy, no fixed interaction structure, 12 attempts, local uncensored attacker. 42% on Sonnet 5.5. Strategies do not help. A blocked session stays blocked at 86.9%. |
 | [ShiftShield LVLM jailbreak detection (2612.07106)](sources/arxiv-shiftshield-lvlm-jailbreak-detection-2612.07106.md) | draft | White-box detector on perception-to-decision safety stages. ASR down 18.8–36.9 pp on four LVLMs. Without the joint detector text ASR rises 2.0% to 32.2%. Adaptive attacker untested. |
+
+## Multi-Wiki Batch Resource Evaluation 2026-12-10 (1 page)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [locally-uncensored](sources/eval-2026-12-10-url-05-locally-uncensored.md) | draft | Context. AGPL-3.0-only Tauri local AI studio, 6.8k stars, macOS Beta. Front end only; headless Apache-2.0 inference wins. Harness NONE. |

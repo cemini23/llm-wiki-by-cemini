@@ -1067,3 +1067,9 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-16-deep-research-link-e
 - **Why it failed.** No overlap with Game-Time, which is a browser and TypeScript strategy simulation. The GPL-2.0-or-later licence triggers Gate #4 and the Game-Time zero-copyleft hard ban. The licence gate is `EXTRACT_ONLY_COPYLEFT`, but no pattern is worth extraction.
 - Files created: `sources/eval-gh-v1015-url-12-ppsspp.md`.
 - Routing: wiki-only. No brief. Dead End.
+
+## [2026-12-10] ingest | Multi-Wiki Batch Resource Evaluation — two atlas items
+
+- `sources/eval-2026-12-10-url-06-atlas-2023.md` — **new**. Pass. AGPL-3.0 Reddit r/place pixel archive; "atlas" is not geospatial.
+- `sources/eval-2026-12-10-url-07-antiqueatlas.md` — **new**. Pass. GPL-3.0 Java Minecraft parchment-map mod; copyleft and no browser/TS transfer.
+- Both are Dead Ends. Neither touches Game-Time. No brief.

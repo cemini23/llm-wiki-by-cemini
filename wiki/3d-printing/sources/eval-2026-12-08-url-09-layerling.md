@@ -4,7 +4,8 @@ type: source
 related:
   - concepts/novice-cad-workflows.md
   - concepts/ai-design-tools.md
-updated: 2026-12-08
+  - sources/eval-2026-12-10-url-10-sand3d.md
+updated: 2026-12-10
 read_status: skimmed
 maturity: draft
 ---
@@ -60,3 +61,9 @@ Compare with a cloud browser CAD: the local Docker container keeps the model on 
 
 - `[NEEDS VERIFICATION 2026-12-08]` Confirm the star count and the Apple Silicon (arm64) Docker image support before a local spin-up.
 - `[OPEN QUESTION 2026-12-08]` Does a v1.184.0 build number imply a stable tool or a churn-heavy one? Check the release list before a download.
+
+### Re-evaluated — 2026-12-10
+
+Batch 2026-12-10, item 14. Licence still **AGPL-3.0-only**, now confirmed in `.github/CONTRIBUTING.md`. Stars still NOT FOUND. Verdict unchanged: Context, Harness NONE.
+
+**Gate #7 metric discrepancy.** This page records v1.184.0 active on 2026-12-03 from third-party trackers. The new document reports v1.129.0 about one month before the snapshot. The two build numbers conflict and neither was verified at source. Do not anchor a maturity claim on either. `[NEEDS VERIFICATION 2026-12-10]`

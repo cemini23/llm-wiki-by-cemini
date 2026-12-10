@@ -25,9 +25,10 @@ related:
   - sources/2026-abboodi-airtight-spa-fdm.md
   - sources/2026-jiang-unified-kirigami-design.md
   - sources/2026-jang-monorigami-sla-origami-pneumatic.md
+  - sources/eval-2026-12-10-url-10-sand3d.md
 maturity: draft
 created: 2026-05-23
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 ## Relations

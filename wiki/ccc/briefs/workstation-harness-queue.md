@@ -11,7 +11,7 @@ related:
   - sources/eval-gh-v1015-url-06-icm-architect.md
 maturity: draft
 created: 2026-12-03
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 ## Target
@@ -19,7 +19,7 @@ updated: 2026-12-08
 | Field | Value |
 |---|---|
 | Scope | Local workstation coding harness — hooks, skills, plugins, routers, rules |
-| Batches | Eval v10.14 of 2026-12-03 (2/2 spent) · eval v10.15 GitHub batch of 2026-12-06 (2/2 spent) · eval 2026-12-08 batch (1/2 spent) |
+| Batches | Eval v10.14 of 2026-12-03 (2/2 spent) · eval v10.15 GitHub batch of 2026-12-06 (2/2 spent) · eval 2026-12-08 batch (1/2 spent) · eval 2026-12-10 batch (2/2 spent) |
 | Cap | **2 HARNESS_PILOT or HARNESS_EXTRACT per batch.** Both batches spend both slots. Five items admitted so far, four of them extracts. |
 
 ## Summary
@@ -551,6 +551,53 @@ redact_patterns = [
 **Bake-off gate.** 7-day recall across `atto`, `seo-pulse` and `collectibles`: a fixed 10-command list, each retrieved by query. Pass needs ≥10/10 recall, zero network traffic in a recorded session, no daemon process, and a planted fake key that never appears in the index or the database.
 
 **Nothing installs until the operator approves the pilot.** The entry is a spec, not an install record.
+
+## Batch 2026-12-10 — 2 of 2 slots spent
+
+Eval "Multi-Wiki Batch Resource Evaluation", 20 items. Two Track B admissions, two watches. Four `UNVERIFIED_RETRIEVAL` items were resolved by local pre-fetch.
+
+### 7. macOS Spotlight exclusion — HARNESS_EXTRACT (1/2)
+
+**Source:** Image 1, X post by Mikael Henriksson (@mhenrixon), 2026-12-08.
+**Zero-footprint. Nothing installs.**
+
+**Runbook.**
+
+1. Add `/Users/claudiobarone/Projects` to **System Settings → Spotlight → Search Privacy**.
+2. Name ephemeral worktree parents with a `.noindex` suffix.
+3. Optional: `tmutil addexclusion` on the same paths.
+4. **Do not** use `.metadata_never_index`; it no longer works reliably.
+5. **Do not** run `sudo mdutil -a -i off`; it breaks Finder and Mail search.
+
+**Bake-off gate.** `mdfind -onlyin /Users/claudiobarone/Projects "README.md"` returns empty. During a parallel 3-agent Claude Code run, `mds_stores` stays under 15% CPU and disk reads stay idle. Roll back by removing the privacy entry.
+
+### 8. `magnitude` — HARNESS_PILOT (2/2) — **OPEN**
+
+**Repo:** `magnitudedev/magnitude` · Apache-2.0 · URL 1 · 15,761 stars · pushed 2026-12-10.
+
+| Check | Result |
+|---|---|
+| Top-level licence | **Apache-2.0**, licence file read |
+| Local-first | README: prompts, files and models stay local; no keys, no internet after download |
+| Telemetry grep | No hits for telemetry, analytics, posthog or sentry |
+| Transitive Rust crates | **Not audited.** First gate in the pilot |
+| Bloat delta | Net-additive; justified only by a measured cross-project cost cut |
+
+**Scope.** CLI only (`@magnitudedev/cli`). Skip the desktop GUI. No MCP server, no hook, no skill.
+
+**Bake-off gate.** Audit crate licences first and abort on any copyleft crate. Then benchmark TTFT, multi-turn agent-loop latency and coding pass-rate on 10 live project tasks, Q4 against Q2, against the current OpenRouter lane. Roll back if TTFT exceeds 15 s, host responsiveness drops, or accuracy trails by more than 15%.
+
+**Nothing installs until the operator approves the pilot.**
+
+## Track B — watched, no brief staged (batch 2026-12-10)
+
+### `obsidian-llm-wiki` — HARNESS_WATCH
+
+**Repo:** `GD4AI/obsidian-llm-wiki` · Apache-2.0 confirmed · 872 stars. **Blocker:** bloat accounting. An Obsidian plugin plus a Node CLI plus a multi-provider SDK is net-additive until it demonstrably replaces a curation script. Re-check only if the headless CLI replaces `wiki_lint.py` or the catalog slicer with measured savings.
+
+### `jaz` — HARNESS_WATCH
+
+**Repo:** `jaz-lang/jaz` · Apache-2.0 · 147 stars. **Blocker:** open issue #4 records the LiteLLM v1.107.0 supply-chain compromise, and the dependency remains. Keep the transferable finding now: **keep concurrent batch runs near parallelism 3 when they share a cache prefix.** Re-evaluate after #4 is resolved and the project reaches 500 stars or v1.0.
 
 ## Not in this queue
 

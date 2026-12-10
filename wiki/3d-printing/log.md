@@ -1045,3 +1045,11 @@ Re-delivered and already filed: `2611.02850`, `2611.03216`.
 - Why Context: a CAD front end solves no software gap in a project pipeline. The one use is a hardware jig, such as a card-scanning rig for collectibles.
 - Its distinguishing property: it runs locally with no account and no model upload. That is the reason to name it beside Tinkercad and the generative 3D tools.
 - Routing: wiki-only; no distribution. Backlinks added to `concepts/novice-cad-workflows.md` and `concepts/ai-design-tools.md`.
+
+## [2026-12-10] ingest | Multi-Wiki Batch Resource Evaluation — sand3d
+
+- `sources/eval-2026-12-10-url-10-sand3d.md` — **new**. Tier Context, harness NONE.
+- **Apache-2.0 library, CC BY 4.0 datasets.** LLM-native Python 3D CAD over Blender `bpy`, with more than 116k 3D-as-code objects.
+- **Practical limits:** no Python 3.12 wheel (needs 3.13/`bpy` 5.2 or 3.11/`bpy` 4.5), vendor-only speed claims, and an STL metre-to-millimetre scaling trap.
+- **Layerling re-evaluated 2026-12-10.** Licence reconfirmed as AGPL-3.0-only in CONTRIBUTING. Build numbers conflict (v1.184.0 vs v1.129.0); neither is verified.
+- Routing: wiki-only. No brief.

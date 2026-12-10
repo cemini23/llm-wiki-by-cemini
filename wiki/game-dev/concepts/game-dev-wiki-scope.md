@@ -24,9 +24,11 @@ related:
   - entities/tools/claude-code-game-studios.md
   - meta/sibling-wiki-inventory.md
   - sources/arxiv-1705-09704-lockstep-simulation.md
+  - sources/eval-2026-12-10-url-06-atlas-2023.md
+  - sources/eval-2026-12-10-url-07-antiqueatlas.md
 maturity: core
 created: 2026-06-13
-updated: 2026-06-15
+updated: 2026-12-10
 ---
 
 ## Relations

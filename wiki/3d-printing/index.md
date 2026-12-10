@@ -278,4 +278,10 @@ Sources are ingested research material (PDFs, articles, GitHub READMEs, YouTube 
 
 | Page | Type | Note |
 |------|------|------|
-| [sources/eval-2026-12-08-url-09-layerling.md](sources/eval-2026-12-08-url-09-layerling.md) | source | Context. AGPL-3.0 self-hosted browser 3D CAD for 3D printing, Docker on port 3000, v1.184.0. Copyleft; local jigs only. |
+| [sources/eval-2026-12-08-url-09-layerling.md](sources/eval-2026-12-08-url-09-layerling.md) | source | Context. AGPL-3.0 self-hosted browser 3D CAD for 3D printing, Docker on port 3000, v1.184.0. Copyleft; local jigs only. **Re-evaluated 2026-12-10**: licence reconfirmed, build-number discrepancy recorded. |
+
+## Multi-Wiki Batch Resource Evaluation 2026-12-10 (1 page)
+
+| Page | Type | Note |
+|------|------|------|
+| [sand3d](sources/eval-2026-12-10-url-10-sand3d.md) | source | Context. Apache-2.0 LLM-native Python 3D CAD plus CC BY 4.0 corpus. No Python 3.12 wheel; use an isolated 3.13 uv env. Harness NONE. |

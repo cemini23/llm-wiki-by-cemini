@@ -3,7 +3,7 @@ title: "eval 2026-12-08 URL 8 — openai/tiktoken (Context, tokenizer reference)
 type: source
 related:
   - concepts/token-economics-and-prompt-caching.md
-updated: 2026-12-08
+updated: 2026-12-10
 read_status: skimmed
 maturity: draft
 ---
@@ -50,3 +50,7 @@ The repository is MIT. Issue #92 asks whether the licence covers the tokenizer *
 - Reading other projects that quote token counts, to know which tokenizer produced the number.
 
 `@concepts/token-economics-and-prompt-caching.md` holds the cost model that a local tokenizer would feed.
+
+### Re-evaluated — 2026-12-10
+
+Batch 2026-12-10, item 13. 19,727 stars and 1,700 forks per ecosyste.ms; 161 open issues; v0.14.0. MIT, with the same issue #92 caveat on the vocabulary files. The star figure and open-issue count are now specific, and the earlier 58-issue figure is stale. Verdict unchanged: **Context, Harness NONE**.
