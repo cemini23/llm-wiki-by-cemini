@@ -30,6 +30,23 @@ REMOTE_BASE="${CEMINI_EGRESS_BULK:-/opt/cemini-bulk/research}"
 KEEP_LOCAL=0
 ALLOW_CROSS=0
 WIKI_ID=""
+DRY_RUN=0
+VALID_WIKI_IDS="osint ccc seo image-gen gambling game-dev cybersec 3d-printing"
+
+# Publication slug -> owning wiki. Generic feed prefixes do not imply osint.
+# Longest names must be tried before their prefixes, so this list is ordered.
+KNOWN_PUBS="the-closing-line event-horizon outlier-weekly seceng-weekly pragmatic-engineer sterling-sky latent-space capital-flows glitchspx apricitas moontower addy-osmani sparktoro tldrsec wublock secpro klement kyla lily-ray"
+
+publication_wiki() {
+  case "$1" in
+    event-horizon|outlier-weekly|the-closing-line) echo gambling ;;
+    secpro|tldrsec|seceng-weekly)               echo cybersec ;;
+    latent-space|pragmatic-engineer)             echo ccc ;;
+    sterling-sky|sparktoro)                      echo seo ;;
+    wublock|klement|capital-flows|moontower|glitchspx|kyla|lily-ray|apricitas|addy-osmani) echo osint ;;
+    *) return 1 ;;
+  esac
+}
 
 # Tailnet keepalive (added 2026-10-08). The egress host is reached over
 # Tailscale, and an idle link can go quiet mid-transfer — which makes scp sit
@@ -40,14 +57,17 @@ SSH_OPTS=(-o ServerAliveInterval=15 -o ServerAliveCountMax=4)
 
 usage() {
   cat <<'EOF'
-Usage: archive_raw_to_egress.sh --wiki-id <id> <local-file> [--keep-local]
+Usage: archive_raw_to_egress.sh [--wiki-id <id>] <local-file> [--keep-local]
 
   --wiki-id   Federation wiki id (osint, ccc, seo, image-gen, gambling,
-              game-dev, cybersec, 3d-printing)
+              game-dev, cybersec, 3d-printing). Optional only for a generic
+              feed whose publication slug is in the known map; required for
+              every other generic feed.
   --keep-local  Do not delete the local file after successful scp
   --allow-cross-wiki
-                Skip the newsletter/substack domain check. Needed only when a
-                raw and its source page deliberately live in different wikis.
+                Allow an explicit --wiki-id that differs from the publication
+                map. Use only for a deliberate exception.
+  --dry-run   Resolve the wiki id and exit without touching the network.
 
 Environment:
   CEMINI_EGRESS_HOST  SSH alias (default: cemini-egress-fi)
@@ -60,6 +80,10 @@ while [[ $# -gt 0 ]]; do
     --wiki-id)
       WIKI_ID="${2:?--wiki-id requires a value}"
       shift 2
+      ;;
+    --dry-run)
+      DRY_RUN=1
+      shift
       ;;
     --keep-local)
       KEEP_LOCAL=1
@@ -99,7 +123,7 @@ while [[ $# -gt 0 ]]; do
 done
 
 LOCAL_FILE="${LOCAL_FILE:-}"
-if [[ -z "$WIKI_ID" || -z "$LOCAL_FILE" ]]; then
+if [[ -z "$LOCAL_FILE" ]]; then
   usage >&2
   exit 2
 fi
@@ -111,31 +135,69 @@ fi
 
 BASENAME="$(basename "$LOCAL_FILE")"
 
-# --- newsletter/substack domain guard (added 2026-10-25) ----------------
-# Callers hardcoded --wiki-id osint for feeds whose source pages live in other
-# domains, so one feed family ended up split across egress/osint/ and
-# egress/<domain>/. Derive the owning wiki from the source page and refuse a
-# mismatch. Pass --allow-cross-wiki only for a deliberate exception.
-if [[ "$ALLOW_CROSS" -eq 0 && ( "$BASENAME" == newsletter-rss-* || "$BASENAME" == substack-rss-* ) ]]; then
-  SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-  WIKI_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)/wiki"
-  OWNER=""
-  for cand in "$WIKI_ROOT"/*/sources/"$BASENAME"; do
-    [[ -f "$cand" ]] || continue
-    OWNER="$(basename "$(dirname "$(dirname "$cand")")")"
-    break
+# --- generic feed publication map (2026-12-12) -------------------------
+# A `substack-rss-*` or `newsletter-rss-*` prefix does not identify the owning
+# wiki. Resolve it from the publication slug. Unknown slugs fail closed.
+GENERIC=0
+case "$BASENAME" in
+  substack-rss-*|newsletter-rss-*) GENERIC=1 ;;
+esac
+
+if [[ "$GENERIC" -eq 1 ]]; then
+  PUB=""
+  for p in $KNOWN_PUBS; do
+    case "$BASENAME" in
+      "substack-rss-${p}-"*|"newsletter-rss-${p}-"*) PUB="$p"; break ;;
+    esac
   done
-  if [[ -n "$OWNER" && "$OWNER" != "$WIKI_ID" ]]; then
-    cat >&2 <<ERR
-archive_raw_to_egress: wiki-id mismatch for a newsletter raw.
+  if [[ -n "$PUB" ]]; then
+    DERIVED="$(publication_wiki "$PUB")" || DERIVED=""
+    if [[ -z "$WIKI_ID" ]]; then
+      WIKI_ID="$DERIVED"
+      echo "==> derived --wiki-id ${WIKI_ID} from feed slug ${PUB}" >&2
+    elif [[ "$WIKI_ID" != "$DERIVED" && "$ALLOW_CROSS" -eq 0 ]]; then
+      cat >&2 <<ERR
+archive_raw_to_egress: wiki-id does not match the publication map.
   file         $BASENAME
-  source page  wiki/$OWNER/sources/$BASENAME
+  publication  $PUB
   --wiki-id    $WIKI_ID
-  expected     $OWNER
-Re-run with --wiki-id $OWNER, or --allow-cross-wiki to override.
+  expected     $DERIVED
+Re-run with --wiki-id $DERIVED, or --allow-cross-wiki to override.
+ERR
+      exit 2
+    fi
+  elif [[ -z "$WIKI_ID" ]]; then
+    cat >&2 <<ERR
+archive_raw_to_egress: generic feed has no mapped publication slug.
+  file  $BASENAME
+Pass an explicit --wiki-id for this file. Valid ids:
+  $VALID_WIKI_IDS
+Known publication slugs:
+  $KNOWN_PUBS
+Add the publication to KNOWN_PUBS and publication_wiki() if it recurs.
 ERR
     exit 2
   fi
+fi
+
+if [[ -z "$WIKI_ID" ]]; then
+  echo "archive_raw_to_egress: --wiki-id is required for non-generic files." >&2
+  echo "Valid ids: $VALID_WIKI_IDS" >&2
+  exit 2
+fi
+
+case " $VALID_WIKI_IDS " in
+  *" $WIKI_ID "*) ;;
+  *)
+    echo "archive_raw_to_egress: invalid --wiki-id '$WIKI_ID'." >&2
+    echo "Valid ids: $VALID_WIKI_IDS" >&2
+    exit 2
+    ;;
+esac
+
+if [[ "$DRY_RUN" -eq 1 ]]; then
+  echo "DRY_RUN wiki_id=$WIKI_ID file=$LOCAL_FILE"
+  exit 0
 fi
 
 REMOTE_DIR="${REMOTE_BASE}/${WIKI_ID}"

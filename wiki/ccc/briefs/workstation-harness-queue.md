@@ -583,6 +583,8 @@ Eval "Multi-Wiki Batch Resource Evaluation", 20 items. Two Track B admissions, t
 
 Scope confirmed: the exclusion applies to `Projects` only; the volume index stays on. No `.noindex` rename was made because no dedicated ephemeral worktree parent exists, and renaming `.claude/worktrees` would break active git worktrees. The loaded 3-agent concurrency measurement is still open; the idle figure is not proof of the loaded gain.
 
+**Loaded check — 2026-12-12 (free local churn, no API run).** Created and modified 300 files in a scratch directory under `Projects`, sampled `mds_stores` once per second for five seconds, then deleted the scratch directory. `mds_stores` stayed at **0.0% CPU on all five samples**. `~/.claude/worktrees` does not exist, so there is no external worktree parent to suffix with `.noindex`. The repo-local `.claude/worktrees/` path sits under `Projects` and is covered by the exclusion. Do not rename it; git worktrees depend on that path.
+
 ### 8. `magnitude` — HARNESS_PILOT (2/2) — **OPEN**
 
 **Repo:** `magnitudedev/magnitude` · Apache-2.0 · URL 1 · 15,761 stars · pushed 2026-12-10.
@@ -592,8 +594,28 @@ Scope confirmed: the exclusion applies to `Projects` only; the volume index stay
 | Top-level licence | **Apache-2.0**, licence file read |
 | Local-first | README: prompts, files and models stay local; no keys, no internet after download |
 | Telemetry grep | No hits for telemetry, analytics, posthog or sentry |
-| Transitive Rust crates | **Not audited.** First gate in the pilot |
+| Transitive Rust crates | **PASS with an MPL note** — 511 runtime crates; no GPL-only, AGPL, LGPL, SSPL, proprietary or missing licence. Three MPL-2.0 runtime crates are recorded below |
 | Bloat delta | Net-additive; justified only by a measured cross-project cost cut |
+
+**Gate 1 — crate audit, 2026-12-12 (read-only).** `cargo metadata` on a sparse clone; temp clone deleted after the run.
+
+| Scope | Packages |
+|---|---:|
+| Workspace members | 75 |
+| Runtime dependencies | 511 |
+| Build/dev-only | 9 |
+| Missing licence | **0** |
+
+Flagged runtime crates:
+
+| Crate | Version | Licence | Pulled by | Kind |
+|---|---|---|---|---|
+| `colored` | 3.1.1 | MPL-2.0 | `xet-runtime` | runtime |
+| `option-ext` | 0.2.0 | MPL-2.0 | `dirs-sys` | runtime |
+| `smartstring` | 1.0.1 | MPL-2.0+ | `glslang` | runtime |
+| `self_cell` | 1.3.0 | Apache-2.0 OR GPL-2.0-only | `seismic` | runtime, Apache option applies |
+
+**Verdict: PASS** on the named fail conditions. No GPL-only, AGPL, LGPL, SSPL, proprietary or missing-SPDX crate is in the runtime tree. The three MPL-2.0 crates are weak file-level copyleft and are not in the workspace's named ban list (GPL, AGPL, ODbL, CC BY-SA). Keep them unmodified; do not vendor their source into a product. Build/dev-only tree: 9 packages, 0 flagged.
 
 **Scope.** CLI only (`@magnitudedev/cli`). Skip the desktop GUI. No MCP server, no hook, no skill.
 
