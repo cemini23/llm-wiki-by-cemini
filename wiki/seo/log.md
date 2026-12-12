@@ -2534,3 +2534,15 @@ Cross-wiki stub routed from `@osint-wiki/sources/newsletter-rss-sparktoro-2026-0
 - Updated `concepts/generative-engine-optimization.md` with a backlink.
 - **Index** — 2026-12-12 section row.
 - Routing: seo-pulse lane, staged only. No brief, no inbox file moved, no skill installed.
+
+## [2026-12-12] audit | seo-audit.zip promoted Watch → Extract on a clean-room basis
+
+Read-only Gate #4 and Gate #6 audit of `seo-audit.zip`. Unzipped to a temporary directory, nothing executed, nothing installed, directory removed afterwards.
+
+- **Gate #4 — FAIL.** `seo-audit/LICENSE` read verbatim: **CC BY-NC-SA 4.0** with an additional permission, Copyright 2026 Onsite. NonCommercial and ShareAlike are both excluded by the workspace allowlist. The additional permission allows client work and output ownership but forbids selling, licensing or republishing the skills themselves. Third-party: Geist and Geist Mono under SIL OFL 1.1. Upstream `jakezward/seo-audit-skill`, licence field "Other", **5 stars**, pushed 2026-12-11.
+- **Gate #6 — PASS, with a drift note.** Zero paid providers, zero API keys, zero telemetry, zero prompt injection across `scripts/`, `data-recipes.md` and `how-to-fetch.md`. The only `TRACKING` string strips `utm_` and `gclid` — the opposite of telemetry. Four outbound hosts, all favicon or placeholder. **But `build_doc.py` carries `offer_href: onsite.so/#pricing` and `build_workbook.py` writes "Unlock all of these" rows into every generated workbook.** Same class as `jam_handoff.py`.
+- **Not zero-dependency:** `openpyxl` in `build_workbook.py` and `fix_prompt.py`, `PIL` in `build_workbook.py` and `get_logo.py`, all inside `try` blocks. `crawl.py` is stdlib-only.
+- **Substance confirmed:** 457 distinct check IDs, an anti-noise list citing Mueller, Illyes and Google's 2026 guidance, a severity model with scaling rules, and a dated per-surface AI-crawler control matrix.
+- **Promoted to Extract, narrowly.** Facts are not copyrightable, so the directive-to-surface behaviour can be re-derived from vendor documentation. **The archive is permanently sealed for implementation** — no files, prose, check IDs or scoring tables. ShareAlike would otherwise pull this repository's licensing along with any lifted text.
+- Three scoped additions staged in the seo-pulse queue as item 6: prevalence-based severity scaling, the AI-crawler directive-to-surface matrix for `aeo_collector.py`, and a compact non-issue suppression list anchored to Google Search Central.
+- **Rejected:** the `openpyxl` and `PIL` report builders, `fix_prompt.py`, the onsite.so upsell, and any global `SKILL.md` install.

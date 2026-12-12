@@ -672,4 +672,4 @@ Updated concepts:
 
 | Page | Type | Note |
 |------|------|------|
-| [sources/eval-2026-12-12-file-01-seo-audit-zip.md](sources/eval-2026-12-12-file-01-seo-audit-zip.md) | source | **Watch, `BUDGET_DECISION_REQUIRED`.** 27-entry SEO audit skill archive. **Gate #6 blocks it**: the archive text was unreadable, so the licence and the API cost model are unknown. Real overlap with the shipped SEO collector (`crawl.py`, `not-issues.md`, `ai-readiness.md`). Unblock needs a local unzip and an API-key grep, done by the operator. |
+| [sources/eval-2026-12-12-file-01-seo-audit-zip.md](sources/eval-2026-12-12-file-01-seo-audit-zip.md) | source | **Extract, clean-room only.** 27-entry SEO audit skill archive. **Gate #4 FAIL** — CC BY-NC-SA 4.0, NonCommercial and ShareAlike. **Gate #6 PASS** — zero paid keys, zero telemetry, zero injection, but a deliberate `onsite.so/#pricing` upsell in the report builders. 457 checks; upstream 5 stars, one day old. Archive sealed: re-derive facts from vendor docs, copy nothing. |

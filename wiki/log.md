@@ -11,6 +11,19 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-12] audit | seo-audit.zip: Gate #4 fails, Gate #6 passes, promoted to clean-room Extract
+
+Read-only audit of `seo-audit.zip`: unzipped to a temporary directory, **nothing executed, nothing installed**, directory removed afterwards.
+
+- **Gate #4 — FAIL.** The `LICENSE` is **CC BY-NC-SA 4.0** with an additional permission, Copyright 2026 Onsite. **NonCommercial and ShareAlike are both excluded by name** from the workspace allowlist. The additional permission allows client work and output ownership, but forbids selling, licensing or republishing the skills themselves. Geist fonts are separately under SIL OFL 1.1. Upstream `jakezward/seo-audit-skill`: licence "Other", **5 stars**, pushed 2026-12-11 — one day old.
+- **Gate #6 — PASS.** Zero paid providers, zero API keys, zero telemetry, zero prompt injection across `scripts/`, `data-recipes.md` and `how-to-fetch.md`. The only `TRACKING` string strips `utm_` and `gclid`, which is the opposite of telemetry.
+- **But the commercial drift is deliberate.** `build_doc.py` carries `offer_href: onsite.so/#pricing`, and `build_workbook.py` writes "Unlock all of these" rows into every generated workbook. Same class as `jam_handoff.py` — the tool embeds the vendor's sales pitch in the deliverable.
+- **Not zero-dependency:** `openpyxl` and `PIL`, both confined to the report builders and both inside `try` blocks. `crawl.py` is stdlib-only.
+- **Promoted Watch → Extract, narrowly.** Facts are not copyrightable, so the AI-crawler directive-to-surface behaviour can be re-derived from the vendors' own documentation. **The archive is permanently sealed for implementation** — no files, prose, check IDs or scoring tables, because ShareAlike would otherwise pull this repository's licensing along with any lifted text.
+- **Three scoped additions** staged as seo-pulse queue item 6: prevalence-based severity scaling, the directive-to-surface matrix for `aeo_collector.py`, and a non-issue suppression list anchored to Google Search Central. Rejected outright: the `openpyxl`/`PIL` builders, `fix_prompt.py`, the upsell, and any global `SKILL.md` install.
+- The audit also confirmed the archive's substance: **457 distinct check IDs**, an anti-noise list citing Mueller, Illyes and Google's 2026 guidance, and a dated per-surface crawler matrix carrying its own `[unverified]` flags.
+- **gate:** lint clean — 0 hard errors, 0 orphans, 0 bidirectional gaps, 0 dangling links.
+
 ## [2026-12-12] ingest | two v10.16 eval batches, 40 items — one premise failed, one pilot did not qualify
 
 Two documents arrived together: `Cemini Multi-Wiki Batch Evaluation.docx` and `Multi-Wiki Batch Resource Evaluation.docx`, 20 items each. **42 new pages.**
