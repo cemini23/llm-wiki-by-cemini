@@ -585,7 +585,7 @@ Scope confirmed: the exclusion applies to `Projects` only; the volume index stay
 
 **Loaded check — 2026-12-12 (free local churn, no API run).** Created and modified 300 files in a scratch directory under `Projects`, sampled `mds_stores` once per second for five seconds, then deleted the scratch directory. `mds_stores` stayed at **0.0% CPU on all five samples**. `~/.claude/worktrees` does not exist, so there is no external worktree parent to suffix with `.noindex`. The repo-local `.claude/worktrees/` path sits under `Projects` and is covered by the exclusion. Do not rename it; git worktrees depend on that path.
 
-### 8. `magnitude` — HARNESS_PILOT (2/2) — **OPEN, Gate 1 PASS**
+### 8. `magnitude` — HARNESS_PILOT (2/2) — **OPEN — Gate 1 PASS, Gate 2 BLOCKED_ON_DISK**
 
 **Repo:** `magnitudedev/magnitude` · Apache-2.0 · URL 1 · 15,761 stars · pushed 2026-12-10.
 
@@ -617,7 +617,17 @@ Flagged runtime crates:
 
 **Verdict: PASS** on the named fail conditions. No GPL-only, AGPL, LGPL, SSPL, proprietary or missing-SPDX crate is in the runtime tree. The three MPL-2.0 crates are weak file-level copyleft and are not in the workspace's named ban list (GPL, AGPL, ODbL, CC BY-SA). Keep them unmodified; do not vendor their source into a product. Build/dev-only tree: 9 packages, 0 flagged.
 
-**Status — 2026-12-12:** Gate 1 PASS, recorded above, including the three MPL-2.0 crates and the `self_cell` Apache-2.0 OR GPL-2.0-only dual licence (Apache option applies). **Gate 2 is blocked on disk:** `/System/Volumes/Data` has **5.6 GiB free at 98% used** on a 228 GiB volume. The smallest catalog Q4 coding model, Qwen3.5 4B, is a 2.99 GB GGUF (2.83 GB Q4_K_M); the 0.68 GB projector and a drafter add more. Nemotron E4B Q4 is 6.18 GB, which does not fit. Free disk before any download. Model choice is pending operator approval.
+**Status — 2026-12-12:** `OPEN — Gate 1 PASS, Gate 2 BLOCKED_ON_DISK (5.6 GiB free / 98% full)`. Gate 1 is recorded above, including the three MPL-2.0 crates and the `self_cell` Apache-2.0 OR GPL-2.0-only dual licence (Apache option applies).
+
+**Target model once at least 20 GiB is freed:**
+
+| Priority | Model | Why |
+|---|---|---|
+| **Primary** | **Qwen3.5 4B (UD-Q4_K_XL)** | 2.99 GB GGUF (Q4_K_M 2.83 GB); ~5–6 GB unified memory at 32K on a 16 GB Mac. RAM-safe. |
+| Backup only | Nemotron 3.5 Bolt E4B (Q4_K_M) | 6.18 GB GGUF; stronger 7.5B, but only if Qwen3.5 4B fails the accuracy check. |
+| **Skip** | LFM3 1.7B (QAD-Q4_0) | 1.05 GB, but too weak for coding. |
+
+Do not install `@magnitudedev/cli` and do not download weights until the disk is freed and the operator approves the model.
 
 **Scope.** CLI only (`@magnitudedev/cli`). Skip the desktop GUI. No MCP server, no hook, no skill.
 
