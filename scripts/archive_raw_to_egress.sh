@@ -123,13 +123,31 @@ while [[ $# -gt 0 ]]; do
 done
 
 LOCAL_FILE="${LOCAL_FILE:-}"
+PROCESSED=0
 if [[ -z "$LOCAL_FILE" ]]; then
   usage >&2
   exit 2
 fi
 
+# An unmatched glob reaches the script as a literal pattern. Fail loudly instead
+# of letting a later stat or scp decide what happened.
+case "$LOCAL_FILE" in
+  *[\*\?\[]*)
+    if [[ ! -e "$LOCAL_FILE" ]]; then
+      echo "archive_raw_to_egress: unmatched glob or literal pattern: $LOCAL_FILE" >&2
+      echo "No file matched. Pass a real path, or expand the pattern before the call." >&2
+      exit 1
+    fi
+    ;;
+esac
+
 if [[ ! -f "$LOCAL_FILE" ]]; then
   echo "archive_raw_to_egress: file not found: $LOCAL_FILE" >&2
+  exit 1
+fi
+
+if [[ ! -r "$LOCAL_FILE" ]]; then
+  echo "archive_raw_to_egress: file is not readable: $LOCAL_FILE" >&2
   exit 1
 fi
 
@@ -216,6 +234,11 @@ if ! ssh "${SSH_OPTS[@]}" -o ConnectTimeout=3 -o BatchMode=yes "$EGRESS_HOST" tr
   else
     mv "$LOCAL_FILE" "$QUEUE_ROOT/${BASENAME}"
   fi
+  if [[ ! -f "${QUEUE_ROOT}/${BASENAME}" ]]; then
+    echo "archive_raw_to_egress: queue copy missing after move: ${QUEUE_ROOT}/${BASENAME}" >&2
+    exit 1
+  fi
+  PROCESSED=1
   echo "QUEUED_FOR_EGRESS_SYNC: ${EGRESS_HOST} unreachable (tailnet down or billing hold)"
   echo "  queued: ${QUEUE_ROOT}/${BASENAME}"
   echo "  replay: bash scripts/archive_raw_to_egress.sh --wiki-id ${WIKI_ID} '${QUEUE_ROOT}/${BASENAME}'"
@@ -235,12 +258,18 @@ if [[ "$REMOTE_SIZE" != "$LOCAL_SIZE" ]]; then
   echo "archive_raw_to_egress: size mismatch local=${LOCAL_SIZE} remote=${REMOTE_SIZE}" >&2
   exit 1
 fi
+PROCESSED=1
 
 if [[ "$KEEP_LOCAL" -eq 0 ]]; then
   rm -f "$LOCAL_FILE"
   echo "==> removed local copy: $LOCAL_FILE"
 else
   echo "==> kept local copy (--keep-local)"
+fi
+
+if [[ "$PROCESSED" -ne 1 ]]; then
+  echo "archive_raw_to_egress: no file was archived" >&2
+  exit 1
 fi
 
 echo "Canonical: ${EGRESS_HOST}:${REMOTE_PATH}"
