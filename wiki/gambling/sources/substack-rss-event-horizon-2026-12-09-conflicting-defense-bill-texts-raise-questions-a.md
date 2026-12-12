@@ -5,10 +5,11 @@ related:
   - concepts/pm-federal-state-jurisdiction-2026-12.md
   - entities/platforms/kalshi.md
   - sources/substack-rss-event-horizon-2026-12-10-hedging-on-the-mlb-lockout-makes-sense-but-is-it.md
+  - sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md
 maturity: draft
 read_status: read
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-12
 location: cemini-egress-fi:/opt/cemini-bulk/research/gambling/substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a.md
 verdict: REFERENCE — a statutory definition is in one chamber's text and not the other; no enactment
 ---

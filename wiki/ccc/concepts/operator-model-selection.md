@@ -19,9 +19,11 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md
   - sources/newsletter-rss-latent-space-2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-fro.md
   - sources/newsletter-rss-pragmatic-engineer-2026-12-02-how-ramp-builds-with-ai.md
+  - sources/arxiv-2612.17241-fm-pochi-32b-fully-open-imo.md
+  - sources/newsletter-rss-latent-space-2026-12-12-ainews-gpt-63-astra-openais-11th-birthday-gift-i.md
 maturity: draft
 created: 2026-07-03
-updated: 2026-11-29
+updated: 2026-12-12
 ---
 
 ## Relations

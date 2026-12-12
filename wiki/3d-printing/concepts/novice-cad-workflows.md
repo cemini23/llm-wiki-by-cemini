@@ -26,9 +26,10 @@ related:
   - sources/2026-jiang-unified-kirigami-design.md
   - sources/2026-jang-monorigami-sla-origami-pneumatic.md
   - sources/eval-2026-12-10-url-10-sand3d.md
+  - sources/arxiv-rigid-panel-animatronic-mouth-2612.13795.md
 maturity: draft
 created: 2026-05-23
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 
 ## Relations
@@ -68,6 +69,12 @@ Tinkercad is the baseline in @sources/2025-arslan-tinkerxr-ar-cad-novices.md's u
 | **Meshy / RodinAI / 3DAIStudio** | Willing to fix manifold errors | Decorative models only → @concepts/ai-design-tools.md |
 | **TinkerXR** | Meta Quest 3 + dev appetite | AR CAD experiment; CC BY-NC; exports STL — @sources/2025-arslan-tinkerxr-ar-cad-novices.md |
 | **Fusion 360 / FreeCAD** | Need precise mechanical fits | Functional parts, not day-1 |
+
+### A worked CAD choice (2026-12-12)
+
+@sources/arxiv-rigid-panel-animatronic-mouth-2612.13795.md is a student capstone that hit this exact decision. The author started in Maya, because she knew it. The part then had to move against servos and print with clearance. She moved to Fusion 360 for parametric parts and animation, and she used Bottango for servo keyframes.
+
+The lesson: choose the tool from the output contract, not from comfort. A sculpting tool makes a shape. A CAD tool makes a mechanism with dimensions you can edit. The paper reports no printer or material, so it gives no settings. [TENTATIVE — one source]
 
 ### Slicing rule (Flashforge 5M)
 

@@ -1073,3 +1073,49 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-16-deep-research-link-e
 - `sources/eval-2026-12-10-url-06-atlas-2023.md` — **new**. Pass. AGPL-3.0 Reddit r/place pixel archive; "atlas" is not geospatial.
 - `sources/eval-2026-12-10-url-07-antiqueatlas.md` — **new**. Pass. GPL-3.0 Java Minecraft parchment-map mod; copyleft and no browser/TS transfer.
 - Both are Dead Ends. Neither touches Game-Time. No brief.
+
+## [2026-12-12] ingest | Six pitfalls in measuring the cost of coding agents
+
+- Moved to the CCC wiki as `sources/arxiv-2612.15434-six-pitfalls-agent-cost-measurement-2026-12-12.md`. Max Reischl and Alexander Feurer, independent researchers, Vienna.
+- Study: code mode against native tool calling, six models from five providers, four other harnesses, two suites, 8,520 planned cells. Gateway metering with cache accounting; pre-registered with 23 amendments.
+- Six pitfalls, each quantified: token volume is not cost (sign reverses for 3 of 6 models); cache breakpoint is part of the treatment (3.4x); missing accounting (128.1M tokens without a cache split); execution order (1.75–3.82-fold); cost without quality (54% against 101% per solved task); one suite is not enough (−5.3% between identical request collections, replication failed).
+- Updated `concepts/agent-harness-castle-project.md` — backlink and a cost-claim rule.
+- **Judgement:** no game-development content. This is measurement methodology for coding agents. Its home is CCC, and the page says so. No page was created in CCC because this session may write only in game-dev.
+- Routing: wiki-only; no distribution. Route to `@ccc-wiki`.
+
+## [2026-12-12] ingest | AHa-3D — 3D-based feedback and refinement loop for agentic Real2Sim
+
+- Created `sources/arxiv-2612.15487-aha-3d-real2sim-blender-harness-2026-12-12.md`. Congrong Xu, Siyuan Bian and Jun Gao, University of Michigan.
+- Created `concepts/agentic-real2sim-blender-harness.md` — tools measure and fit, the agent judges.
+- Updated `concepts/art-pipeline-v0-requirements.md`, `concepts/ai-assisted-game-dev-workflows.md`, `concepts/vibeworlding-3d-agent-stub.md`, `concepts/agent-harness-castle-project.md` — backlinks and a scope note.
+- Method: an agent writes a Blender scene program from a photo or a video, renders it, compares and edits. Priority queues and frame proposals pick what to inspect. X-Ray overlays the depth difference and object edges. Numerical solvers fit object poses and light powers; the agent accepts or rejects each fit.
+- Results: Chamfer Distance −20% and photometric loss halved on HARMONY300; lowest cost per scene among compared systems.
+- **Judgement:** genuine game-dev link, as an asset and blockout pipeline. The product is an agent-written Blender scene. Not a castle-sim dependency, because the target is reconstructed real rooms, not authored medieval geometry.
+- Routing: wiki-only; no distribution. Shelf item for a later 3D asset pass.
+
+## [2026-12-12] ingest | On the science of autonomous research and discovery — MARS scaling
+
+- Moved to the CCC wiki as `sources/arxiv-2612.15488-autoresearch-multiagent-scaling-2026-12-12.md`. Tianze Jiang and colleagues, Meta Superintelligence Labs and Princeton.
+- Updated `concepts/agent-harness-castle-project.md` — backlink and a swarm-cost rule.
+- Framework: decompose multiagent autonomous research into continual learning, idea diversity and multiagent speedup. Tests on an NK model and on code optimisation tasks.
+- Findings: continual learning saturates; diversity collapses into families; compute efficiency and acceleration follow a power law with agent count; a tuned single agent is almost always more compute-efficient than a team.
+- **Judgement:** no game content. The transferable rule is harness cost accounting for the plan → swarm → verify loop. Its home is CCC.
+- Routing: wiki-only; no distribution. Route to `@ccc-wiki`.
+
+## [2026-12-12] ingest | CheckmateRTL — from coverage to checking in SystemVerilog testbenches
+
+- Created `sources/arxiv-2612.17179-checkmatertl-coverage-to-checking-2026-12-12.md`. Gutierrez-Gomez and colleagues, Barcelona Supercomputing Center and UPC.
+- Updated `concepts/agent-harness-castle-project.md` — backlink and a test-quality rule.
+- Method: Yosys injects netlist-level mutations into a golden device under test. Teacher distillation plus reinforcement learning from six verifiable rewards trains 9B and 27B models for stimulus generation and functional checking.
+- Results: the 27B model beats GLM-5.2-FP8 (753B) and Kimi-K2.5 (1T) on CVDP non-agentic tasks; 36.2% pass@1 on cid013 checking, 12.8 points ahead.
+- **Judgement:** no honest game-dev link. The domain is IC verification. One transferable idea only: a test that passes on correct and faulty code proves nothing.
+- Routing: wiki-only; no distribution. Home wiki unclear. CCC is the nearest fit for the method, not for the subject. Operator decision needed.
+
+## [2026-12-12] ingest | Typed plans, lightweight judges — verification for tool-calling agents
+
+- Moved to the CCC wiki as `sources/arxiv-2612.17231-typed-plans-lightweight-judges-2026-12-12.md`. Akshat Pandey and colleagues, IIIT Hyderabad.
+- Updated `concepts/runtime-nl-criteria-verification.md` and `concepts/agent-harness-castle-project.md` — backlinks and a gate-design note.
+- Method: a Qwen3-4B planner writes a typed IR with data references, return types and a safe/danger tag. A decision-only verifier with a fixed threshold screens the plan before execution and each step after it. A 27B editor or judge runs only on a flag.
+- Results: 91.2 relevance against 91.8 for a large-reviewer baseline, with 9.5x fewer reviewer calls, 0.6% harm against 11.7%, and help : harm 9.1:1 against 3.1:1.
+- **Judgement:** no game content. The transferable rule is a cheap deterministic gate around tool calls. Its home is CCC.
+- Routing: wiki-only; no distribution. Route to `@ccc-wiki`.

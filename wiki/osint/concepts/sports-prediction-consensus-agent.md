@@ -19,9 +19,10 @@ related:
   - entities/platforms/kalshi.md
   - entities/tools/polygnosis.md
   - sources/polygnosis-2-polymarket-osint-2026-06-01.md
+  - sources/substack-rss-klement-2026-12-11-success-in-the-uefa-champions-league.md
 maturity: validated
 created: 2026-05-20
-updated: 2026-06-23
+updated: 2026-12-12
 clusters: [polymarket, agents, sports]
 ---
 
@@ -176,6 +177,12 @@ Two K80 YouTube videos describe a **simpler cousin** of full multi-source consen
 | **Sportsbook correlation feed** | MomentumOdds + Odds channel (`qPRY5ws3h60`) | SaaS aggregates 60+ books → webhook → local Kalshi bot |
 
 Architecturally this is **Stage 3 collapsed**: an external vendor already computed consensus; the bot only maps game → Kalshi ticker + sizes the bet. Same entry gates (edge threshold, exposure cap) apply. Cross-venue: Kalshi and Polymarket both listed for NBA/college totals in Beast Sports demo.
+
+### Squad market value as a cheap prior [TENTATIVE]
+
+A study reported by Joachim Klement (2026-12-11) compares two predictors of UEFA Champions League and Europa League results: Elo rankings and Transfermarkt squad values. It reports that the two perform about equally well on scores and goal differences. The practical reading is that squad market value is a usable prior at low cost, without paid Elo data.
+
+For this agent, it is a **cross-check, not a consensus source**. It gives a cheap pre-match sanity value before the agent reads analyst articles. It says nothing about the market price, so it cannot set an edge gate alone. See `@sources/substack-rss-klement-2026-12-11-success-in-the-uefa-champions-league.md`.
 
 ## Snippets
 

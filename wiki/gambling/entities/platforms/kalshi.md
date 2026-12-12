@@ -87,9 +87,10 @@ related:
   - sources/substack-event-horizon-ep44-nevada-gcb-dreitzer-2026-12-07.md
   - sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md
   - concepts/pm-federal-state-jurisdiction-2026-12.md
+  - sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md
 maturity: draft
 created: 2026-05-31
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 
 ## Relations
@@ -123,6 +124,16 @@ CFTC-regulated prediction market (DCM). **Consumer/strategy** entity here; execu
 ## Narrative
 
 Kalshi lists **event contracts** (sports, economics, weather, politics). Retail considerations: fee schedule, contract specs, FLB on sports lines, geoblocking.
+
+### December 2026 — Michigan bill, Senate scrutiny, volume [TENTATIVE]
+
+- **Michigan Senate Bill 1252** (introduced 2026-12-09 by Senator Jeff Irwin, seven co-sponsors) would classify prediction-market event contracts as sports betting under the state licensing and tax framework. Introduced only.
+- **Senator Richard Blumenthal**, incoming chairman of the Permanent Subcommittee on Investigations, says he will bring prediction-market CEOs to testify under oath.
+- Kalshi moved to **dismiss the New York Attorney General suit**, citing the CFTC's newly finalized event-contract rule.
+- Volume, Wednesday **2026-12-09**: $3.56bn. Parlays 67.4%, sports 10.4%, crypto 18.3%. Trailing seven-day volume: $28.4bn.
+- A Kalshi market priced a weekend government shutdown at about 10%.
+
+Source: `@sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md`. All figures are TickerTracker data relayed by the newsletter.
 
 ### World Cup 2026
 

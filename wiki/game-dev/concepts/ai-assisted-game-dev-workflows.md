@@ -24,9 +24,11 @@ related:
   - sources/arxiv-2609.35928-prompted-identity-factionalism-2026-09-30.md
   - sources/arxiv-2610.13022-reqclarifybench-clarification-2026-10-12.md
   - concepts/travian-civ-browser-strategy-design.md
+  - concepts/agentic-real2sim-blender-harness.md
+  - sources/arxiv-2612.15487-aha-3d-real2sim-blender-harness-2026-12-12.md
 maturity: validated
 created: 2026-06-13
-updated: 2026-11-02
+updated: 2026-12-12
 ---
 
 ## Relations

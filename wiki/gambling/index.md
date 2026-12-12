@@ -623,3 +623,13 @@ Concept:
 Concept:
 
 - [pm-hedging-cost-and-liquidity](concepts/pm-hedging-cost-and-liquidity.md) — When an event-contract position is a hedge and when it is a second bet. Works the displayed-price versus effective-price gap and adds a pre-trade checklist. — `concept, prediction-markets, hedging, liquidity, capital-efficiency`
+
+## Ingest 2026-12-12 — Event Horizon (Congress, NDAA definition)
+
+| Page | Read | Summary |
+|------|------|---------|
+| [substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi](sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md) | read | Definition in the Senate NDAA only; House NDAA failed a procedural vote; Hawley will try to strip it; Schumer report denied. No enactment. Kalshi 7-day 28.4B USD; parlays 67.4% |
+
+Concept updated:
+
+- [pm-federal-state-jurisdiction-2026-12](concepts/pm-federal-state-jurisdiction-2026-12.md) — adds the 2026-12-11 procedural map: stalled House vote, a strip attempt, a denied report, and Michigan SB 1252. Still no outcome.

@@ -38,7 +38,12 @@ related:
   - sources/newsletter-rss-latent-space-2026-12-10-ainews-the-race-for-the-personal-superintelligen.md
   - sources/newsletter-rss-latent-space-2026-12-09-ainews-nano-banana-3-editability-is-all-you-need.md
   - concepts/harness-token-cost-attribution.md
-updated: 2026-12-10
+  - sources/newsletter-rss-latent-space-2026-12-12-ainews-gpt-63-astra-openais-11th-birthday-gift-i.md
+  - sources/arxiv-2612.17241-fm-pochi-32b-fully-open-imo.md
+  - sources/arxiv-assay-testing-harness-edits-2612.17171.md
+  - sources/newsletter-rss-latent-space-2026-12-12-ainews-trace-act-tracks-open-weights-downloads.md
+  - sources/newsletter-rss-latent-space-2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-m.md
+updated: 2026-12-12
 maturity: draft
 ---
 
@@ -67,6 +72,35 @@ workspace's own verdict on OpenCode: rejected for a `/route` mid-lane swap.
 **Reading rule.** Ask which task class before trusting either extreme. For everyday assistant work, pick the model. For long tool loops, the harness and the model-harness pair decide the result. Report the pair, not the model alone.
 
 **Status.** ShellBench is one paper by an author group that also ships one of the harnesses under test. The Artificial Analysis and CoEvoBench items are newsletter reports, not papers read here. [TENTATIVE]
+
+### Update 2026-12-12
+
+**Cost per completed task is the honest unit.** GPT-6.3 Astra scores 67.3% on
+Terminal-Bench 4.1 against 65.8% for Fable 5.2, at $4.40 per task against $49.98. A 1.5-point
+score difference comes with an 11x cost difference. Microsoft MAI Code 2.1 keeps the same
+score as GPT-6.2 Astra at max (53 on the Coding Agent Index) for $0.52 per task against
+$5.12, while taking 208 turns against 51. Turns and tokens are not the same unit as cost.
+Vendor and reviewer numbers. `[TENTATIVE]`
+
+**Scores at equal benchmarks can hide a harness gap.** The same digest reports the XON
+result: with model and tasks fixed, harness work cuts a 12-turn session cost by 51%. The
+model is not the only lever even when the benchmark table holds the model constant.
+
+**Sandbagging the separation test.** FM-Pochi-32B publishes weights, data, code,
+checkpoints, and its inference harness as separate artefacts. It is the only system in its
+comparison table that separates model from harness, and it earns 17 of 20 assessment
+points; the next best earns 12. The lesson: a harness claim is only checkable when the
+harness ships apart from the model.
+
+**Harness gains do not yet compound.** A study reported in the 2026-12-12 AINews issue
+tracks every generation and finds no compounding across generations. Treat single-round
+gains as real and multi-round gains as unproven. Compare
+`concepts/agent-optimizer-compounding-and-regression-control.md`.
+
+**Selection needs a verifier that can fail.** Lovable reports that with 100 agents on one
+problem, every candidate that fails to compile drops out, and then the signal is gone. The
+same point appears in ASSAY: a pass on a rerun can credit an edit that never fired
+(`concepts/state-located-harness-edit-testing.md`).
 
 ## Four 2026-12-03 additions
 

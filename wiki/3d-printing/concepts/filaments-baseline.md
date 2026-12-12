@@ -23,9 +23,10 @@ related:
   - sources/2026-bambu-pla-pure-launch.md
   - concepts/slicer-project-compilation.md
   - sources/2026-wade-slicer-project-compilation.md
+  - concepts/fdm-part-strength-prediction.md
 maturity: draft
 created: 2026-05-06
-updated: 2026-09-30
+updated: 2026-12-12
 ---
 
 ## Relations

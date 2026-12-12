@@ -5,8 +5,9 @@ related:
   - sources/arxiv-runtime-nl-criteria-verification-2611.23074.md
   - concepts/agent-harness-castle-project.md
   - concepts/npc-prompt-robustness.md
+  - sources/arxiv-2612.17231-typed-plans-lightweight-judges-2026-12-12.md
 maturity: draft
-updated: 2026-11-22
+updated: 2026-12-12
 ---
 
 ## Raw Concept

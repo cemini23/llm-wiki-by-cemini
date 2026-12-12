@@ -13,9 +13,10 @@ related:
   - concepts/ai-for-cybersecurity.md
   - concepts/rag-safety-bench-evaluation.md
   - sources/arxiv-neurolens-evidence-grounded-rag-2612.12791.md
+  - sources/arxiv-four-layer-neurosymbolic-hyperontology-2612.16054.md
 maturity: draft
 created: 2026-08-21
-updated: 2026-12-10
+updated: 2026-12-12
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K299 RAG integrity boundary)"
 ---

@@ -47,10 +47,11 @@ related:
   - concepts/google-review-reporting.md
   - sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md
   - concepts/gbp-cover-photo.md
+  - sources/newsletter-rss-sterling-sky-2026-12-09-what-you-need-to-know-about-chatgpt-business-pro.md
 
 maturity: draft
 created: 2026-05-07
-updated: 2026-11-29
+updated: 2026-12-12
 
 ---
 
@@ -102,6 +103,8 @@ Google Business Profile (GBP, formerly Google My Business / GMB) is the single h
 **Zero-click citation layer:** @sources/housingwire-2026-answer-engine-optimization-zero-click-gbp-2026-06-29.md — incomplete GBP suppresses AI citations even when classic rankings hold; measure mention/citation not clicks alone `[OPEN QUESTION 2026-06-30]`.
 
 **Review incident response:** @sources/seroundtable-2026-gbp-review-loss-restrictions-2026-07-03.md — July 2026 reports separate possible Google-side missing-review bugs from policy restrictions for suspicious/incentivized reviews. Weekly review-count screenshots and response workflow: `briefs/2026-07-03_k137-gbp-review-loss-restriction-response-hands-on.md`.
+
+**Adjacent surface — ChatGPT business profile:** Sterling Sky reports OpenAI added a claimable business profile with click analytics to ChatGPT (beta from 2026-11-10). It is described as an early GBP analog. The capture is truncated, so treat it as `[TENTATIVE]`. If it holds, the same fact-consistency rule applies. See @sources/newsletter-rss-sterling-sky-2026-12-09-what-you-need-to-know-about-chatgpt-business-pro.md.
 
 **Listing setup checklist** (the load-bearing decisions):
 

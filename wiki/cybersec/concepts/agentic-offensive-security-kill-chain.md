@@ -31,9 +31,10 @@ related:
   - sources/newsletter-rss-tldrsec-2026-11-19-tldr-sec-355---cyber-chaos-monkey-offsec-harness.md
   - entities/tools/cyber-chaos-monkey.md
   - entities/tools/offsec-harness-index.md
+  - sources/newsletter-rss-tldrsec-2026-12-10-tldr-sec-357---mitigeddon-patching-playbook-samp.md
 maturity: draft
 created: 2026-06-25
-updated: 2026-12-06
+updated: 2026-12-12
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-containment.mdc"
 ---

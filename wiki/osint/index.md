@@ -5422,3 +5422,16 @@ Two Capital Flows posts on the December FOMC as a clearing event, two Klement po
 | [atlas-suisse](sources/eval-2026-12-10-url-09-atlas-suisse.md) | Context. MIT zero-dependency Python news-infrastructure atlas, local-only; strong dependency-ripple reference | draft |
 | [oldmapsonline](sources/eval-2026-12-10-url-12-oldmapsonline.md) | Context. Proprietary historical map discovery; finding aid only, pull originals from upstream libraries | draft |
 | [raceatlas](sources/eval-2026-12-10-url-19-raceatlas.md) | Context. MIT cycling atlas with MapLibre terrain; recovered by pre-fetch; map/calendar filter reference | draft |
+
+## Ingest 2026-12-12 — four osint sources
+
+One arXiv paper on AIGC-synthesized document degradations, one Klement post on Champions League success, and two Wu Blockchain weeklies on crypto and regulatory news.
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [realhdr-aigc-degradations](sources/arxiv-realhdr-aigc-degradation-synthesis-2612-17201.md) | Nano Banana Pro adds realistic damage; AIGC FID 103.6 vs rule-based 198.3; restoration SOTA | draft |
+| [aigc-degradation-authenticity](concepts/aigc-degradation-synthesis-and-authenticity.md) | Realism is not content preservation; verify appearance and text separately | draft |
+| [klement-uefa-success](sources/substack-rss-klement-2026-12-11-success-in-the-uefa-champions-league.md) | Squad market value predicts about as well as Elo; football analytics, not betting | draft |
+| [wublock-ecc-2026-12-11](sources/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md) | Reported ECC flaw; BCG $25bn PQ migration; FDIC GENIUS rule; DOL 401(k) rule; SEC custody | draft |
+| [crypto-reg-implementation](concepts/crypto-regulatory-implementation-2026-12.md) | Final vs proposed vs planned crypto rules, with dates | draft |
+| [wublock-projects-2026-12-12](sources/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md) | Ethereum PQ-Orbit; Hyperliquid $32.8m week; Ondo estate control fight | draft |

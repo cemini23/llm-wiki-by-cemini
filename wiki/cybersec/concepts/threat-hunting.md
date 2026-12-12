@@ -48,10 +48,11 @@ related:
   - sources/arxiv-2606-21059-defengraph-knowledge-graph-blue-team.md
   - concepts/autonomous-defense-agent-transferability.md
   - sources/arxiv-2606-21377-arena-autonomous-defense-transferability.md
+  - concepts/nemesiis-aspnet-code-injection-wave.md
 
 maturity: validated
 created: 2026-05-12
-updated: 2026-10-06
+updated: 2026-12-12
 ---
 
 ## Relations

@@ -10,7 +10,9 @@ related:
   - sources/arxiv-gradient-free-inverse-design-3d-nanophotonics-2611.15656.md
   - sources/arxiv-2611.04251-differentiable-topology-acoustic-holography-2026-11-05.md
   - sources/arxiv-density-bridged-level-set-topology-optimization-2612.07382.md
-updated: 2026-12-08
+  - sources/arxiv-intent-driven-fdm-strength-optimization-2612.14877.md
+  - concepts/fdm-part-strength-prediction.md
+updated: 2026-12-12
 ---
 
 ## Raw Concept
@@ -55,6 +57,14 @@ A printed part must be buildable. Some buildability rules are smooth (a minimum 
 @sources/arxiv-density-bridged-level-set-topology-optimization-2612.07382.md adds a hybrid that is not in the two-family table above. DB-LSM maps a density field to a level-set field through a differentiable bridge with an embedded volume constraint. The density side gives the fast global search of SIMP; the level-set side gives a clean boundary. An adaptive scheduler switches between the two. The paper's stated motive is additive manufacturing: staircase edges and grey transition regions force post-processing and cause stress concentrations.
 
 Read it as a **boundary-quality** method, not a new optimizer class. It is still gradient-based, so the hard-rule limit in the previous section still applies. No part is printed in the paper, and the examples are numerical. Test it on a real lattice or bracket before you rely on the smoothness claim.
+
+### A fourth route — surrogate plus grid search (2026-12-12)
+
+@sources/arxiv-intent-driven-fdm-strength-optimization-2612.14877.md is not a topology optimizer. It keeps the shape fixed and searches the slicing settings. The physics solver is replaced by a learned surrogate trained on bending tests. The search is a finite grid: 66 settings per material and layer height.
+
+The contrast is useful. A solver-based loop answers "what shape carries this load". A surrogate loop answers "what settings make this shape carry this load". The second question is closer to a slicer, and it needs no differentiable physics. The cost moves into the measurement campaign. [TENTATIVE — one source]
+
+See @concepts/fdm-part-strength-prediction.md for the measured trade-offs and the caveats.
 
 ### Contrast with generative design
 

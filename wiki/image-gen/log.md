@@ -4533,3 +4533,36 @@ Skipped: `2611.05258`.
 - **Updated** `concepts/code-proxy-video-control.md`, `concepts/knowledge-graph-structured-video-control.md` — reciprocal links and a Program2Video paragraph.
 - **Index** — 2026-12-10 section row.
 - Routing: wiki-only. No brief. This is the strongest form of code-proxy control in the wiki so far.
+
+## [2026-12-12] ingest | π²-Flow — progressive flow-map distillation (arXiv 2612.15428)
+
+- `sources/arxiv-pi2-flow-progressive-distillation-2612.15428.md` — **new**. **On-topic.** Park, He, Gu and Huang (UPenn; Roblox). arXiv 2612.15428v1. This is flow-map distillation, not optical flow.
+- **Diagnosis.** π-Flow queries the teacher at student-generated states. A diffusion teacher is reliable only near its own trajectory, so long jumps land out of distribution and the supervision breaks. That is why 2 NFE collapsed while 4 NFE held.
+- **Fix.** Stage 1 trains a 4-NFE student with a jump-length curriculum plus Δσ weighting. Stage 2 distils the frozen 4-NFE model along a fixed set of 64 trajectories into 1–2 NFE.
+- **Numbers.** Qwen-Image: OneIG .527 at 4 NFE against .520 for SMD; .504 at 2 NFE. At 1 NFE the overall score drops to .407, below TwinFlow's .465, while GenEval, DPG and diversity lead. Wan2.1: VBench Total 85.22 (1.3B, 4 NFE) and 84.84 (14B, 4 NFE), both above the 50-step teacher.
+- **Diversity.** Trajectory distillation keeps more spread than DMD. Wan2.1-1.3B, 2 NFE, V-JEPA 2 cosine 0.0639 against 0.0522 for AnyFlow. Stage 2 trades a little diversity for quality.
+- **Judgement:** real few-step result, with a partial 1-NFE claim. Author-reported numbers; no wall-clock data.
+- New `concepts/flow-map-progressive-distillation.md`. Updated `concepts/diversity-collapse-in-distilled-generators.md`, `concepts/posterior-matching-distillation.md` — reciprocal links.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only. Candidate for a few-step-inference brief if the operator wants one.
+
+## [2026-12-12] ingest | Quantum reservoir computing as a diffusion denoiser (arXiv 2612.15362)
+
+- `sources/arxiv-quantum-reservoir-diffusion-denoiser-2612.15362.md` — **new**. Franco et al. (UNESP; UFSCar; Einstein). arXiv 2612.15362v1, quant-ph. A fixed quantum reservoir plus a trained ridge readout replaces the neural denoiser.
+- **Quantum states: works.** Best readout reaches 0.9673 fidelity on TFIM ground states against 0.9566 for ridge, and 0.8292 against 0.7860 on correlated two-qubit errors.
+- **Images: does not.** In a 10-dim autoencoder latent, digital full-Pauli gains 2.2 FID on Fashion-MNIST (56.31 against 58.52). The ZZ readout is worse than ridge. On D-Wave the FID is 91.81 against 58.52. Both annealing paths lose to ridge on BloodMNIST too.
+- **Controls.** Baselines are ridge and an MLP, never a real diffusion denoiser. Three seeds; nothing passes an exact paired sign-flip test.
+- **Judgement:** theoretical curiosity for image generation, fair small-system study for quantum-state reconstruction. No speed or energy claim, so the usual hardware motive is absent.
+- New `concepts/quantum-reservoir-diffusion-denoiser.md`.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-12] ingest | FloorOpt — whole-floor optimization against a diffusion baseline (arXiv 2612.15330)
+
+- `sources/arxiv-flooropt-whole-floor-optimization-2612.15330.md` — **new**. **Peripheral.** Obzherin et al. (FusionBrain; MIRAI; HSE). arXiv 2612.15330v1, math.OC. A MILP/DP optimizer for whole floors, not an image generator.
+- **Comparison.** Against a fine-tuned FLUX.1-Kontext-dev, FloorOpt holds the exact apartment count on 21/21 authored requests and 10/10 real contours; the image baseline holds 3/31. Residual area 0.00% against 1.25–1.83%. Against a tool-using GPT-5.6 SOL agent, lifts appear in 12/12 floors against 0/12.
+- **Caveats.** One diffusion baseline, which the authors say is not diffusion as a class. Human study unblinded, Krippendorff's α 0.35, five raters.
+- **Judgement:** the clearest measured statement in this batch of where a generative image model loses to a small constrained optimizer on hard constraints. Keep as a boundary case, not a method to port.
+- New `concepts/whole-floor-layout-optimization.md`.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution.

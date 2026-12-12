@@ -23,7 +23,9 @@ related:
   - sources/arxiv-suspicion-of-user-outlasts-refusal-2612.07331.md
   - sources/arxiv-assess-then-answer-over-refusal-2612.07023.md
   - sources/arxiv-culture-dependent-refusal-disparities-2612.11496.md
-updated: 2026-12-08
+  - concepts/authorization-recognition-enforcement-gap.md
+  - sources/arxiv-safeguide-refusal-positive-guidance-2612.15066.md
+updated: 2026-12-12
 ---
 
 ## Raw Concept

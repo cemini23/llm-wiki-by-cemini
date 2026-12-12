@@ -12,9 +12,10 @@ related:
   - sources/2025-banerjee-neuromorphic-lpbf.md
   - sources/2025-khod-xray-ct-am-protocol-ai.md
   - concepts/printed-photonics-background.md
+  - concepts/vat-photopolymerization-overcuring.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-06-01
+updated: 2026-12-12
 ---
 
 ## Relations

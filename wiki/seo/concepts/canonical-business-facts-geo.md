@@ -21,9 +21,10 @@ related:
   - sources/housingwire-2026-answer-engine-optimization-zero-click-gbp-2026-06-29.md
   - sources/arxiv-halucheck-hallucination-benchmark-2611.08231.md
   - concepts/ai-factual-error-types-business-facts.md
+  - sources/newsletter-rss-sterling-sky-2026-12-09-what-you-need-to-know-about-chatgpt-business-pro.md
 maturity: validated
 created: 2026-06-28
-updated: 2026-11-10
+updated: 2026-12-12
 ---
 
 ## Relations
@@ -79,6 +80,12 @@ For a barbershop, the practical **KB** is not a database file — it is the **co
 Both layers required before GEO copy optimization.
 
 Hands-on template: `briefs/2026-06-28_k132-canonical-fact-sync-audit-hands-on.md`
+
+### A new fact surface — ChatGPT business profiles (2026-12-09)
+
+Sterling Sky reports that OpenAI launched **Businesses in ChatGPT** in beta on 2026-11-10, with a business profile the owner controls and basic click analytics. If confirmed, it is a **second owned listing** next to Google Business Profile, so the same rule applies: keep the atomic facts identical across both. [Source: sources/newsletter-rss-sterling-sky-2026-12-09-what-you-need-to-know-about-chatgpt-business-pro.md]
+
+Caveats: the capture is truncated, the post gives no evidence that the profile affects ChatGPT answers or citations, and the analytics are unverified. Treat as `[TENTATIVE]`; confirm the feature set before adding it to a client checklist.
 
 ## Snippets
 

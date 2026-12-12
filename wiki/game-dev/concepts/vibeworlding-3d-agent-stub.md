@@ -7,9 +7,11 @@ related:
   - concepts/tycho-arc-agi-active-abstraction-stub.md
   - concepts/agent-harness-castle-project.md
   - concepts/twin-test-time-world-model-stub.md
+  - concepts/agentic-real2sim-blender-harness.md
+  - sources/arxiv-2612.15487-aha-3d-real2sim-blender-harness-2026-12-12.md
 maturity: draft
 created: 2026-08-18
-updated: 2026-08-18
+updated: 2026-12-12
 ---
 
 ## Relations

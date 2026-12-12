@@ -6,7 +6,8 @@ related:
   - sources/substack-rss-wublock-2026-11-27-wublockchain-weekly-uk-plans-to-bar-cex-executed.md
   - sources/substack-rss-wublock-2026-11-29-asias-weekly-top10-crypto-news-japans-fsa-propos.md
   - concepts/asia-tokenisation-and-exchange-policy-2026-11.md
-updated: 2026-11-29
+  - concepts/crypto-regulatory-implementation-2026-12.md
+updated: 2026-12-12
 ---
 
 ## Raw Concept
@@ -38,6 +39,10 @@ The UK restricts the venue. Japan locates a responsible human or entity and chan
 ### Limits
 
 Consultation and proposal status is as reported. None of this is settled law. Treat as `[TENTATIVE]`.
+
+### December follow-up
+
+By 2026-12-11 the line had moved from access restrictions to regulated implementation. See `@concepts/crypto-regulatory-implementation-2026-12.md` for the final, proposed and planned measures, with dates.
 
 ### Routing
 

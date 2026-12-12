@@ -19,7 +19,8 @@ related:
   - sources/newsletter-rss-latent-space-2026-12-07-robotics-for-personal-cell-therapy-with-batch-si.md
   - sources/arxiv-guava-modality-onboarding-2612.10961.md
   - concepts/modality-onboarding-harness.md
-updated: 2026-12-08
+  - sources/arxiv-2612.17071-driveverse-agentic-driving-world-model.md
+updated: 2026-12-12
 ---
 
 ## Raw Concept

@@ -54,9 +54,11 @@ related:
   - sources/substack-rss-secpro-2026-11-13-the-microsoft-outrage-bumper-issue.md
   - sources/substack-rss-secpro-2026-11-20-the-chase-outage-and-the-trust-were-placing-in-a.md
   - concepts/defensive-ai-trust-calibration.md
+  - concepts/nemesiis-aspnet-code-injection-wave.md
+  - sources/substack-rss-secpro-2026-12-11-on-nemesiis.md
 maturity: validated
 created: 2026-05-12
-updated: 2026-12-06
+updated: 2026-12-12
 ---
 
 ## Relations

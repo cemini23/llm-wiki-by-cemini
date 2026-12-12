@@ -97,9 +97,11 @@ related:
   - concepts/agent-skill-libraries-mechanical-engineering.md
   - sources/arxiv-2610.34903-inverse-origami-inspired-by-insect-morphogenesis-2026-10-27.md
   - sources/arxiv-2610.39046-a-3d-measurement-workflow-for-assessing-replicat-2026-11-01.md
+  - concepts/fdm-part-strength-prediction.md
+  - sources/arxiv-intent-driven-fdm-strength-optimization-2612.14877.md
 maturity: draft
 created: 2026-05-06
-updated: 2026-11-10
+updated: 2026-12-12
 ---
 
 ## Relations

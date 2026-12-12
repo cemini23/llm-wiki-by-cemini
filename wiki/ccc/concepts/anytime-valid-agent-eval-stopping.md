@@ -11,11 +11,13 @@ related:
   - briefs/2026-08-07_ccc-handoff-k254-k258-ingest.md
   - briefs/2026-08-07_phase1-wire-status-closeout-k254-k258.md
   - sources/arxiv-castclaw-hitl-forecasting-agent-2608.30976.md
+  - concepts/state-located-harness-edit-testing.md
+  - sources/arxiv-assay-testing-harness-edits-2612.17171.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-08-07
-updated: 2026-09-01
+updated: 2026-12-12
 ---
 
 ## Relations

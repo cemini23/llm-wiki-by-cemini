@@ -1404,3 +1404,15 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 |------|----------|---------|
 | [NeuroLens — evidence-grounded RAG (2612.12791)](sources/arxiv-neurolens-evidence-grounded-rag-2612.12791.md) | draft | Parkinson's literature workbench. Hybrid dense + BM25 with RRF and a cross-encoder; every claim binds to one passage. Top-3 retrieval 87%, MRR 0.74. Abstention caught 7/7 unanswerable, refused 1/23 answerable. No threat model. |
 | [Outcome-grounded agent persuasion eval (2612.13673)](sources/arxiv-agent-persuasion-negotiation-outcome-eval-2612.13673.md) | draft | Judge–rater agreement is convergent evidence only. Theory rubric cuts held-out prediction error 39.3% in negotiation and 27.0% for donation; generic rubric 4.3% and base rate. Sign flips across the interaction. |
+
+## Ingest 2026-12-12 — authorization enforcement, SafeGuide, NemesIIS
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [Authorization recognition–enforcement gap](concepts/authorization-recognition-enforcement-gap.md) | draft | A correct DENY does not remove leakage. Explicit directives cut leakage 9.23% to 2.38%; gating protected Value spans reaches 0.00%. Mirror of the SudoBench utility gap. |
+| [NemesIIS / ASP.NET code-injection wave](concepts/nemesiis-aspnet-code-injection-wave.md) | draft | CVE-2026-142748 in classic ASP.NET dynamic compilation. Three December CVEs plus IIS2Bleed need separate remediation. Patch does not clear a stolen machine key. |
+| [PGVR / Authorization Is Not Enforcement (2612.15113)](sources/arxiv-authorization-is-not-enforcement-pgvr-2612.15113.md) | draft | Three open-weight models, L-Muse 50-turn protocol. Vanilla leakage 39–99% at 50 turns, PGVR 0.00%. 100% authorization-judgement accuracy, leakage persists anyway. |
+| [SafeGuide — refusal to positive guidance (2612.15066)](sources/arxiv-safeguide-refusal-positive-guidance-2612.15066.md) | draft | 150,558 bilingual SFT samples, 10 domains and 56 categories. 3H Rate gains small (71.32 to 71.93 zh on Llama). Style correction, not a decision change. |
+| [Four-layer neurosymbolic hyperontology (2612.16054)](sources/arxiv-four-layer-neurosymbolic-hyperontology-2612.16054.md) | draft | Biomedical RAG architecture, ~94% faithfulness on PubMedQA vs 82% BM25. No threat model, no attacker, no control. Knowledge representation, not security. |
+| [tl;dr sec #357 — Mitigeddon and patching playbook](sources/newsletter-rss-tldrsec-2026-12-10-tldr-sec-357---mitigeddon-patching-playbook-samp.md) | draft | 0.6–0.8% of 105k 2026 CVEs exploited; 17% on release day; median 33 days. Trail of Bits four-step patch workflow. ARTEX synthetic-enterprise run. |
+| [Packt SecPro — On NemesIIS](sources/substack-rss-secpro-2026-12-11-on-nemesiis.md) | draft | CVE-2026-142748, CVSS 9.8, unauthenticated ASP.NET RCE. Attempt counts from three providers, follow-on webshells and machine-key theft, detection and recovery sequence. |

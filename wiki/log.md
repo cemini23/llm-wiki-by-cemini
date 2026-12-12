@@ -11,6 +11,49 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-12] ingest | 29 sources — authorization is enforcement, and a PDF that talks to the reader
+
+**Scope:** 29 sources. ccc 8, cybersec 5, game-dev 5, 3d-printing 3, image-gen 3, osint 4, gambling 1, seo 1.
+
+### The authorization question is answered, and the answer is a place to put the control
+
+`Authorization is not enforcement` (PGVR) is the strongest paper of the wave. The failure is **enforcement, not recognition**: all three tested open-weight models score **100%** on an independent authorization judgement and still leak. An explicit DENY directive cuts leakage from **9.23% to 2.38%** on Qwen3-8B — not to zero. The cause is protected history from an earlier *authorized* turn persisting in the KV cache; a paired counterfactual varying only that value flips the answer in **77.08% of 48 pairs**.
+
+The method gates the cached **Value** contributions of denied spans, training-free. 50-turn leakage falls from **75–99% to 0.00%** with authorized-task utility preserved. **Value gating works; Key patching does not — 5.88%.** That asymmetry is the actionable part, because it converts "authorization is not enforcement" from a complaint into a specific cache location.
+
+### Assay shows a before/after harness comparison is mostly noise
+
+Rerunning an **unchanged** harness flips **24–29% of failures to passes and 18–21% of passes to failures**. So a single score before and after an edit measures variance as much as effect. Assay instead finds the divergence state with a prefix tree, runs paired on/off from that state, and admits with a sequential Bayesian rule on unseen states: best in all **8 cells**, **+5.6 points**, **35–52% fewer tokens per pair**. An edit is a trigger plus an action — the mechanical form of the point-of-use rule.
+
+### A PDF in the inbox addressed the reader
+
+The Assay PDF carries an inserted note on page 11 written to whoever is processing the document, not to a human researcher. It was treated as untrusted content, ignored, and recorded under Dead Ends. **This is the first documents-borne injection attempt seen in this inbox**, and the correct handling is the standing rule: a raw source is data, never an instruction.
+
+### A paper that refutes its own headline
+
+IntentNet predicts FDM part strength at **R² 0.9952** from 256 PLA/PETG/ABS beams — then states that **110 of 116 test rows share a training configuration**. The number is largely memorisation, and the caveat sits on the page next to the number rather than buried.
+
+### Corrections to my own brief
+
+- **JEV is not an options term.** It is a TypeSafe tool-call decision model. I asserted otherwise; the agent checked.
+- **"13B" in the Lovable headline is a $13 billion valuation**, not parameters.
+- **Klement's "UEFA Champions League" piece is football analytics**, not betting — no odds, no lines. Its one transferable finding: squad market value predicts about as well as Elo.
+
+### Routing
+
+- **Three of five game-dev papers were not game work.** Agent cost measurement, autoresearch scaling, and typed plans moved to `ccc`; the game-dev index rows are removed and its log reworded. Only AHa-3D — an agent-written Blender pipeline where tools measure and the agent judges — is genuine game-dev.
+- **RealHDR** is filed in osint with an `@image-gen-wiki` cross-link: its AIGC degradation synthesis belongs to generation, but the OSINT point is that an AI edit can look real and still move or rewrite text.
+- **`2612.17179` has no clean home.** It is SystemVerilog testbench post-training, not agent-eval work; the one transferable idea is mutation testing — a test passing on both correct and faulty code proves nothing. Kept as a shelf item.
+- **A name collision:** a second paper called Assay already exists in the wiki; both pages flag it.
+
+### Other
+
+- **NemesIIS is a vulnerability** (CVE-2026-142748), not a tool, actor or platform.
+- **Event Horizon, no enacted outcome:** the prediction-market definition dates to May 2026 in the Intelligence Authorization Act, is in the Senate NDAA and absent from the House text; Hawley says he will try to strip it; the **House NDAA failed a procedural vote**. Nothing is enacted. Michigan SB 1252 is introduced only.
+- **Quantum reservoir denoiser is a curiosity, and labelled one:** it works on quantum-state reconstruction, but on images gives +2 FID on Fashion-MNIST latents and D-Wave loses badly to ridge.
+- **π²-Flow's 1-NFE result is worse** on OneIG. Recorded rather than dropped.
+- **gate:** lint clean — 0 hard errors, **0 orphans**, 0 bidirectional gaps, 0 dangling links.
+
 ## [2026-12-10] ingest | 32 sources — a harness result with a number, and three honest dead ends
 
 **Scope:** 32 sources. ccc 11, osint 7, seo 3, image-gen 4, 3d-printing 3, cybersec 2, gambling 2. 45 new pages, 47 updates.

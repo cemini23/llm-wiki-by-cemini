@@ -9,10 +9,11 @@ related:
   - sources/substack-event-horizon-ep44-nevada-gcb-dreitzer-2026-12-07.md
   - sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md
   - sources/substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a.md
+  - sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md
   - concepts/pm-hedging-cost-and-liquidity.md
 maturity: draft
 created: 2026-12-08
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 
 ## Raw Concept
@@ -46,6 +47,19 @@ The definition moved from the **Intelligence Authorization Act** into the **Nati
 **The state objection, stated plainly.** Pennsylvania Gaming Control Board Executive Director Kevin F. O'Toole wrote that "Stopping intelligence personnel from misusing classified information does not require Congress to write into federal law that sporting events and elections are 'swaps.'" He warns operators and possibly the CFTC could cite the statute as proof that Congress treats those contracts as federally regulated swaps.
 
 **Procedural status.** The defense policy bill was tied to a spending patch needed by 2026-12-11 to prevent a partial government shutdown. On 2026-12-10 the House had begun to bring its version to the floor, and there was still no reconciled text. **No enactment exists on 2026-12-10.** `[NEEDS VERIFICATION 2026-12-10 — which text survives, and whether the definition is enacted]`
+
+### The 2026-12-11 update — stalled House vote, a strip attempt, a denied report
+
+On **2026-12-10** the dispute widened, but it still produced no law:
+
+- Senator **Josh Hawley** said he does not like the definition and will try to strip it. Senator **Bernie Sanders** said he had not heard of it.
+- A report named **Senate Minority Leader Chuck Schumer**; **his office denied it**.
+- The **House NDAA failed a procedural vote** on Thursday, so the path for the bill is unclear.
+- **Mick Mulvaney** of Gambling is Not Investing asked Congress to strike the language.
+
+**No chamber has passed a reconciled NDAA.** The definition remains in the Senate text and out of the House text, and its survival is unknown on 2026-12-12. `[NEEDS VERIFICATION 2026-12-12]` A named senator's stated intent is not a vote, and a denied report is not evidence. [Source: @sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md]
+
+**State track in the same window.** Michigan Senate Bill 1252, introduced by Senator Jeff Irwin with seven co-sponsors, would define and tax prediction-market event contracts as sports betting. It is introduced, not passed.
 
 ## Snippets
 

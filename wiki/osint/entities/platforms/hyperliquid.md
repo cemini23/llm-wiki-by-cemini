@@ -32,9 +32,10 @@ related:
   - entities/tools/hyperliquid-python-sdk.md
   - sources/substack-rss-wublock-2026-07-06-june-vc-report-funding-amount-and-deal-count-hit.md
   - sources/substack-rss-wublock-2026-07-10-weekly-strategy-btc-swift.md
+  - sources/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md
 maturity: validated
 created: 2026-04-23
-updated: 2026-10-25
+updated: 2026-12-12
 ---
 
 ## Relations
@@ -69,6 +70,21 @@ updated: 2026-10-25
 The page is reframed as the **venue reference + Cemini-prescribed integration spec**, not as documentation of a deployed pipeline. See @sources/3-18-crypto-integration-technical-audit.md "Prescribed-vs-deployed gap (2026-04-26 K4 deep-read)" for the full evidence trail.
 
 ## Narrative
+
+### Record revenue, week to 2026-12-06
+
+WuBlockchain reports an all-time-high revenue week for Hyperliquid:
+
+| Metric | Value |
+|---|---|
+| Protocol revenue, week 2026-11-30 to 12-06 | $32.8m, up about 84% w/w |
+| Fees, same week | $42.9m |
+| 30-day protocol revenue, as of 2026-12-08 | $95.73m |
+| Protocol-revenue rank | 3rd, behind Tether and Circle |
+| Tokenholder-revenue rank | 1st |
+| Perpetual futures volume rank | 1st, at $343.4bn |
+
+[TENTATIVE] The figures come from one newsletter. They are consistent with the existing note below that Hyperliquid is a large perp venue, but no second source is on file for the record week. See @sources/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md.
 
 ### WuBlock Q2 Vol/PoR benchmark (2026-08-20 leftover)
 WuBlockchain uses Hyperliquid as the on-chain **Vol/PoR and OI/PoR benchmark** because fabricating the tape is costly. HL TVL $4.88B → $6.11B (+25%) with 30-day derivs $206.8B → $237.7B (+15%); Vol/Reserve **1.44x → 1.30x** (Q2 threshold 1.49x after a 15% band). Wiki-only. [TENTATIVE] single-author construct. See @sources/substack-rss-wublock-2026-08-20-q2-cex-vol-oi.md.

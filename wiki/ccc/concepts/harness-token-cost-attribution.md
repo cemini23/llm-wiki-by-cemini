@@ -7,7 +7,9 @@ related:
   - concepts/harness-de-bloat-4x4-pattern.md
   - concepts/model-vs-harness-performance-variance.md
   - concepts/token-economics-and-prompt-caching.md
-updated: 2026-12-10
+  - concepts/state-located-harness-edit-testing.md
+  - sources/arxiv-assay-testing-harness-edits-2612.17171.md
+updated: 2026-12-12
 maturity: draft
 ---
 
@@ -48,6 +50,17 @@ All are secondary reports. `[TENTATIVE]`
 ### Caveat
 
 The four measurements come from different vendors and different tasks. They point in the same direction but do not compose into one budget model. Do not add the percentages.
+
+### How to make point-of-use rules testable
+
+ASSAY (arXiv 2612.17171, 2026-12-10) supplies the mechanical form of "restated at the point of use". An edit is a trigger plus an action. The trigger reads the executed prefix; the action adds a note, blocks a call, or rewrites an observation at that state. See `concepts/state-located-harness-edit-testing.md`.
+
+Two consequences for this page:
+
+- The rule-position finding is behavioural. ASSAY gives a way to test whether a specific restatement helps: replay to the divergence state, then run with and without it.
+- A trigger plus a short note adds no standing context. It is cheaper than a longer preamble.
+
+Single paper on the method. `[TENTATIVE]`
 
 ## Snippets
 

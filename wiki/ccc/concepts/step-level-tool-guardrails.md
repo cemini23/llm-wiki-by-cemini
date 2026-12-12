@@ -19,9 +19,11 @@ related:
   - sources/arxiv-agent-control-as-code-cross-plane-governance-2612.03493.md
   - concepts/context-specific-guardrail-policy.md
   - concepts/declarative-agent-control-plane.md
+  - concepts/vendor-decision-model-tool-gates.md
+  - sources/newsletter-rss-latent-space-2026-12-10-decision-models-for-security-gemini-leads-jev-is.md
 maturity: draft
 created: 2026-08-26
-updated: 2026-12-06
+updated: 2026-12-12
 ---
 
 ## Relations

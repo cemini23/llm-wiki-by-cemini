@@ -205,9 +205,11 @@ related:
   - sources/arxiv-skillcfi-control-flow-integrity-2611.24185.md
   - sources/arxiv-avalon-m1-collective-rewards-2611.32539.md
   - concepts/collective-reward-reporting-erosion.md
+  - concepts/authorization-recognition-enforcement-gap.md
+  - sources/arxiv-authorization-is-not-enforcement-pgvr-2612.15113.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-12-06
+updated: 2026-12-12
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-mcp-tool-control.mdc"
 ---

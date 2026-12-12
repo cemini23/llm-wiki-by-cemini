@@ -9,7 +9,8 @@ related:
   - concepts/score-gradient-matching-video-distillation.md
   - entities/models/flux-2-klein.md
   - entities/models/sdxl-fine-tunes.md
-updated: 2026-11-22
+  - concepts/flow-map-progressive-distillation.md
+updated: 2026-12-12
 maturity: draft
 ---
 

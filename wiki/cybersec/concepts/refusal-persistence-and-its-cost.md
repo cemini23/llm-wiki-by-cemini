@@ -13,7 +13,10 @@ related:
   - concepts/refusal-induction-as-defense.md
   - concepts/local-abliterated-llm-pentest-stack.md
   - concepts/decoy-hardening-open-weight-abliteration.md
-updated: 2026-12-08
+  - concepts/authorization-recognition-enforcement-gap.md
+  - sources/arxiv-safeguide-refusal-positive-guidance-2612.15066.md
+  - sources/arxiv-authorization-is-not-enforcement-pgvr-2612.15113.md
+updated: 2026-12-12
 maturity: draft
 ---
 
@@ -43,6 +46,12 @@ The common assumption is that a refusal ends the episode. The evidence says a re
 4. Vary the image in a multimodal safety test. One fixed image per prompt under-samples scene-dependent refusal. [Source: arxiv-2612.11496]
 5. Measure retention, not only success, when you tune a model for safety. A tuner that keeps under 4% of good answers has paid for its gain in capability. [Source: arxiv-2612.11172]
 6. Before you remove an over-refusal component, test the decomposed-attack path. In some models the two share one direction. [Source: arxiv-2612.07331]
+
+### The training-data answer: change the style, not the decision
+
+SafeGuide is the dataset-side response. It supplies 150,558 Chinese-English samples that pair an unsafe request with positive guidance instead of a flat refusal. The published 3H Rate changes are small: 71.32 to 71.93 in Chinese and 53.43 to 53.52 in English on Llama-3.1-8B, with a Chinese drop of 3.10 points on Qwen3-8B. `[Source: arxiv-2612.15066 p.5]`
+
+Read it as a style correction. A better-worded refusal is a real product gain. It is not evidence that the safety decision changed. A response-level judge cannot see whether the model would still execute the request through a tool. That is the same blind spot that @concepts/recognition-refusal-gap.md describes from the other direction.
 
 ### Honest limits
 

@@ -1083,3 +1083,34 @@ Re-delivered and already filed: `2611.02850`, `2611.03216`.
 - **Judgement:** partly relevant, and the relevant part is the hardware datapoint. A stock consumer printer and a stock 82A filament produced a pressure-tight bellows, which moves the airtight-TPU row out of "lab window" by hardware class. Print settings and the leak-test procedure are not in the main text `[OPEN QUESTION 2026-12-10]`.
 - Updated `concepts/soft-robotics-fdm-diw.md` — Pass 36 table and commentary.
 - Routing: wiki-only; no distribution.
+
+## [2026-12-12] ingest | Intent-driven strength optimization of FDM parts (arXiv 2612.14877)
+
+- `sources/arxiv-intent-driven-fdm-strength-optimization-2612.14877.md` — **new**. Chandra, Mahato and Sharma (NSUT Delhi; IIT Madras). arXiv 2612.14877v1, 9 pages. `read`.
+- **Campaign.** 256 flat PLA/PETG/ABS beams, 100 × 40 × 10 mm, three-point bend over an 80 mm span (8:1, not ASTM D790's 16:1). Creality K1, 0.4 mm nozzle, Cura. Two prints per condition give 128 paired means; interpolation expands to 772 rows, 644 of them derived.
+- **Model.** IntentNet, a 156,869-parameter Transformer. Record-level test split: DR R² 0.9952, MAE 0.0070, MAPE 1.69%, load MAE 14.66 N. Random Forest is close at 0.0077 and 1.83%; a 9,473-parameter MLP reaches 2.31%.
+- **Inverse module.** 66 settings per material and layer height, 30 MC-Dropout passes, 10% load margin. Worked 50 kg PLA case returns 20% infill, 2 walls, Honeycomb at a predicted 58.0 kg. Estimated volume 13,398.94 against 14,164.89 mm³ for a three-wall comparator, a 5.41% cut.
+- **Leakage, stated by the authors.** 110 of 116 test rows share an identical five-input configuration with a training row. The score describes the expanded table, not unseen physical parts. One geometry only.
+- **Judgement:** strongest FDM fit in this batch. The method is a template, and the reported accuracy is on interpolated data. Use the trade-off findings now; do not quote 1.69% as generalisation.
+- Updated `concepts/fdm-printing.md`, `concepts/inverse-design-am-parts.md`. New `concepts/fdm-part-strength-prediction.md`.
+- Routing: wiki-only. Candidate for `briefs/` on print-cost and part-strength if the operator asks.
+
+## [2026-12-12] ingest | Tilted-vat photopolymerization for high-density lattices (arXiv 2612.17221)
+
+- `sources/arxiv-tilted-vat-photopolymerization-lattice-2612.17221.md` — **new**. Shan, Liu, Hua, Zhou, Wu, Li and Mao (Purdue). arXiv 2612.17221v1. `read`.
+- **Process is resin, not FDM.** Vat photopolymerization with an 11° vat tilt for about 0.2 g of drainage, plus a wait before each exposure and a unit-cell redesign.
+- **Numbers.** Lateral pores to 40 µm (2 pixels), vertical gaps 20–100 µm, relative density above 50%, 4 cm parts. The resin penetration depth is 85 µm, which predicts a 196 µm minimum gap; the process beats it by an order of magnitude.
+- **Failure mode.** Dose accumulates inside confined pores. A 100 µm lattice at 50% density closes completely under standard settings.
+- **Judgement:** honest no-transfer to FDM. No vat, no optical penetration depth, no drainage. Two generic ideas travel: look for accumulation, and redesign the cell to the process anisotropy.
+- New `concepts/vat-photopolymerization-overcuring.md`. No link to `concepts/fdm-printing.md` — the process is different.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-12] ingest | Rigid-panel animatronic mouth for animation (arXiv 2612.13795)
+
+- `sources/arxiv-rigid-panel-animatronic-mouth-2612.13795.md` — **new**. Isabel Whelchel, Texas A&M capstone. arXiv 2612.13795v1, cs.RO. `read`.
+- **Mechanism.** Rigid lip panels slide over a rubber band, driven by servos. The curve comes from panel travel, not material bending. Based on Will Cogley's open-source mouth; widened, with independent servos and a middle actuator.
+- **Result.** Easy visemes aah, eee, oh. Hard: mm, ooh, vuh. Snarl and fear read well; smile and frown need individual cheek servos. No tongue.
+- **Data gap.** No printer, material, settings or measurements. A single build, judged by the author on photographs.
+- **Judgement:** design case, not process research. The transferable pattern is flexible guide plus rigid visible surface. Also a clean CAD-choice datapoint: Maya to Fusion 360 once the part had to move and print.
+- Updated `concepts/printed-morphology-robots.md`, `concepts/novice-cad-workflows.md`.
+- Routing: wiki-only; no distribution.

@@ -11,7 +11,8 @@ related:
   - concepts/refusal-persistence-and-its-cost.md
   - sources/arxiv-q-filtered-decoding-2612.11172.md
   - sources/arxiv-culture-dependent-refusal-disparities-2612.11496.md
-updated: 2026-12-08
+  - sources/arxiv-safeguide-refusal-positive-guidance-2612.15066.md
+updated: 2026-12-12
 ---
 
 ## Raw Concept

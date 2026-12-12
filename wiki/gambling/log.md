@@ -1657,3 +1657,15 @@ Cross-wiki stub routed from `@image-gen-wiki/sources/arxiv-2607-28520-cs-rnr-opp
 - **Index** — 2026-12-10 section row.
 - Not archived. No file moved.
 - Routing: wiki-only. Reference. No brief.
+
+## [2026-12-12] ingest | Event Horizon — Congress fights over the prediction-market definition
+
+- `sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md` — **new**. Free RSS. Published 2026-12-11.
+- **Legislative posture, precise.** The definition that names "swaps" and "sports" dates to May 2026 and first appeared in the Intelligence Authorization Act. It is in the **Senate NDAA** text and **not in the House** text. The House NDAA **failed a procedural vote on 2026-12-10**. Senator Hawley will try to strip the language. A report naming Senator Schumer was **denied by his office**. **Nothing is enacted.** `[NEEDS VERIFICATION 2026-12-12]`
+- **State track.** Michigan Senate Bill 1252 (Senator Jeff Irwin, seven co-sponsors) would define and tax prediction-market contracts as sports betting. Introduced only.
+- **Other items.** Kalshi cites the CFTC final rule in a NY dismissal motion; Blumenthal plans sworn CEO testimony; NCAA's Charlie Baker backs the states; a TIME Person of the Year mispricing (Mamdani 91.1% vs Amodei 2.2% at 07:27 ET).
+- **Volume, 2026-12-09.** Kalshi 3.56B USD; parlays 67.4%, sports 10.4%, crypto 18.3%. Seven-day: Kalshi 28.4B, Polymarket US 3.78B, DKeX 1.32B, CDNA 1.18B, Underdog 654.9M, Novig 594.4M, Rothera 447.5M, ProphetX 90.8M.
+- Updated `concepts/pm-federal-state-jurisdiction-2026-12.md` with the procedural map and Michigan SB 1252. Updated `entities/platforms/kalshi.md` with a December regulatory and volume subsection. Backlinked the 2026-12-09 source.
+- **Index** — 2026-12-12 section row.
+- Not archived. No file moved.
+- Routing: wiki-only. Reference for the legislative state, not a trading signal.

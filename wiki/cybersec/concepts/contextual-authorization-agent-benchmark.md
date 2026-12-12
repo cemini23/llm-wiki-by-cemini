@@ -11,9 +11,11 @@ related:
   - concepts/agent-least-privilege-tool-selection.md
   - concepts/intent-governed-tool-authorization.md
   - concepts/indirect-prompt-injection-boundary.md
+  - concepts/authorization-recognition-enforcement-gap.md
+  - sources/arxiv-authorization-is-not-enforcement-pgvr-2612.15113.md
   - "@ccc-wiki/sources/eval-v1014-url-08-ratchet.md"
 maturity: draft
-updated: 2026-12-06
+updated: 2026-12-12
 ---
 
 ## Raw Concept
@@ -55,6 +57,8 @@ The paired design is the contribution. Each pair shares the user prompt, documen
 **1. Enforcement belongs in the harness.** A runtime check can block a call. It cannot supply a missing call. So the security half of authorization is a harness job, and the utility half is a model job. This matches the wider finding that the model is not a security boundary.
 
 **2. Source authorization needs provenance.** A capability lookup cannot decide the source-label family. The runtime must know which content caused the call. Until runtimes track provenance end to end, a source label in the prompt is the only signal the model has. Provenance-tracking systems such as CaMeL sit at the oracle upper bound for this family.
+
+The mirror result arrived in December 2026. The model recognises a DENY correctly and still discloses protected history from an earlier authorized turn. Explicit decision directives reduce leakage from 9.23% to 2.38% on Qwen3-8B and do not reach zero. The control that does reach zero gates the influence of the protected content itself. See @concepts/authorization-recognition-enforcement-gap.md.
 
 ### Known weaknesses in the model itself
 

@@ -8,7 +8,9 @@ related:
   - concepts/crypto-incident-disclosure-and-security-alliance.md
   - sources/substack-rss-wublock-2026-12-04-wublockchain-weekly-ai-break-risk-triggers-bitco.md
   - sources/substack-rss-wublock-2026-12-05-weekly-project-updates-solana-sets-quantum-resis.md
-updated: 2026-12-06
+  - sources/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md
+  - sources/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md
+updated: 2026-12-12
 ---
 
 ## Raw Concept
@@ -53,6 +55,18 @@ Two design patterns recur: keep addresses stable (key rotation, not asset migrat
 **The same week, the risk premium showed up in price.** On 4 December, unpublished cryptographic findings from OpenAI and Anthropic triggered an NSA warning. RSA-2048 was not broken. BTC fell 7.8 percent in 24 hours and touched the realized-price band at about $52,860 for the first time since March 2023. Long BTC liquidations reached $1.287 billion, the second-largest since 2021. [Source: substack-rss-wublock-2026-12-04-wublockchain-weekly-ai-break-risk-triggers-bitco.md]
 
 That is the first documented case in this wiki of a cryptography headline moving crypto price at scale. The causal link is asserted, not proven: the same day carried other macro pressure, and two community figures admitted their sales could be wasted money. `[TENTATIVE]`
+
+### The nearer threat and the bank deadline (2026-12-11 to 12-12)
+
+Two Wu Blockchain issues add the non-quantum threat and the institutional deadline.
+
+**The ECC report.** One issue says Anthropic's AI model found an ECC vulnerability in October 2026 and OpenAI reproduced it in November. It says the flaw may be exploitable without a quantum computer and may affect only weaker ECC variants. Severity is undetermined. The claims are anonymous-source and unconfirmed on 2026-12-12. `[NEEDS VERIFICATION 2026-12-12]` If true, it supports the earlier Ethereum Foundation line in this page: the nearer risk is automated vulnerability discovery, not a quantum machine. [Source: sources/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md]
+
+**The bank deadline.** The ECB is preparing a letter to major euro-area banks to speed post-quantum migration. BCG puts an accelerated migration at about $25bn, against $12bn for an orderly one. An EBA survey of 85 banks found only 8% with an actionable roadmap. The sector target is 2035. [Source: sources/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md]
+
+**Ethereum design detail.** Core developers agreed to strip noncritical EIPs from the H\* upgrade to clear the way for PQAI consensus. The proposed PQ-Orbit splits validator duties: high-balance validators attest every block; smaller stakers attest when selected. The per-block signature cap is about 500 kB. Specification and devnet work have started. [Source: sources/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md]
+
+**Sui and Zcash add detail.** Sui now supports optional ML-DSA-65 signatures on mainnet, with a 2027 schedule for wallet defaults, zkLogin and ML-DSA-44 consensus. Zcash holders voted more than 99.8% for three measures: SPHINCS+ signatures, a conditional halt if the Ironwood pool is exploitable, and a stop to Sapling deposits. [Source: sources/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md]
 
 ### Routing update
 

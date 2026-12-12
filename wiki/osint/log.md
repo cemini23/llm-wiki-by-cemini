@@ -12260,3 +12260,43 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - Source inconsistency recorded: one item calls the hashrate all-time high 1,038 EH/s while other items report 1,082, 1,100 and 1 ZH/s. `[NEEDS VERIFICATION 2026-12-10]`.
 - Files created: `sources/substack-rss-wublock-2026-12-10-global-crypto-mining-news-in-november-bitcoin-ha.md`, `concepts/osint-newsletter-wave-2026-12-10.md`. Updated `concepts/bitcoin-mining-economics-2026.md` with a November section.
 - Routing: wiki-only. **No GuruWatcher alert.** Breakeven prices are slow series. The one watch worth naming is a reading task, not a trigger: track hashprice against the 25 J/TH electricity line.
+
+## [2026-12-12] ingest | RealHDR — AIGC-synthesized realistic degradations (arXiv 2612.17201)
+
+- Historical-document restoration paper. Method belongs to image generation; this wiki records only the authenticity-relevant facts.
+- AIGC-RDS uses Nano Banana Pro to add 14 degradation types, 4-6 per crop. It forces output resolution to match input. FID falls from 198.28 (rule-based) to 103.64, a 47.7% reduction; KID from 11.12 to 2.46.
+- Dataset: 2,655 verified clean crops, 13,275 candidates, 1,229 rejected, 12,046 valid pairs; 11,046 train and 1,000 test. Benchmark: 340 real damaged crops (219 in-domain, 121 out-of-domain).
+- Restoration result: RealHDR FID 28.02, KID 0.80, char accuracy 0.8761, against DiffHDR 34.77/1.11/0.6408. 15.2% FID cut and 23.53 pp accuracy gain claimed over the best competitor.
+- **Why it matters outside image generation:** the paper records that an AIGC edit can look real and still move, scale or rewrite text. It detects that with OCR plus RANSAC, and color drift with LAB ΔE. Realism is not content preservation.
+- Files created: `sources/arxiv-realhdr-aigc-degradation-synthesis-2612-17201.md`, `concepts/aigc-degradation-synthesis-and-authenticity.md`.
+- Routing: wiki-only. Method detail cross-linked to `@image-gen-wiki`; no image-gen page created. No alert.
+
+## [2026-12-12] ingest | Klement on Investing — Success in the UEFA Champions League
+
+- One study summary. Csurilla and Csato (Hungarian University of Sports Science) compare Elo rankings with Transfermarkt squad values for UEFA Champions League and Europa League results. The post reports both perform about equally well on scores and goal differences.
+- Reading: squad market value is a cheap prior. No odds, lines, prices or wager content.
+- **Placement decision:** this is football analytics, not a betting-market piece, so it stays in osint-wiki and does not move to `@gambling-wiki`.
+- Study not verifiable from the post: no citation, no sample, no effect size. `[NEEDS VERIFICATION 2026-12-12]`.
+- Files created: `sources/substack-rss-klement-2026-12-11-success-in-the-uefa-champions-league.md`. Updated `concepts/sports-prediction-consensus-agent.md` with a cheap-prior subsection and backlink.
+- Routing: wiki-only. No alert.
+
+## [2026-12-12] ingest | WuBlockchain Weekly 2026-12-11
+
+- Lead item: Anthropic's AI model reportedly found an ECC vulnerability in October 2026; OpenAI reproduced it in November. Exploitable without a quantum computer; affects only weaker ECC variants; severity undetermined; NSA lacks binding-authority. Anonymous sources. `[NEEDS VERIFICATION 2026-12-12]`.
+- Post-quantum: ECB prepares a letter to euro-area banks; BCG accelerated cost about $25bn vs $12bn orderly; EBA survey of 85 banks has only 8% with an actionable roadmap; target 2035.
+- US rules: FDIC approved the final GENIUS stablecoin rule on 12-10 (insurance covers the issuer, not holders; 120-day decisions; framework due 2027-01-18). DOL finalized the $11tn 401(k) rule (six factors, 47,000 comments). SEC proposed custody rules 15c3-3/15c3-6, with reported 2% and 20% haircuts `[TENTATIVE]`.
+- Markets: UK FCA/BoE 18-measure tokenization roadmap (mid-2028, £33bn/yr by 2035); Nasdaq Latitude ATS with BNY and Kraken in Q2 2027; Qivalis EURqi with 37 banks; Japan 41-bank deposit pilot live January 2027.
+- Stablecoin supply fell: USDT -$4.6bn, USD1 -$1.3bn (about -39%), USDS -$1.2bn, USDC -$1.1bn over 30 days.
+- Files created: `sources/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md`, `concepts/crypto-regulatory-implementation-2026-12.md`. Updated `concepts/post-quantum-crypto-migration-2026.md` and `concepts/defi-access-regulation-2026-11.md`.
+- Routing: wiki-only. No alert. The ECC claim is the one item to confirm before it leaves the wiki.
+
+## [2026-12-12] ingest | WuBlockchain project updates 2026-12-12
+
+- Ethereum core developers agreed to remove noncritical EIPs from the H\* upgrade for PQAI. PQ-Orbit splits validator attestation; per-block signature cap about 500 kB. Spec and devnet started.
+- Solana third rent cut at Epoch 1110: 5,080 to 2,575 lamports, about 63% below genesis; final level 696 lamports.
+- Sui adds optional ML-DSA-65 on mainnet, with a 2027 rollout. Zcash holders voted 99.86% to 99.99% for three PQ and privacy-pool measures. Optimism cut about half its staff; a BN254 weakness delays ZK proofs until BLS12-381 migration.
+- **Hyperliquid record week:** protocol revenue $32.8m (Nov 30 to Dec 6, +84% w/w), fees $42.9m, 30-day protocol revenue $95.73m, tokenholder revenue rank 1st, perp volume $343.4bn.
+- **Ondo governance:** founder Nathan Allman died 2026-05-24 with no will; estate at least $900m; about $400m tax due 2027-02-24; estate holds the board majority; Hawaii and Delaware disputes; next Hawaii hearing 2027-02-04. Family names omitted.
+- Other: ApeChain refilled with 138m APE after a 1-to-268m mint exploit; Tectonic winds down after the 2026-08-30 TONIC attack ($111.2m recovered, $9.19m unrecoverable); TON core developers exit.
+- Files created: `sources/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md`. Updated `concepts/post-quantum-crypto-migration-2026.md`, `entities/platforms/hyperliquid.md`, `entities/tickers/ondo.md`.
+- Routing: wiki-only. No alert. Hyperliquid revenue and Ondo control are record items, not triggers.

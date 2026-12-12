@@ -45,6 +45,8 @@ related:
   - concepts/self-harness-model-specific-improvement-loop.md
   - sources/arxiv-self-harness-improve-themselves-2606.09498.md
   - concepts/agent-verification-patterns.md
+  - concepts/state-located-harness-edit-testing.md
+  - sources/newsletter-rss-latent-space-2026-12-12-ainews-gpt-63-astra-openais-11th-birthday-gift-i.md
   - concepts/channel-fracture-cross-agent-memory-delivery.md
   - sources/arxiv-channel-fracture-cross-agent-memory-2606.04896.md
   - concepts/perspectivegap-orchestration-prompting.md
@@ -127,7 +129,7 @@ related:
   - sources/newsletter-rss-latent-space-2026-12-01-how-google-deepmind-post-trains-gemini-4-melvin.md
 maturity: draft
 created: 2026-05-27
-updated: 2026-12-03
+updated: 2026-12-12
 cross-wiki-source: "@osint-wiki/sources/trading-posts-compilation-25-2026-05-27.md"
 ---
 

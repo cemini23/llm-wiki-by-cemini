@@ -4299,3 +4299,89 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - Engineering: Rust preference, TLA+/Stateright/Antithesis, six-week onboarding, 6–9 month system lifespans. October breach led to continuous self-testing with abliterated models.
 - `entities/tools/railway.md` — **new**. `concepts/model-is-not-a-security-boundary.md` and the 2026-11-12 Railway hack source — **updated**.
 - Routing: wiki-only; no brief. No deployment change. Recorded as operator-lane evidence that an agent-readable knowledge base is now a distribution channel.
+
+## [2026-12-12] ingest | ASSAY: testing harness edits where the agent fails (2612.17171)
+
+- `sources/arxiv-assay-testing-harness-edits-2612.17171.md` — **new**.
+- The paper measures two errors in score-based harness evolution. An outcome does not mark the step that failed; a rerun can pass without reaching the state an edit targets. Rerunning the unchanged harness flips 24–29% of failing tasks to passes and 18–21% of passing tasks to failures.
+- Method: prefix tree over repeated runs finds the divergence state; paired runs with and without the edit from that state; sequential Bayesian admission on unseen states (posterior ≥0.9, positive mean, n≥4).
+- An edit is a trigger plus an action (add a note, block a call, rewrite an observation). This is the mechanical form of restating a rule at the point of use.
+- Results: best in all eight benchmark–model cells, +3.1 to +10.4 points, +5.6 on average. Token cut per on/off pair is 35–52%. WebShop 27B rises from 15.5 to 60.0.
+- Name collision: a different Assay paper is already at `concepts/assay-content-addressed-evidence-graphs.md` (2609.36170).
+- `concepts/state-located-harness-edit-testing.md` — **new**. `concepts/harness-token-cost-attribution.md`, `concepts/anytime-valid-agent-eval-stopping.md`, `concepts/standing-policy-instruction-following-benchmark.md`, `concepts/agent-optimizer-compounding-and-regression-control.md`, `concepts/agent-completion-verification-gates.md`, `concepts/model-vs-harness-performance-variance.md` — **updated**.
+- Routing: wiki-only; no brief. Queue candidate for the workstation harness: the locate/test/admit procedure as a harness-extract, not an install.
+
+## [2026-12-12] ingest | Latent Space — decision models for security
+
+- `sources/newsletter-rss-latent-space-2026-12-10-decision-models-for-security-gemini-leads-jev-is.md` — **new**.
+- "Jev" here is a decision model (TypeSafe tool-call gate), not an options term. The Jev family is already at `entities/tools/jev-recipes.md`. No finance routing.
+- 1,135 labelled calls. Gemini Decision 1 misses 13.8% of hard-tier attacks, Jev 1.14 misses 43.1%, Clef 20.7%. Jev returns the same answer on repeat calls only 33.6% of the time. Gemini over-blocks 6.1% of legitimate calls when attack text is hidden.
+- Cost and latency: Jev $23 per million decisions at 199 ms; Gemini $37 at 290 ms; Clef $91 at 288 ms.
+- Prompt presentation moves scores 10–11 points, more than the model gap.
+- `concepts/vendor-decision-model-tool-gates.md` — **new**. `concepts/step-level-tool-guardrails.md`, `entities/tools/jev-recipes.md` — **updated**.
+- Routing: wiki-only; no brief. Queue candidate: a gate bake-off on our own tool surface, with the four portability checks recorded on the concept page.
+
+## [2026-12-12] ingest | Latent Space AINews — TRACE Act tracks open-weight downloads
+
+- `sources/newsletter-rss-latent-space-2026-12-12-ainews-trace-act-tracks-open-weights-downloads.md` — **new**.
+- TRACE Act: uploader shows government ID; downloader gives name, country, affiliation, verified email and phone; a CLI pull counts. Coverage needs a foreign entity of concern **and** a Commerce parameter threshold. Penalties $50,000 for platforms, $10,000 for users. Not law.
+- Harness primitives: Claude accepts `status: "running"` and a later result on the same tool call; `async_tools` in public beta on Managed Agents; auto mode returns `evaluated_permission`; approvals use policy files with observe mode and per-path rules.
+- Harness cost: XON 51% cut on a 12-turn session; MiniMax Code 57.1% fewer tokens; nanolize 36.5% fewer agent tokens. A study tracking every generation finds harness self-improvement gains do not yet compound.
+- Adoption: 76% of surveyed teams use an off-the-shelf harness; security is now the top production blocker. MAI Code 2.1 uses 208 turns against Astra's 51 at $0.52 per task.
+- Tooling risk: critical `orjson` bugs; migrate to the standard library `json` or `pydantic_core`.
+- `concepts/agent-harness-patterns-2026-11.md`, `concepts/state-located-harness-edit-testing.md`, `concepts/model-vs-harness-performance-variance.md` — **updated**.
+- Routing: wiki-only; no brief. Queue candidate: the async tool-call lifecycle and `evaluated_permission` shaped as a harness extract.
+
+## [2026-12-12] ingest | Latent Space AINews — GPT-6.3 Astra
+
+- `sources/newsletter-rss-latent-space-2026-12-12-ainews-gpt-63-astra-openais-11th-birthday-gift-i.md` — **new**.
+- Launch 2026-12-11. $8/$40 per million tokens, cache write $10 for 30 minutes or $20 for 12 hours; above 272K input the whole request bills at $16/$60.
+- Persistent mode replaces effort levels and runs one task for up to 24 hours. KernelGen 60.8% to 76.5%. It roughly doubles token use and makes the model worse at stopping.
+- Terminal-Bench 4.1: 67.3% at $4.40 per task, against 65.8% for Fable 5.2 at $49.98 per task.
+- Reviewer guidance: give it verifiable work and checks that can actually fail. One check that fit two answers caused a wrong doubling.
+- `concepts/model-vs-harness-performance-variance.md`, `concepts/agent-completion-verification-gates.md`, `concepts/agent-harness-patterns-2026-11.md`, `concepts/operator-model-selection.md` — **updated**.
+- Routing: wiki-only; no brief. Operator-lane reading. The transferable rule is that cost per completed task, not tokens or turns, is the comparison unit.
+
+## [2026-12-12] ingest | FM-Pochi-32B
+
+- `sources/arxiv-2612.17241-fm-pochi-32b-fully-open-imo.md` — **new**.
+- Fully open 32B built on Olmo-3.1-32B-Think. Weights, data, code, checkpoints, reasoning traces, grading records, and a containerised inference harness.
+- IMO 2026: 21/42, bronze. IMO 2025: 28/42, silver. Both expert-graded. Weights released before the IMO 2026 exam.
+- Not a harness technique and not a local-inference change: no quantised build is given and no agent benchmark is reported. It is a research artefact.
+- The relevant claim: it is the only system in its comparison table that separates model from harness, and it scores 17/20 assessment points against 12 for the next best.
+- `concepts/model-vs-harness-performance-variance.md`, `concepts/operator-model-selection.md` — **updated**.
+- Routing: wiki-only; no brief. Recorded as evidence for the separation rule, not as a model recommendation.
+
+## [2026-12-12] ingest | DriveVerse
+
+- `sources/arxiv-2612.17071-driveverse-agentic-driving-world-model.md` — **new**.
+- Agentic driving world model: VLM subagents, a traffic execution layer, and a multi-view video generator in one shared harness.
+- 90 Waymo-grounded scenarios, 720 closed-loop rollouts, eight policies at 20–50% success.
+- **Judged to have no agent-tooling bearing.** "Harness" here means the simulator coordination layer. No prompt, tool, or control-layer lesson transfers.
+- `concepts/agentic-robotics-harness.md` — **updated** with the backlink only.
+- Routing: wiki-only; no brief. Recorded for completeness because it arrived in the CCC inbox.
+
+## [2026-12-12] ingest | Latent Space — inside Lovable
+
+- `sources/newsletter-rss-latent-space-2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-m.md` — **new**.
+- $13B is the valuation, not a parameter count. No model is released.
+- The selection problem: with 100 agents on one task, compilation filters failures until every candidate passes. Then the verifier has no signal.
+- Other episode points: the first multi-agent system made the product worse; preview memory work led to a one-week Vite rewrite in Rust; one credit per message lost money.
+- `concepts/agent-harness-patterns-2026-11.md`, `concepts/model-vs-harness-performance-variance.md` — **updated**.
+- Routing: wiki-only; no brief. Low signal. Only the selection problem was filed, and it duplicates the ASSAY credit problem.
+
+## [2026-12-12] ingest | Pragmatic Engineer — The Pulse
+
+- `sources/newsletter-rss-pragmatic-engineer-2026-12-10-the-pulse-anthropic-microsoft-teaming-up-to-stop.md` — **new**.
+- RSS teaser only, no detail on any item. TRACE, a software-factory follow-up, a P-256 cryptanalysis rumour, and Minecraft's creator on AI.
+- The P-256 claim is unverified and carries a `[NEEDS VERIFICATION 2026-12-12]` tag.
+- `sources/newsletter-rss-latent-space-2026-12-12-ainews-trace-act-tracks-open-weights-downloads.md` — **updated** with the backlink.
+- Routing: wiki-only; no brief. Very low signal. The TRACE claim is covered better by the AINews issue.
+
+## [2026-12-12] move | three agent-research papers routed in from the game-dev inbox
+
+- `arxiv-2612.15434-six-pitfalls-agent-cost-measurement-2026-12-12.md` — measurement methodology for coding-agent cost. Six pitfalls, with the useful one being that a cost figure without a completed-task denominator is not comparable across agents.
+- `arxiv-2612.15488-autoresearch-multiagent-scaling-2026-12-12.md` — multiagent autoresearch scaling. No game content.
+- `arxiv-2612.17231-typed-plans-lightweight-judges-2026-12-12.md` — typed plans and lightweight judges for tool-calling agents. No game content.
+- All three arrived in the `game-dev` inbox on an arXiv category match. They were filed there for inventory and are now in their correct domain. The game-dev index rows are removed and its log entries reworded to point here.
+- Routing: wiki-only; no distribution.

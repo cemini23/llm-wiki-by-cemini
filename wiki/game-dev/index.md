@@ -64,6 +64,7 @@ Catalog of all wiki pages. Updated on each ingest.
 | [context-compaction-game-harness](concepts/context-compaction-game-harness.md) | draft | Six-slot compaction, parallel slots, keep raw record (2611.06876) |
 | [npc-prompt-robustness](concepts/npc-prompt-robustness.md) | draft | Selective robustness: format sweep + world sweep NPC test (2611.06914) |
 | [runtime-nl-criteria-verification](concepts/runtime-nl-criteria-verification.md) | draft | One prefix, N rule branches, ternary verdicts; localize the broken rule, do not gate on it (2611.23074) |
+| [agentic-real2sim-blender-harness](concepts/agentic-real2sim-blender-harness.md) | draft | Tools measure and fit, the agent judges — agent-written Blender scene loop (2612.15487) |
 
 ## Entities — Engines
 
@@ -346,6 +347,8 @@ Catalog of all wiki pages. Updated on each ingest.
 | [arxiv-nethack-plus-configurable-environment-2612.06161](sources/arxiv-nethack-plus-configurable-environment-2612.06161.md) | read |
 | [arxiv-waiting-for-godel-self-improving-agents-2612.06167](sources/arxiv-waiting-for-godel-self-improving-agents-2612.06167.md) | read |
 | [arxiv-fireant-on-device-agentic-phone-control-2612.06285](sources/arxiv-fireant-on-device-agentic-phone-control-2612.06285.md) | read |
+| [arxiv-2612.15487-aha-3d-real2sim-blender-harness-2026-12-12](sources/arxiv-2612.15487-aha-3d-real2sim-blender-harness-2026-12-12.md) | read |
+| [arxiv-2612.17179-checkmatertl-coverage-to-checking-2026-12-12](sources/arxiv-2612.17179-checkmatertl-coverage-to-checking-2026-12-12.md) | read |
 
 ## K291 ingest (2026-10-14)
 

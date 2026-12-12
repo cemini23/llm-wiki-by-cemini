@@ -8,6 +8,15 @@ Format: each row is `[title](path) — one-line summary — tags`. A ⚠ marker 
 
 ## Sources
 
+### Ingest 2026-12-12 (distillation, denoiser, layout baseline)
+
+- [π²-Flow progressive distillation (arXiv:2612.15428)](sources/arxiv-pi2-flow-progressive-distillation-2612.15428.md) — flow-map, not optical flow; jump-length curriculum then fixed-trajectory Stage 2; 1 NFE splits (GenEval best, OneIG worst) — `paper, distillation, few-step, flow-matching, t2i, t2v`
+- [Quantum reservoir denoiser (arXiv:2612.15362)](sources/arxiv-quantum-reservoir-diffusion-denoiser-2612.15362.md) — frozen quantum reservoir plus ridge readout; digital full-Pauli gains 2 FID on Fashion-MNIST, D-Wave loses to ridge; curiosity, not practice — `paper, diffusion, denoiser, quantum, negative-result`
+- [FloorOpt whole-floor optimization (arXiv:2612.15330)](sources/arxiv-flooropt-whole-floor-optimization-2612.15330.md) — MILP/DP layout holds exact counts 31/31; FLUX-associated baseline 3/31; constraint boundary case — `paper, optimization, floorplan, baseline, non-generative`
+- [Progressive flow-map distillation](concepts/flow-map-progressive-distillation.md) — teacher reliability sets the jump limit; diagnose distillation by where the student queries land — `concept, distillation, flow-map, few-step`
+- [Quantum reservoir as a diffusion denoiser](concepts/quantum-reservoir-diffusion-denoiser.md) — four questions to ask before believing a quantum-ML gain — `concept, quantum, reservoir-computing, diffusion`
+- [Whole-floor layout optimization vs diffusion](concepts/whole-floor-layout-optimization.md) — where a generative image model loses to a small constrained optimizer, and where it wins — `concept, layout, optimization, diffusion-baseline`
+
 ### Ingest 2026-12-03 — v10.14 eval wave (1 model)
 
 - [Caveling-2-Mini (caveman-so)](sources/eval-v1014-url-13-caveling-2-mini.md) — 26.4B Image-Text-to-Text MoE, Apache-2.0, 19.5 GB VRAM plus Q4_K_M GGUF. Vendor reports 54.0% fewer vision output tokens and 1.71× TTFA at xhigh. Watch: untrained vision encoder, no independent trading-card OCR benchmark against Qwen2.5-VL. — `model, vlm, ocr, moe, collectibles, watch`

@@ -53,9 +53,11 @@ related:
   - concepts/intent-contract-planner-tool-separation.md
   - sources/arxiv-avalon-m1-collective-rewards-2611.32539.md
   - concepts/collective-reward-reporting-erosion.md
+  - concepts/authorization-recognition-enforcement-gap.md
+  - sources/arxiv-authorization-is-not-enforcement-pgvr-2612.15113.md
 maturity: draft
 created: 2026-06-07
-updated: 2026-12-06
+updated: 2026-12-12
 ---
 
 ## Relations

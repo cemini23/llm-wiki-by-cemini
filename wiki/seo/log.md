@@ -2512,3 +2512,14 @@ Cross-wiki stub routed from `@osint-wiki/sources/newsletter-rss-sparktoro-2026-0
 - No concept page and no entity page created. `related: []`.
 - **Index** — 2026-12-10 section row.
 - Routing: wiki-only; no distribution. Not citable for AI Overviews factuality.
+
+## [2026-12-12] ingest | Sterling Sky — What you need to know about ChatGPT Business Profiles
+
+- `sources/newsletter-rss-sterling-sky-2026-12-09-what-you-need-to-know-about-chatgpt-business-pro.md` — **new**. RSS capture is truncated after the first paragraph, so the page is short.
+- What the visible text states: OpenAI launched **Businesses in ChatGPT** in beta on **2026-11-10**; the author calls it an early Google Business Profile analog; a business controls its details; basic analytics show how people find it, starting with website clicks.
+- **Judgement:** thin and vendor-style. No ranking mechanics, no prompt guidance, no measurement method, no case data. The only actionable point is procedural: claim the profile and keep the facts identical to GBP.
+- No evidence that the profile affects ChatGPT answers or citations. `[TENTATIVE]` and `[NEEDS VERIFICATION 2026-12-12]`. A full-page fetch is still open.
+- Updated `concepts/canonical-business-facts-geo.md` — ChatGPT profile as a second owned fact surface. Updated `concepts/google-business-profile.md` — adjacent surface note. Backlinks added both ways.
+- **Index** — 2026-12-12 section row.
+- Not archived. No file moved.
+- Routing: wiki-only. Small reference item. No brief.

@@ -14,10 +14,12 @@ related:
   - sources/arxiv-2606-20023-over-privileged-tool-selection-toolprivbench.md
   - concepts/ai-for-cybersecurity.md
   - concepts/task-conditioned-excess-authority.md
+  - concepts/authorization-recognition-enforcement-gap.md
+  - sources/arxiv-authorization-is-not-enforcement-pgvr-2612.15113.md
 
 maturity: draft
 created: 2026-06-24
-updated: 2026-10-09
+updated: 2026-12-12
 wire_status: wont_wire
 wire_target: "REFERENCE — PORTICO artifact pending"
 ---

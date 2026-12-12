@@ -71,9 +71,10 @@ related:
   - sources/substack-event-horizon-ep44-nevada-gcb-dreitzer-2026-12-07.md
   - sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md
   - concepts/pm-federal-state-jurisdiction-2026-12.md
+  - sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md
 maturity: draft
 created: 2026-05-31
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ## Relations

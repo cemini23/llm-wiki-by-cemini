@@ -14,7 +14,8 @@ related:
   - entities/tools/offsec-harness-index.md
   - "@osint-wiki/sources/2026-11-22-deep-research-link-eval-abliterated-harness.md"
   - concepts/open-weight-abliterated-models-2026-11.md
-updated: 2026-12-06
+  - sources/newsletter-rss-tldrsec-2026-12-10-tldr-sec-357---mitigeddon-patching-playbook-samp.md
+updated: 2026-12-12
 ---
 
 ## Raw Concept
@@ -78,6 +79,12 @@ The 2026-11-22 Deep Research batch re-graded ARTEX as **Context**, with no shipp
 gap and no project routing. That matches this page: the value is defensive knowledge and
 detection hypotheses, not an integration. See
 @osint-wiki/sources/2026-11-22-deep-research-link-eval-abliterated-harness.md.
+
+### Synthetic-enterprise run, December 2026 `[TENTATIVE]`
+
+A three-part public lab series reports ARTEX against a synthetic 20-person Azure fintech with a hybrid k3s cluster. The reported path is one prompt and no credentials to Domain Admin in under two hours, and Entra ID Global Admin in just over four. The run used 7,217 commands and wrote 722 scripts and payloads. All defences were in alert-only mode, and the first alert came about three minutes after the database was reached. The author released a 401 GB unlabelled dataset of logs, PCAPs, memory dumps, and disk images for defenders to hunt. `[Source: tldr sec #357]` `[NEEDS VERIFICATION 2026-12-12]`
+
+The reusable finding is the time-to-domain-admin under detection-only monitoring. Treat the lab numbers as a demonstration, not a benchmark. The detection question is why alert-only mode let the run continue after the first alert.
 
 ### Open questions
 

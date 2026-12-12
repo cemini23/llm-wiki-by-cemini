@@ -556,7 +556,7 @@ redact_patterns = [
 
 Eval "Multi-Wiki Batch Resource Evaluation", 20 items. Two Track B admissions, two watches. Four `UNVERIFIED_RETRIEVAL` items were resolved by local pre-fetch.
 
-### 7. macOS Spotlight exclusion — HARNESS_EXTRACT (1/2)
+### 7. macOS Spotlight exclusion — HARNESS_EXTRACT (1/2) — **COMPLETE 2026-12-12**
 
 **Source:** Image 1, X post by Mikael Henriksson (@mhenrixon), 2026-12-08.
 **Zero-footprint. Nothing installs.**
@@ -585,7 +585,7 @@ Scope confirmed: the exclusion applies to `Projects` only; the volume index stay
 
 **Loaded check — 2026-12-12 (free local churn, no API run).** Created and modified 300 files in a scratch directory under `Projects`, sampled `mds_stores` once per second for five seconds, then deleted the scratch directory. `mds_stores` stayed at **0.0% CPU on all five samples**. `~/.claude/worktrees` does not exist, so there is no external worktree parent to suffix with `.noindex`. The repo-local `.claude/worktrees/` path sits under `Projects` and is covered by the exclusion. Do not rename it; git worktrees depend on that path.
 
-### 8. `magnitude` — HARNESS_PILOT (2/2) — **OPEN**
+### 8. `magnitude` — HARNESS_PILOT (2/2) — **OPEN, Gate 1 PASS**
 
 **Repo:** `magnitudedev/magnitude` · Apache-2.0 · URL 1 · 15,761 stars · pushed 2026-12-10.
 
@@ -616,6 +616,8 @@ Flagged runtime crates:
 | `self_cell` | 1.3.0 | Apache-2.0 OR GPL-2.0-only | `seismic` | runtime, Apache option applies |
 
 **Verdict: PASS** on the named fail conditions. No GPL-only, AGPL, LGPL, SSPL, proprietary or missing-SPDX crate is in the runtime tree. The three MPL-2.0 crates are weak file-level copyleft and are not in the workspace's named ban list (GPL, AGPL, ODbL, CC BY-SA). Keep them unmodified; do not vendor their source into a product. Build/dev-only tree: 9 packages, 0 flagged.
+
+**Status — 2026-12-12:** Gate 1 PASS, recorded above, including the three MPL-2.0 crates and the `self_cell` Apache-2.0 OR GPL-2.0-only dual licence (Apache option applies). **Gate 2 is blocked on disk:** `/System/Volumes/Data` has **5.6 GiB free at 98% used** on a 228 GiB volume. The smallest catalog Q4 coding model, Qwen3.5 4B, is a 2.99 GB GGUF (2.83 GB Q4_K_M); the 0.68 GB projector and a drafter add more. Nemotron E4B Q4 is 6.18 GB, which does not fit. Free disk before any download. Model choice is pending operator approval.
 
 **Scope.** CLI only (`@magnitudedev/cli`). Skip the desktop GUI. No MCP server, no hook, no skill.
 

@@ -27,9 +27,11 @@ related:
   - concepts/aws-abac-authorization-traps.md
   - sources/arxiv-sudobench-contextual-authorization-benchmark-2611.35886.md
   - concepts/contextual-authorization-agent-benchmark.md
+  - concepts/authorization-recognition-enforcement-gap.md
+  - sources/arxiv-authorization-is-not-enforcement-pgvr-2612.15113.md
 maturity: draft
 created: 2026-06-24
-updated: 2026-12-03
+updated: 2026-12-12
 wire_status: wont_wire
 wire_target: "REFERENCE — IGAC artifact pending"
 ---

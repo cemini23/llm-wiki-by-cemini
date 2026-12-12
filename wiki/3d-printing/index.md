@@ -8,6 +8,14 @@ Format: each row is `[title](path) — one-line summary — tags`. A ⚠ marker 
 
 ## Sources
 
+### Ingest 2026-12-12 (FDM strength, resin lattice, animatronic mouth)
+
+- [IntentNet — strength optimization of FDM parts (arXiv:2612.14877)](sources/arxiv-intent-driven-fdm-strength-optimization-2612.14877.md) — 256 prints → 128 means; DR R² 0.9952, MAPE 1.69%; test rows share train configurations; Creality K1, PLA/PETG/ABS — `paper, FDM, strength, machine-learning, inverse-design`
+- [t-VPP tilted-vat lattice printing (arXiv:2612.17221)](sources/arxiv-tilted-vat-photopolymerization-lattice-2612.17221.md) — resin, not FDM; 40 µm pores and 20 µm gaps against a 196 µm penetration-depth prediction; no FDM transfer — `paper, resin, vat-photopolymerization, lattice, non-FDM`
+- [Rigid-panel animatronic mouth (arXiv:2612.13795)](sources/arxiv-rigid-panel-animatronic-mouth-2612.13795.md) — hard-surface viseme mechanism from sliding panels on a rubber band; no printer, material or settings — `paper, animatronics, fabrication, design`
+- [FDM part strength prediction](concepts/fdm-part-strength-prediction.md) — normalise, rank, keep a margin; the estimate is geometry-specific — `concept, FDM, strength, surrogate`
+- [Vat photopolymerization overcuring](concepts/vat-photopolymerization-overcuring.md) — dose accumulation and the 2.3 h_a gap limit; transport, not resolution, sets the floor — `concept, resin, overcuring, non-FDM`
+
 ### K293 ingest (2026-10-20)
 
 - [k293-3d-printing-wave](concepts/k293-3d-printing-wave.md) — functional CAD hub — `k293, cad`

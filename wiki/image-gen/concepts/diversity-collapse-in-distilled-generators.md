@@ -6,7 +6,9 @@ related:
   - sources/arxiv-rediverse-diversity-collapse-2611.18550.md
   - concepts/posterior-matching-distillation.md
   - sources/arxiv-2611-26629-posterior-matching-distillation.md
-updated: 2026-11-22
+  - concepts/flow-map-progressive-distillation.md
+  - sources/arxiv-pi2-flow-progressive-distillation-2612.15428.md
+updated: 2026-12-12
 ---
 
 ## Raw Concept

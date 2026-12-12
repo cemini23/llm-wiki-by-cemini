@@ -3037,3 +3037,50 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-22-deep-research-link-e
 - **Judgement:** genuine extension of the construct-validity contract, adding an outcome-linked slice the earlier checks lacked. No attacker is tested and no defence is measured. [TENTATIVE — two domains, authors' own outcome data]
 - Updated `concepts/guardrail-construct-validity-agent-eval.md` — check 8 with the two-domain table.
 - Routing: Cybersec primary. wiki-only; no distribution.
+
+## [2026-12-12] ingest | Authorization Is Not Enforcement — provenance-guided value control (2612.15113)
+
+- `sources/arxiv-authorization-is-not-enforcement-pgvr-2612.15113.md` — **new**. Wang, Niu, Gao (Xidian University). `read`.
+- **Finding.** All three tested models score 100.00% on an independent authorization judgement, then leak anyway. An explicit DENY directive cuts leakage from 9.23% to 2.38% on Qwen3-8B and does not reach zero.
+- **Cause.** Protected history from an earlier authorized turn stays in the KV cache. A paired counterfactual that varies only that value flips the answer in 77.08% of 48 pairs.
+- **Method.** PGVR gates cached Value contributions of denied spans, training-free. Value gating reaches 0.00% leakage; Key patching reaches 5.88%.
+- **Result.** 50-turn leakage falls from 75.45/99.37/39.13% to 0.00% on Qwen3-8B, Mistral-7B and Qwen3-32B. Authorized-task success stays at vanilla.
+- New concept `concepts/authorization-recognition-enforcement-gap.md`. Backlinks added on `concepts/contextual-authorization-agent-benchmark.md` (with the mirror paragraph), `concepts/intent-governed-tool-authorization.md`, `concepts/lingering-authority-revocable-capabilities.md`, `concepts/agent-execution-provenance.md`, `concepts/agent-runtime-guardrails.md`, `concepts/refusal-persistence-and-its-cost.md`, `concepts/recognition-refusal-gap.md`.
+- Routing: Cybersec primary. No project routing; no operational payload. wiki-only.
+
+## [2026-12-12] ingest | SafeGuide — from refusal to positive guidance (2612.15066)
+
+- `sources/arxiv-safeguide-refusal-positive-guidance-2612.15066.md` — **new**. Sun Yat-sen, Tencent AI Lab, Zhejiang University. FSE 2026. `skimmed`.
+- **Content.** 150,558 Chinese-English SFT samples, 10 domains and 56 categories, two-stage rejection sampling against a 3H rubric. Expanded to 290k in a scale test.
+- **Numbers.** 3H Rate gains are small: 71.32 to 71.93 zh and 53.43 to 53.52 en on Llama-3.1-8B; Qwen3-8B zh falls 3.10 points while en rises 1.65.
+- **Judgement.** It changes response style, not the safety decision. A response-level judge cannot see tool execution. Single source, self-evaluated.
+- Updated `concepts/refusal-persistence-and-its-cost.md` with the training-data subsection. Backlinks on `concepts/recognition-refusal-gap.md`, `concepts/external-filter-safety-utility-tradeoff.md`.
+- Routing: Cybersec primary. image-gen not relevant. wiki-only; no distribution.
+
+## [2026-12-12] ingest | A four-layer neurosymbolic hyperontology for local RAG (2612.16054)
+
+- `sources/arxiv-four-layer-neurosymbolic-hyperontology-2612.16054.md` — **new**. CIC-IPN and SECIHTI. `skimmed`.
+- **Content.** Symbolic pre-processing layers over a frozen model: syntactic n-grams, 65 Meaning-Text lexical functions, attributed n-ary hyperedges, CRT congruence indexing.
+- **Numbers.** PubMedQA: about 94% faithfulness, 96% clinical correctness, 100% decision accuracy against BM25 at 82/82/83. Multi-hop correctness 91.7%.
+- **Judgement.** Knowledge-representation work. No threat model, no attacker, no control. Engineering prior art for retrieval quality and auditability, not a security mechanism.
+- Backlinks on `concepts/rag-safety-bench-evaluation.md`, `concepts/committee-certified-rag-provenance.md`.
+- Routing: Cybersec primary for the retrieval-layer note. No project routing. wiki-only.
+
+## [2026-12-12] ingest | tl;dr sec #357 — Mitigeddon, patching playbook, ARTEX lab
+
+- `sources/newsletter-rss-tldrsec-2026-12-10-tldr-sec-357---mitigeddon-patching-playbook-samp.md` — **new**. Clint Gibler. `read`.
+- **Mitigeddon.** Datadog joins osv.dev, CISA KEV, VulnCheck KEV and telemetry. Claims 0.6–0.8% of 105k 2026 CVEs exploited, 17% on release day, median 33 days. All tagged `[NEEDS VERIFICATION 2026-12-12]`.
+- **Patching playbook.** Trail of Bits, 500+ merged fixes. Four Codex-plugin steps: threat model, reproduce and prove, regression hunt, review walkthrough. 21 of 130+ patches broke something.
+- **ARTEX.** Synthetic Azure fintech; Domain Admin in under two hours from one prompt; 7,217 commands; alert-only defences.
+- Updated `concepts/vulnerability-advisory-triage.md` with the priority subsection. Updated `entities/tools/artex.md` with the synthetic-enterprise run. Backlink on `concepts/agentic-offensive-security-kill-chain.md`.
+- Routing: Cybersec primary. Defensive documentation only; no attack tooling recorded. wiki-only.
+
+## [2026-12-12] ingest | Packt SecPro — On NemesIIS (CVE-2026-142748)
+
+- `sources/substack-rss-secpro-2026-12-11-on-nemesiis.md` — **new**. Packt SecPro. `read`.
+- **What it is.** A vulnerability, not a tool, actor or platform. CVE-2026-142748, CVSS 9.8, unauthenticated code injection in classic ASP.NET dynamic compilation on .NET Framework.
+- **Mechanism.** The VB generator writes an unescaped filename into a `#ExternalSource` directive. U+2028 acts as a line separator. Path and cookieless-rewrite mismatches reach the writer.
+- **Wave.** Three December CVEs plus IIS2Bleed need separate remediation. Attempt counts from Check Point, Huntress and NOC measure different things and must not be added.
+- **Recovery.** A patch does not clear a stolen machine key. Rotate keys after containment. A 500 response proves neither execution nor safety.
+- New concept `concepts/nemesiis-aspnet-code-injection-wave.md`. Backlinks on `concepts/vulnerability-advisory-triage.md`, `concepts/incident-response.md`, `concepts/threat-hunting.md`.
+- Routing: Cybersec primary. Defensive detection and recovery only. wiki-only; no distribution.

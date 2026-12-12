@@ -89,9 +89,15 @@ related:
   - sources/arxiv-nethack-plus-configurable-environment-2612.06161.md
   - sources/arxiv-waiting-for-godel-self-improving-agents-2612.06167.md
   - sources/arxiv-fireant-on-device-agentic-phone-control-2612.06285.md
+  - sources/arxiv-2612.15434-six-pitfalls-agent-cost-measurement-2026-12-12.md
+  - sources/arxiv-2612.15487-aha-3d-real2sim-blender-harness-2026-12-12.md
+  - sources/arxiv-2612.15488-autoresearch-multiagent-scaling-2026-12-12.md
+  - sources/arxiv-2612.17179-checkmatertl-coverage-to-checking-2026-12-12.md
+  - sources/arxiv-2612.17231-typed-plans-lightweight-judges-2026-12-12.md
+  - concepts/agentic-real2sim-blender-harness.md
 maturity: draft
 created: 2026-06-13
-updated: 2026-12-06
+updated: 2026-12-12
 wire_status: policy_wired
 wire_target: briefs/W2-harness-kickoff.md
 ---
@@ -114,6 +120,18 @@ wire_target: briefs/W2-harness-kickoff.md
 Model matrix and milestone gates for agent-assisted hobby game dev. Research phase uses wiki; execution phase uses per-slice Codex swarms.
 
 ## Narrative
+
+### Inbox batch 2026-12-12 — five harness lessons
+
+Five papers arrived in this domain's inbox. One is an asset-pipeline harness (@concepts/agentic-real2sim-blender-harness.md). The other four are agent and evaluation work with a narrow transfer:
+
+1. **Cost claims.** A cost number without metered billing, a named cache setting and a cost-per-solved-task column is not evidence. See @sources/arxiv-2612.15434-six-pitfalls-agent-cost-measurement-2026-12-12.md.
+2. **Swarm cost.** A tuned single agent is usually more compute-efficient than a multiagent team. Measure cost per verified output before a team is credited with speedup. See @sources/arxiv-2612.15488-autoresearch-multiagent-scaling-2026-12-12.md.
+3. **Cheap gates.** A small decision-only verifier with a fixed threshold is cheaper and more predictable than a large reviewer on every tool call. See @sources/arxiv-2612.17231-typed-plans-lightweight-judges-2026-12-12.md.
+4. **Tests that lie.** A test that passes on both the correct code and a planted fault proves nothing. See @sources/arxiv-2612.17179-checkmatertl-coverage-to-checking-2026-12-12.md.
+5. **Agent judges need a measuring tool.** Do not ask an agent to spot a small error in a side-by-side image, and do not ask it to guess numeric parameters. See @concepts/agentic-real2sim-blender-harness.md.
+
+All five are `[TENTATIVE]` single-source claims until a second source or a local test confirms them.
 
 ### Roles
 

@@ -6,7 +6,10 @@ related:
   - "@osint-wiki/concepts/agent-link-evaluation-gates-v1013.md"
   - concepts/agent-verification-patterns.md
   - sources/newsletter-rss-latent-space-2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with.md
-updated: 2026-12-06
+  - sources/newsletter-rss-latent-space-2026-12-12-ainews-trace-act-tracks-open-weights-downloads.md
+  - sources/newsletter-rss-latent-space-2026-12-12-ainews-gpt-63-astra-openais-11th-birthday-gift-i.md
+  - sources/newsletter-rss-latent-space-2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-m.md
+updated: 2026-12-12
 maturity: draft
 ---
 

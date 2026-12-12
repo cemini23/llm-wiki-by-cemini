@@ -656,3 +656,14 @@ Two of the six have a real search link. Four are out of scope. Every page says w
 | [sources/arxiv-2612-12509-videofs-agentic-video-file-system.md](sources/arxiv-2612-12509-videofs-agentic-video-file-system.md) | source | **No SEO link.** Long-form video QA over a time-named text workspace; the agent searches, reads, and reopens frames to verify. Retrieval target is one local video. No web index, rank or citation. Dead End. |
 | [sources/arxiv-2612-12709-leap-label-efficient-evidence-prompting.md](sources/arxiv-2612-12709-leap-label-efficient-evidence-prompting.md) | source | **No SEO link.** Two-stage in-context classification: recall a candidate label set, then discriminate inside it. 28–451 labels, +1.79 to +3.52 points. Scores query-label pairs, not documents. Dead End. |
 | [sources/arxiv-2612-13589-retrace-hallucination-trajectory-search.md](sources/arxiv-2612-13589-retrace-hallucination-trajectory-search.md) | source | **No SEO link.** Hallucination mitigation in diffusion language models by trajectory search. Uses internal denoising evidence and no external knowledge; accuracy 2.66 to 9.35 percent on SimpleQA. Only the word "hallucination" overlaps. Dead End. |
+
+## Ingest 2026-12-12 — one Sterling Sky post
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/newsletter-rss-sterling-sky-2026-12-09-what-you-need-to-know-about-chatgpt-business-pro.md](sources/newsletter-rss-sterling-sky-2026-12-09-what-you-need-to-know-about-chatgpt-business-pro.md) | source | **Thin.** RSS capture truncated after one paragraph. Reports a claimable ChatGPT business profile with click analytics (beta 2026-11-10). No ranking mechanics, no measurement. Actionable point only: claim it and keep facts identical to GBP. `[TENTATIVE]` |
+
+Updated concepts:
+
+- [concepts/canonical-business-facts-geo.md](concepts/canonical-business-facts-geo.md) — adds ChatGPT business profile as a second owned fact surface.
+- [concepts/google-business-profile.md](concepts/google-business-profile.md) — adds the ChatGPT profile as an adjacent surface.
