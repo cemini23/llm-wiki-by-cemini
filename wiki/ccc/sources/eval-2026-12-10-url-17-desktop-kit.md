@@ -2,8 +2,10 @@
 title: "eval 2026-12-10 URL 17 — kelano86/desktop-kit (MIT skill pack, Context)"
 type: source
 related:
+  - "@image-gen-wiki/sources/eval-2026-12-12-url-16-desktop-kit.md"
   - sources/eval-2026-12-10-url-04-elasticsearch.md
   - sources/eval-2026-12-10-url-18-jaz.md
+  - sources/eval-2026-12-12-r-url-17-desktop-kit.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft

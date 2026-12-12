@@ -407,3 +407,15 @@ Catalog of all wiki pages. Updated on each ingest.
 |------|------|------|
 | [atlas-2023](sources/eval-2026-12-10-url-06-atlas-2023.md) | source | Pass. AGPL-3.0 Reddit r/place pixel archive; the word "atlas" is not geospatial. No fit. |
 | [AntiqueAtlas](sources/eval-2026-12-10-url-07-antiqueatlas.md) | source | Pass. GPL-3.0 Java Minecraft map mod; copyleft and no browser/TS transfer. |
+
+## Multi-Wiki Batch Resource Evaluation 2026-12-12 (5 pages)
+
+| Page | Type | Note |
+|------|------|------|
+| [fantasy-map-generator](sources/eval-2026-12-12-url-02-azgaar-fantasy-map-generator.md) | source | Extract. MIT Voronoi macro-geography; take the algorithms, do not vendor the app. |
+| [fantasy-map-generator tool](entities/tools/fantasy-map-generator.md) | entity | MIT tool profile: what to take, what to leave, the seeded-PRNG constraint. |
+| [worldatwar](sources/eval-2026-12-12-url-05-worldatwar.md) | source | Pass. Was UNVERIFIED_RETRIEVAL; resolves with no licence and 0 stars. No reuse. |
+| [vicecompass](sources/eval-2026-12-12-url-07-vicecompass.md) | source | Pass. Was UNVERIFIED_RETRIEVAL; resolves as MIT, 109 stars, account-cluster caution. Metadata only. |
+| [global-stage](sources/eval-2026-12-12-url-10-global-stage.md) | source | Pass. Was UNVERIFIED_RETRIEVAL; resolves with no licence, 0 stars, hours old. |
+| [atlas-2023 (second batch URL 6)](sources/eval-2026-12-12-r-url-06-atlas-2023.md) | source | Pass. AGPL-3.0 Reddit r/place pixel archive. "Atlas" is a name match only. |
+| [AntiqueAtlas (second batch URL 7)](sources/eval-2026-12-12-r-url-07-antiqueatlas.md) | source | Pass. GPL-3.0 Java Minecraft map mod; copyleft art packs; no browser or TS transfer. |

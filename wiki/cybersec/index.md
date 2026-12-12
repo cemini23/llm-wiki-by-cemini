@@ -1416,3 +1416,15 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | [Four-layer neurosymbolic hyperontology (2612.16054)](sources/arxiv-four-layer-neurosymbolic-hyperontology-2612.16054.md) | draft | Biomedical RAG architecture, ~94% faithfulness on PubMedQA vs 82% BM25. No threat model, no attacker, no control. Knowledge representation, not security. |
 | [tl;dr sec #357 — Mitigeddon and patching playbook](sources/newsletter-rss-tldrsec-2026-12-10-tldr-sec-357---mitigeddon-patching-playbook-samp.md) | draft | 0.6–0.8% of 105k 2026 CVEs exploited; 17% on release day; median 33 days. Trail of Bits four-step patch workflow. ARTEX synthetic-enterprise run. |
 | [Packt SecPro — On NemesIIS](sources/substack-rss-secpro-2026-12-11-on-nemesiis.md) | draft | CVE-2026-142748, CVSS 9.8, unauthenticated ASP.NET RCE. Attempt counts from three providers, follow-on webshells and machine-key theft, detection and recovery sequence. |
+
+## Multi-Wiki Batch Evaluation 2026-12-12 (1 page)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [pirateface](sources/eval-2026-12-12-url-14-pirateface.md) | draft | Context. BitTorrent mirror of 669k+ HF model checkpoints with SHA-256 verify. Fallback only when Hugging Face removes a repository. Peers see the downloader IP; use a VPN. Client licence unverified. Harness NONE. |
+
+## Multi-Wiki Batch Resource Evaluation 2026-12-12, second batch (1 page)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [locally-uncensored (URL 5)](sources/eval-2026-12-12-r-url-05-locally-uncensored.md) | draft | Context. AGPL-3.0-only Tauri studio wrapping Ollama and ComfyUI; macOS Beta. It is a front-end wrapper and does not abliterate. The Apache-2.0 headless engine is the cleaner host option. |

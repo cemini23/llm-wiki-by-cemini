@@ -4,6 +4,7 @@ type: source
 related:
   - sources/eval-2026-12-10-url-01-magnitude.md
   - sources/eval-2026-12-10-url-18-jaz.md
+  - sources/eval-2026-12-12-r-url-11-obsidian-llm-wiki.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft

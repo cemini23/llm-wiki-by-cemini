@@ -4566,3 +4566,22 @@ Skipped: `2611.05258`.
 - New `concepts/whole-floor-layout-optimization.md`.
 - **Index** — 2026-12-12 section rows.
 - Routing: wiki-only; no distribution.
+
+## [2026-12-12] eval | URL 1 maplibre/maplibre-gl-js — Integrate premise failed, version-pin Fix
+
+- New `sources/eval-2026-12-12-url-01-maplibre-gl-js.md`. BSD-3-Clause, about 12,300 stars. URL 1 of the Multi-Wiki Batch Evaluation, batch 2026-12-12.
+- **The premise fails.** The document asked for an upgrade to v6.21.0+ to close CVE-2026-85061. The advisory is real: OSV GHSA-jrc7-96c5-q579, an XSS sanitizer bypass in `DOM.sanitize()`. It was introduced in 6.0.0 and fixed in 6.4.1. Atlas101 pins `maplibre-gl@6.20.0`. It is not vulnerable. There is nothing to close.
+- **The real defect:** `apps/web/package.json` declares `"maplibre-gl": "latest"`. An unpinned spec defeats the lockfile. Pin an exact version.
+- Capability notes: v6.15 `addProjection()` planar CRS, v6.20 W3C blend modes, ESM-only bundles. Open issue #9265 reports a clamp regression on v6.16.0 to v6.21.0.
+- New `entities/tools/maplibre-gl-js.md`. Backlink added on `@osint-wiki/concepts/atlas-engine.md`.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution. Do not write a work item to chase the CVE.
+
+## [2026-12-12] eval | URL 16 desktop-kit and File 2 ai-ugc-guide-skill
+
+- Two items from the Cemini Multi-Wiki Batch Evaluation (batch 2026-12-12). Both grade Context; both Harness NONE.
+- **URL 16 `kelano86/desktop-kit`** — corrected from `UNVERIFIED_RETRIEVAL`. GitHub API returns MIT, 10 stars, created 2026-12-10, "A Mac desktop rebuilt in Remotion". Real project; the earlier failure was a fetch error. Narrow demo-video job, plus a Remotion and Node footprint. Duplicate of the 2026-12-10 CCC page; cross-linked both ways.
+- **File 2 `ai-ugc-guide-skill .md`** — prompt playbook for phone-filmed AI UGC ads. Nano Banana 3 at about $0.03 per image; Seedance 2.5 via VidLab with 480p draft $0.09/s, 720p $0.21/s, 1080p $0.52/s. No SPDX licence and embedded affiliate links. Keep five techniques: anti-gloss realism, six-panel and four-view reference sheets, short four-part bounded prompt, real screen-recording injection, and 480p-first with transcript QA.
+- Files created: `sources/eval-2026-12-12-url-16-desktop-kit.md`, `sources/eval-2026-12-12-file-02-ai-ugc-guide-skill.md`. Backlinks added on `@ccc-wiki/sources/eval-2026-12-10-url-17-desktop-kit.md` and `concepts/character-dna-templates.md`.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only. Affiliate links stripped; no skill installed. No brief, no inbox file moved.

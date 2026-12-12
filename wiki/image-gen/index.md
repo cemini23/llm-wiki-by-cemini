@@ -1429,3 +1429,24 @@ Concepts:
 
 - [Sparse edit maps](concepts/sparse-edit-map-local-generation.md) — Compute follows the edit region. Unedited tokens are copied, not regenerated, so preservation is exact and multi-turn chains do not drift. Complementary to caching and layered compositing. — `concept, image-editing, sparsity, content-preservation, inference-cost`
 - [Test-time scaling for visual generation](concepts/test-time-scaling-visual-generation.md) — Breadth, depth, construction, refinement, hybrid. Match the policy to prompt complexity and deployment bottleneck. Every strategy except depth needs a reliable verifier. — `concept, inference, test-time-scaling, verifier, compute-economics`
+
+## Link evaluation 2026-12-12 — MapLibre GL JS (2 pages)
+
+URL 1 of the Multi-Wiki Batch Evaluation. Graded Integrate. The premise failed at Phase-0, and the action became a version pin.
+
+Sources:
+
+- [maplibre-gl-js eval](sources/eval-2026-12-12-url-01-maplibre-gl-js.md) — Integrate premise failed: CVE-2026-85061 was fixed in 6.4.1 and Atlas101 pins 6.20.0, so it is not vulnerable. Real defect: `"maplibre-gl": "latest"` in package.json. Pin the version. — `eval, maplibre, map-rendering, cartography, supply-chain, ingest-2026-12-12`
+
+Entities:
+
+- [MapLibre GL JS](entities/tools/maplibre-gl-js.md) — BSD-3-Clause WebGL2 vector tile renderer. v6.15 planar projections, v6.20 blend modes. Safe at 6.20.0; pin the spec. — `entity, tool, renderer, maplibre, cartography, license-bsd`
+
+## Multi-Wiki Batch Evaluation 2026-12-12 — URL 16 and File 2
+
+URL 16 of the Multi-Wiki Batch Evaluation and uploaded file 2, batch 2026-12-12. Both are Context with Harness NONE.
+
+Sources:
+
+- [desktop-kit eval](sources/eval-2026-12-12-url-16-desktop-kit.md) — Context. Was `UNVERIFIED_RETRIEVAL`; resolves as MIT, 10 stars, created 2026-12-10. Remotion Mac desktop for demo video without screen recording. Narrow scope, net-additive footprint. Harness NONE. Duplicate of the 2026-12-10 CCC page. — `eval, remotion, video-demo, mac-desktop, skill-pack, ingest-2026-12-12`
+- [AI UGC guide eval](sources/eval-2026-12-12-file-02-ai-ugc-guide-skill.md) — Context. Prompt playbook for phone-filmed AI UGC ads on Nano Banana 3 plus Seedance 2.5 via VidLab. No licence, affiliate links, paid cloud API. Keep distilled prompting patterns only. Harness NONE. — `eval, ugc, prompt-engineering, seedance, nano-banana, reference-sheet, ingest-2026-12-12`

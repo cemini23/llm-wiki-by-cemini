@@ -3,6 +3,7 @@ title: "eval 2026-12-10 URL 5 — PurpleDoubleD/locally-uncensored (AGPL desktop
 type: source
 related:
   - concepts/local-abliterated-llm-pentest-stack.md
+  - sources/eval-2026-12-12-r-url-05-locally-uncensored.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft

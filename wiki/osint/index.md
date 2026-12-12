@@ -5435,3 +5435,32 @@ One arXiv paper on AIGC-synthesized document degradations, one Klement post on C
 | [wublock-ecc-2026-12-11](sources/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md) | Reported ECC flaw; BCG $25bn PQ migration; FDIC GENIUS rule; DOL 401(k) rule; SEC custody | draft |
 | [crypto-reg-implementation](concepts/crypto-regulatory-implementation-2026-12.md) | Final vs proposed vs planned crypto rules, with dates | draft |
 | [wublock-projects-2026-12-12](sources/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md) | Ethereum PQ-Orbit; Hyperliquid $32.8m week; Ondo estate control fight | draft |
+
+## Multi-Wiki Batch Evaluation 2026-12-12 — URL 3, 4, 6, 8, 9
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [interactive3dmallmap](sources/eval-2026-12-12-url-03-interactive3dmallmap.md) | Pass. 2016 Codrops CSS 3D mall demo; custom licence forbids as-is redistribution | draft |
+| [interactive-slam](sources/eval-2026-12-12-url-04-interactive-slam.md) | Pass. GPL-3.0 ROS1 LiDAR SLAM; superseded by GLIM, zero portfolio fit | draft |
+| [batangas-strava](sources/eval-2026-12-12-url-06-batangas-strava-explorer.md) | Pass. Was UNVERIFIED_RETRIEVAL; resolves, no licence, 0 stars, created 2026-12-04 | draft |
+| [fhy-wra-gov-tw](sources/eval-2026-12-12-url-08-fhy-wra-gov-tw.md) | Context. Was UNVERIFIED_RETRIEVAL; resolves as MIT, created 2024-08-03; Taiwan flood feed client | draft |
+| [az-power-outage](sources/eval-2026-12-12-url-09-az-power-outage-archive.md) | Pass. Was UNVERIFIED_RETRIEVAL; resolves, no licence, 0 stars; ArcGIS REST polling pattern only | draft |
+
+## Multi-Wiki Batch Evaluation 2026-12-12 — URL 11, 12, 13, 18
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [meshcore-map](sources/eval-2026-12-12-url-11-meshcore-map.md) | Context. MIT LoRa node map on Leaflet, Node 26, MongoDB, Redis; MessagePack geospatial API and terrain line-of-sight reference only | draft |
+| [npz-tactical-map](sources/eval-2026-12-12-url-12-npz-tactical-map.md) | Context. Was UNVERIFIED_RETRIEVAL; resolves, no licence file, 0 stars; refinery strike tracker; OSM ODbL basemap banned | draft |
+| [mapbox-gl-js](sources/eval-2026-12-12-url-13-mapbox-gl-js.md) | Pass. Proprietary metered SDK with telemetry; MapLibre GL JS is canonical | draft |
+| [geni-com](sources/eval-2026-12-12-url-18-geni-com.md) | Context. Proprietary MyHeritage world tree; 4x GEDCOM export cap and pre-1600 import gate; comparison and read-only clue value | draft |
+
+## Multi-Wiki Batch Resource Evaluation 2026-12-12, second batch — URL 3, 8, 9, 12, 19
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [worldmonitor (URL 3)](sources/eval-2026-12-12-r-url-03-worldmonitor.md) | Context. AGPL-3.0 global conflict dashboard in TypeScript and PostgreSQL. Copyleft blocks vendoring; GuruWatcher needs no dashboard | draft |
+| [poi-atlas (URL 8)](sources/eval-2026-12-12-r-url-08-poi-atlas.md) | Context. Was UNVERIFIED_RETRIEVAL; resolves as MIT, 0 stars, offline tourist POI PWA in French. Per-fact provenance cards and offline tiles only | draft |
+| [atlas-suisse (URL 9)](sources/eval-2026-12-12-r-url-09-atlas-suisse.md) | **UNAVAILABLE**. Was UNVERIFIED_RETRIEVAL; GitHub API returns not-found on 2026-12-12. A real 404, not a retrieval failure. The 2026-12-10 page recorded it present | draft |
+| [oldmapsonline (URL 12)](sources/eval-2026-12-12-r-url-12-oldmapsonline.md) | Context. Proprietary discovery portal for 400k+ historical maps. Discovery index only; download the original from the holding library | draft |
+| [RaceAtlas (URL 19)](sources/eval-2026-12-12-r-url-19-raceatlas.md) | Context. Was UNVERIFIED_RETRIEVAL; resolves as MIT, 1 star, cycling race map in French departments. Map–calendar filter continuity only | draft |

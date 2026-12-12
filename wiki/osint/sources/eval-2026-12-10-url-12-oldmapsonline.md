@@ -4,6 +4,7 @@ type: source
 related:
   - sources/eval-2026-12-10-url-03-worldmonitor.md
   - sources/eval-2026-12-10-url-19-raceatlas.md
+  - sources/eval-2026-12-12-r-url-12-oldmapsonline.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft

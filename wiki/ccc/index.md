@@ -1920,3 +1920,27 @@ Updated: [harness-token-cost-attribution](concepts/harness-token-cost-attributio
 | [arxiv-2612.15434-six-pitfalls-agent-cost-measurement-2026-12-12](sources/arxiv-2612.15434-six-pitfalls-agent-cost-measurement-2026-12-12.md) | Six pitfalls in measuring the cost of coding agents |
 | [arxiv-2612.15488-autoresearch-multiagent-scaling-2026-12-12](sources/arxiv-2612.15488-autoresearch-multiagent-scaling-2026-12-12.md) | Multiagent autoresearch scaling |
 | [arxiv-2612.17231-typed-plans-lightweight-judges-2026-12-12](sources/arxiv-2612.17231-typed-plans-lightweight-judges-2026-12-12.md) | Typed plans and lightweight judges for tool-calling agents |
+
+## Multi-Wiki Batch Evaluation 2026-12-12 — URL 15, 17 (workstation harness)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [ai-data-extraction](sources/eval-2026-12-12-url-15-ai-data-extraction.md) | draft | Context + **HARNESS_EXTRACT** (downgraded from HARNESS_PILOT). 1,439 stars, but **no licence file** — Gate #4 fails; an unlicensed repository cannot be piloted. Stdlib parsers only in the core; the privacy filter pins a git dependency. Clean-room the pattern. |
+| [cass](sources/eval-2026-12-12-url-17-cass.md) | draft | Context + **HARNESS_EXTRACT**. 1,345 stars. "MIT License (with OpenAI/Anthropic Rider)" bars Anthropic and OpenAI use; confirmed. Extract the robot-JSON envelope, FTS5 design, doctor and redaction patterns only. |
+
+## Multi-Wiki Batch Resource Evaluation 2026-12-12, second batch (10 pages)
+
+Track B: 1 HARNESS_PILOT, 1 HARNESS_EXTRACT, 2 HARNESS_WATCH. Track A: Context on every item. Zero product winners.
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [magnitude (URL 1)](sources/eval-2026-12-12-r-url-01-magnitude.md) | draft | Context + **HARNESS_PILOT**. Apache-2.0, 18,106 stars, Rust. CLI-only local MoE daemon. **Net-additive** footprint: the only admitted item in either batch that adds runtime. Bake-off decides. |
+| [Spotlight exclusion (Image 1)](sources/eval-2026-12-12-r-image-01-spotlight-exclusion.md) | draft | Context + **HARNESS_EXTRACT**. Technique, not code. Search Privacy on `/Users/claudiobarone/Projects`, `.noindex` worktree suffix, optional `tmutil addexclusion`. Not `.metadata_never_index`, not `mdutil -a -i off`. |
+| [ai-money-maker-handbook (URL 2)](sources/eval-2026-12-12-r-url-02-ai-money-maker-handbook.md) | draft | Pass. Chinese side-hustle listicle; bot timestamp commits inflate the activity graph. |
+| [elasticsearch (URL 4)](sources/eval-2026-12-12-r-url-04-elasticsearch.md) | draft | Pass. AGPL/SSPL/Elastic triple licence, multi-GB JVM cluster. No search gap to fill. |
+| [obsidian-llm-wiki (URL 11)](sources/eval-2026-12-12-r-url-11-obsidian-llm-wiki.md) | draft | Context + **HARNESS_WATCH**. Mirrors this wiki's layout. Reopen after licence and star check plus a 20-note headless test. |
+| [tiktoken (URL 13)](sources/eval-2026-12-12-r-url-13-tiktoken.md) | draft | Context. MIT OpenAI BPE tokenizer. Wrong tokenizer for a Claude-first workstation; issue #92 covers the data-file licence. |
+| [siyuan (URL 15)](sources/eval-2026-12-12-r-url-15-siyuan.md) | draft | Context. AGPL-3.0, block storage, not plain Markdown. Records why the wiki stays file-first. |
+| [logseq (URL 16)](sources/eval-2026-12-12-r-url-16-logseq.md) | draft | Pass. v2.0 moved to a graph database; 966 open items; two releases in 12 months. |
+| [desktop-kit (URL 17)](sources/eval-2026-12-12-r-url-17-desktop-kit.md) | draft | Context. Was UNVERIFIED_RETRIEVAL; resolves as MIT, 10 stars, a Remotion Mac desktop mockup. Resolution only; analysis lives on the 2026-12-10 page. |
+| [jaz (URL 18)](sources/eval-2026-12-12-r-url-18-jaz.md) | draft | Context + **HARNESS_WATCH**. Apache-2.0 Python agent framework, 80 stars. Open LiteLLM supply-chain issue #4. Keep the parallelism-3 cache finding. |

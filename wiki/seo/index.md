@@ -667,3 +667,9 @@ Updated concepts:
 
 - [concepts/canonical-business-facts-geo.md](concepts/canonical-business-facts-geo.md) — adds ChatGPT business profile as a second owned fact surface.
 - [concepts/google-business-profile.md](concepts/google-business-profile.md) — adds the ChatGPT profile as an adjacent surface.
+
+## Multi-Wiki Batch Evaluation 2026-12-12 — File 1 (seo-audit.zip)
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/eval-2026-12-12-file-01-seo-audit-zip.md](sources/eval-2026-12-12-file-01-seo-audit-zip.md) | source | **Watch, `BUDGET_DECISION_REQUIRED`.** 27-entry SEO audit skill archive. **Gate #6 blocks it**: the archive text was unreadable, so the licence and the API cost model are unknown. Real overlap with the shipped SEO collector (`crawl.py`, `not-issues.md`, `ai-readiness.md`). Unblock needs a local unzip and an API-key grep, done by the operator. |

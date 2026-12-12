@@ -4,6 +4,7 @@ type: source
 related:
   - sources/eval-2026-12-10-url-01-magnitude.md
   - sources/eval-2026-12-10-url-18-jaz.md
+  - sources/eval-2026-12-12-r-image-01-spotlight-exclusion.md
 updated: 2026-12-10
 read_status: read
 maturity: draft

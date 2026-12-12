@@ -19,7 +19,7 @@ updated: 2026-12-10
 | Field | Value |
 |---|---|
 | Scope | Local workstation coding harness — hooks, skills, plugins, routers, rules |
-| Batches | Eval v10.14 of 2026-12-03 (2/2 spent) · eval v10.15 GitHub batch of 2026-12-06 (2/2 spent) · eval 2026-12-08 batch (1/2 spent) · eval 2026-12-10 batch (2/2 spent) |
+| Batches | Eval v10.14 of 2026-12-03 (2/2 spent) · eval v10.15 GitHub batch of 2026-12-06 (2/2 spent) · eval 2026-12-08 batch (1/2 spent) · eval 2026-12-10 batch (2/2 spent) · eval 2026-12-12 batch A (2/2 spent) · eval 2026-12-12 batch B (2/2 spent) |
 | Cap | **2 HARNESS_PILOT or HARNESS_EXTRACT per batch.** Both batches spend both slots. Five items admitted so far, four of them extracts. |
 
 ## Summary
@@ -644,6 +644,39 @@ Do not install `@magnitudedev/cli` and do not download weights until the disk is
 ### `jaz` — HARNESS_WATCH
 
 **Repo:** `jaz-lang/jaz` · Apache-2.0 · 147 stars. **Blocker:** open issue #4 records the LiteLLM v1.107.0 supply-chain compromise, and the dependency remains. Keep the transferable finding now: **keep concurrent batch runs near parallelism 3 when they share a cache prefix.** Re-evaluate after #4 is resolved and the project reaches 500 stars or v1.0.
+
+## Batch 2026-12-12 (batch A) — 2 of 2 slots spent
+
+The second of two v10.16 batches to arrive that day. Its harness slots are separate from the batch-B admissions above (items 7 and 8), which a parallel session had already audited.
+
+### 9. `cass` — HARNESS_EXTRACT (1/2)
+
+**Repo:** `Dicklesworthstone/coding_agent_session_search` · ★1,345 · URL 17.
+
+**Phase-0: PASS as extract, and the licence is why it must stay one.**
+
+`LICENSE` reads **"MIT License (with OpenAI/Anthropic Rider)"**, Copyright 2026 Jeffrey Emanuel. That is not OSI MIT — the rider restricts use in competition with OpenAI or Anthropic products. Unsuitable for installation, fine for pattern extraction.
+
+**What to take.** A ~15-line CLI contract convention, plus an optional ~60-line Python 3 stdlib SQLite FTS5 query script layered over the JSONL that item 10 produces.
+
+**Bake-off gate:** under 100 ms local lexical recall over Claude Code session history. **Cite the rider in the record** so nobody later mistakes this for MIT and installs it.
+
+### 10. Session extractors — HARNESS_EXTRACT (2/2)
+
+**Repo:** `sybil-solutions/ai-data-extraction` · ★1,439 · URL 15. **Downgraded from HARNESS_PILOT by Phase-0.**
+
+**Phase-0: FAILS Gate #4 — the repository has no licence at all.**
+
+The document claimed "MIT, pure Python 3 stdlib zero-dep". Both halves are wrong, in different ways:
+
+- **No `LICENSE` file exists.** The root holds `.github`, `.gitignore`, `README.md`, ten `extract_*.py` scripts, `filter_privacy.py` and `tests`. GitHub reports NO-LICENSE, which defaults to all-rights-reserved.
+- **Not quite zero-dependency.** The extractors are genuinely stdlib — `extract_claude_code.py` imports only `json`, `sqlite3`, `pathlib`, `datetime`, `hashlib`, `platform`, `os`. But `requirements-privacy-filter.txt` pins `opf @ git+https://github.com/openai/privacy-filter.git@f7f00ca7...`, an out-of-PyPI git dependency for the privacy filter.
+
+**So it becomes an extract, not a pilot.** Ten small stdlib parsers over documented session formats is an afternoon of clean-room work and carries no licence question at all.
+
+**What to take:** which session files each agent CLI writes, how to read them read-only, and the shape of the SQLite/JSONL intermediate.
+
+**Bake-off gate:** read-only parse of at least 95% of local Claude Code and Cursor sessions, zero database mutation, local secret scrubbing, and at least one concrete token-waste or `/route` fix surfaced from the data.
 
 ## Not in this queue
 

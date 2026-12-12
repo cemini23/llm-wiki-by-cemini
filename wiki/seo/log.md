@@ -2523,3 +2523,14 @@ Cross-wiki stub routed from `@osint-wiki/sources/newsletter-rss-sparktoro-2026-0
 - **Index** — 2026-12-12 section row.
 - Not archived. No file moved.
 - Routing: wiki-only. Small reference item. No brief.
+
+## [2026-12-12] eval | File 1 seo-audit.zip — Watch, Gate #6 block
+
+- `sources/eval-2026-12-12-file-01-seo-audit-zip.md` — **new**. Uploaded file 1 of the Cemini Multi-Wiki Batch Evaluation.
+- 27-entry archive, 242,363 bytes compressed, 579,182 uncompressed. Manifest verified: `SKILL.md` 28,919 B, `LICENSE` 1,635 B, `crawl.py` 20,176 B, five other scripts, 15 reference files. The largest is `ai-readiness.md` at 54,747 B.
+- **Gate #6 block.** The evaluation could not read the zip contents. `LICENSE`, the scripts, `data-recipes.md` and `how-to-fetch.md` stay unread, so paid API keys and third-party dependencies are unknown. Tier is capped at **Watch** with `BUDGET_DECISION_REQUIRED`.
+- **Why Watch and not Pass.** Real overlap with the shipped collector: an on-page crawler (`crawl.py`), a false-positive matrix (`not-issues.md`), weighted scoring (`scoring.md`) and a GEO/AEO AI-readiness rubric (`ai-readiness.md`). These are the three gaps the shipped collector does not cover.
+- **Unblock path.** The operator holds the inbox file. Unzip locally, read `seo-audit/LICENSE`, and grep the scripts and data recipes for API keys and third-party imports. Do not unzip in this session; do not move the file.
+- Updated `concepts/generative-engine-optimization.md` with a backlink.
+- **Index** — 2026-12-12 section row.
+- Routing: seo-pulse lane, staged only. No brief, no inbox file moved, no skill installed.

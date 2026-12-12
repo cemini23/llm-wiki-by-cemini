@@ -12300,3 +12300,72 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - Other: ApeChain refilled with 138m APE after a 1-to-268m mint exploit; Tectonic winds down after the 2026-08-30 TONIC attack ($111.2m recovered, $9.19m unrecoverable); TON core developers exit.
 - Files created: `sources/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md`. Updated `concepts/post-quantum-crypto-migration-2026.md`, `entities/platforms/hyperliquid.md`, `entities/tickers/ondo.md`.
 - Routing: wiki-only. No alert. Hyperliquid revenue and Ondo control are record items, not triggers.
+
+## [2026-12-12] eval | URL 3 codrops/Interactive3DMallMap — Pass
+
+- New `sources/eval-2026-12-12-url-03-interactive3dmallmap.md`. URL 3 of the Multi-Wiki Batch Evaluation.
+- A 2016 static CSS 3D indoor mall demo, 767 stars, last commit about 2016.
+- Custom Codrops licence forbids as-is redistribution and carries mixed icon terms.
+- Verdict: Pass. Dead end. Atlas101 already ships WebGL2 MapLibre with PMTiles.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-12] eval | URL 4 koide3/interactive_slam — Pass
+
+- New `sources/eval-2026-12-12-url-04-interactive-slam.md`. URL 4 of the Multi-Wiki Batch Evaluation.
+- GPL-3.0 C++ ROS1 LiDAR SLAM, 973 stars, legacy toolchain, superseded by the author's GLIM.
+- Verdict: Pass. Copyleft blocks vendoring. No portfolio domain overlap.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-12] eval | URL 6 konfuzed12/batangas-strava-explorer — UNVERIFIED_RETRIEVAL resolved, Pass
+
+- New `sources/eval-2026-12-12-url-06-batangas-strava-explorer.md`. URL 6 of the Multi-Wiki Batch Evaluation.
+- Original verdict: `UNVERIFIED_RETRIEVAL`. Retrieval failed without a 404, 410 or DNS error.
+- Resolution: the repository exists. GitHub API on 2026-12-12 reports no licence file, 0 stars, created 2026-12-04.
+- Rule: a retrieval failure is not a finding about the repository. The v10.16 retry path settles it.
+- Verdict: Pass. No licence, no product fit. Source tree not read.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-12] eval | URL 8 kiang/fhy.wra.gov.tw — UNVERIFIED_RETRIEVAL resolved, Context
+
+- New `sources/eval-2026-12-12-url-08-fhy-wra-gov-tw.md`. URL 8 of the Multi-Wiki Batch Evaluation.
+- Original verdict: `UNVERIFIED_RETRIEVAL`; secondary g0v records only.
+- Resolution: the repository exists. GitHub API on 2026-12-12 reports MIT, 1 star, created 2024-08-03. It is the only genuinely old repository in this group.
+- Rule: a retrieval failure is not a finding about the repository.
+- Verdict: Context. A small MIT client for the Taiwan Water Resources Agency real-time flood feed. Reference only.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-12] eval | URL 9 vmanam1/az-power-outage-archive — UNVERIFIED_RETRIEVAL resolved, Pass
+
+- New `sources/eval-2026-12-12-url-09-az-power-outage-archive.md`. URL 9 of the Multi-Wiki Batch Evaluation.
+- Original verdict: `UNVERIFIED_RETRIEVAL`; topic metadata only.
+- Resolution: the repository exists. GitHub API on 2026-12-12 reports no licence file, 0 stars, created 2026-07-01.
+- Rule: a retrieval failure is not a finding about the repository. The v10.16 retry path settles it.
+- Verdict: Pass. No licence, no reuse. The ArcGIS REST polling pattern is a general reference only.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-12] eval | URL 11, 12, 13, 18 — meshcore map, npz tactical map, Mapbox GL JS, Geni
+
+- Four items from the Cemini Multi-Wiki Batch Evaluation (batch 2026-12-12).
+- **URL 11 `meshcore-profiles/map`** — Context, Harness NONE. MIT, 3 stars, Node 26 + MongoDB + Redis. Too heavy against the static atlas stack. MessagePack geospatial API and terrain line-of-sight are reference only.
+- **URL 12 `npz-tactical-map`** — Context, corrected from `UNVERIFIED_RETRIEVAL`. The repository resolves: no licence file, 0 stars, created 2026-07-07. Real but unlicensed. OSM ODbL basemap is banned for the atlas. The agent-plus-coordinator JSON rollback pattern stays unverified.
+- **URL 13 `mapbox/mapbox-gl-js`** — Pass, dead end. Proprietary SDK, metered billing, mandatory telemetry. MapLibre GL JS v6.21+ is canonical.
+- **URL 18 `geni.com`** — Context, Harness NONE. Proprietary MyHeritage tree. GEDCOM export is capped at 4x added profiles; import halts at 1600 or earlier; API rate limits are low. Value is comparison copy and read-only clue lookup. No API connector.
+- Files created: `sources/eval-2026-12-12-url-11-meshcore-map.md`, `sources/eval-2026-12-12-url-12-npz-tactical-map.md`, `sources/eval-2026-12-12-url-13-mapbox-gl-js.md`, `sources/eval-2026-12-12-url-18-geni-com.md`. Backlinks added on `entities/tools/go-geni.md` and `concepts/computational-genealogy-archival-automation.md`.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution. No brief, no inbox file moved.
+
+## [2026-12-12] eval | Multi-Wiki Batch Resource Evaluation, second batch — 5 OSINT items
+
+- Second pass over the same 20-item document. Zero product winners. All five OSINT items grade Context. One is UNAVAILABLE.
+- **URL 9 `joemighali/atlas-suisse`** — **UNAVAILABLE.** The GitHub API returns not-found on 2026-12-12. This is the one genuine 404 in either batch, and the reference case for the difference: a retrieval failure is a fetch-path problem and says nothing about the repository; a confirmed 404 is a finding about the repository. The 2026-12-10 page recorded it present (MIT, 0 stars, Python). Both records stand. The cause is deletion, rename or a private switch; the wiki does not know which.
+- **URL 8 `Tasour/poi-atlas`** — Context, corrected from `UNVERIFIED_RETRIEVAL`. Resolves as MIT, 0 stars, created 2026-12-10. Offline tourist POI PWA in French. Take the per-fact provenance card and the offline tile pattern; no FlavorOrigins gap.
+- **URL 19 `TheoxProject/RaceAtlas`** — Context, corrected from `UNVERIFIED_RETRIEVAL`. Resolves as MIT, 1 star, created 2026-11-10. Cycling race atlas across French departments. The map–calendar filter continuity and `.ics` export are the transferable parts.
+- **URL 3 `koala73/worldmonitor`** — Context. AGPL-3.0 global conflict dashboard, 92k stars. Copyleft and scope keep it outside GuruWatcher. **URL 12 `oldmapsonline.org`** — Context. Proprietary discovery portal; use it to find which library holds a map, then pull the original from that library.
+- Files created: five `sources/eval-2026-12-12-r-*.md` pages; backlinks added to the matching 2026-12-10 pages.
+- **Index** — 2026-12-12 second-batch section rows.
+- Routing: wiki-only; no distribution. No brief, no inbox file moved.

@@ -11,6 +11,38 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-12] ingest | two v10.16 eval batches, 40 items — one premise failed, one pilot did not qualify
+
+Two documents arrived together: `Cemini Multi-Wiki Batch Evaluation.docx` and `Multi-Wiki Batch Resource Evaluation.docx`, 20 items each. **42 new pages.**
+
+### The headline product Integrate does not apply
+
+The first document asked for a MapLibre upgrade to v6.21.0+ "to close CVE-2026-85061". Checked against OSV: the advisory is **GHSA-jrc7-96c5-q579**, aliased **CVE-2026-85061**, an XSS sanitizer bypass in `DOM.sanitize()`. It is real. It was **introduced in 6.0.0 and fixed in 6.4.1**, and Atlas101 resolves **6.20.0**. **Nothing to close.**
+
+**But checking it found something better.** `apps/web/package.json` declares `"maplibre-gl": "latest"` — an unpinned spec that lets any install pull an arbitrary future version. That is a supply-chain defect and is now the queue item, downgraded from Integrate to a version-pin Fix.
+
+### The harness pilot fails Gate #4
+
+`sybil-solutions/ai-data-extraction` has **no LICENSE file at all** — root holds only `.github`, `README.md`, ten `extract_*.py` scripts, `filter_privacy.py` and `tests`. GitHub reports NO-LICENSE, which is all-rights-reserved. The document claimed "MIT, pure Python 3 stdlib zero-dep", wrong on both counts in different ways: the extractors *are* stdlib, but `requirements-privacy-filter.txt` pins `opf @ git+https://github.com/openai/privacy-filter.git@f7f00ca7...`, an out-of-PyPI git dependency. **Downgraded from HARNESS_PILOT to HARNESS_EXTRACT** — ten small parsers are an afternoon of clean-room work.
+
+### What held
+
+- **`cass`**: `LICENSE` reads **"MIT License (with OpenAI/Anthropic Rider)"** — non-OSI, which is exactly why extraction-only is correct. Admitted as HARNESS_EXTRACT with the rider cited in the record.
+- **Fantasy-Map-Generator**: **MIT** confirmed. The Azgaar extract is item 8 in the Game-Time queue: landmass, hydrology, climate, territory and settlement procgen, plus the settings → generators → pure `worldData` → renderer split that a deterministic tick simulation needs.
+- **`magnitude`**: Apache-2.0, ★18,106. A parallel session had already audited it — Gate 1 PASS with three MPL-2.0 crates and a dual-licensed `self_cell`, Gate 2 **BLOCKED_ON_DISK** at 5.6 GiB free.
+- **Spotlight exclusion**: also already COMPLETE from that session, with a measured `mds_stores` check at 0.0% CPU across five samples.
+
+### The retrieval queue resolves, and one item is genuinely gone
+
+Twelve items were parked as UNVERIFIED_RETRIEVAL. Eleven exist and are public; most have zero or one star and no licence. **`joemighali/atlas-suisse` is not-found** — and a page from 2026-12-10 had resolved it as present. Deleted, renamed or made private; the page states that and does not guess. **That is what a real 404 looks like, as distinct from a fetch failure** — the distinction v10.16 added.
+
+### Caught by the agents
+
+- **`vicecompass` is a Vice City companion, not a GTA VI map.** The document's quote named GTA VI / Leonida; the verified description says Vice City. Tagged. It also carried a high-opsec flag, honoured as metadata-only — no clone, no execution.
+- **`seo-audit.zip` stays blocked** under Gate #6, the new free-API and cost-ceiling gate, because the archive contents could not be read to check for paid API keys. `BUDGET_DECISION_REQUIRED`; not unzipped.
+
+- **gate:** lint clean — 0 hard errors, **0 orphans**, 0 bidirectional gaps, 0 dangling links. Both documents archived to egress; all 40 new pages point at the cold store.
+
 ## [2026-12-12] ingest | 29 sources — authorization is enforcement, and a PDF that talks to the reader
 
 **Scope:** 29 sources. ccc 8, cybersec 5, game-dev 5, 3d-printing 3, image-gen 3, osint 4, gambling 1, seo 1.

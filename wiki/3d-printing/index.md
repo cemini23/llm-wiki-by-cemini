@@ -301,3 +301,10 @@ Sources are ingested research material (PDFs, articles, GitHub READMEs, YouTube 
 | [OpenWAAM](sources/arxiv-openwaam-open-source-framework-waam-2612.12145.md) | source | MIT Python framework coupling melt pool, part thermal history and robot motion for wire arc AM. First-layer temps within 14 K; fixture heat loss moves plate error by 57 K, robot timing by 2 K or less. No FDM content; the error-budget method transfers. |
 | [TaskPart](sources/arxiv-taskpart-downstream-part-decomposition-2612.11164.md) | source | The downstream task chooses the part split. Name accuracy .840 against .734 for CubePart. Print flow cuts support volume 45% and puts 68% of cut line in concave creases. Design-for-manufacture, no slicing. |
 | [Printed TPU bellows arm](sources/arxiv-bellows-task-space-control-2612.09247.md) | source | TPU 82A on a **Bambu A1**, airtight under positive and negative pressure with no added sealing. 3.2 length ratio, 101 payload-to-weight. Control paper; print settings not reported. |
+
+## Multi-Wiki Batch Resource Evaluation 2026-12-12, second batch (2 pages)
+
+| Page | Type | Note |
+|------|------|------|
+| [sand3d (URL 10)](sources/eval-2026-12-12-r-url-10-sand3d.md) | source | Context. Apache-2.0 library plus CC BY 4.0 corpus of 116k objects. No Python 3.12 wheel; STL exports in metres need a 1000x slicer scale. Harness NONE. |
+| [layerling (URL 14)](sources/eval-2026-12-12-r-url-14-layerling.md) | source | Context. AGPL-3.0-only local browser CAD for Gridfinity, hinges and clearance checks. Manual tool, never vendored. Harness NONE. |

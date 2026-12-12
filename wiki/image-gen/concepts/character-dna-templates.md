@@ -4,6 +4,7 @@ type: concept
 tags: [prompting, character-dna, xml-tags, structured-prompt, persona-prompting, identity-anchor]
 keywords: [Character DNA, XML tag prompting, structured prompt, Identity Anchor, persona prompt, trigger token, Danbooru tag chain, T5 natural-language prompt]
 related:
+  - sources/eval-2026-12-12-file-02-ai-ugc-guide-skill.md
   - sources/synthetic-character-consistency-survey.md
   - concepts/prompt-engineering-uncensored.md
   - concepts/two-pass-generation-workflow.md

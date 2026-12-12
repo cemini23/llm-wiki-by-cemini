@@ -4385,3 +4385,24 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - `arxiv-2612.17231-typed-plans-lightweight-judges-2026-12-12.md` — typed plans and lightweight judges for tool-calling agents. No game content.
 - All three arrived in the `game-dev` inbox on an arXiv category match. They were filed there for inventory and are now in their correct domain. The game-dev index rows are removed and its log entries reworded to point here.
 - Routing: wiki-only; no distribution.
+
+## [2026-12-12] eval | URL 15, 17 — session extractors and cass (workstation harness)
+
+- Two items from the Cemini Multi-Wiki Batch Evaluation (batch 2026-12-12). Both grade Context; both extract a pattern, neither installs a binary.
+- **URL 15 `sybil-solutions/ai-data-extraction`** — **HARNESS_PILOT downgraded to HARNESS_EXTRACT.** Gate #4 fails: the repository has **no licence file**, and GitHub reports NO-LICENSE (all rights reserved). The "MIT" claim is wrong. The stdlib claim is partly true: `extract_claude_code.py` uses only the standard library. But `requirements-privacy-filter.txt` pins `opf` to an out-of-PyPI git URL. An unlicensed repository cannot be piloted. The scripts are about ten small parsers; clean-room the pattern in about an hour. 1,439 stars, last push 2026-10-07.
+- **URL 17 `cass-tool.com`** — HARNESS_EXTRACT confirmed. `LICENSE` reads "MIT License (with OpenAI/Anthropic Rider)", Copyright 2026 Jeffrey Emanuel. The rider bars use by Anthropic and OpenAI, so the binary cannot be installed in a Claude Code workflow. 1,345 stars. Extract four contracts: robot-JSON envelope, SQLite plus FTS5 with quarantine, read-only doctor, default credential redaction.
+- Files created: `sources/eval-2026-12-12-url-15-ai-data-extraction.md`, `sources/eval-2026-12-12-url-17-cass.md`.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only. Harness patterns are staged for the operator's harness rollup; this session does not edit the rollup or the upgrade queue. No brief, no inbox file moved.
+
+## [2026-12-12] eval | Multi-Wiki Batch Resource Evaluation, second batch — 10 CCC items
+
+- Second pass over the same 20-item document. Zero product winners. Two items cleared Track B: one HARNESS_PILOT, one HARNESS_EXTRACT. Two more sit at HARNESS_WATCH.
+- **URL 1 `magnitudedev/magnitude`** — Context, **HARNESS_PILOT**. Apache-2.0 confirmed through the GitHub API; 18,106 stars, pushed 2026-12-12; Rust. The bloat delta is **net-additive**: a CLI-only local daemon, no desktop GUI, justified across three or more projects. It is the only admitted item in either batch that adds runtime, so the bake-off decides it. Rollback at TTFT over 15 s or accuracy trailing by more than 15%.
+- **Image 1 `@mhenrixon` Spotlight exclusion** — Context, **HARNESS_EXTRACT**. A technique, not a repository; zero footprint, no code. Correct method: Spotlight Search Privacy on `/Users/claudiobarone/Projects`, a `.noindex` worktree suffix, and optional `tmutil addexclusion`. Do not use the deprecated `.metadata_never_index`; do not run `sudo mdutil -a -i off`.
+- **URL 11 `GD4AI/obsidian-llm-wiki`** — Context, **HARNESS_WATCH**. Mirrors this wiki layout; licence and star count unverified; a 20-note headless test must show schema integrity before reopen.
+- **URL 18 `jaz-lang/jaz`** — Context, **HARNESS_WATCH**. 80 stars, open LiteLLM supply-chain issue #4. Keep the empirical rule: prompt-cache hit rates fall sharply at parallelism 5 or more, against 3.
+- **URL 13 `openai/tiktoken`** — Context. The wrong tokenizer for a Claude-first workstation. **URL 15 `siyuan-note/siyuan`** — Context; block storage and file locks defeat plain-Markdown editing. **URL 17 `kelano86/desktop-kit`** — Context; the retry resolved the UNVERIFIED_RETRIEVAL verdict to MIT, 10 stars, a Remotion Mac mockup.
+- **Pass:** URL 2 `ai-money-maker-handbook` (bot commits, no code), URL 4 `elasticsearch` (copyleft, multi-GB JVM), URL 16 `logseq` (v2.0 graph DB, 966 open items).
+- Files created: ten `sources/eval-2026-12-12-r-*.md` pages; backlinks added to the matching 2026-12-10 and 2026-12-08 pages.
+- Routing: wiki-only; no brief. The two Track B items are left for the operator's harness rollup, which this session does not edit.

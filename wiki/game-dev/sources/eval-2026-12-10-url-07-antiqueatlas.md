@@ -4,6 +4,7 @@ type: source
 related:
   - sources/eval-2026-12-10-url-06-atlas-2023.md
   - concepts/game-dev-wiki-scope.md
+  - sources/eval-2026-12-12-r-url-07-antiqueatlas.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft

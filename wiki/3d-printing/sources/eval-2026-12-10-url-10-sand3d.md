@@ -4,6 +4,7 @@ type: source
 related:
   - sources/eval-2026-12-08-url-09-layerling.md
   - concepts/novice-cad-workflows.md
+  - sources/eval-2026-12-12-r-url-10-sand3d.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft

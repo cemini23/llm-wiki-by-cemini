@@ -3084,3 +3084,23 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-22-deep-research-link-e
 - **Recovery.** A patch does not clear a stolen machine key. Rotate keys after containment. A 500 response proves neither execution nor safety.
 - New concept `concepts/nemesiis-aspnet-code-injection-wave.md`. Backlinks on `concepts/vulnerability-advisory-triage.md`, `concepts/incident-response.md`, `concepts/threat-hunting.md`.
 - Routing: Cybersec primary. Defensive detection and recovery only. wiki-only; no distribution.
+
+## [2026-12-12] eval | Multi-Wiki Batch Resource Evaluation, second batch — URL 5
+
+- Second pass over the same 20-item document. One cybersec item, graded Context.
+- **URL 5 `PurpleDoubleD/locally-uncensored`** — Context, Harness NONE. AGPL-3.0-only Tauri and Rust desktop studio wrapping chat, a coding agent and ComfyUI. 6.8k stars, macOS Apple Silicon in Beta. An independent review confirms it is a front-end wrapper: it does not abliterate and does not alter model moderation, so the name overstates the capability.
+- The one pattern worth keeping: link existing Ollama and LM Studio model directories instead of copying multi-gigabyte weights. For this host, the Apache-2.0 headless engine at `@ccc-wiki/sources/eval-2026-12-12-r-url-01-magnitude.md` is the cleaner option.
+- Files created: `sources/eval-2026-12-12-r-url-05-locally-uncensored.md`. Backlink added to the 2026-12-10 page.
+- **Index** — 2026-12-12 second-batch row.
+- Routing: Cybersec primary. Local lab reference only; no install. wiki-only; no distribution.
+
+## [2026-12-12] eval | URL 14 pirateface.co — model-weight torrent mirror
+
+- `sources/eval-2026-12-12-url-14-pirateface.md` — **new**. URL 14 of the Cemini Multi-Wiki Batch Evaluation.
+- Decentralized BitTorrent magnet index for AI model weights. Mirrors 669k+ Hugging Face models under Apache-2.0 and MIT, plus select exceptions, with SHA-256 verification against the upstream hash. React/Next.js behind Cloudflare; domain registered 2026-07-01.
+- Python client `pirateface` v0.2.45 (2026-11-29) depends on `libtorrent`, `huggingface-hub` and `tqdm`. It hooks `huggingface_hub` with automatic fallback and supports a weekly offline index sync.
+- **Why Context.** It is a fallback for the local model lab when Hugging Face removes an uncensored checkpoint, not a primary source. The domain is about five months old. BitTorrent peers see the downloader IP, so any use needs a VPN or isolated egress. Keep the platform read-only as a magnet and hash directory.
+- `[NEEDS VERIFICATION 2026-12-12]` The MIT claim for `pirateface_hub` rests on a maintainer Reddit post; the `LICENSE` file was not read.
+- Updated `concepts/local-abliterated-llm-pentest-stack.md` with a backlink.
+- **Index** — 2026-12-12 section row.
+- Routing: Cybersec primary, local-abliterated-lab fallback. wiki-only. Do not install the package into a production environment. No brief.

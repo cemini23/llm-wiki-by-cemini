@@ -16,9 +16,11 @@ related:
   - sources/arxiv-2610.02023-sphere-vr-scene-routing-2026-10-06.md
   - sources/pcgodot-phase-0-audit-2026-06-30.md
   - sources/phaser-game-agent-shelf-2026-06-30.md
+  - sources/eval-2026-12-12-url-02-azgaar-fantasy-map-generator.md
+  - entities/tools/fantasy-map-generator.md
 maturity: validated
 created: 2026-06-13
-updated: 2026-10-25
+updated: 2026-12-12
 ---
 
 ## Relations

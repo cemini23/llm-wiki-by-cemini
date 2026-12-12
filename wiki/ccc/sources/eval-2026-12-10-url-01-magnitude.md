@@ -5,6 +5,7 @@ related:
   - sources/eval-2026-12-10-image-01-spotlight-exclusion.md
   - sources/eval-2026-12-10-url-11-obsidian-llm-wiki.md
   - sources/eval-2026-12-10-url-02-ai-money-maker-handbook.md
+  - sources/eval-2026-12-12-r-url-01-magnitude.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft

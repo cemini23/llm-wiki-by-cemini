@@ -1114,3 +1114,12 @@ Re-delivered and already filed: `2611.02850`, `2611.03216`.
 - **Judgement:** design case, not process research. The transferable pattern is flexible guide plus rigid visible surface. Also a clean CAD-choice datapoint: Maya to Fusion 360 once the part had to move and print.
 - Updated `concepts/printed-morphology-robots.md`, `concepts/novice-cad-workflows.md`.
 - Routing: wiki-only; no distribution.
+
+## [2026-12-12] eval | Multi-Wiki Batch Resource Evaluation, second batch — URL 10, 14
+
+- Second pass over the same 20-item document. Both items grade Context; both serve the manual or parametric CAD lane.
+- **URL 10 `Sandflow-ai/sand3d`** — Context. Apache-2.0 Python library over `bpy`, plus CC BY 4.0 datasets with 116k objects. Two traps: no Python 3.12 wheel, so use an isolated 3.13 `uv` environment; STL export is in metres, so scale by 1000 in the slicer. The token-efficiency figures are vendor-only.
+- **URL 14 `henmedia/layerling`** — Context. AGPL-3.0-only local browser CAD for Gridfinity, hinges, threaded lids and clearance checks. A manual tool that is never vendored. It is the GUI counterpart to sand3d.
+- Files created: `sources/eval-2026-12-12-r-url-10-sand3d.md`, `sources/eval-2026-12-12-r-url-14-layerling.md`. Backlinks added to the 2026-12-10 sand3d page and the 2026-12-08 layerling page.
+- **Index** — 2026-12-12 second-batch rows.
+- Routing: wiki-only; no distribution.

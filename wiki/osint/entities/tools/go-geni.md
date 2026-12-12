@@ -5,6 +5,7 @@ type: entity
 tags: [tool, genealogy, atto, k190]
 keywords: [go-geni, genealogy]
 related:
+  - sources/eval-2026-12-12-url-18-geni-com.md
   - sources/eval-genealogy-github-revenue-analysis-2026-07-22.md
   - concepts/gpuology-genealogy-agent-kit.md
   - concepts/wiki-tooling-evaluation.md

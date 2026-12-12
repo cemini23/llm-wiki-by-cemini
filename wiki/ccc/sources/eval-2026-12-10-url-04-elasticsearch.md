@@ -4,6 +4,7 @@ type: source
 related:
   - sources/eval-2026-12-10-url-02-ai-money-maker-handbook.md
   - sources/eval-2026-12-10-url-17-desktop-kit.md
+  - sources/eval-2026-12-12-r-url-04-elasticsearch.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft

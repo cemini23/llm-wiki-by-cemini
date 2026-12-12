@@ -4,6 +4,7 @@ type: source
 related:
   - sources/eval-2026-12-10-url-09-atlas-suisse.md
   - sources/eval-2026-12-10-url-12-oldmapsonline.md
+  - sources/eval-2026-12-12-r-url-03-worldmonitor.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft

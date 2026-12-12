@@ -5,6 +5,7 @@ related:
   - concepts/novice-cad-workflows.md
   - concepts/ai-design-tools.md
   - sources/eval-2026-12-10-url-10-sand3d.md
+  - sources/eval-2026-12-12-r-url-14-layerling.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft

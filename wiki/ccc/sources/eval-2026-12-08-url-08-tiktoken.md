@@ -3,6 +3,7 @@ title: "eval 2026-12-08 URL 8 — openai/tiktoken (Context, tokenizer reference)
 type: source
 related:
   - concepts/token-economics-and-prompt-caching.md
+  - sources/eval-2026-12-12-r-url-13-tiktoken.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft

@@ -22,7 +22,9 @@ related:
   - sources/atlas-coffee-tea-backfill-2026-11-29.md
   - sources/atlas-regional-spirits-gi-2026-12-03.md
   - sources/substack-rss-outlier-weekly-2026-12-01-three-atlases-one-static-engine-874-expressions.md
-updated: 2026-12-03
+  - "@image-gen-wiki/sources/eval-2026-12-12-url-01-maplibre-gl-js.md"
+  - "@image-gen-wiki/entities/tools/maplibre-gl-js.md"
+updated: 2026-12-12
 ---
 
 ## Raw Concept

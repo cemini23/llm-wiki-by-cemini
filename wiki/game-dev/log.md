@@ -1119,3 +1119,53 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-16-deep-research-link-e
 - Results: 91.2 relevance against 91.8 for a large-reviewer baseline, with 9.5x fewer reviewer calls, 0.6% harm against 11.7%, and help : harm 9.1:1 against 3.1:1.
 - **Judgement:** no game content. The transferable rule is a cheap deterministic gate around tool calls. Its home is CCC.
 - Routing: wiki-only; no distribution. Route to `@ccc-wiki`.
+
+## [2026-12-12] eval | URL 2 Azgaar/Fantasy-Map-Generator — Extract
+
+- New `sources/eval-2026-12-12-url-02-azgaar-fantasy-map-generator.md`. MIT, Copyright Max Haniyeu (Azgaar), about 6,281 stars. URL 2 of the Multi-Wiki Batch Evaluation.
+- Take the algorithms: Voronoi landmass and cell graph, hydrology, climate and biome rules, territory growth, burg placement. Take the decoupling too: settings to generators, pure world data, renderer.
+- Do not vendor the application. The legacy UI is messy, the SVG renderer slows on dense maps, and the fantasy assets are not wanted.
+- Constraint for Game-Time: seeded PRNG, identical world from one seed, no render calls in world state.
+- New `entities/tools/fantasy-map-generator.md`. Backlinks added on `concepts/agentic-pcg-level-design.md`.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only. The rollup is the operator's.
+
+## [2026-12-12] eval | URL 5 leontiadisrene/worldatwar — UNVERIFIED_RETRIEVAL resolved, Pass
+
+- New `sources/eval-2026-12-12-url-05-worldatwar.md`. URL 5 of the Multi-Wiki Batch Evaluation.
+- Original verdict: `UNVERIFIED_RETRIEVAL`. Retrieval failed without a 404, 410 or DNS error.
+- Resolution: the repository exists. GitHub API on 2026-12-12 reports no licence file, 0 stars, created 2026-11-15, description "Interactive world map of active wars".
+- Rule: a retrieval failure is not a finding about the repository. The v10.16 retry path is what settled it.
+- Verdict: Pass. No licence means no reuse rights. No product or harness fit.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-12] eval | URL 7 lironcoomo1979/vicecompass — UNVERIFIED_RETRIEVAL resolved, Pass, OPSEC caution
+
+- New `sources/eval-2026-12-12-url-07-vicecompass.md`. URL 7 of the Multi-Wiki Batch Evaluation.
+- Original verdict: `UNVERIFIED_RETRIEVAL`. No 404, but no tree, licence or README.
+- Resolution: the repository exists. GitHub API metadata on 2026-12-12 reports MIT, 109 stars, created 2026-12-07, an interactive map and completion companion.
+- **OPSEC stands.** HIGH supply-chain caution: synthetic-string, 197x to 198x account cluster, unreleased-game lure. Do not clone, open or execute. Metadata only.
+- Rule: a retrieval failure is not a finding about the repository, and a metadata result does not clear a security caution.
+- Verdict: Pass. No product fit. The game title in the document quote and the verified description do not agree; open check.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-12] eval | URL 10 flankmekid/global-stage — UNVERIFIED_RETRIEVAL resolved, Pass
+
+- New `sources/eval-2026-12-12-url-10-global-stage.md`. URL 10 of the Multi-Wiki Batch Evaluation.
+- Original verdict: `UNVERIFIED_RETRIEVAL`. Retrieval failed without a 404, 410 or DNS error.
+- Resolution: the repository exists. GitHub API on 2026-12-12 reports no licence file, 0 stars, created the same day.
+- Rule: a retrieval failure is not a finding about the repository. The v10.16 retry path settles the existence question.
+- Verdict: Pass. No licence, no description, no activity.
+- **Index** — 2026-12-12 section rows.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-12] eval | Multi-Wiki Batch Resource Evaluation, second batch — URL 6, 7
+
+- Second pass over the same 20-item document. Both items grade Pass; neither has a game-dev lane.
+- **URL 6 `placeAtlas/atlas-2023`** — Pass. AGPL-3.0 archive of Reddit r/place 2023 pixel art and canvas coordinates. The word "atlas" is a name match, not a geospatial link. Copyleft.
+- **URL 7 `AntiqueAtlasTeam/AntiqueAtlas`** — Pass. GPL-3.0 Java Minecraft mod with CC BY-NC-SA art packs. Copyleft and no browser or TypeScript transfer. One art note: biome-keyed parchment tiles read well in an exploration game.
+- Files created: `sources/eval-2026-12-12-r-url-06-atlas-2023.md`, `sources/eval-2026-12-12-r-url-07-antiqueatlas.md`. Backlinks added to the 2026-12-10 pages.
+- **Index** — 2026-12-12 second-batch rows.
+- Routing: wiki-only; no distribution.

@@ -1,6 +1,7 @@
 ---
 type: concept
 related:
+  - sources/eval-2026-12-12-file-01-seo-audit-zip.md
   - sources/eval-2026-12-08-url-01-agentic-seo-skills.md
   - sources/eval-2026-12-08-url-02-mcp-geo.md
   - sources/eval-2026-12-08-url-03-citable.md

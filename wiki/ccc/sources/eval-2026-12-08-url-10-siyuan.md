@@ -5,6 +5,7 @@ related:
   - concepts/agent-memory-stack-comparison.md
   - sources/eval-2026-12-08-url-11-logseq.md
   - sources/eval-2026-12-08-url-12-khoj.md
+  - sources/eval-2026-12-12-r-url-15-siyuan.md
 updated: 2026-12-10
 read_status: skimmed
 maturity: draft
