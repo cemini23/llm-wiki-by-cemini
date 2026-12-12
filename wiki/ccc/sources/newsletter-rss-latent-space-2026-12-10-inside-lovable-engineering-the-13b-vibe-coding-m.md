@@ -17,7 +17,7 @@ maturity: draft
 | Author | Latent Space with Scott Tolinski (Syntax); guest Fabian Hedin, cofounder and CTO of Lovable |
 | Type | Newsletter, RSS free tier (episode summary) |
 | Published | 2026-12-10T21:51Z |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-m.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-m.md` |
 | URL | https://latent.space/p/lovable/ |
 | Read status | read (full body) |
 

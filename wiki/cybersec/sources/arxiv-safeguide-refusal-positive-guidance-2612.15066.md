@@ -19,7 +19,7 @@ updated: 2026-12-12
 | Type | FSE 2026 companion proceedings, 11 pages |
 | arXiv | 2612.15066v1 |
 | Code and data | https://github.com/qing-yuan233/SafeGuide |
-| Location | `research to be indexed/cybersec/arxiv-2612.15066-safeguide-from-refusal-to-positive-guidance-a-la.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.15066-safeguide-from-refusal-to-positive-guidance-a-la.pdf` |
 | Retrieved | 2026-12-12 |
 
 ## Narrative

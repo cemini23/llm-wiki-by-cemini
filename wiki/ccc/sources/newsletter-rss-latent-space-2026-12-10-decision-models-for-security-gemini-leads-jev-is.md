@@ -18,7 +18,7 @@ maturity: draft
 | Author | Latent Space (guest study; author not named in the body) |
 | Type | Newsletter, RSS free tier |
 | Published | 2026-12-10 |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-10-decision-models-for-security-gemini-leads-jev-is.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-10-decision-models-for-security-gemini-leads-jev-is.md` |
 | URL | https://latent.space/p/decision-models-security/ |
 | Read status | read (full body) |
 

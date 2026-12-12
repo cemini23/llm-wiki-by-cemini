@@ -18,7 +18,7 @@ updated: 2026-12-12
 | Type | arXiv preprint, cs.CL; auto-hyperontology v0.5.0 |
 | arXiv | 2612.16054v1 |
 | Code | https://github.com/christianemaldonadomti/auto-hyperontology |
-| Location | `research to be indexed/cybersec/arxiv-2612.16054-a-four-layer-neurosymbolic-hyperontology-archite.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.16054-a-four-layer-neurosymbolic-hyperontology-archite.pdf` |
 | Retrieved | 2026-12-12 |
 
 ## Narrative

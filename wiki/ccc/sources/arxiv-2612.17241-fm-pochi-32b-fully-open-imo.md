@@ -18,7 +18,7 @@ maturity: draft
 | Organisations | Fields Model Initiative, Solvea AI, Allen Institute for AI, NII, UCL |
 | arXiv | 2612.17241v1 [cs.AI] |
 | Version date | 2026-12-10 |
-| Location | `research to be indexed/ccc/arxiv-2612.17241-fm-pochi-32b-beyond-open-weights-with-a-fully-op.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.17241-fm-pochi-32b-beyond-open-weights-with-a-fully-op.pdf` |
 | Retrieved | 2026-12-12 |
 | Pages | 120 |
 | URL | https://arxiv.org/abs/2612.17241 |

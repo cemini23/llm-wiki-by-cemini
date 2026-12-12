@@ -6,7 +6,7 @@ related:
 updated: 2026-12-12
 read_status: read
 maturity: draft
-location: research to be indexed/substack-rss-klement-2026-12-11-success-in-the-uefa-champions-league.md
+location: cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-12-11-success-in-the-uefa-champions-league.md
 ---
 
 ## Raw Concept
@@ -16,7 +16,7 @@ location: research to be indexed/substack-rss-klement-2026-12-11-success-in-the-
 | Title | Success in the UEFA Champions League |
 | Author | Joachim Klement (Klement on Investing) |
 | Type | Substack, free RSS |
-| Location | `research to be indexed/substack-rss-klement-2026-12-11-success-in-the-uefa-champions-league.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-klement-2026-12-11-success-in-the-uefa-champions-league.md` |
 | URL | https://klementoninvesting.substack.com/p/success-in-the-uefa-champions-league |
 | Published | 2026-12-11 |
 | Read status | read |

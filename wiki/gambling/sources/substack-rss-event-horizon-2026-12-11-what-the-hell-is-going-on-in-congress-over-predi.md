@@ -9,7 +9,7 @@ related:
 updated: 2026-12-12
 read_status: read
 maturity: draft
-location: research to be indexed/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md
+location: cemini-egress-fi:/opt/cemini-bulk/research/gambling/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md
 verdict: REFERENCE — a definition sits in the Senate NDAA text and not the House text; the House NDAA stalled; nothing is enacted
 ---
 

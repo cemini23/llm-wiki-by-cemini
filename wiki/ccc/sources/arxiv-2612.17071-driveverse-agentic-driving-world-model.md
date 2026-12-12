@@ -17,7 +17,7 @@ maturity: draft
 | Organisations | Peking University, BUPT, Sichuan University, University of Michigan, NVIDIA |
 | arXiv | 2612.17071v1 [cs.RO] |
 | Version date | 2026-12-10 |
-| Location | `research to be indexed/ccc/arxiv-2612.17071-driveverse-agentic-driving-world-modeling-for-ge.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.17071-driveverse-agentic-driving-world-modeling-for-ge.pdf` |
 | Retrieved | 2026-12-12 |
 | URL | https://arxiv.org/abs/2612.17071 |
 | Read status | skimmed (abstract, intro) |

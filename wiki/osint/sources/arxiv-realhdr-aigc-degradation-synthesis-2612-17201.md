@@ -6,7 +6,7 @@ related:
 updated: 2026-12-12
 read_status: read
 maturity: draft
-location: research to be indexed/osint/arxiv-2612.17201-realhdr-aigc-synthesized-realistic-degradations.pdf
+location: cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2612.17201-realhdr-aigc-synthesized-realistic-degradations.pdf
 ---
 
 ## Raw Concept
@@ -17,7 +17,7 @@ location: research to be indexed/osint/arxiv-2612.17201-realhdr-aigc-synthesized
 | Authors | Huiguo He, Ruixiang Ji, Jiantao Zhang, Cheng Da, Changqian Yu, Lianwen Jin |
 | Affiliation | South China University of Technology; Kolors Team, KlingAI Research |
 | Type | Preprint, arXiv 2612.17201v1 [cs.CV] |
-| Location | `research to be indexed/osint/arxiv-2612.17201-realhdr-aigc-synthesized-realistic-degradations.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/arxiv-2612.17201-realhdr-aigc-synthesized-realistic-degradations.pdf` |
 | URL | https://arxiv.org/abs/2612.17201 |
 | Code | https://github.com/hehuiguo/RealHDR |
 | Published | 2026-12-10 |

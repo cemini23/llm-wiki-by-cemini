@@ -19,7 +19,7 @@ updated: 2026-12-12
 | Type | Newsletter, RSS |
 | Published | 2026-12-10 |
 | URL | https://tldrsec.com/p/tldr-sec-357 |
-| Location | `research to be indexed/newsletter-rss-tldrsec-2026-12-10-tldr-sec-357---mitigeddon-patching-playbook-samp.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/newsletter-rss-tldrsec-2026-12-10-tldr-sec-357---mitigeddon-patching-playbook-samp.md` |
 | Retrieved | 2026-12-12 |
 
 ## Narrative

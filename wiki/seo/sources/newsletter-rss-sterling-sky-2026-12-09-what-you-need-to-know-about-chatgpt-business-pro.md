@@ -7,7 +7,7 @@ related:
 updated: 2026-12-12
 read_status: skimmed
 maturity: draft
-location: research to be indexed/newsletter-rss-sterling-sky-2026-12-09-what-you-need-to-know-about-chatgpt-business-pro.md
+location: cemini-egress-fi:/opt/cemini-bulk/research/seo/newsletter-rss-sterling-sky-2026-12-09-what-you-need-to-know-about-chatgpt-business-pro.md
 ---
 
 ## Raw Concept

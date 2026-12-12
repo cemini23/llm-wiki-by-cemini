@@ -8,7 +8,7 @@ related:
 updated: 2026-12-12
 read_status: read
 maturity: draft
-location: research to be indexed/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md
+location: cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md
 ---
 
 ## Raw Concept
@@ -18,7 +18,7 @@ location: research to be indexed/substack-rss-wublock-2026-12-12-weekly-project-
 | Title | Weekly Project Updates: Ondo Founder's Death Sparks Control Battle, Hyperliquid Posts Record $32.8M Weekly Revenue, Ethereum Developers Agree to Remove Noncritical EIPs, etc |
 | Author | Wu Blockchain |
 | Type | Substack, free RSS |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md` |
 | URL | https://wublock.substack.com/p/weekly-project-updates-ondo-founders |
 | Published | 2026-12-12 |
 | Read status | read |

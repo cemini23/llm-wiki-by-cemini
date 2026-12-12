@@ -19,7 +19,7 @@ updated: 2026-12-12
 | Type | Substack newsletter |
 | Published | 2026-12-11 |
 | URL | https://secpro.substack.com/p/on-nemesiis |
-| Location | `research to be indexed/substack-rss-secpro-2026-12-11-on-nemesiis.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/substack-rss-secpro-2026-12-11-on-nemesiis.md` |
 | Retrieved | 2026-12-12 |
 
 ## Narrative

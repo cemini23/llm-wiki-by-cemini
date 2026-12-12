@@ -16,7 +16,7 @@ maturity: draft
 | Author | The Pragmatic Engineer (Gergely Orosz) |
 | Type | Newsletter, RSS teaser (full post may be paywalled) |
 | Published | 2026-12-10T17:36Z |
-| Location | `research to be indexed/newsletter-rss-pragmatic-engineer-2026-12-10-the-pulse-anthropic-microsoft-teaming-up-to-stop.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-pragmatic-engineer-2026-12-10-the-pulse-anthropic-microsoft-teaming-up-to-stop.md` |
 | URL | https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft |
 | Read status | skimmed (teaser only) |
 

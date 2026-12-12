@@ -7,7 +7,7 @@ related:
 updated: 2026-12-12
 read_status: read
 maturity: draft
-location: research to be indexed/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md
+location: cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md
 ---
 
 ## Raw Concept
@@ -17,7 +17,7 @@ location: research to be indexed/substack-rss-wublock-2026-12-11-wublockchain-we
 | Title | WuBlockchain Weekly: Anthropic/OpenAI Uncover ECC Flaw, Nasdaq Plans Tokenized Stock Trading Platform, FDIC Finalizes Stablecoin Issuer Rules, etc |
 | Author | Wu Blockchain |
 | Type | Substack, free RSS |
-| Location | `research to be indexed/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/osint/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md` |
 | URL | https://wublock.substack.com/p/wublockchain-weekly-anthropicopenai |
 | Published | 2026-12-11 |
 | Read status | read |

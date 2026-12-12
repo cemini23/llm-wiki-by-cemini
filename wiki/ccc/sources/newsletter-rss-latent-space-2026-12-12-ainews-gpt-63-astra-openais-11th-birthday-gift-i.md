@@ -19,7 +19,7 @@ maturity: draft
 | Author | Latent Space (AINews digest) |
 | Type | Newsletter, RSS free tier |
 | Published | 2026-12-12T04:30Z, on the model launch of 2026-12-11 |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-12-ainews-gpt-63-astra-openais-11th-birthday-gift-i.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-12-ainews-gpt-63-astra-openais-11th-birthday-gift-i.md` |
 | URL | https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/ |
 | Read status | skimmed (launch, pricing, evals, reviews) |
 

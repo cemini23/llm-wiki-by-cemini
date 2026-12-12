@@ -23,7 +23,7 @@ updated: 2026-12-12
 | Type | arXiv preprint, cs.AI |
 | arXiv | 2612.15113v1 |
 | Code | https://github.com/AstorYH/PGVR |
-| Location | `research to be indexed/cybersec/arxiv-2612.15113-authorization-is-not-enforcement-provenance-guid.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/cybersec/arxiv-2612.15113-authorization-is-not-enforcement-provenance-guid.pdf` |
 | Retrieved | 2026-12-12 |
 
 ## Narrative

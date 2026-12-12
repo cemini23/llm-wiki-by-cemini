@@ -20,7 +20,7 @@ maturity: draft
 | Institutions | University of Chicago, MIT, Stanford University |
 | arXiv | 2612.17171v1 [cs.LG] |
 | Version date | 2026-12-10 |
-| Location | `research to be indexed/ccc/arxiv-2612.17171-assay-testing-harness-edits-where-the-agent-fail.pdf` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/arxiv-2612.17171-assay-testing-harness-edits-where-the-agent-fail.pdf` |
 | Retrieved | 2026-12-12 |
 | Pages | 17 |
 | URL | https://arxiv.org/abs/2612.17171 |

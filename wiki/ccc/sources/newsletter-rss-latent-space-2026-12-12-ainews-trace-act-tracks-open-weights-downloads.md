@@ -19,7 +19,7 @@ maturity: draft
 | Author | Latent Space (AINews digest) |
 | Type | Newsletter, RSS free tier |
 | Published | 2026-12-12T01:57Z |
-| Location | `research to be indexed/newsletter-rss-latent-space-2026-12-12-ainews-trace-act-tracks-open-weights-downloads.md` |
+| Location | `cemini-egress-fi:/opt/cemini-bulk/research/ccc/newsletter-rss-latent-space-2026-12-12-ainews-trace-act-tracks-open-weights-downloads.md` |
 | URL | https://latent.space/p/ainews-template-substack-style-02ee96225573512b/ |
 | Read status | skimmed (policy, harness, evals, local-inference sections) |
 
