@@ -585,7 +585,7 @@ Scope confirmed: the exclusion applies to `Projects` only; the volume index stay
 
 **Loaded check — 2026-12-12 (free local churn, no API run).** Created and modified 300 files in a scratch directory under `Projects`, sampled `mds_stores` once per second for five seconds, then deleted the scratch directory. `mds_stores` stayed at **0.0% CPU on all five samples**. `~/.claude/worktrees` does not exist, so there is no external worktree parent to suffix with `.noindex`. The repo-local `.claude/worktrees/` path sits under `Projects` and is covered by the exclusion. Do not rename it; git worktrees depend on that path.
 
-### 8. `magnitude` — HARNESS_PILOT (2/2) — **OPEN — Gate 1 PASS, Gate 2 BLOCKED_ON_DISK**
+### 8. `magnitude` — HARNESS_PILOT (2/2) — **CLOSED — ROLLED_BACK (Gate 2 FAIL: memory_shortage on 16 GB Mac)**
 
 **Repo:** `magnitudedev/magnitude` · Apache-2.0 · URL 1 · 15,761 stars · pushed 2026-12-10.
 
@@ -617,23 +617,25 @@ Flagged runtime crates:
 
 **Verdict: PASS** on the named fail conditions. No GPL-only, AGPL, LGPL, SSPL, proprietary or missing-SPDX crate is in the runtime tree. The three MPL-2.0 crates are weak file-level copyleft and are not in the workspace's named ban list (GPL, AGPL, ODbL, CC BY-SA). Keep them unmodified; do not vendor their source into a product. Build/dev-only tree: 9 packages, 0 flagged.
 
-**Status — 2026-12-12:** `OPEN — Gate 1 PASS, Gate 2 BLOCKED_ON_DISK (5.6 GiB free / 98% full)`. Gate 1 is recorded above, including the three MPL-2.0 crates and the `self_cell` Apache-2.0 OR GPL-2.0-only dual licence (Apache option applies).
+**Status — 2026-12-12:** `CLOSED — ROLLED_BACK (Gate 2 FAIL: memory_shortage on 16 GB Mac)`.
 
-**Target model once at least 20 GiB is freed:**
+**Gate 2 result — 2026-12-12.** CLI-only 0.3.28 installed. `Qwen3.5 4B (UD-Q4_K_XL)` pulled.
 
-| Priority | Model | Why |
-|---|---|---|
-| **Primary** | **Qwen3.5 4B (UD-Q4_K_XL)** | 2.99 GB GGUF (Q4_K_M 2.83 GB); ~5–6 GB unified memory at 32K on a 16 GB Mac. RAM-safe. |
-| Backup only | Nemotron 3.5 Bolt E4B (Q4_K_M) | 6.18 GB GGUF; stronger 7.5B, but only if Qwen3.5 4B fails the accuracy check. |
-| **Skip** | LFM3 1.7B (QAD-Q4_0) | 1.05 GB, but too weak for coding. |
+| Metric | Value |
+|---|---|
+| Disk in `~/.magnitude` | **4.8 GB** (models 4.3 GB; CLI 144 MB; releases 374 MB) |
+| Minimum RAM at 32K `softCapMaxTokens` | **5.5 GB** |
+| Free RAM under normal workstation load | **3.9–4.9 GB** |
+| Load result | `memory_shortage` — clean refusal, zero swap, no OOM |
+| Inference | never ran; no TTFT or decode metric |
 
-Do not install `@magnitudedev/cli` and do not download weights until the disk is freed and the operator approves the model.
+The 32K cap reduced the estimate from 9.9 GB at 256K context to 5.5 GB, but the machine still could not load the model without closing running apps. No smaller model was tried; LFM3 1.7B was already ruled out as too weak for coding.
 
-**Scope.** CLI only (`@magnitudedev/cli`). Skip the desktop GUI. No MCP server, no hook, no skill.
+**Rollback.** Service stopped, `~/.magnitude` removed, PATH blocks removed from `.zshrc` and `.zprofile` with `.bak` backups. `df -k /` after cleanup: about 19.65 GiB free.
 
-**Bake-off gate.** Audit crate licences first and abort on any copyleft crate. Then benchmark TTFT, multi-turn agent-loop latency and coding pass-rate on 10 live project tasks, Q4 against Q2, against the current OpenRouter lane. Roll back if TTFT exceeds 15 s, host responsiveness drops, or accuracy trails by more than 15%.
+**Tooling note.** npm `@magnitudedev/cli` is **0.0.15**, deprecated, and has no `serve` command. The **0.3.28** standalone CLI-only installer supersedes it. Do not use the npm package for a future pilot.
 
-**Nothing installs until the operator approves the pilot.**
+**Scope.** CLI only. No desktop GUI, no MCP server, no hook, no skill. No 10-task bake-off was run.
 
 ## Track B — watched, no brief staged (batch 2026-12-10)
 
