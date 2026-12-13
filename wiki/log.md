@@ -11,6 +11,42 @@ updated: 2026-12-06
 Append-only, newest first. This is the merged log; each domain keeps its own full history at
 `wiki/<domain>/log.md`.
 
+## [2026-12-13] ingest | 20-item eval plus 7 research sources — one Integrate had a parallel implementation
+
+**Scope:** the eval's 20 items across six domains, plus 7 research sources (image-gen 3, seo 3, osint 1). 27 new pages.
+
+### Phase-0 found a parallel implementation on the only Integrate
+
+`google/or-tools` (Apache-2.0, ★14,628) was proposed for exact 150-max portfolio optimisation in CeminiDFS, with the caveat "verify existing solver before porting". Checked: `Projects/CeminiDFS/pyproject.toml` already declares **`optimize = ["pydfs-lineup-optimizer>=3.6"]`**. A solver is already assigned.
+
+**Downgraded to a blocked, justified-gap question.** OR-Tools CP-SAT only earns a place if the existing package demonstrably cannot express global exposure caps and warm-started late-swap. That question is answered before code, not after.
+
+### What held
+
+- **`shannon` — AGPL-3.0, and extraction-only is exactly right.** ★53,188, hugely mature, copyleft means clean-room or nothing. Its strongest rule is **"no exploit, no report"**: a finding without a reproducible proof of concept is not a finding. Dual-status SARIF 2.1.0 keeps what ran and what did not visibly separate.
+- **`agent-airlock` is Apache-2.0, not MIT** as the document stated. ★21. The Capability-Union Exfiltration Boundary — `{filesystem_read | credential_access}` combined with `{non-allowlisted network_egress}`, plus ghost-argument stripping — goes to Atto and to the lab, extract only.
+- **`deja-vu` — MIT, ★1,829.** HARNESS_PILOT, but its bloat delta is **net-additive**: one Go binary at `~/.local/bin/deja`, an index at `~/.cache/deja`, and an optional 477-token MCP tool. It becomes net-negative only if it **replaces** the ad-hoc handoff notes and the repeated post-`/compact` re-prompting, not if it sits beside them. That conditional is the whole pilot.
+- **`mex` — MIT, ★1,810.** The Node CLI install is **refused**, on default-on telemetry and roughly 3% background usage. Only the ~40-line Stop-hook "second look" is taken.
+
+### The star count that is not a credential
+
+`ponytail` has **★210.6k** and every benchmark is author-run. There is hook/EDR friction at #1596, and community reports of test-thinning and lazy-drift at #1356 and #1563. **High popularity plus author-only benchmarks is a warning, not a signal.** Held at Watch pending an independent three-arm eval.
+
+### A retry item that was worth retrieving
+
+`herdr-jev` could not be reached by the evaluator. It is **MIT, ★271, three months old** — materially more than a retry item usually yields. Watch, only because Triad orchestration overlaps what `/route` already does. The other four retries resolved too: `git-bolt` (Apache-2.0, ★104), `agx` (MIT, ★240 but **one day old**), `g-spot` (MIT, ★17, thin), and `awesome-free-ai-apis` (★2,684, but it is a **curated link list, not software**).
+
+### Fourth consecutive SEO batch with no SEO paper
+
+`2612.16984` is an information-retrieval engineering benchmark, `2612.17029` is educational measurement, `2612.17347` is multimodal retrieval evaluation. **None has a SERP, crawl, rank or citation surface.** All three filed through the overflow hub with dated reasons rather than stretched into SEO findings. **The SEO inbox is receiving retrieval and ML papers on a category match, and that is now a pattern rather than an incident.**
+
+### Also
+
+- **`seo-audit.zip` and `ai-ugc-guide-skill .md` were archived**, not re-evaluated. Both already have pages from the 2026-12-12 batch; the zip's audit is unchanged and it was not unzipped again.
+- **VITRO is not generation** — Gaussian ray tracing and inverse rendering for objects sealed in glass or resin, with diffusion as a repair prior.
+- **Wu Blockchain**: ten items recorded; no project fit and **no alert parameter invented**. SGX event contracts noted as a watch point only.
+- **gate:** lint clean — 0 hard errors, **0 orphans**, 0 bidirectional gaps, 0 dangling links. All 10 inbox files archived to egress; all 20 eval pages point at the cold store. `ingest_session_gate.py` WARN acknowledged: `cybersec/concepts/local-abliterated-llm-pentest-stack.md` carries four tags that reached seven days today, raised during the 2026-12-06 and 2026-12-10 waves. They need an Exa pass, not a re-date.
+
 ## [2026-12-12] audit | seo-audit.zip: Gate #4 fails, Gate #6 passes, promoted to clean-room Extract
 
 Read-only audit of `seo-audit.zip`: unzipped to a temporary directory, **nothing executed, nothing installed**, directory removed afterwards.

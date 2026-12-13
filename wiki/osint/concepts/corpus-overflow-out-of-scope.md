@@ -31,9 +31,10 @@ related:
   - sources/ai-7-4-3.md
   - sources/harness-3-4-5.md
   - sources/eval-gh-v1015-url-07-wacrm.md
+  - sources/eval-2026-12-13-url-16-rustxng.md
 maturity: draft
 created: 2026-04-26
-updated: 2026-05-17
+updated: 2026-12-13
 ---
 
 ## Relations
@@ -122,3 +123,4 @@ Deleting the stubs would lose the inventory record of which PDFs were already tr
 ## Snippets
 
 *(None — bookkeeping page.)*
+| @sources/eval-2026-12-13-url-16-rustxng.md | rustxng — Context, README unread | Filed for inventory. No honest concept link exists until the repository purpose is read (2026-12-13) |

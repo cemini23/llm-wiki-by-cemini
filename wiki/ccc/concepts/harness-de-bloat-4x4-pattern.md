@@ -16,10 +16,11 @@ related:
   - sources/eval-gh-v1015-url-19-freehand.md
   - concepts/icm-folder-architecture.md
   - sources/newsletter-rss-latent-space-2026-12-09-ainews-nano-banana-3-editability-is-all-you-need.md
+  - sources/eval-2026-12-13-url-06-ponytail.md
   - concepts/harness-token-cost-attribution.md
 maturity: draft
 created: 2026-05-28
-updated: 2026-12-10
+updated: 2026-12-13
 cross-wiki-source: "@osint-wiki/sources/trading-posts-compilation-38-2026-05-28.md"
 ---
 

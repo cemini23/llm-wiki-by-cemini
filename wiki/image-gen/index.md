@@ -1450,3 +1450,32 @@ Sources:
 
 - [desktop-kit eval](sources/eval-2026-12-12-url-16-desktop-kit.md) — Context. Was `UNVERIFIED_RETRIEVAL`; resolves as MIT, 10 stars, created 2026-12-10. Remotion Mac desktop for demo video without screen recording. Narrow scope, net-additive footprint. Harness NONE. Duplicate of the 2026-12-10 CCC page. — `eval, remotion, video-demo, mac-desktop, skill-pack, ingest-2026-12-12`
 - [AI UGC guide eval](sources/eval-2026-12-12-file-02-ai-ugc-guide-skill.md) — Context. Prompt playbook for phone-filmed AI UGC ads on Nano Banana 3 plus Seedance 2.5 via VidLab. No licence, affiliate links, paid cloud API. Keep distilled prompting patterns only. Harness NONE. — `eval, ugc, prompt-engineering, seedance, nano-banana, reference-sheet, ingest-2026-12-12`
+
+## Multi-Wiki Repo Evaluation 2026-12-13 — URL 10
+
+URL 10 of the Cemini Multi-Wiki Repo Evaluation, batch 2026-12-13. Context with Harness NONE.
+
+Sources:
+
+- [live2d-forge eval](sources/eval-2026-12-13-url-10-live2d-forge.md) — Context. MIT, 285 stars. Single image to a Live2D rig: five perception maps, 44 layered PSD components and 27 automated QA gates. Keep the layered decomposition and multi-gate visual QA pattern only. Harness NONE. — `eval, live2d, psd-layers, visual-qa, webgpu, vtuber, ingest-2026-12-13`
+
+## Multi-Wiki Batch Evaluation 2026-12-13 — URL 11 (1 page)
+
+URL 11 of the Cemini Multi-Wiki Repo Evaluation, batch 2026-12-13. Context with Harness NONE.
+
+Sources:
+
+- [LlamaFactory eval](sources/eval-2026-12-13-url-11-llamafactory.md) — Context. Apache-2.0 unified LLM/VLM fine-tuning framework (SFT, LoRA/QLoRA, 100+ models incl Qwen2-VL). Flagship star count NOT FOUND. No gap: Collectibles already ships zero-shot Qwen2.5-VL OCR. Reference only. Harness NONE. — `eval, fine-tuning, vlm, qwen-vl, lora, llamafactory, ingest-2026-12-13`
+
+## Ingest 2026-12-13 — three arXiv papers
+
+Sources:
+
+- [SoPhy](sources/arxiv-2612-17344-sophy-physical-plausibility-self-distillation.md) — Self-distillation for physical plausibility. A keyframe-interpolation teacher transfers pairwise feature relations to a student that never sees keyframes. No external encoder, no extra data. Reported gain over representation-alignment baselines. — `paper, video-generation, physics, self-distillation, keyframe, mbzuai, ingest-2026-12-13`
+- [VITRO](sources/arxiv-2612-17345-vitro-refractive-container-extraction.md) — **Dead End for generation.** Gaussian ray tracing reconstructs an object sealed in glass, resin or fluid, then renders it alone at 394 FPS. Diffusion is a repair prior. Reconstruction, not generation. — `paper, 3d-reconstruction, gaussian-splatting, refraction, novel-view, inventory-only, ingest-2026-12-13`
+- [Code as Pixels](sources/arxiv-2612-17346-code-as-pixels-image-diffusion-programs.md) — Training-free control at pixel level. A coding agent edits the decoded latent estimate in Python; the frozen model denoises only the masked region. SOTA on 6/7 T2I benchmarks, drift-free multi-turn in 3 rounds. — `paper, image-generation, image-editing, code-agent, pixel-space, multi-turn, usc, ingest-2026-12-13`
+
+Concepts:
+
+- [Keyframe-interpolation self-distillation](concepts/keyframe-interpolation-self-distillation.md) — Extra guidance at training time exposes physical knowledge that free generation hides. Distil it into normal inference. Cheapest physics route, and the least controllable. — `concept, video-generation, physics, self-distillation`
+- [Pixel-space programmatic image editing](concepts/pixel-space-programmatic-image-editing.md) — Exact glyphs, counts and masks belong in code, not prompt text or entangled latents. Code edits the pixels; the generator restores realism. — `concept, image-editing, code-agent, pixel-space, drift-free`

@@ -17,10 +17,11 @@ related:
   - entities/tools/finance-skills.md
   - sources/eval-url-revenue-opportunity-2026-10-13.md
   - concepts/k290-eval-wave.md
+  - sources/eval-2026-12-13-url-04-blackbird.md
 maturity: validated
 hub: true
 created: 2026-05-10
-updated: 2026-09-18
+updated: 2026-12-13
 ---
 
 ## Relations

@@ -2546,3 +2546,33 @@ Read-only Gate #4 and Gate #6 audit of `seo-audit.zip`. Unzipped to a temporary 
 - **Promoted to Extract, narrowly.** Facts are not copyrightable, so the directive-to-surface behaviour can be re-derived from vendor documentation. **The archive is permanently sealed for implementation** — no files, prose, check IDs or scoring tables. ShareAlike would otherwise pull this repository's licensing along with any lifted text.
 - Three scoped additions staged in the seo-pulse queue as item 6: prevalence-based severity scaling, the AI-crawler directive-to-surface matrix for `aeo_collector.py`, and a compact non-issue suppression list anchored to Google Search Central.
 - **Rejected:** the `openpyxl` and `PIL` report builders, `fix_prompt.py`, the onsite.so upsell, and any global `SKILL.md` install.
+
+## [2026-12-13] ingest | Can coding agents build search engines? (arXiv 2612.16984)
+
+- `sources/arxiv-2612-16984-can-coding-agents-build-search-engines.md` — **new**. **Dead End for SEO.**
+- A benchmark of 47 tasks for coding agents that build and optimize search engines. Tasks cover pipelines, backbone training, multimodal search and RAG setup. Development runs on public validation data; scoring runs on private held-out queries.
+- Best score is **52.7%** (Claude Fable 5.2 with Claude Code). All other configurations are below 50%; all open-weight models are below 30%.
+- **Judgement:** information-retrieval engineering. It measures whether an agent can build a retrieval stack. It says nothing about ranking, crawling, citations or AI-answer selection. The word "search" is the only overlap. Do not stretch it into an SEO finding.
+- No concept page created. `related:` points only to `concepts/corpus-overflow-out-of-scope.md`, which now carries a reason row.
+- **Index** — 2026-12-13 section row.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-13] ingest | LLM–human agreement in AES, TOEFL11 meta-analysis (arXiv 2612.17029)
+
+- `sources/arxiv-2612-17029-llm-human-agreement-aes-toefl11-meta-analysis.md` — **new**. **Dead End for SEO.**
+- A three-level meta-analysis of LLM versus human essay scores. 12 studies, 91 QWK estimates, 89 retained. Pooled QWK **.572** with large heterogeneity. Fine-tuning, adaptation and newer models raise agreement; chain-of-thought prompting lowers it.
+- **Judgement:** educational measurement. It scores student essays, not pages. No search, crawl, ranking or citation surface.
+- No concept page created. `related:` points only to `concepts/corpus-overflow-out-of-scope.md`.
+- **Index** — 2026-12-13 section row.
+- Routing: wiki-only; no distribution.
+
+## [2026-12-13] ingest | MI-MMSearch multi-image agentic search benchmark (arXiv 2612.17347)
+
+- `sources/arxiv-2612-17347-mi-mmsearch-multi-image-agentic-search.md` — **new**. **Dead End for SEO.**
+- A 339-question benchmark for multimodal agents that search over 1, 2 or 3 distinct images. Each image maps to a different entity, so the agent must run interleaved image and text searches and combine the evidence.
+- State-of-the-art agents degrade as image count rises. The paper names cross-image grounding, planning and multimodal tool use as the failure points.
+- **Judgement:** multimodal retrieval and agent evaluation. It does not test how a page ranks or how an AI answer selects a source. The overlap is the word "search".
+- **This is the fourth consecutive SEO inbox batch with no genuine SEO paper.** The batch is filed as overflow; no SEO concept was stretched to hold it.
+- No concept page created. `related:` points only to `concepts/corpus-overflow-out-of-scope.md`, which records all three with a dated reason row.
+- **Index** — 2026-12-13 section row.
+- Routing: wiki-only; no distribution.

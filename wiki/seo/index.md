@@ -673,3 +673,17 @@ Updated concepts:
 | Page | Type | Note |
 |------|------|------|
 | [sources/eval-2026-12-12-file-01-seo-audit-zip.md](sources/eval-2026-12-12-file-01-seo-audit-zip.md) | source | **Extract, clean-room only.** 27-entry SEO audit skill archive. **Gate #4 FAIL** — CC BY-NC-SA 4.0, NonCommercial and ShareAlike. **Gate #6 PASS** — zero paid keys, zero telemetry, zero injection, but a deliberate `onsite.so/#pricing` upsell in the report builders. 457 checks; upstream 5 stars, one day old. Archive sealed: re-derive facts from vendor docs, copy nothing. |
+
+## Ingest 2026-12-13 — three arXiv category matches, all Dead Ends
+
+Fourth consecutive SEO inbox batch without a genuine SEO paper.
+
+| Page | Type | Note |
+|------|------|------|
+| [sources/arxiv-2612-16984-can-coding-agents-build-search-engines.md](sources/arxiv-2612-16984-can-coding-agents-build-search-engines.md) | source | **No SEO link.** Search-Engine Bench: 47 tasks for coding agents that build and tune retrieval systems. Best score 52.7%, open weights below 30%. IR engineering, no SERP or citation surface. Dead End. |
+| [sources/arxiv-2612-17029-llm-human-agreement-aes-toefl11-meta-analysis.md](sources/arxiv-2612-17029-llm-human-agreement-aes-toefl11-meta-analysis.md) | source | **No SEO link.** Meta-analysis of LLM versus human essay scores on TOEFL11. Pooled QWK .572 across 12 studies. Educational measurement. Dead End. |
+| [sources/arxiv-2612-17347-mi-mmsearch-multi-image-agentic-search.md](sources/arxiv-2612-17347-mi-mmsearch-multi-image-agentic-search.md) | source | **No SEO link.** 339-question benchmark for multimodal agents that search over 1–3 images. Agents degrade as image count rises. Retrieval evaluation, not ranking. Dead End. |
+
+Updated concepts:
+
+- [concepts/corpus-overflow-out-of-scope.md](concepts/corpus-overflow-out-of-scope.md) — adds all three with a dated reason row.

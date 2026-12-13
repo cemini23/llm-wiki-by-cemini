@@ -1428,3 +1428,16 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | Page | Maturity | Summary |
 |------|----------|---------|
 | [locally-uncensored (URL 5)](sources/eval-2026-12-12-r-url-05-locally-uncensored.md) | draft | Context. AGPL-3.0-only Tauri studio wrapping Ollama and ComfyUI; macOS Beta. It is a front-end wrapper and does not abliterate. The Apache-2.0 headless engine is the cleaner host option. |
+
+## Multi-Wiki Batch Evaluation 2026-12-13 — URL 19 (1 page)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [git-bolt (URL 19)](sources/eval-2026-12-13-url-19-git-bolt.md) | draft | Context. Was UNVERIFIED_RETRIEVAL; resolves as Apache-2.0, 104 stars, created 2026-11-28, Rust. Transparent BLAKE3 integrity overlay that stamps every Git commit. Harness NONE. Confirm local-only anchoring before any install |
+
+## Multi-Wiki Repo Evaluation 2026-12-13 (2 pages)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [shannon (URL 2)](sources/eval-2026-12-13-url-02-shannon.md) | draft | **Extract.** AGPL-3.0, 53,188 stars, clean-room only. Two-stage source-aware trust-boundary mapping, a "no exploit, no report" PoC gate, and dual-status SARIF 2.1.0 output. Harness NONE. |
+| [llmfit (URL 3)](sources/eval-2026-12-13-url-03-llmfit.md) | draft | Context. MIT single Rust binary that scores local LLMs across quantizations, MoE memory and multi-GPU splits. Zero network calls. Ad-hoc `uvx` use to size abliterated models. Harness NONE. |

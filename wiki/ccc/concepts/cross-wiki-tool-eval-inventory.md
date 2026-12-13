@@ -90,9 +90,10 @@ related:
   - concepts/ship-subagent-writer-reviewer-tester.md
   - entities/tools/omnifs.md
   - sources/trading-posts-compilation-8-2026-06-09.md
+  - sources/eval-2026-12-13-url-05-libredesk.md
 maturity: draft
 created: 2026-05-21
-updated: 2026-06-09
+updated: 2026-12-13
 ---
 
 ## Relations

@@ -4,6 +4,8 @@ type: concept
 tags: [concept, video-generation, code, agentic-coding, control, camera-control]
 keywords: [executable proxy, Three.js, symbolic bridge, constraint satisfaction, agent orchestration, verifiable control]
 related:
+  - sources/arxiv-2612-17346-code-as-pixels-image-diffusion-programs.md
+  - concepts/pixel-space-programmatic-image-editing.md
   - sources/arxiv-2612-07890-codev-agentic-coding-video.md
   - entities/models/codev.md
   - concepts/camera-controlled-video-generation.md
@@ -12,7 +14,7 @@ related:
   - sources/arxiv-2612-13678-program2video-visual-programs-dsl.md
 maturity: draft
 created: 2026-12-08
-updated: 2026-12-10
+updated: 2026-12-13
 ---
 
 ## Raw Concept

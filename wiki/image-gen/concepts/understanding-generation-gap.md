@@ -4,6 +4,8 @@ type: concept
 tags: [llm, diffusion, evaluation, prompt-faithfulness, compositional-alignment]
 keywords: [understanding-generation gap, BAGEL, prompt-image inconsistency, self-critique, verifier-vs-generator asymmetry, compositional T2I]
 related:
+  - sources/arxiv-2612-17344-sophy-physical-plausibility-self-distillation.md
+  - concepts/keyframe-interpolation-self-distillation.md
   - sources/unireasoner.md
   - concepts/draft-evaluate-diffuse-pipeline.md
   - entities/models/bagel.md
@@ -21,7 +23,7 @@ related:
   - sources/arxiv-2610.42149-larc-latent-reasoning-continuous-2026-11-03.md
 maturity: draft
 created: 2026-05-06
-updated: 2026-06-21
+updated: 2026-12-13
 ---
 
 ## Relations

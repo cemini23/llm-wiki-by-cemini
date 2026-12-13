@@ -12369,3 +12369,33 @@ Fourth batch labelled v10.11. **1 Integrate** — deja-vu — which is the first
 - Files created: five `sources/eval-2026-12-12-r-*.md` pages; backlinks added to the matching 2026-12-10 pages.
 - **Index** — 2026-12-12 second-batch section rows.
 - Routing: wiki-only; no distribution. No brief, no inbox file moved.
+
+## [2026-12-13] eval | URL 14, 16 — agent-airlock and rustxng
+
+- Two OSINT items from the Cemini Multi-Wiki Repo Evaluation (batch 2026-12-13). One Extract, one Context.
+- **URL 14 `sattyamjjain/agent-airlock`** — **Extract**, HARNESS_WATCH. Phase-0 confirms **Apache-2.0** (the document said MIT), **21 stars** (the document said 16; it has moved), pushed 2026-12-13. Extract the **Capability-Union Exfiltration Boundary**: deny when `{filesystem_read | credential_access}` combines with `{non-allowlisted network_egress}`, naming the triggering prior lease. Add strict schema validation and ghost-argument stripping. About 50 lines of stdlib. **Do not vendor the package**: 21 stars is the maturity reason, and the v0.8.91 optional-extra SBOM reports 149 vulnerabilities, 15 critical. Track B stays at watch.
+- **URL 16 `sahenjp/rustxng`** — Context, Harness NONE. AGPL-3.0-or-later confirmed in NOTICE, 941 stars, created 2026-10-18. Rust SearXNG-compatible metasearch with JSON, MCP, and page-text extraction. Copyleft blocks Integrate and HARNESS_PILOT; no seo-pulse gap. Guard: upstream engines rate-limit self-hosted scrapers.
+- Files created: `sources/eval-2026-12-13-url-14-agent-airlock.md`, `sources/eval-2026-12-13-url-16-rustxng.md`. Backlink added on `concepts/agent-authorization-stack.md`.
+- **Index** — 2026-12-13 section rows.
+- Routing: wiki-only. The Extract is staged as a pattern for the operator's atto and local-abliterated-lab rollups; this session does not edit those. No brief, no inbox file moved.
+
+## [2026-12-13] ingest | Wu Blockchain Asia weekly top 10 — policy roundup
+
+- New `sources/substack-rss-wublock-2026-12-13-asias-weekly-top10-crypto-news-malaysia-launches.md`. RSS body read in full. Ten items recorded.
+- **Policy items.** Hong Kong passed the 2026 Tax Concessions Bill, so family offices and private funds get the concession on qualifying crypto gains, retrospective to 2025-04-01. Malaysia released its National Blockchain Policy and Action Plan 2026–2030 on 2026-12-07. The Korea Tax Tribunal ruled that a Swiss-registered ICO foundation with control in Korea owes corporate income tax; ICO proceeds are income, not capital. `[TENTATIVE]`
+- **Market items.** SGX is applying to MAS to offer yes/no event contracts on financial indicators; target is Asia's first regulated prediction market, possibly early 2027. Korea Investment & Securities plans tokenized products from 2027-02-04. Russia opened bank crypto trading to qualified investors; VTB reports about RUB 500 million over seven days, BTC 62%. DBS launched a 1-gram gold token. `[TENTATIVE]`
+- **Other.** Korean 2026 cybersecurity strategy, SEC suit against Bit Origin and its ex-CEO, and a Changi Airport breach affecting about 1.7 million passengers' passport data.
+- Updated `concepts/crypto-regulatory-implementation-2026-12.md` — new Asia-Pacific section and backlink.
+- **Judgement:** policy and market-structure roundup. No trading signal and no alert parameter. The SGX item is a watch point only.
+- **Index** — 2026-12-13 section rows.
+- Routing: wiki-only. No brief, no inbox file moved, no project queue item.
+
+## [2026-12-13] eval | URL 4 antoniaci/blackbird — Context
+
+- New `sources/eval-2026-12-13-url-04-blackbird.md`. URL 4 of the Cemini Multi-Wiki Repo Evaluation.
+- Python OSINT CLI. It searches social-network accounts by username and email, using the WhatsMyName site corpus. Optional AI summary and `--pdf` export.
+- **Why Context.** No Priority #1–#3 fit. Atto works on historical Italian civil records, not modern social handles. It is a general recon reference for authorized use.
+- The licence is not confirmed for `antoniaci/blackbird`; LibHunt reports MIT for the upstream `p1ngul1n0/blackbird`. WhatsMyName CC variant and false-positive rates are open checks.
+- Updated `concepts/tool-evaluation-framework.md` with a backlink.
+- **Index** — 2026-12-13 section row.
+- Routing: wiki-only; no distribution. No brief, no inbox file moved.

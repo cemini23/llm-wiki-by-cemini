@@ -1669,3 +1669,13 @@ Cross-wiki stub routed from `@image-gen-wiki/sources/arxiv-2607-28520-cs-rnr-opp
 - **Index** — 2026-12-12 section row.
 - Not archived. No file moved.
 - Routing: wiki-only. Reference for the legislative state, not a trading signal.
+
+## [2026-12-13] eval | URL 18 google/or-tools (parallel implementation problem)
+
+- One Gambling item from the Cemini Multi-Wiki Repo Evaluation (batch 2026-12-13). The document graded it **Integrate**; Phase-0 downgrades it to a justified-gap question.
+- **URL 18 `google/or-tools`** — Phase-0 confirms **Apache-2.0**, **14,628 stars**, pushed 2026-12-13. Mature: CP-SAT, Glop, PDLP, MathOpt. The document's own caveat says "verify existing solver before porting". Phase-0 checked it: `Projects/CeminiDFS/pyproject.toml` already declares `optimize = ["pydfs-lineup-optimizer>=3.6"]`.
+- **The parallel implementation problem.** A DFS lineup optimizer is already a dependency. OR-Tools CP-SAT would be a **second solver doing a job the project already assigns**. Two solvers is a maintenance surface, not a capability gain, unless the first demonstrably fails.
+- **Downgraded verdict.** Add OR-Tools only if exact multi-threaded 150-max portfolio optimisation with global exposure caps and warm-started late-swap is something `pydfs-lineup-optimizer` demonstrably cannot do. That test is not yet run. Do not write "just add it".
+- Files created: `sources/eval-2026-12-13-url-18-or-tools.md`. Backlinks added on `entities/tools/pydfs-lineup-optimizer.md` and `entities/tools/ceminidfs.md`.
+- **Index** — 2026-12-13 section row.
+- Routing: wiki-only. The gating test belongs to the operator's CeminiDFS rollup; this session does not edit it. No brief, no file moved.

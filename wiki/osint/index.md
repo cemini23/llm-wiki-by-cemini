@@ -5464,3 +5464,26 @@ One arXiv paper on AIGC-synthesized document degradations, one Klement post on C
 | [atlas-suisse (URL 9)](sources/eval-2026-12-12-r-url-09-atlas-suisse.md) | **UNAVAILABLE**. Was UNVERIFIED_RETRIEVAL; GitHub API returns not-found on 2026-12-12. A real 404, not a retrieval failure. The 2026-12-10 page recorded it present | draft |
 | [oldmapsonline (URL 12)](sources/eval-2026-12-12-r-url-12-oldmapsonline.md) | Context. Proprietary discovery portal for 400k+ historical maps. Discovery index only; download the original from the holding library | draft |
 | [RaceAtlas (URL 19)](sources/eval-2026-12-12-r-url-19-raceatlas.md) | Context. Was UNVERIFIED_RETRIEVAL; resolves as MIT, 1 star, cycling race map in French departments. Map–calendar filter continuity only | draft |
+
+## Multi-Wiki Repo Evaluation 2026-12-13 — URL 4
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [blackbird (URL 4)](sources/eval-2026-12-13-url-04-blackbird.md) | Context. Python username and email enumeration over the WhatsMyName corpus, with PDF export. No Atto fit. Licence and corpus terms unverified | draft |
+
+## Multi-Wiki Batch Evaluation 2026-12-13 — URL 14, 16
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [agent-airlock (URL 14)](sources/eval-2026-12-13-url-14-agent-airlock.md) | **Extract** + HARNESS_WATCH. Apache-2.0, 21 stars, pushed 2026-12-13. Clean-room the Capability-Union Exfiltration Boundary plus strict schema and ghost-arg stripping, ~50 LOC stdlib. Do not vendor: 21-star maturity and optional-extra SBOM CVEs | draft |
+| [rustxng (URL 16)](sources/eval-2026-12-13-url-16-rustxng.md) | Context. AGPL-3.0-or-later Rust SearXNG-compatible metasearch, 941 stars, created 2026-10-18. Copyleft blocks Integrate and HARNESS_PILOT; no seo-pulse gap | draft |
+
+## Ingest 2026-12-13 — Wu Blockchain Asia weekly top 10
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Wu Blockchain 2026-12-13](sources/substack-rss-wublock-2026-12-13-asias-weekly-top10-crypto-news-malaysia-launches.md) | Weekly policy roundup. Hong Kong extends family-office tax relief to crypto gains; Malaysia releases National Blockchain Policy 2026–2030; Korea Tax Tribunal taxes an overseas ICO foundation; SGX applies to MAS for financial event contracts. Also Korea STO launch, Russia bank crypto trading, DBS gold token, SEC suit, Changi breach. No project fit | draft |
+
+Updated concepts:
+
+- [crypto-regulatory-implementation-2026-12.md](concepts/crypto-regulatory-implementation-2026-12.md) — adds an Asia-Pacific section: Hong Kong tax, Malaysia policy, Korea tax tribunal, SGX event contracts.

@@ -19,7 +19,7 @@ updated: 2026-12-10
 | Field | Value |
 |---|---|
 | Scope | Local workstation coding harness — hooks, skills, plugins, routers, rules |
-| Batches | Eval v10.14 of 2026-12-03 (2/2 spent) · eval v10.15 GitHub batch of 2026-12-06 (2/2 spent) · eval 2026-12-08 batch (1/2 spent) · eval 2026-12-10 batch (2/2 spent) · eval 2026-12-12 batch A (2/2 spent) · eval 2026-12-12 batch B (2/2 spent) |
+| Batches | Eval v10.14 of 2026-12-03 (2/2 spent) · eval v10.15 GitHub batch of 2026-12-06 (2/2 spent) · eval 2026-12-08 batch (1/2 spent) · eval 2026-12-10 batch (2/2 spent) · eval 2026-12-12 batch A (2/2 spent) · eval 2026-12-12 batch B (2/2 spent) · eval 2026-12-13 batch (2/2 spent) |
 | Cap | **2 HARNESS_PILOT or HARNESS_EXTRACT per batch.** Both batches spend both slots. Five items admitted so far, four of them extracts. |
 
 ## Summary
@@ -679,6 +679,46 @@ The document claimed "MIT, pure Python 3 stdlib zero-dep". Both halves are wrong
 **What to take:** which session files each agent CLI writes, how to read them read-only, and the shape of the SQLite/JSONL intermediate.
 
 **Bake-off gate:** read-only parse of at least 95% of local Claude Code and Cursor sessions, zero database mutation, local secret scrubbing, and at least one concrete token-waste or `/route` fix surfaced from the data.
+
+## Batch 2026-12-13 — 2 of 2 slots spent, three watches
+
+Eval v10.16, 20 items. Two admissions, both Phase-0 audited.
+
+### 11. `deja-vu` — HARNESS_PILOT (1/2)
+
+**Repo:** `vshulcz/deja-vu` · **MIT** · ★1,829 · pushed 2026-12-13 · Go.
+
+**Phase-0: PASS.** Single Go binary, no LLM calls, no API cost. It builds a retroactive day-one local index across Claude Code, Cursor and a long list of other harnesses, produces `/compact` recovery packets, supports `DEJA_OFFLINE=1`, and redacts secrets at index time.
+
+**Bloat delta: net-additive** — one Go binary plus an optional multiplexed MCP tool. It becomes **net-negative only if** it replaces the ad-hoc handoff notes currently written by hand. That conditional is the whole bake-off: if the handoff markdown does not actually go away, this is a new component paying for itself with a convenience feature.
+
+**Bake-off gate:** measure against the current handoff practice on at least three active repos. Pass only if the handoff notes are retired, not merely supplemented.
+
+### 12. `mex` — HARNESS_EXTRACT (2/2)
+
+**Repo:** `mex-memory/mex` · **MIT** · ★1,810 · pushed 2026-12-13 · TypeScript.
+
+**Phase-0: PASS as extract. The package install is refused, and the refusal is the finding.**
+
+The evaluation rejects installing the Node CLI because of **default-on telemetry and roughly 3% background usage**. That refusal is correct and stands: **do not install Node 22.17 or later for this.**
+
+**What to take** is one small deterministic idea: a **one-bounce Stop-hook "second look"** that verifies modified code actually ran its tests, that generated files were not hand-edited, and that lockfiles match — plus a code-anchored rule-staleness check.
+
+**Bloat delta: zero-footprint** — a ~40-line stateless shell or Python stdlib stop-hook check that replaces a manual step.
+
+**Bake-off gate:** the check must catch a deliberately faked test run and a hand-edited generated file, and must not fire on a clean run.
+
+### `ponytail` — HARNESS_WATCH
+
+**Repo:** `DietrichGebert/ponytail` · MIT · ★210.6k. The star count is not the signal here. **Every benchmark is author-run**, there is hook/EDR friction at issue #1596, and the community reports test-thinning and lazy-drift at #1356 and #1563. Needs an **independent three-arm edge-case eval** before it moves. A very high star count with author-only benchmarks is a warning, not a credential.
+
+### `firstmate` — HARNESS_WATCH
+
+**Repo:** `kunchenguid/firstmate` · MIT · ★7.8k–8.4k · 383 open issues. Heavy fleet and tmux orchestration made for parallel work. **Trigger only when three or more parallel worktrees become a daily routine**; until then the overhead is paid for nothing.
+
+### `herdr-jev` — HARNESS_WATCH
+
+**Repo:** `flaviomartil/herdr-jev` · **MIT** · ★**271** · created 2026-09-18 · TypeScript. Jev-driven multi-model triage and Triad orchestration. Materially more substantial than a retry item usually turns out to be — the evaluation simply could not reach it. Still a watch, because Triad orchestration overlaps what `/route` already does.
 
 ## Not in this queue
 

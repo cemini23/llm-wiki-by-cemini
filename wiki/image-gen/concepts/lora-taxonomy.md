@@ -47,9 +47,10 @@ related:
   - sources/arxiv-2611-21393-train-after-you-measure-skip.md
   - concepts/latent-space-lora-composition.md
   - sources/arxiv-2611-33048-latent-merger-latent-space-lora-composition.md
+  - sources/eval-2026-12-13-url-11-llamafactory.md
 maturity: validated
 created: 2026-05-06
-updated: 2026-11-25
+updated: 2026-12-13
 ---
 
 ## Relations

@@ -4406,3 +4406,27 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-24-deep-research-link-e
 - **Pass:** URL 2 `ai-money-maker-handbook` (bot commits, no code), URL 4 `elasticsearch` (copyleft, multi-GB JVM), URL 16 `logseq` (v2.0 graph DB, 966 open items).
 - Files created: ten `sources/eval-2026-12-12-r-*.md` pages; backlinks added to the matching 2026-12-10 and 2026-12-08 pages.
 - Routing: wiki-only; no brief. The two Track B items are left for the operator's harness rollup, which this session does not edit.
+
+## [2026-12-13] eval | URL 12, 13, 15, 17, 20 — workstation harness and orchestration
+
+- Five CCC items from the Cemini Multi-Wiki Repo Evaluation (batch 2026-12-13). One HARNESS_EXTRACT, one HARNESS_WATCH, three Context. Three were UNVERIFIED_RETRIEVAL and resolve through the GitHub API.
+- **URL 15 `mex-memory/mex`** — Context, **HARNESS_EXTRACT**. MIT, **1,810 stars**, pushed 2026-12-13. **Refuse the Node CLI**: default-on telemetry, about 3% background usage, Node >=22.17, beta v0.9.0-beta.2. Extract only the deterministic 1-bounce Stop-hook "second look" (tests run, generated files untouched, lockfile matches) plus code-anchored rule staleness. About 40 lines of stdlib; zero footprint. Bake-off over 10 real sessions before locking it in.
+- **URL 12 `kunchenguid/firstmate`** — Context, **HARNESS_WATCH**. MIT, 7,833 stars, 2,526 forks. Shell/tmux captain-and-crew distro with worktree isolation and `metadata.internal: true` skill hygiene. Net-additive overhead, 383 open issues, "setup theatre" risk. Reopen only when three or more parallel worktrees are daily routine.
+- **URL 13 `mantrakp04/g-spot`** — Context, corrected from `UNVERIFIED_RETRIEVAL`. Resolves as MIT, 17 stars, created 2026-03-29, TypeScript, no description. Real but thin.
+- **URL 17 `xsser/agx`** — Context, corrected from `UNVERIFIED_RETRIEVAL`. Resolves as MIT, 240 stars, created 2026-12-12. Gemini quota bridge; one day old is a maturity blocker regardless of stars.
+- **URL 20 `RitOnchain/awesome-free-ai-apis`** — Context, corrected from `UNVERIFIED_RETRIEVAL`. Resolves as NOASSERTION, 2,684 stars, created 2026-12-10. A curated link list, not software; no code to adopt.
+- Files created: five `sources/eval-2026-12-13-url-*.md` pages. The three resolved pages cross-link `agx` and `awesome-free-ai-apis`; `mex` cross-links `firstmate`.
+- **Index** — 2026-12-13 section rows.
+- Routing: wiki-only. The HARNESS_EXTRACT pattern is left for the operator's workstation-harness rollup; this session does not edit it. No brief, no inbox file moved.
+
+## [2026-12-13] eval | Multi-Wiki Repo Evaluation — 5 CCC items
+
+- Five items from the Cemini Multi-Wiki Repo Evaluation (batch 2026-12-13). Zero product winners. Track B: one HARNESS_PILOT and two HARNESS_WATCH. Two Pass items are Dead Ends.
+- **URL 5 `abhinavxd/libredesk`** — Context, Harness NONE. AGPL-3.0, 3.9k stars, a single Go binary with a Vue 3 front end on PostgreSQL and Redis. Shared inbox, help center, AI copilot, SLA and CSAT. Copyleft blocks integration, and the infra weight has no current gap. Future support-scale optionality only.
+- **URL 6 `DietrichGebert/ponytail`** — Context, **HARNESS_WATCH**. MIT, 210.6k stars. The headline savings are author-only benchmarks. Live issues record hook and EDR friction (#1596, CrowdStrike Falcon kills), plus community test-thinning and lazy-drift reports (#1356, #1563). It needs an independent three-arm edge-case eval before it moves.
+- **URL 7 `flaviomartil/herdr-jev`** — Context, **HARNESS_WATCH**. Graded `UNVERIFIED_RETRIEVAL` in the document. Phase-0 resolves it through the GitHub API: MIT, 271 stars, created 2026-09-18, TypeScript, "Jev-driven multi-model triage and Triad orchestration". The v10.16 rule holds: a retrieval failure is not a finding about the repository. It is materially more substantial than a 0-star retry item usually turns out to be. The source and JEV data flow remain unchecked.
+- **URL 8 `mxsm/rocketmq-rust`** — Pass, Dead End. Apache-2.0 or MIT, about 1.56k stars. A distributed message broker has no place in a local-first, single-binary, SQLite stack.
+- **URL 9 `vshulcz/deja-vu`** — Context, **HARNESS_PILOT**. MIT confirmed, 1,829 stars, pushed 2026-12-13. A single Go binary with zero LLM calls that indexes on-disk transcripts across 53 agents into SQLite FTS5. The bloat delta is **net-additive**: one Go binary plus an optional MCP tool. It becomes net-negative only if it replaces ad-hoc handoff notes, and the bake-off decides that conditional. Run a 7-day `DEJA_OFFLINE=1` pilot in CLI plus pre-compact hook mode.
+- Files created: five `sources/eval-2026-12-13-url-0{5,6,7,8,9}-*.md` pages. Backlinks added to `concepts/cross-wiki-tool-eval-inventory.md`, `concepts/harness-de-bloat-4x4-pattern.md`, `concepts/agent-toolkit-routing-research-backlog.md`, `concepts/tools-we-dont-use.md` and `concepts/agent-memory-stack-comparison.md`.
+- **Index** — 2026-12-13 section rows.
+- Routing: wiki-only. Track B patterns are left for the operator's harness rollup, which this session does not edit. No brief, no inbox file moved.

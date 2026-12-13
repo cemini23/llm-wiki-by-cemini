@@ -419,3 +419,9 @@ Catalog of all wiki pages. Updated on each ingest.
 | [global-stage](sources/eval-2026-12-12-url-10-global-stage.md) | source | Pass. Was UNVERIFIED_RETRIEVAL; resolves with no licence, 0 stars, hours old. |
 | [atlas-2023 (second batch URL 6)](sources/eval-2026-12-12-r-url-06-atlas-2023.md) | source | Pass. AGPL-3.0 Reddit r/place pixel archive. "Atlas" is a name match only. |
 | [AntiqueAtlas (second batch URL 7)](sources/eval-2026-12-12-r-url-07-antiqueatlas.md) | source | Pass. GPL-3.0 Java Minecraft map mod; copyleft art packs; no browser or TS transfer. |
+
+## Multi-Wiki Repo Evaluation 2026-12-13 (1 page)
+
+| Page | Type | Note |
+|------|------|------|
+| [Hentai-Park (URL 1)](sources/eval-2026-12-13-url-01-hentai-park.md) | source | Pass. AGPL-3.0 cross-platform adult-media aggregator client, about 10.7k stars. No game-dev fit, and third-party site scraping adds risk with zero return. Dead End. |

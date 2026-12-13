@@ -2,13 +2,15 @@
 title: Sparse edit maps — compute follows the edit region
 type: concept
 related:
+  - sources/arxiv-2612-17346-code-as-pixels-image-diffusion-programs.md
+  - concepts/pixel-space-programmatic-image-editing.md
   - sources/arxiv-2612-11698-revelio-sparse-edit-maps.md
   - concepts/causal-multi-turn-image-editing.md
   - concepts/layered-diffusion-content-preserving-video-editing.md
   - concepts/budget-aware-diffusion-caching.md
 maturity: draft
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-13
 ---
 
 ## Raw Concept

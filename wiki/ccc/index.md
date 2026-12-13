@@ -1944,3 +1944,25 @@ Track B: 1 HARNESS_PILOT, 1 HARNESS_EXTRACT, 2 HARNESS_WATCH. Track A: Context o
 | [logseq (URL 16)](sources/eval-2026-12-12-r-url-16-logseq.md) | draft | Pass. v2.0 moved to a graph database; 966 open items; two releases in 12 months. |
 | [desktop-kit (URL 17)](sources/eval-2026-12-12-r-url-17-desktop-kit.md) | draft | Context. Was UNVERIFIED_RETRIEVAL; resolves as MIT, 10 stars, a Remotion Mac desktop mockup. Resolution only; analysis lives on the 2026-12-10 page. |
 | [jaz (URL 18)](sources/eval-2026-12-12-r-url-18-jaz.md) | draft | Context + **HARNESS_WATCH**. Apache-2.0 Python agent framework, 80 stars. Open LiteLLM supply-chain issue #4. Keep the parallelism-3 cache finding. |
+
+## Multi-Wiki Repo Evaluation 2026-12-13 (5 pages)
+
+Track B: 1 HARNESS_PILOT, 2 HARNESS_WATCH. Track A: Context on every item. Two Pass items are Dead Ends.
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [libredesk (URL 5)](sources/eval-2026-12-13-url-05-libredesk.md) | draft | Context. AGPL-3.0 self-hosted helpdesk, 3.9k stars, Go plus Vue, on PostgreSQL and Redis. Copyleft and infra weight. Future support-scale optionality only. |
+| [ponytail (URL 6)](sources/eval-2026-12-13-url-06-ponytail.md) | draft | Context + **HARNESS_WATCH**. MIT, 210.6k stars. Author-only benchmarks; hook and EDR friction #1596; test-thinning and lazy-drift reports #1356 and #1563. Needs an independent three-arm edge-case eval before it moves. |
+| [herdr-jev (URL 7)](sources/eval-2026-12-13-url-07-herdr-jev.md) | draft | Context + **HARNESS_WATCH**. Was UNVERIFIED_RETRIEVAL; resolves as MIT, 271 stars, created 2026-09-18, TypeScript. A retrieval failure is not a finding about the repository. Read the source before adoption. |
+| [rocketmq-rust (URL 8)](sources/eval-2026-12-13-url-08-rocketmq-rust.md) | draft | Pass. Apache-2.0/MIT Rust message broker, about 1.56k stars. Over-engineering for a SQLite and single-binary stack. Dead End. |
+| [deja-vu (URL 9)](sources/eval-2026-12-13-url-09-deja-vu.md) | draft | Context + **HARNESS_PILOT**. MIT, 1,829 stars, single Go binary, zero LLM calls. Local session memory across 53 agents with `/compact` recovery. Net-additive; net-negative only if it replaces ad-hoc handoff notes. The bake-off decides. |
+
+## Multi-Wiki Batch Evaluation 2026-12-13 — URL 12, 13, 15, 17, 20
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [firstmate (URL 12)](sources/eval-2026-12-13-url-12-firstmate.md) | draft | Context + **HARNESS_WATCH**. MIT Shell/tmux captain-and-crew orchestration distro, 7,833 stars. Net-additive overhead, 383 open issues, "setup theatre" risk. Keep `metadata.internal: true` skill isolation and worktree patterns |
+| [g-spot (URL 13)](sources/eval-2026-12-13-url-13-g-spot.md) | draft | Context. Was UNVERIFIED_RETRIEVAL; resolves as MIT, 17 stars, created 2026-03-29, TypeScript, no description. Real but thin; retrieval failure resolved |
+| [mex (URL 15)](sources/eval-2026-12-13-url-15-mex.md) | draft | Context + **HARNESS_EXTRACT**. MIT, 1,810 stars. Refuse the Node CLI (default-on telemetry, ~3% usage, Node >=22.17). Extract only the deterministic 1-bounce Stop-hook second look plus code-anchored rule staleness |
+| [agx (URL 17)](sources/eval-2026-12-13-url-17-agx.md) | draft | Context. Was UNVERIFIED_RETRIEVAL; resolves as MIT, 240 stars, created 2026-12-12. Gemini quota bridge; one day old is a maturity blocker regardless of stars |
+| [awesome-free-ai-apis (URL 20)](sources/eval-2026-12-13-url-20-awesome-free-ai-apis.md) | draft | Context. Was UNVERIFIED_RETRIEVAL; resolves as NOASSERTION, 2,684 stars, created 2026-12-10. A curated link list, not software; no code to adopt |

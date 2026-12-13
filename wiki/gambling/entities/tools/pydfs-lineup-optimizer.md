@@ -21,9 +21,10 @@ related:
   - concepts/diy-nfl-dfs-model-architecture.md
   - entities/tools/ceminidfs.md
   - sources/research-diy-dfs-model-master-plan-2026-06-20.md
+  - sources/eval-2026-12-13-url-18-or-tools.md
 maturity: validated
 created: 2026-05-31
-updated: 2026-10-25
+updated: 2026-12-13
 ---
 
 ## Relations

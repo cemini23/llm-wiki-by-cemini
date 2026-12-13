@@ -3,14 +3,15 @@ title: Crypto regulatory implementation, December 2026 — final, proposed and p
 type: concept
 related:
   - sources/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md
+  - sources/substack-rss-wublock-2026-12-13-asias-weekly-top10-crypto-news-malaysia-launches.md
   - concepts/defi-access-regulation-2026-11.md
-updated: 2026-12-12
+updated: 2026-12-13
 maturity: draft
 ---
 
 ## Raw Concept
 
-Question this page answers: which crypto rules are now final, which are only proposed, and which are only planned, as of mid-December 2026? It synthesizes one Wu Blockchain weekly issue (2026-12-11).
+Question this page answers: which crypto rules are now final, which are only proposed, and which are only planned, as of mid-December 2026? It synthesizes two Wu Blockchain weekly issues (2026-12-11 and 2026-12-13).
 
 ## Narrative
 
@@ -49,9 +50,18 @@ Three US rules moved in one week. They are at three different stages, and the di
 
 The direction is toward regulated access, not a ban. Stablecoin issuance, retirement access and custody are all moving under existing financial regulators (FDIC, DOL, SEC, OCC, Treasury, Fed), not under a new crypto statute. The unresolved part is market structure for non-security tokens, which this issue does not cover.
 
+### Asia-Pacific additions, 2026-12-13
+
+The second weekly issue adds four Asia-Pacific items. They extend the same direction: regulated access under existing law.
+
+- **Hong Kong.** The Legislative Council passed the 2026 Tax Concessions Bill. Gains from qualifying crypto-asset investments enter the tax-concession regime for private funds and family offices. Retrospective to assessment years starting on or after 2025-04-01. Bitcoin and Ether qualify. `[TENTATIVE]`
+- **Malaysia.** The Ministry of Digital released the National Blockchain Policy and Action Plan 2026–2030 on 2026-12-07. Six pillars, 14 strategies, 23 initiatives. First work: public-sector supply-chain and records pilots. `[TENTATIVE]`
+- **Korea.** The Tax Tribunal ruled that a Swiss-registered ICO foundation with management and control in Korea owes corporate income tax. ICO proceeds are taxable income, not capital contributions. `[TENTATIVE]`
+- **Singapore.** SGX is applying to MAS to offer yes/no event contracts tied to financial indicators. Target: first regulated prediction-market venue in Asia, possibly early 2027. It is an application, not a live venue. `[TENTATIVE]`
+
 ### Limits
 
-- One newsletter issue is the only source. The dates and stage labels come from it. `[TENTATIVE]`
+- Two newsletter issues are the only sources. The dates and stage labels come from them. The dates and stage labels come from it. `[TENTATIVE]`
 - The SEC haircut figures come from a journalist, not the rule text. `[NEEDS VERIFICATION 2026-12-12]`
 - No measure here is tested against a market price or a filing. This page records posture, not outcome.
 

@@ -4585,3 +4585,53 @@ Skipped: `2611.05258`.
 - Files created: `sources/eval-2026-12-12-url-16-desktop-kit.md`, `sources/eval-2026-12-12-file-02-ai-ugc-guide-skill.md`. Backlinks added on `@ccc-wiki/sources/eval-2026-12-10-url-17-desktop-kit.md` and `concepts/character-dna-templates.md`.
 - **Index** — 2026-12-12 section rows.
 - Routing: wiki-only. Affiliate links stripped; no skill installed. No brief, no inbox file moved.
+
+## [2026-12-13] eval | URL 10 pengx17/live2d-forge — Context
+
+- New `sources/eval-2026-12-13-url-10-live2d-forge.md`. URL 10 of the Cemini Multi-Wiki Repo Evaluation.
+- A JavaScript CLI and a pure-WebGPU browser stage. One character illustration becomes five perception maps and 44 single-hop layered PSD components, gated by 27 automated QA checks, with a dual-backend Colab and NB3 workflow.
+- **Why Context.** Anime and VTuber skeletal rigging has no product fit. Game-Time needs hex and tilemap sprites, not 44-layer Live2D rigs.
+- Keep two architectural ideas: single-image layered decomposition, and a multi-gate visual QA pipeline. Do not adopt the tool.
+- `[NEEDS VERIFICATION 2026-12-13]` The "NB3" backend may need a proprietary cloud image API, not local weights. The MIT licence is reported on the project site, not read from a repository LICENSE file.
+- Updated `concepts/amodal-intrinsic-layer-decomposition.md` with a backlink.
+
+## [2026-12-13] ingest | SoPhy — physical plausibility by self-distillation (arXiv 2612.17344)
+
+- New `sources/arxiv-2612-17344-sophy-physical-plausibility-self-distillation.md`. Zama, Romero, Khan, Laptev, Pizzati (MBZUAI). arXiv 2612.17344v1, cs.CV.
+- **Method.** A video model interpolates keyframes more plausibly than it generates freely. SoPhy adapts the model to keyframe interpolation and uses it as a teacher. A student with normal inference conditioning aligns pairwise feature relations with the teacher. The teacher updates by EMA of the student. No external encoder, no extra data, no annotation.
+- **Coverage.** Works for T2V and I2V by changing the student conditioning.
+- **Result.** The paper claims a gain over representation-alignment baselines such as VideoREPA. `[TENTATIVE]` No numeric result appears in the abstract or introduction.
+- New `concepts/keyframe-interpolation-self-distillation.md`. Backlinks added on `concepts/video-generation-physical-executability.md`, `concepts/physics-aware-orthogonal-view-video.md`, `concepts/world-models-video-generation.md` and `concepts/understanding-generation-gap.md`.
+- **Judgement:** the cheapest physics-fidelity route in the wiki's physics cluster. It needs no multi-view rig and no scorer, but it cannot enforce a named physical parameter. Not an uncensored persona tool.
+- **Index** — 2026-12-13 section rows.
+- Routing: wiki-only. No brief, no inbox file moved.
+
+## [2026-12-13] ingest | VITRO — objects sealed in refractive containers (arXiv 2612.17345)
+
+- New `sources/arxiv-2612-17345-vitro-refractive-container-extraction.md`. Szu-Tu et al. (NYCU; Boston University). arXiv 2612.17345v1, cs.CV.
+- **What it does.** VITRO takes photographs through glass, resin or fluid and reconstructs the object alone. It traces each ray through the closed container with Snell's law, Fresnel terms and total internal reflection. Container, medium and object stay separate. Two priors, RVH and Ref-IDU, suppress haze.
+- **Numbers.** 394 FPS for the object, over 4,000× faster than ReNeuS. Chamfer 1.96 mm against 3.86 mm for the best baseline. Haze reduced about two-thirds on real specimens. `[TENTATIVE]`
+- **Judgement:** this is inverse rendering and 3D reconstruction, not generation. The diffusion model is a training-time repair prior. **Dead End for image generation.**
+- No concept page and no entity page created. `related: []`.
+- **Index** — 2026-12-13 section row.
+- Routing: wiki-only. Inventory record only. No brief, no inbox file moved.
+
+## [2026-12-13] ingest | Code as Pixels — LM programs for image diffusion (arXiv 2612.17346)
+
+- New `sources/arxiv-2612-17346-code-as-pixels-image-diffusion-programs.md`. Du, Xie, Wan et al. (USC; Brown; Rice; Cornell; TRI). arXiv 2612.17346v1, cs.CV.
+- **Method.** At an intermediate denoising step, decode the one-step clean latent estimate. A coding agent inspects and edits those pixels in Python. Re-encode, then denoise only the masked region. The diffusion backbone stays frozen. Training-free.
+- **Claims.** Open-source state of the art on six of seven T2I benchmarks. Above Qwen-Image and Nano-Banana-Pro overall. Drift-free multi-turn editing in three refinement rounds, above Nano-Banana-2 and GPT-Image-2. First on GEditBench v2. `[TENTATIVE]` Author-reported.
+- New `concepts/pixel-space-programmatic-image-editing.md`. Backlinks added on `concepts/code-proxy-video-control.md`, `concepts/sparse-edit-map-local-generation.md`, `concepts/test-time-scaling-visual-generation.md` and `concepts/causal-multi-turn-image-editing.md`.
+- **Judgement:** genuine generation and editing. The image form of code-proxy control, but it needs no trained renderer. Cost per image is not stated.
+- **Index** — 2026-12-13 section rows.
+- Routing: wiki-only. No brief, no inbox file moved.
+- **Index** — 2026-12-13 section row.
+- Routing: wiki-only; no distribution. No brief, no inbox file moved.
+
+## [2026-12-13] eval | URL 11 hiyouga/LlamaFactory (VLM fine-tuning reference)
+
+- One item from the Cemini Multi-Wiki Repo Evaluation (batch 2026-12-13). Context; Harness NONE.
+- **URL 11 `hiyouga/LlamaFactory`** — Context. Apache-2.0 unified fine-tuning framework for 100+ LLMs and VLMs (SFT, LoRA/QLoRA, incremental pretraining, WebUI), including Qwen2-VL. Flagship star count NOT FOUND; the document saw about 1k open issues and 262–279 open PRs. No gap: the Collectibles stack already ships zero-shot Qwen2.5-VL OCR on RunPod with a three-outcome `match_gate`. Cost gate is `BUDGET_DECISION_REQUIRED`. Keep it as the standard reference for the day labeled OCR error logs justify training spend.
+- Files created: `sources/eval-2026-12-13-url-11-llamafactory.md`. Backlink added on `concepts/lora-taxonomy.md`.
+- **Index** — 2026-12-13 section row.
+- Routing: wiki-only. Image-gen primary; the same reference applies to the local-abliterated-lab and CCC lanes. No brief, no inbox file moved.

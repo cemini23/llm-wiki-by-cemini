@@ -4,6 +4,8 @@ type: concept
 tags: [concept, video-generation, benchmark, world-model, physics, robotics, evaluation]
 keywords: [Dream.exe, physical executability, video-to-execution, world model hypothesis, robot manipulation benchmark, simulation grounding]
 related:
+  - sources/arxiv-2612-17344-sophy-physical-plausibility-self-distillation.md
+  - concepts/keyframe-interpolation-self-distillation.md
   - sources/arxiv-2606-04811-dream-exe-robot-executability.md
   - concepts/world-models-video-generation.md
   - sources/arxiv-yocausal-world-model-benchmark-2605-30346.md
@@ -29,7 +31,7 @@ related:
   - concepts/training-free-keyframe-latent-conditioning.md
 maturity: draft
 created: 2026-06-07
-updated: 2026-11-14
+updated: 2026-12-13
 ---
 
 ## Relations

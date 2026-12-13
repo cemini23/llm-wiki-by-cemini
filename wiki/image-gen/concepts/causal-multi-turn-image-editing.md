@@ -4,6 +4,8 @@ type: concept
 tags: [concept, image-editing, multi-turn, autoregressive, consistency, video-prior]
 keywords: [multi-turn editing, AnchorEdit, causal attention, self-rollout, identity anchoring, exposure bias, iterative img2img, ChronoEdit]
 related:
+  - sources/arxiv-2612-17346-code-as-pixels-image-diffusion-programs.md
+  - concepts/pixel-space-programmatic-image-editing.md
   - sources/arxiv-2606-11751-anchoredit-multi-turn-editing.md
   - entities/models/anchoredit.md
   - entities/adapters/flux-kontext.md
@@ -24,7 +26,7 @@ related:
   - "@ccc-wiki/sources/newsletter-rss-latent-space-2026-12-09-ainews-nano-banana-3-editability-is-all-you-need.md"
 maturity: draft
 created: 2026-06-15
-updated: 2026-12-10
+updated: 2026-12-13
 ---
 
 ## Relations

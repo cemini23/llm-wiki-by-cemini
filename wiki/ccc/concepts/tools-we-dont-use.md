@@ -23,9 +23,10 @@ related:
   - sources/arxiv-aarri-research-intern-bench-2606-07462-2026-06-09.md
   - sources/eval-gh-v1015-url-09-botmux.md
   - sources/eval-gh-v1015-url-14-exotic-s4.md
+  - sources/eval-2026-12-13-url-08-rocketmq-rust.md
 maturity: draft
 created: 2026-05-22
-updated: 2026-06-09
+updated: 2026-12-13
 cross-wiki-source: "@osint-wiki/sources/trading-posts-oil-polymarket-html-dex-sniping-2026-05-21.md"
 ---
 

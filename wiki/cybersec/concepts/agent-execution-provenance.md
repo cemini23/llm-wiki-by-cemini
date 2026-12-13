@@ -55,9 +55,10 @@ related:
   - concepts/collective-reward-reporting-erosion.md
   - concepts/authorization-recognition-enforcement-gap.md
   - sources/arxiv-authorization-is-not-enforcement-pgvr-2612.15113.md
+  - sources/eval-2026-12-13-url-19-git-bolt.md
 maturity: draft
 created: 2026-06-07
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ## Relations

@@ -189,9 +189,12 @@ related:
   - sources/arxiv-2612-12509-videofs-agentic-video-file-system.md
   - sources/arxiv-2612-12709-leap-label-efficient-evidence-prompting.md
   - sources/arxiv-2612-13589-retrace-hallucination-trajectory-search.md
+  - sources/arxiv-2612-16984-can-coding-agents-build-search-engines.md
+  - sources/arxiv-2612-17029-llm-human-agreement-aes-toefl11-meta-analysis.md
+  - sources/arxiv-2612-17347-mi-mmsearch-multi-image-agentic-search.md
 maturity: draft
 created: 2026-05-16
-updated: 2026-12-06
+updated: 2026-12-13
 ---
 
 ## Relations
@@ -540,3 +543,11 @@ The two papers in this batch with a real SEO edge are not here:
 | @sources/arxiv-2612-12509-videofs-agentic-video-file-system.md | VideoFS — agentic long-form video understanding | Video QA over a local text workspace. No web index, ranking or citation surface (2026-12-10) |
 | @sources/arxiv-2612-12709-leap-label-efficient-evidence-prompting.md | LEAP — label-efficient evidence-augmented prompting | In-context classification. It scores query-label pairs, not documents (2026-12-10) |
 | @sources/arxiv-2612-13589-retrace-hallucination-trajectory-search.md | ReTrace — hallucination trajectory search in dLLMs | Diffusion-LM decoding search with no external knowledge. Only the word "hallucination" overlaps (2026-12-10) |
+
+**Added 2026-12-13 — three arXiv arrivals, none SEO work. Fourth consecutive SEO inbox batch with no genuine SEO paper.**
+
+| Stub | Topic | Why out-of-scope |
+|---|---|---|
+| @sources/arxiv-2612-16984-can-coding-agents-build-search-engines.md | Search-Engine Bench — 47 tasks for coding agents that build and optimize search engines (arXiv 2612.16984) | Information-retrieval engineering. Measures whether an agent can build a retrieval stack. No SERP, crawl, rank or citation surface (2026-12-13) |
+| @sources/arxiv-2612-17029-llm-human-agreement-aes-toefl11-meta-analysis.md | LLM–human agreement in automated essay scoring, TOEFL11 meta-analysis (arXiv 2612.17029) | Educational measurement. Pooled QWK .572 across 12 studies. No link to search visibility (2026-12-13) |
+| @sources/arxiv-2612-17347-mi-mmsearch-multi-image-agentic-search.md | MI-MMSearch — 339-question multi-image benchmark for multimodal agentic search (arXiv 2612.17347) | Multimodal retrieval and agent evaluation. Images are evidence inputs, not ranking signals. No SEO surface (2026-12-13) |

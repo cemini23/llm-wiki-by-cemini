@@ -1169,3 +1169,12 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-16-deep-research-link-e
 - Files created: `sources/eval-2026-12-12-r-url-06-atlas-2023.md`, `sources/eval-2026-12-12-r-url-07-antiqueatlas.md`. Backlinks added to the 2026-12-10 pages.
 - **Index** — 2026-12-12 second-batch rows.
 - Routing: wiki-only; no distribution.
+
+## [2026-12-13] eval | URL 1 twobirdsfly/Hentai-Park — Pass, Dead End
+
+- New `sources/eval-2026-12-13-url-01-hentai-park.md`. URL 1 of the Cemini Multi-Wiki Repo Evaluation.
+- Cross-platform adult-media aggregator client. Rust core with Kotlin, Swift, TypeScript and C# clients. AGPL-3.0, about 10.7k stars, merged PRs on 2026-12-12.
+- **Why Pass.** No game-dev fit. AGPL-3.0 copyleft blocks vendoring, and third-party site scraping adds legal and reputational risk with zero return.
+- Updated `concepts/ai-game-dev-tool-stack-2026.md` with a backlink.
+- **Index** — 2026-12-13 section row.
+- Routing: wiki-only; no distribution.

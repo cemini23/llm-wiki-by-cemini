@@ -27,9 +27,10 @@ related:
   - concepts/k288-arxiv-wave.md
   - concepts/k289-arxiv-wave.md
   - sources/arxiv-2610.11030-nomos-2026-10-10.md
+  - sources/eval-2026-12-13-url-14-agent-airlock.md
 maturity: validated
 created: 2026-05-01
-updated: 2026-10-25
+updated: 2026-12-13
 ---
 
 ## Relations

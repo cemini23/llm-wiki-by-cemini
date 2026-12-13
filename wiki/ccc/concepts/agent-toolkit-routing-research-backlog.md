@@ -13,9 +13,10 @@ related:
   - sources/substack-rss-addy-osmani-2026-08-21-software-factory.md
   - sources/arxiv-meterrouter-budget-aware-routing-2611.34327.md
   - concepts/budget-aware-multi-agent-routing.md
+  - sources/eval-2026-12-13-url-07-herdr-jev.md
 maturity: draft
 created: 2026-08-21
-updated: 2026-11-29
+updated: 2026-12-13
 ---
 
 ## Relations

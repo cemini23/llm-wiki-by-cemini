@@ -2,13 +2,15 @@
 title: Test-time scaling for visual generation — breadth, depth, hybrid
 type: concept
 related:
+  - sources/arxiv-2612-17346-code-as-pixels-image-diffusion-programs.md
+  - concepts/pixel-space-programmatic-image-editing.md
   - sources/arxiv-2612-11710-test-time-scaling-visual-generation.md
   - concepts/decomposed-graded-verifier.md
   - concepts/video-generation-energy-scaling-laws.md
   - concepts/budget-aware-diffusion-caching.md
 maturity: draft
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-13
 ---
 
 ## Raw Concept

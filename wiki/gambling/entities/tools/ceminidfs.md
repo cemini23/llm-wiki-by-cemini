@@ -42,9 +42,10 @@ related:
   - sources/research-diy-pickem-props-master-plan-2026-07-05.md
   - concepts/gaussian-copula-joint-stat-distribution.md
   - sources/arxiv-joint-distribution-box-score-gaussian-copula-2611.10152.md
+  - sources/eval-2026-12-13-url-18-or-tools.md
 maturity: validated
 created: 2026-06-20
-updated: 2026-12-06
+updated: 2026-12-13
 ---
 
 ## Relations

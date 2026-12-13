@@ -8,8 +8,9 @@ related:
   - concepts/pixel-space-image-matting.md
   - concepts/video-try-on-anything.md
   - concepts/two-pass-generation-workflow.md
+  - sources/eval-2026-12-13-url-10-live2d-forge.md
 maturity: draft
-updated: 2026-12-03
+updated: 2026-12-13
 ---
 
 ## Raw Concept

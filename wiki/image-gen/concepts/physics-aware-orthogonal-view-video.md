@@ -4,6 +4,8 @@ type: concept
 tags: [concept, video-generation, physics, multi-view, world-model]
 keywords: [OrthoPhys, Phys4View, orthogonal views, physical attributes, cross-view attention, foreground-background interaction]
 related:
+  - sources/arxiv-2612-17344-sophy-physical-plausibility-self-distillation.md
+  - concepts/keyframe-interpolation-self-distillation.md
   - sources/arxiv-2603-18639-orthophys-physics-video.md
   - concepts/world-models-video-generation.md
   - sources/arxiv-proprio-physics-video-2605-28230.md
@@ -14,7 +16,7 @@ related:
   - concepts/training-free-keyframe-latent-conditioning.md
 maturity: draft
 created: 2026-06-06
-updated: 2026-11-14
+updated: 2026-12-13
 ---
 
 ## Relations

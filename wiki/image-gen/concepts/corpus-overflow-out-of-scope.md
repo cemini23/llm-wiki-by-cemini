@@ -6,9 +6,10 @@ related:
   - sources/arxiv-2612-04328-aftermath-3d-world-motion.md
   - sources/arxiv-2612-06316-loopdrive-autonomous-driving.md
   - sources/arxiv-2612-07921-llm-introspection-verbalization-workshop.md
+  - sources/arxiv-2612-17345-vitro-refractive-container-extraction.md
 maturity: draft
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-13
 ---
 
 ## Raw Concept
@@ -35,3 +36,4 @@ Deleting the page loses the record that the source was already triaged and rejec
 | @sources/arxiv-2612-04328-aftermath-3d-world-motion.md | AfterMath — predicting 3D world motion from human video (arXiv 2612.04328) | Predicts 3D point trajectories, not pixels. Motion forecasting, not generation (2026-12-06) |
 | @sources/arxiv-2612-06316-loopdrive-autonomous-driving.md | LoopDrive — compact end-to-end autonomous driving (arXiv 2612.06316) | Driving policy. No generative model, no video synthesis (2026-12-06) |
 | @sources/arxiv-2612-07921-llm-introspection-verbalization-workshop.md | LLM introspection / verbalization workshop paper | A workshop position paper on whether models can report their own internals. No image-generation content despite the `image-gen` inbox placement (2026-12-08) |
+| @sources/arxiv-2612-17345-vitro-refractive-container-extraction.md | VITRO — extracting objects sealed in refractive containers | Gaussian ray tracing and inverse rendering, not generation. Diffusion serves only as a repair prior. Reached this lane on a category match (2026-12-13) |

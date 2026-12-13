@@ -633,3 +633,9 @@ Concept:
 Concept updated:
 
 - [pm-federal-state-jurisdiction-2026-12](concepts/pm-federal-state-jurisdiction-2026-12.md) — adds the 2026-12-11 procedural map: stalled House vote, a strip attempt, a denied report, and Michigan SB 1252. Still no outcome.
+
+## Multi-Wiki Batch Evaluation 2026-12-13 — URL 18 (1 page)
+
+| Page | Maturity | Summary |
+|------|----------|---------|
+| [or-tools (URL 18)](sources/eval-2026-12-13-url-18-or-tools.md) | draft | **Integrate downgraded to a justified-gap question.** Apache-2.0 CP-SAT, 14,628 stars, pushed 2026-12-13. CeminiDFS already declares `pydfs-lineup-optimizer>=3.6`, so a second solver duplicates the job. Add only if pydfs provably cannot do exact 150-max portfolio optimisation with global exposure caps and warm-started late-swap |

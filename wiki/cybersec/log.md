@@ -3104,3 +3104,22 @@ Cross-wiki stub routed from `@osint-wiki/sources/2026-11-22-deep-research-link-e
 - Updated `concepts/local-abliterated-llm-pentest-stack.md` with a backlink.
 - **Index** — 2026-12-12 section row.
 - Routing: Cybersec primary, local-abliterated-lab fallback. wiki-only. Do not install the package into a production environment. No brief.
+
+## [2026-12-13] eval | URL 2, 3 — shannon and llmfit
+
+- Two items from the Cemini Multi-Wiki Repo Evaluation (batch 2026-12-13).
+- **URL 2 `KeygraphHQ/shannon`** — **Extract**, Harness NONE. Phase-0 confirms AGPL-3.0, 53,188 stars, last push 2026-12-02. The licence is the reason the work is clean-room only: no vendoring of any kind. Take three patterns into the owned lab: two-stage source-aware trust-boundary mapping, the "no exploit, no report" reproducible-PoC gate, and dual-status SARIF 2.1.0 output that lists proven exploits and unexploited leads. `[NEEDS VERIFICATION 2026-12-13]` The 96.15% success claim is unverified.
+- **URL 3 `AlexsJones/llmfit`** — Context, Harness NONE. MIT, about 40k stars. Single Rust binary that detects CPU, RAM, GPU and VRAM, then scores LLMs across quantizations, MoE active-parameter memory and multi-GPU splits. Zero network calls on launch. Ad-hoc `uvx llmfit` use to size local abliterated models.
+- Files created: `sources/eval-2026-12-13-url-02-shannon.md`, `sources/eval-2026-12-13-url-03-llmfit.md`.
+- Backlinks added to `concepts/ai-pentest-harness-landscape.md` and `concepts/local-abliterated-llm-pentest-stack.md`.
+- **Index** — 2026-12-13 section rows.
+- Routing: Cybersec primary, local-abliterated-lab. Clean-room only; no vendoring. wiki-only; no brief.
+
+## [2026-12-13] eval | URL 19 servil-software-factory/git-bolt
+
+- One item from the Cemini Multi-Wiki Repo Evaluation (batch 2026-12-13). Context; Harness NONE.
+- **URL 19 `servil-software-factory/git-bolt`** — corrected from `UNVERIFIED_RETRIEVAL`. GitHub API on 2026-12-13: **Apache-2.0**, **104 stars**, created **2026-11-28**, Rust, "Transparent overlay that stamps every Git commit…". The document had only a lib.rs listing (v1.2.1, "transparent BLAKE3 integrity overlay for Git") and no licence. The v10.16 rule applies: the retrieval failure was a fetch-path problem, not a finding; the API resolves it.
+- It is a tamper-evident BLAKE3 integrity overlay for Git history. No harness gain. Guard: confirm whether anchoring keeps hashes in local Git notes and refs or transmits them to an external server; a remote anchor leaks metadata on private repos. Revisit if it adds lightweight tamper-evident commit checks and stays local.
+- Files created: `sources/eval-2026-12-13-url-19-git-bolt.md`. Backlink added on `concepts/agent-execution-provenance.md`.
+- **Index** — 2026-12-13 section row.
+- Routing: wiki-only. Integrity-tooling reference for provenance pages; not installed. No brief.
