@@ -68,9 +68,10 @@ related:
   - sources/arxiv-2611.13960-attack-surface-to-defense-architecture-2026-11-11.md
   - concepts/skill-control-flow-integrity.md
   - sources/arxiv-skillcfi-control-flow-integrity-2611.24185.md
+  - sources/eval-2026-12-22-image-01-skills-sh-leaderboardcoup.md
 maturity: draft
 created: 2026-06-03
-updated: 2026-11-22
+updated: 2026-12-22
 wire_status: wont_wire
 wire_target: "REFERENCE / steal-from — paper or methodology only"
 ---

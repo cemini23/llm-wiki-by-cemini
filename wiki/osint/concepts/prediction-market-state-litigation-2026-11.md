@@ -9,7 +9,9 @@ related:
   - sources/substack-rss-event-horizon-2026-11-16-episode-41-weather-markets-with-interactive-brok.md
   - concepts/cme-settlement-mechanics-for-prediction-markets.md
   - sources/substack-rss-wublock-2026-12-04-wublockchain-weekly-ai-break-risk-triggers-bitco.md
-updated: 2026-12-06
+  - sources/substack-rss-wublock-2026-12-18-wublockchain-weekly-over-30b-in-btc-exits-quantu.md
+  - sources/substack-rss-wublock-2026-12-19-weekly-project-updates-ethereum-glamsterdam-may.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

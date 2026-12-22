@@ -28,9 +28,10 @@ related:
   - "@ccc-wiki/concepts/coding-agent-install-gap-and-preinstall-gate.md"
   - concepts/cashews-llm-malicious-package-detection.md
   - sources/arxiv-2610.35043-steering-for-safety-hijacking-for-profit-trojan-2026-10-27.md
+  - sources/eval-2026-12-22-image-01-skills-sh-leaderboardcoup.md
 maturity: draft
 created: 2026-07-17
-updated: 2026-12-06
+updated: 2026-12-22
 ---
 
 ## Relations

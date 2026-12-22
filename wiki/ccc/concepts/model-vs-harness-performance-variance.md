@@ -43,7 +43,10 @@ related:
   - sources/arxiv-assay-testing-harness-edits-2612.17171.md
   - sources/newsletter-rss-latent-space-2026-12-12-ainews-trace-act-tracks-open-weights-downloads.md
   - sources/newsletter-rss-latent-space-2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-m.md
-updated: 2026-12-12
+  - sources/newsletter-rss-latent-space-2026-12-15-ainews-openais-skydive-makes-for-10x-26x-faster.md
+  - sources/newsletter-rss-latent-space-2026-12-16-ainews-gpt-63-unshreds-paper-and-shreds-minds.md
+  - sources/arxiv-2612.35428-intellect-4.md
+updated: 2026-12-22
 maturity: draft
 ---
 
@@ -96,6 +99,8 @@ harness ships apart from the model.
 tracks every generation and finds no compounding across generations. Treat single-round
 gains as real and multi-round gains as unproven. Compare
 `concepts/agent-optimizer-compounding-and-regression-control.md`.
+
+**Harness co-training moves the score-cost frontier.** INTELLECT-4 is trained inside Prime Agent as an RLM. With weights held fixed, it scores 71.6% on a Terminal-Bench subset in Prime Agent at $0.067 mean cached episode cost, versus 66.7% in Claude Code at $0.192 and 63.0% in Pi at $0.054. This is a vendor report with one model and one benchmark subset; treat as `[TENTATIVE]`. See @sources/arxiv-2612.35428-intellect-4.md.
 
 **Selection needs a verifier that can fail.** Lovable reports that with 100 agents on one
 problem, every candidate that fails to compile drops out, and then the signal is gone. The

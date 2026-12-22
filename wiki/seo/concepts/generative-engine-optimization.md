@@ -166,9 +166,13 @@ related:
   - sources/newsletter-rss-sterling-sky-2026-11-22-the-dangers-of-thin-and-scaled-ai-content.md
   - concepts/query-fanout-audit-geo.md
   - sources/arxiv-query-fanout-external-audit-2612.03698.md
+  - sources/eval-2026-12-22-url-13-seo-stuff-ai-seo.md
+  - sources/eval-2026-12-22-url-15-linkedin-jake-ward-2027-predictions.md
+  - sources/eval-2026-12-22-url-17-drivenly-geo-toolkit.md
+  - sources/eval-2026-12-22-url-18-lucasferraz-seo-geo-templates.md
 maturity: validated
 created: 2026-05-07
-updated: 2026-12-08
+updated: 2026-12-22
 ---
 
 ## Relations

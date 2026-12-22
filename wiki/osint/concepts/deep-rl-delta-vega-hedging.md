@@ -4,12 +4,14 @@ type: concept
 maturity: draft
 related:
   - sources/arxiv-delta-vega-hedging-deep-rl-2611.32790.md
+  - sources/arxiv-2612.30542-fnug-factor-neutral-update-gating-for-anchored-o.md
+  - concepts/rough-heston-dynamic-hedging.md
   - concepts/local-stochastic-volatility-calibration.md
   - concepts/back-of-envelope-hedging-cost.md
   - concepts/explainable-tree-ensemble-hedging.md
   - concepts/k246-vol-options-wave.md
   - concepts/options-derivatives.md
-updated: 2026-11-25
+updated: 2026-12-22
 ---
 
 ## Raw Concept
@@ -31,5 +33,7 @@ From Colombi, Di Francesco and Rossi, "Delta-Vega Hedging with Deep Reinforcemen
 **What not to conclude.** The sample is short and daily, so the mean P&L differences are not statistically significant. The paper says so plainly. The cost model is an abstraction. The result to keep is the mechanism: two instruments cut dispersion, and the training environment shapes the learned hedge.
 
 **Relation to alternatives.** Deep Hedging with neural networks and the tree-ensemble substitute solve the same problem. This paper adds the second instrument and, more importantly, the transfer test. The dispersion-halving result is the number worth remembering for a small options book.
+
+**Anchored improvement — FNUG (2026-12-22).** `@sources/arxiv-2612.30542-fnug-factor-neutral-update-gating-for-anchored-o.md` (Zhong, Ouyang, Wu, arXiv 2612.30542) learns bounded hedge-set updates around a least-squares delta-vega anchor. The update is projected toward the delta-vega null space and scaled by a trust gate, so the policy reverts to the anchor when suppressed. On 2018-2025 SPX option data with observed marks, spreads and costs, FNUG cuts CVaR95 by 16.9% for ATM calls, 4.4% for 25-delta puts and 10.8% for ATM straddles against the anchor, and beats the fixed-IV-grid comparator in 22 of 27 settings. This is the controlled-improvement alternative to unconstrained deep hedging.
 
 [OPEN QUESTION 2026-11-25] A longer horizon and higher-frequency data would test whether the advantage holds across regimes. No such test exists yet.

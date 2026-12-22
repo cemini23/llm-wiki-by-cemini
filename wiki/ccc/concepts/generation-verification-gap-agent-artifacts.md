@@ -14,7 +14,8 @@ related:
   - concepts/agent-completion-verification-gates.md
   - entities/tools/harbor.md
   - entities/tools/analoglayoutworld.md
-updated: 2026-11-14
+  - concepts/llm-agent-eda-tool-development.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

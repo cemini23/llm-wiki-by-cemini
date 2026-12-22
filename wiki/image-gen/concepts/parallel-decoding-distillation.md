@@ -12,9 +12,10 @@ related:
   - entities/models/qwen-image-2512.md
   - sweeps/2026-07-29-daily.md
   - concepts/hybrid-policy-self-distillation-video.md
+  - sources/arxiv-2612.27215-causal-parallel-decoding-distillation-for-few-st.md
 maturity: draft
 created: 2026-07-29
-updated: 2026-08-14
+updated: 2026-12-22
 ---
 
 ## Relations

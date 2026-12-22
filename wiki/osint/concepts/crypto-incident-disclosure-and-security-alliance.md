@@ -7,7 +7,8 @@ related:
   - sources/substack-rss-wublock-2026-12-02-yi-he-binances-biggest-threat-always-comes-from.md
   - entities/data-sources/binance.md
   - concepts/post-quantum-crypto-migration-2026.md
-updated: 2026-12-03
+  - sources/substack-rss-wublock-2026-12-13-exclusive-inside-binances-2019-7000-btc-hack---h.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

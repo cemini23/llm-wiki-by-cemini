@@ -9,7 +9,8 @@ related:
   - sources/newsletter-rss-pragmatic-engineer-2026-11-06-the-pragmatic-summit-2027.md
   - concepts/foundational-work-verification.md
   - concepts/subagent-orchestration.md
-updated: 2026-11-10
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-17-the-pulse-why-did-outlook-email-go-down-for-24-h.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

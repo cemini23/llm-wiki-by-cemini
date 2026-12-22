@@ -639,3 +639,25 @@ Concept updated:
 | Page | Maturity | Summary |
 |------|----------|---------|
 | [or-tools (URL 18)](sources/eval-2026-12-13-url-18-or-tools.md) | draft | **Integrate downgraded to a justified-gap question.** Apache-2.0 CP-SAT, 14,628 stars, pushed 2026-12-13. CeminiDFS already declares `pydfs-lineup-optimizer>=3.6`, so a second solver duplicates the job. Add only if pydfs provably cannot do exact 150-max portfolio optimisation with global exposure caps and warm-started late-swap |
+
+## Ingest 2026-12-22 — Event Horizon RSS batch (7 items)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Episode 45: Sen. Catherine Cortez Masto on prediction markets](sources/substack-rss-event-horizon-2026-12-14-episode-45-prediction-markets-in-congress-with-s.md) | Nebraska AG sues Kalshi; CRA resolutions target CFTC rule; NDAA definition in limbo | draft |
+| [24 states sue CFTC](sources/substack-rss-event-horizon-2026-12-15-a-rough-monday-for-prediction-markets-ends-with.md) | 24 AGs sue CFTC; Massachusetts SJC rules against Kalshi; NYC Council hearing | draft |
+| [Kalshi fights on two fronts](sources/substack-rss-event-horizon-2026-12-16-kalshi-fights-on-two-fronts-new-scotus-petitions.md) | Kalshi seeks SCOTUS vacate-and-remand in Sixth and Ninth Circuits; California seeks injunction | draft |
+| [CFTC faces a new Senate Ag chairman](sources/substack-rss-event-horizon-2026-12-17-cftc-faces-a-potential-headache-from-new-senate.md) | Sherrod Brown to chair Senate Ag; No Betting on Patients Act; Nebraska sues OG.com and Underdog | draft |
+| [Prediction-market legislation is coming](sources/substack-rss-event-horizon-2026-12-18-ready-or-not-prediction-market-legislation-is-co.md) | 2027 legislation tracker; Matchbook US gets DCM status; Kalshi securities class action | draft |
+| [Episode 46: trader Caleb Davies](sources/substack-rss-event-horizon-2026-12-21-episode-46-prediction-market-trader-caleb-davies.md) | Van Dyke convicted of wire fraud; NJ and Crypto.com press SCOTUS; CFTC and SEC picks confirmed | draft |
+| [Congress to prediction markets: no betting on death](sources/substack-rss-event-horizon-2026-12-22-congress-to-prediction-markets-no-betting-on-dea.md) | House passes DEATH BETS Act; bill goes to Trump; California sues DraftKings | draft |
+
+New concepts: [pm-nyc-council-marketing-hearing-2026-12](concepts/pm-nyc-council-marketing-hearing-2026-12.md), [pm-death-bets-act-2026-12](concepts/pm-death-bets-act-2026-12.md), [pm-van-dyke-insider-trading-2026-12](concepts/pm-van-dyke-insider-trading-2026-12.md).
+
+## Ingest 2026-12-22 — late arXiv paper (1 item)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Learning mean-field games of optimal stopping](sources/arxiv-2612.32501-learning-mean-field-games-of-optimal-stopping-vi.md) | Dianetti, Dumitrescu, Ferrari, Xu. Entropy-regularized stopping MFG; L/λ contraction; AC and direct-boundary learning; FP O(n^-1) exploitability. Weak fit, no betting model | draft |
+
+New concept: [optimal-stopping-mean-field-games](concepts/optimal-stopping-mean-field-games.md) — weak-fit shelf page for the paper and the two prior MFG shelf items.

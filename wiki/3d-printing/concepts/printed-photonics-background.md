@@ -18,9 +18,10 @@ related:
   - sources/arxiv-air-clad-polypropylene-thz-waveguides-2612.01401.md
   - sources/arxiv-hybrid-holographic-acoustic-tweezers-2612.05345.md
   - sources/arxiv-3d-printing-crystalline-silicon-nanostructures-2612.05706.md
+  - sources/arxiv-2612.30562-topology-optimized-3d-printed-metasurfaces-for-b.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-12-06
+updated: 2026-12-22
 ---
 
 ## Relations
@@ -58,6 +59,10 @@ Three more papers with no FDM content, filed so the inbox is clean and a query d
 - @sources/arxiv-3d-printing-crystalline-silicon-nanostructures-2612.05706.md — crystalline-silicon optics at 20 nm. The "printing" is layer transfer of lithographically patterned silicon layers, not additive extrusion. A six-layer photonic crystal converts up to nearly half of transmitted light to the orthogonal polarisation, about 7x a single layer.
 
 None of the three changes the store-ops verdict above: near zero. [TENTATIVE — one paper each]
+
+### FFF microwave absorber from commodity PETG (2026-12-22)
+
+@sources/arxiv-2612.30562-topology-optimized-3d-printed-metasurfaces-for-b.md is a stronger FFF counterexample to the near-zero verdict. It prints a non-grounded microwave absorber on a dual-toolhead Prusa XL from two commercial filaments, PETG and PETG-ESD. Measured absorption is about 90% or higher from 8.5 to 11.5 GHz. It needs no custom composite filament and no metal backing. This is still lab RF hardware, not store stock. [TENTATIVE — one source]
 
 ## Snippets
 

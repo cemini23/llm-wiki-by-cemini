@@ -10,9 +10,10 @@ related:
   - concepts/crypto-venue-website-traffic.md
   - sources/substack-rss-wublock-2026-10-13-september-spot-volume.md
   - concepts/xsp-lane-trading-framework.md
+  - sources/substack-rss-wublock-2026-12-15-november-2026-exchange-spot-volume-report-total.md
 maturity: draft
 created: 2026-10-13
-updated: 2026-11-22
+updated: 2026-12-22
 ---
 
 ## Relations

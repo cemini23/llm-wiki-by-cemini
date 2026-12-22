@@ -71,9 +71,10 @@ related:
   - sources/arxiv-harnessdev-harness-creation-evolution-2609.01437.md
   - concepts/harness-policy-co-evolution-safety.md
   - sources/arxiv-safeevolve-harness-policy-co-evolution-2609.02786.md
+  - concepts/llm-agent-eda-tool-development.md
 maturity: draft
 created: 2026-07-14
-updated: 2026-12-10
+updated: 2026-12-22
 ---
 
 ## Relations

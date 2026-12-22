@@ -11,7 +11,7 @@ related:
   - sources/eval-gh-v1015-url-06-icm-architect.md
 maturity: draft
 created: 2026-12-03
-updated: 2026-12-10
+updated: 2026-12-22
 ---
 
 ## Target
@@ -19,7 +19,7 @@ updated: 2026-12-10
 | Field | Value |
 |---|---|
 | Scope | Local workstation coding harness — hooks, skills, plugins, routers, rules |
-| Batches | Eval v10.14 of 2026-12-03 (2/2 spent) · eval v10.15 GitHub batch of 2026-12-06 (2/2 spent) · eval 2026-12-08 batch (1/2 spent) · eval 2026-12-10 batch (2/2 spent) · eval 2026-12-12 batch A (2/2 spent) · eval 2026-12-12 batch B (2/2 spent) · eval 2026-12-13 batch (2/2 spent) |
+| Batches | Eval v10.14 of 2026-12-03 (2/2 spent) · eval v10.15 GitHub batch of 2026-12-06 (2/2 spent) · eval 2026-12-08 batch (1/2 spent) · eval 2026-12-10 batch (2/2 spent) · eval 2026-12-12 batch A (2/2 spent) · eval 2026-12-12 batch B (2/2 spent) · eval 2026-12-13 batch (2/2 spent) · eval 2026-12-22 batch (2/2 spent) |
 | Cap | **2 HARNESS_PILOT or HARNESS_EXTRACT per batch.** Both batches spend both slots. Five items admitted so far, four of them extracts. |
 
 ## Summary
@@ -729,3 +729,49 @@ The remaining 16 items in the v10.14 batch are Context or Pass and live only as 
 - No hook, plugin, skill or router is installed from this queue.
 - No item here may touch the trust path. Routing trust rules live in `/route`, not here.
 - Each pilot must name its measured baseline before it starts and its measured result before it is adopted.
+
+## Batch 2026-12-22 — 2 of 2 slots spent, four watches
+
+Eval v10.16, 20 items. Two admissions, both Phase-0 audited. URL 3 and Image 1 take both slots.
+
+### 13. `demolab` deep-research SKILL.md — HARNESS_EXTRACT (1/2)
+
+**Repo:** `google-gemini/demolab` · **Apache-2.0** · ★8,295 · pushed 2026-12-21 · Markdown skill only.
+
+**Phase-0: PASS.** The GitHub API confirms Apache-2.0, 8,295 stars (the document's 6.6k is stale), pushed 2026-12-21, default branch main, not archived. `skills/deep-research/` contains only `SKILL.md`; the frontmatter declares `license: Apache-2.0`, and the 5-step protocol matches the document. The >90% judge-preference figure is vendor-reported and unverified.
+
+**What to take:** the 5-step rule block — orient; parallel gather with ≤8–12 search/tool steps per worker; primary-source evidence with exact quotes; resolve gaps and cancel stalls, max 1 follow-up pass; synthesize in Simplified Technical English with inline citations, a 2-sentence top-line summary, and an Unresolved section.
+
+**Bloat delta:** zero-footprint prompt rules only. Never install the full 4-skill plugin or run `npx skills add` (see Image 1).
+
+**Bake-off gate:** 3 multi-source Claude Code eval prompts vs an unguided baseline — tool-call count, stall incidents, primary-source verification.
+
+### 14. Image 1 — skills.sh "LeaderboardCoup" — HARNESS_EXTRACT (2/2)
+
+**Source:** uploaded screenshot (batch 2026-12-22) · policy/advisory (N/A licence).
+
+**Phase-0:** the JFrog research post is live (HTTP 200), and the escalated numbers appear in it.
+
+**Bloat delta: net-negative.** Replaces `npx skills find` and third-party Safe-badge trust with a 4-rule manual allowlist plus a `node_modules/` ban.
+
+**Bake-off gate:** one-time read-only local IOC scan across `~/.agents`, `~/.claude`, `~/.cursor`, `~/.codex` and `Projects/*` for `surge.sh`, unfamiliar `-kit` origins, or `node_modules/@tsconfig/strictest/index.js`.
+
+### `speedshop/agent-plane` — HARNESS_WATCH
+
+**Repo:** `speedshop/agent-plane` · UNVERIFIED_RETRIEVAL. Licence and stars NOT FOUND; 2 open issues (#206, #207). ~2 GiB fixed control-plane RAM, commit `490fb82` has failing CI. Re-check after the local `gh repo view` pre-fetch and #206 closure.
+
+### `alexjamesgodfrey/sbxctl` — HARNESS_WATCH
+
+**Repo:** `alexjamesgodfrey/sbxctl` · UNVERIFIED_RETRIEVAL. GitHub metadata NOT FOUND. Cloud-first "sleepable cloud dev sandboxes"; fails the local-first bar unless a self-hosted mode exists. Re-check after the local `gh repo view` pre-fetch.
+
+### `claude.dev` Opus 5.6 guide — HARNESS_WATCH
+
+**URL:** `claude.dev/blog/getting-the-most-out-of-opus-5-6/`. Blocker: 30-day retention/ZDR gate, the claude.dev post is unretrieved, and OrcaRouter catalog lag is documented. Keep both extract slots until ZDR eligibility and a single-module bake-off are confirmed.
+
+### `benchflow-ai/awesome-evals` — HARNESS_WATCH
+
+**Repo:** `benchflow-ai/awesome-evals` · ★1,388 · CC0-1.0 cited, not re-verified. A curated list, not a linter; `PATTERNS.md` and live `LICENSE` are unverified. Re-check only after a direct read of both files.
+
+## Not in this queue
+
+The other 13 items in the 2026-12-22 batch are not CCC items and live only as source pages in their own domains.

@@ -6,8 +6,9 @@ related:
   - concepts/vulnerability-advisory-triage.md
   - concepts/incident-response.md
   - concepts/threat-hunting.md
+  - sources/substack-rss-secpro-2026-12-18-nemesiis-when-the-exploit-moves-faster-than-the.md
 maturity: draft
-updated: 2026-12-12
+updated: 2026-12-22
 ---
 
 ## Raw Concept

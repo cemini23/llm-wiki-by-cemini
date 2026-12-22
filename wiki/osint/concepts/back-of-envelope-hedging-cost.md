@@ -7,7 +7,8 @@ related:
   - sources/substack-rss-moontower-2026-11-15-moontower-336.md
   - concepts/deep-rl-delta-vega-hedging.md
   - sources/arxiv-delta-vega-hedging-deep-rl-2611.32790.md
-updated: 2026-11-25
+  - sources/arxiv-2612.30542-fnug-factor-neutral-update-gating-for-anchored-o.md
+updated: 2026-12-22
 ---
 ## Raw Concept
 

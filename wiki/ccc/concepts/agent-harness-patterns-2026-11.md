@@ -9,7 +9,8 @@ related:
   - sources/newsletter-rss-latent-space-2026-12-12-ainews-trace-act-tracks-open-weights-downloads.md
   - sources/newsletter-rss-latent-space-2026-12-12-ainews-gpt-63-astra-openais-11th-birthday-gift-i.md
   - sources/newsletter-rss-latent-space-2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-m.md
-updated: 2026-12-12
+  - sources/newsletter-rss-latent-space-2026-12-17-how-langchain-runs-its-own-ai-agents-harrison-ch.md
+updated: 2026-12-22
 maturity: draft
 ---
 

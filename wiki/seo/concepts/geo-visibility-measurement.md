@@ -84,9 +84,11 @@ related:
   - sources/techwyse-2026-google-good-seo-is-good-geo-kraham-2026-06.md
   - sweeps/2026-10-07-daily.md
   - sources/arxiv-rag-competitive-programming-2611.09791.md
+  - sources/arxiv-2612.18464-snapir-capturing-web-search-over-time.md
+  - sources/eval-2026-12-22-url-17-drivenly-geo-toolkit.md
 maturity: validated
 created: 2026-06-10
-updated: 2026-12-08
+updated: 2026-12-22
 ---
 
 ## Relations
@@ -152,6 +154,7 @@ updated: 2026-12-08
 - @sources/arxiv-tannenbaum-2026-scoring-with-engine-2609.22655-2026-09-23.md — K273 exposure vs selection; cross-engine Jaccard ~0
 - @sources/arxiv-li-2026-baidu-google-ai-exposure-2609.24407-2026-09-23.md — K273 overview source exposure vs answer similarity
 - @sweeps/2026-09-23-daily.md — K273 overnight fetch
+- @sources/arxiv-2612.18464-snapir-capturing-web-search-over-time.md — SnapIR longitudinal SERP snapshots: single-snapshot tracking misstates AIO presence and source overlap
 
 ## Raw Concept
 
@@ -199,6 +202,16 @@ Local-service queries untested `[OPEN QUESTION 2026-06-10]` — apply the same d
 Two operator rules follow. First, a repeated-run design must also log the derived queries when the API returns them, because the instability begins before retrieval. Second, a study that reports one prompt per topic measures one draw from a distribution. See @concepts/query-fanout-audit-geo.md.
 
 The paper's own seven principles — literalness, observability as data, noise floor, self-comparison, calibration, pre-commitment, traceability — are a usable wrapper for any AI-visibility audit.
+
+### Temporal volatility — one snapshot is not a baseline (SnapIR, 2026) `[TENTATIVE]`
+
+@sources/arxiv-2612.18464-snapir-capturing-web-search-over-time.md (Keller et al., arXiv 2612.18464) ran daily Google SERP snapshots over snapshot days 0–21 (three weeks) for 10 static and 20 dynamic topics. The volatility supports the repeated-measurement rule from a SERP-structure angle:
+
+- **Organic rankings churn.** Mean RBO similarity falls from **0.423 to 0.201** across snapshots for dynamic topics; static topics hold **0.801 and 0.751**. Creation and deletion rates at snapshot 21 are **84.4% / 77.8%** dynamic vs **30.8% / 26.4%** static.
+- **SERP components appear and disappear.** Top Stories drop from 55.0% at snapshot 0 to **7.4%** at snapshot 21 for dynamic topics (19.7% overall vs 0.1% static). AIO prevalence is **95.3%** static vs **18.4%** dynamic.
+- **Page text changes under a stable URL.** Mean per-query text-change rate one day later is **10%** static and **19.5%** dynamic.
+
+**Operator rule:** record SERP component presence and page-change rate alongside citation share, and take a baseline over several days. A "before" snapshot taken on one day mixes real movement with normal churn.
 
 ### Reading a ranking study — two cautions from the K278/K279 waves
 

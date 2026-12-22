@@ -25,7 +25,8 @@ related:
   - sources/arxiv-culture-dependent-refusal-disparities-2612.11496.md
   - concepts/authorization-recognition-enforcement-gap.md
   - sources/arxiv-safeguide-refusal-positive-guidance-2612.15066.md
-updated: 2026-12-12
+  - sources/arxiv-2612.20316-recoil-recognition-control-inertia-in-looped-lan.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

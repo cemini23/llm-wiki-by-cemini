@@ -18,9 +18,10 @@ related:
   - sources/arxiv-jev-reranking-reproducibility-study-2611.37664.md
   - concepts/query-fanout-audit-geo.md
   - sources/arxiv-query-fanout-external-audit-2612.03698.md
+  - sources/arxiv-2612.18464-snapir-capturing-web-search-over-time.md
 maturity: validated
 created: 2026-10-14
-updated: 2026-12-06
+updated: 2026-12-22
 ---
 
 ## Relations
@@ -31,6 +32,7 @@ updated: 2026-12-06
 - @concepts/geo-visibility-measurement.md — how to measure any of this
 - @concepts/ai-citation-sourcing-geo.md
 - @sources/arxiv-jev-reranking-reproducibility-study-2611.37664.md — reranker benchmark; pointwise graded scoring is cheap and robust, listwise selection breaks on long-tail passage sets. Retrieval-stage evidence, not a content tactic
+- @sources/arxiv-2612.18464-snapir-capturing-web-search-over-time.md — SnapIR longitudinal SERP snapshots: AIO source set overlaps organic top results only 0.16–0.23; AIO citations change over time
 
 ## Raw Concept
 
@@ -86,6 +88,16 @@ Two findings change the frame here:
 - The four audited APIs expose between 3 and 9 of 13 steps of the path. No provider states its source-selection rule.
 
 The split stays two-stage. The first stage now has a named first move: the fan-out.
+
+### AI Overview sources are a separate set, and they move (SnapIR, 2026)
+
+@sources/arxiv-2612.18464-snapir-capturing-web-search-over-time.md (Keller et al., TH Köln / GESIS, arXiv 2612.18464) tracks 30 topics over three weeks of daily Google SERP snapshots. Three numbers sharpen the retrieval-vs-citation split:
+
+- **The AIO source set is largely not the organic set.** Mean overlap between AIO sources and organic ranking URLs is **0.232** for static topics and **0.162** for dynamic topics. The paper states it plainly: AIOs and the first result page rely on different documents.
+- **AIO citations move over time.** Mean URL similarity between consecutive snapshots is 0.280 (dynamic) and 0.380 (static); similarity to the first AIO is only 0.112 and 0.264. Domain-level similarity is higher (0.420 / 0.467).
+- **Trigger rates split by topic type.** AIOs appear in **95.3%** of static-topic SERPs but only **18.4%** of dynamic-topic SERPs.
+
+**Operator rule:** measure AIO citation visibility as its own series, not as a by-product of organic rank tracking. A single snapshot understates both the set difference and the churn. `[TENTATIVE]` — 30 topics, snapshot days 0–21, Google UK via SerpApi.
 
 ### Open question
 

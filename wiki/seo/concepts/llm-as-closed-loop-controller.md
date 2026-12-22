@@ -4,7 +4,8 @@ type: concept
 maturity: draft
 related:
   - sources/arxiv-llm-agent-battery-fast-charging-2611.18140.md
-updated: 2026-11-16
+  - sources/arxiv-2612.34201-agenticdtco-llm-guided-design-technology-co-opti.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept
@@ -28,6 +29,8 @@ The reported result is longer cycle life than conventional and optimisation-base
 The transferable caution applies to any agentic control lane in this workspace: a simulation-grounded proof of concept is not a field result, and the gap between them is where most of the risk sits.
 
 [OPEN QUESTION 2026-11-16] Whether the policy transfers to real cells with ageing, sensor noise and thermal variation is untested here.
+
+**Same pattern in an EDA loop (2026-12-21, `[TENTATIVE]`).** AgenticDTCO uses an LLM controller in each round of a chip design–technology co-optimization search. The controller reads measured results and the remaining budget, then chooses which candidates to probe, which cell libraries to complete, and which designs to evaluate. With this loop, 30 system evaluations reach hypervolume close to the preset-rule loop at 90, with 71.4% less total time. The domain is hardware, not SEO; the shared idea is the LLM as a round-by-round decision maker over tool results. See @sources/arxiv-2612.34201-agenticdtco-llm-guided-design-technology-co-opti.md.
 
 ## Snippets
 

@@ -10,11 +10,12 @@ related:
   - concepts/structured-state-semantic-actions.md
   - concepts/phase1-adopt-wire.md
   - briefs/2026-09-01_ccc-k328-k332-sip-ready.md
+  - sources/arxiv-2612.24264-an-llm-agent-harness-for-plan-execution-question.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-12-22
 ---
 
 ## Relations

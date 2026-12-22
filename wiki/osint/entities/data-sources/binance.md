@@ -16,9 +16,10 @@ related:
   - sources/substack-rss-wublock-2026-12-02-yi-he-binances-biggest-threat-always-comes-from.md
   - sources/substack-rss-wublock-2026-12-03-cz-reflects-in-bangkok-on-binances-63-billion-ha.md
   - concepts/crypto-incident-disclosure-and-security-alliance.md
+  - sources/substack-rss-wublock-2026-12-13-exclusive-inside-binances-2019-7000-btc-hack---h.md
 maturity: draft
 created: 2026-06-04
-updated: 2026-12-03
+updated: 2026-12-22
 ---
 
 ## Relations

@@ -81,9 +81,10 @@ related:
   - sources/substack-rss-secpro-2026-11-20-the-chase-outage-and-the-trust-were-placing-in-a.md
   - concepts/defensive-ai-trust-calibration.md
   - concepts/supply-chain-credential-hygiene.md
+  - sources/newsletter-rss-tldrsec-2026-12-17-tldr-sec-358---dynamic-weird-machine-programming.md
 maturity: validated
 created: 2026-05-12
-updated: 2026-11-29
+updated: 2026-12-22
 ---
 
 ## Relations

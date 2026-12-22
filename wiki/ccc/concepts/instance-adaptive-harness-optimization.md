@@ -7,11 +7,12 @@ related:
   - sources/arxiv-turbo-harness-instance-adaptive-2609.40330.md
   - concepts/phase1-adopt-wire.md
   - briefs/2026-10-01_ccc-k411-k415-sip-ready.md
+  - sources/arxiv-2612.25069-anchoropt-structured-runtime-optimization-in-age.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-10-01
-updated: 2026-10-01
+updated: 2026-12-22
 ---
 
 ## Relations

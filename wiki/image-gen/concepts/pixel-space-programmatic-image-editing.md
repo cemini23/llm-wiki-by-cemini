@@ -7,8 +7,9 @@ related:
   - concepts/sparse-edit-map-local-generation.md
   - concepts/test-time-scaling-visual-generation.md
   - concepts/causal-multi-turn-image-editing.md
+  - sources/arxiv-2612.27210-image-to-code-to-image-bridging-the-photorealism.md
 maturity: draft
-updated: 2026-12-13
+updated: 2026-12-22
 ---
 
 ## Raw Concept

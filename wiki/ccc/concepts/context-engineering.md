@@ -57,9 +57,11 @@ related:
   - concepts/visual-token-routing.md
   - concepts/recursive-harness-hot-reload.md
   - sources/arxiv-visual-token-routing-2611.06854.md
+  - sources/newsletter-rss-latent-space-2026-12-18-dark-factories-are-total-bullshit-atlassian-ceo.md
+  - sources/newsletter-rss-latent-space-2026-12-18-the-battle-for-the-context-layer-why-databricks.md
 maturity: validated
 created: 2026-05-13
-updated: 2026-11-10
+updated: 2026-12-22
 ---
 
 ## Relations

@@ -23,6 +23,7 @@ related:
   - sources/2025-cybersecurity-attacks-playbooks.md
   - concepts/defense-in-depth.md
   - entities/tools/grex.md
+  - sources/substack-rss-secpro-2026-12-18-nemesiis-when-the-exploit-moves-faster-than-the.md
   - entities/tools/vanguard.md
   - concepts/linux-security.md
   - concepts/endpoint-detection-response.md
@@ -58,7 +59,7 @@ related:
   - sources/substack-rss-secpro-2026-12-11-on-nemesiis.md
 maturity: validated
 created: 2026-05-12
-updated: 2026-12-12
+updated: 2026-12-22
 ---
 
 ## Relations

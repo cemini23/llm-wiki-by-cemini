@@ -308,3 +308,20 @@ Sources are ingested research material (PDFs, articles, GitHub READMEs, YouTube 
 |------|------|------|
 | [sand3d (URL 10)](sources/eval-2026-12-12-r-url-10-sand3d.md) | source | Context. Apache-2.0 library plus CC BY 4.0 corpus of 116k objects. No Python 3.12 wheel; STL exports in metres need a 1000x slicer scale. Harness NONE. |
 | [layerling (URL 14)](sources/eval-2026-12-12-r-url-14-layerling.md) | source | Context. AGPL-3.0-only local browser CAD for Gridfinity, hinges and clearance checks. Manual tool, never vendored. Harness NONE. |
+
+## Ingest 2026-12-22 — arXiv batch (3 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [VoxWeave watertight mesh reconstruction](sources/arxiv-2612.20533-voxweave-watertight-mesh-reconstruction-via-diff.md) | Multi-view images to watertight Bézier mesh; 100% watertight rate on seven objects against 85.71% for the best baseline; no print settings reported | draft |
+| [Neural inverse design of acoustic reliefs](sources/arxiv-2612.20825-neural-inverse-design-of-acoustic-reliefs.md) | Neural surrogate ensemble (R² 0.975) designs 3D-printed acoustic diffusers; 0.31 to 0.57 diffusion in 2.5 min; 1 × 1 m panel printed in nine PLA tiles on a Bambu H2D | draft |
+| [Topology-optimized 3D-printed metasurfaces](sources/arxiv-2612.30562-topology-optimized-3d-printed-metasurfaces-for-b.md) | PETG and PETG-ESD FFF microwave absorber from COMSOL topology optimization; about 90% absorption from 8.5 to 11.5 GHz on a dual-toolhead Prusa XL | draft |
+| [Watertight mesh reconstruction](concepts/watertight-mesh-reconstruction.md) | Watertightness criteria BE = NE = NV = SI = ΔCC = 0; topology-by-construction pattern from VoxWeave | draft |
+| [Printed acoustic diffusers](concepts/printed-acoustic-diffusers.md) | Printed room-acoustic diffusers and surrogate inverse design; 0.6 m training windows, tiling to 1.8 m | draft |
+
+## Ingest 2026-12-22 — late arXiv paper (1 item)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Architecting water into silicon and silica](sources/arxiv-2612.35275-architecting-water-into-silicon-and-silica.md) | LPBF Al–Si precursor, dealloying, etching and oxidation give a five-level porous silicon/silica monolith; water crosses 3 cm in 9 min against 12 h for Vycor; interface wets about 80× faster | draft |
+| [Hierarchical vascularized silicon and silica](concepts/hierarchical-vascular-silicon-silica.md) | Five-level hierarchy H0–H4; printed topology sets filling time, nanopores set suction and area | draft |

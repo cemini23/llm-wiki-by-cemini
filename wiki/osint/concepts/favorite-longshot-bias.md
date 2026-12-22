@@ -11,9 +11,10 @@ related:
   - concepts/non-latency-arbitrage-strategies.md
   - entities/tools/prediction-market-analysis.md
   - concepts/gambling-wiki-federation.md
+  - sources/substack-rss-klement-2026-12-15-no-matter-what-you-call-it-it-is-just-gambling.md
 maturity: validated
 created: 2026-04-23
-updated: 2026-05-18
+updated: 2026-12-22
 ---
 
 ## Relations

@@ -7,7 +7,8 @@ related:
   - concepts/streaming-trajectory-monitor-pre-execution-gate.md
   - concepts/subagent-orchestration.md
   - concepts/agent-completion-verification-gates.md
-updated: 2026-11-10
+  - sources/arxiv-2612.29395-measurement-is-not-enough-causal-verification-of.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

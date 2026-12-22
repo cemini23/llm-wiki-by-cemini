@@ -10,7 +10,9 @@ related:
   - concepts/ai-citation-sourcing-geo.md
   - concepts/evidence-ecosystem-geo.md
   - concepts/citation-building.md
-updated: 2026-12-08
+  - sources/eval-2026-12-22-url-02-viralseo-backlink-bot.md
+  - sources/eval-2026-12-22-image-02-distribb-claude-backlinks.md
+updated: 2026-12-22
 maturity: draft
 ---
 

@@ -7,8 +7,9 @@ related:
   - concepts/local-abliterated-llm-pentest-stack.md
   - concepts/measurement-integrity-mcp-security-eval.md
   - concepts/low-asr-is-not-refusal.md
+  - sources/arxiv-2612.24159-the-compression-tax-an-audit-of-how-post-trainin.md
 maturity: draft
-updated: 2026-11-25
+updated: 2026-12-22
 ---
 
 ## Raw Concept

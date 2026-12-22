@@ -26,9 +26,11 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-13-ainews-jensen-huang-resigns-after-33-years-leadi.md
   - concepts/program-scoped-dependency-verification.md
   - sources/arxiv-preflight-last-mile-verification-2611.31110.md
+  - sources/eval-2026-12-22-url-01-agent-plane.md
+  - sources/eval-2026-12-22-url-07-sbxctl.md
 maturity: draft
 created: 2026-05-17
-updated: 2026-11-25
+updated: 2026-12-22
 cross-wiki-source: "@cybersecurity-wiki/concepts/agent-vm-sandboxing.md"
 ---
 

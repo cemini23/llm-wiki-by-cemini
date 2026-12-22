@@ -12,7 +12,8 @@ related:
   - sources/substack-rss-wublock-2026-11-08-asias-weekly-top10-crypto-news-pboc-to-probe-sol.md
   - sources/substack-rss-wublock-2026-11-25-binance-co-ceos-address-634b-hack-fake-job-inter.md
   - entities/data-sources/binance.md
-updated: 2026-11-25
+  - sources/substack-rss-wublock-2026-12-13-exclusive-inside-binances-2019-7000-btc-hack---h.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

@@ -17,9 +17,11 @@ related:
   - concepts/steering-direction-dependence-prompt-slots.md
   - concepts/refusal-persistence-and-its-cost.md
   - sources/arxiv-suspicion-of-user-outlasts-refusal-2612.07331.md
+  - sources/arxiv-2612.35476-when-the-model-holds-the-scalpel-breaking-and-lo.md
+  - concepts/weight-space-programming-alignment-tampering.md
 maturity: draft
 created: 2026-08-20
-updated: 2026-12-08
+updated: 2026-12-22
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-lab-redteam.mdc (K295)"
 ---
@@ -43,6 +45,8 @@ The question: if refusal can be stripped from released weights, what remaining c
 **What this is not.** It is not a jailbreak recipe, not an abliteration how-to, and not a reason to auto-clamp path-A lab models (see Tripwire). It does not cover in-context jailbreaks. Community abliterated rebuilds of *undefended* bases remain the usual local-lab path; do not assume a random HF abliterated slug is Fool's Gold-defended.
 
 **Lab implication for Cemini / friend path-A.** Abliteration removes refusal; it does not certify correctness. Consensus across samples is not a label-free oracle (paper: element-wise consensus at K=64 still leaves a reconstruction residual and no label-free separator). Smoke-test dual-use answers against **your** ground truth, not fluency. [TENTATIVE]
+
+**Runtime-enforced locks as an alternative.** Decoy hardening acts in the weights and asks the user to distrust the artifact. A different control is a 5% subspace lock inside a trusted execution boundary. It preserves base behavior and stops external WSP editors and live self-editing in the tested sandbox (96.4% of RL-hardened attack gain blocked across three seeds; 0 live updates at 27B and 510B). It gives no protection after unrestricted local release of a model file. [Source: arxiv-2612.35476]
 
 **Phase-0:** no clone; no CBRNE / payload appendices in wiki.
 

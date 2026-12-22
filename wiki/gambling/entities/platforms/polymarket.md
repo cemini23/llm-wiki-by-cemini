@@ -72,9 +72,19 @@ related:
   - sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md
   - concepts/pm-federal-state-jurisdiction-2026-12.md
   - sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md
+  - sources/substack-rss-event-horizon-2026-12-14-episode-45-prediction-markets-in-congress-with-s.md
+  - sources/substack-rss-event-horizon-2026-12-15-a-rough-monday-for-prediction-markets-ends-with.md
+  - sources/substack-rss-event-horizon-2026-12-16-kalshi-fights-on-two-fronts-new-scotus-petitions.md
+  - sources/substack-rss-event-horizon-2026-12-17-cftc-faces-a-potential-headache-from-new-senate.md
+  - sources/substack-rss-event-horizon-2026-12-18-ready-or-not-prediction-market-legislation-is-co.md
+  - sources/substack-rss-event-horizon-2026-12-21-episode-46-prediction-market-trader-caleb-davies.md
+  - sources/substack-rss-event-horizon-2026-12-22-congress-to-prediction-markets-no-betting-on-dea.md
+  - concepts/pm-nyc-council-marketing-hearing-2026-12.md
+  - concepts/pm-death-bets-act-2026-12.md
+  - concepts/pm-van-dyke-insider-trading-2026-12.md
 maturity: draft
 created: 2026-05-31
-updated: 2026-12-12
+updated: 2026-12-22
 ---
 
 ## Relations
@@ -156,6 +166,16 @@ Week ending **2026-05-24**: **~29%** of combined US PM notional on Polymarket (*
 ### European lobbying (K175, 2026-09-22) [TENTATIVE — SBC title]
 
 Polymarket public push for **European acceptance** of prediction markets (SBC News RSS stub). US retail still geo-blocked on main CLOB; treat as international regulatory awareness only. Hub: `@sources/daily-digest-rss-pm-regulatory-2026-09-23.md`.
+
+### December 2026 — NYC hearing, enforcement, DEATH BETS Act [TENTATIVE]
+
+- **2026-12-14.** NYC Council oversight hearing: Global Head of Trust and Safety **Malea Otranto** testified under oath; the Council threatened subpoenas after unanswered questions. See `@concepts/pm-nyc-council-marketing-hearing-2026-12.md`.
+- **2026-12-12/15.** Ontario ban extended three months and **$825,000 settlement**; Ohio constitutional challenge; DeFi trading moved to a Rust-based **NEX** engine; a **$575** fine and five-year suspension for Arizona candidate **Danielle Sterbinsky** for betting on her own race.
+- **2026-12-14 to 12-21.** **Van Dyke** conviction on wire fraud, acquittal on classified-info counts, no CEA count. See `@concepts/pm-van-dyke-insider-trading-2026-12.md`.
+- **2026-12-17.** Polymarket US filed an Eighth Circuit amicus brief supporting Kalshi against Iowa.
+- **2026-12-18.** Sportico: advertising review, staff changes including CMO ouster; investors reportedly want Coplan to show more maturity. A NYC landlord faces up to $215k in penalties over a Polymarket billboard at 174 Bowery (2026-12-21).
+- **2026-12-22.** The House passed the **DEATH BETS Act**; whether bets continue on Polymarket's international exchange is open. See `@concepts/pm-death-bets-act-2026-12.md`.
+- **Volume.** Seven-day trailing volume was **$4.24bn** for the week ending 2026-12-20 (TickerTracker).
 
 ### Ohio cease-and-desist (K182, 2026-10-06) [CONFIRMED]
 

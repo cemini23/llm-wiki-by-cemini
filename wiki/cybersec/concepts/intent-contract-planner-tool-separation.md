@@ -8,7 +8,8 @@ related:
   - concepts/agent-least-privilege-tool-selection.md
   - concepts/agent-runtime-guardrails.md
   - concepts/agent-execution-provenance.md
-updated: 2026-11-22
+  - sources/arxiv-2612.21640-vic-htn-verifiable-intent-compilation-with-llms.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

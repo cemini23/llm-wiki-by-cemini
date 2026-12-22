@@ -11,9 +11,11 @@ related:
   - concepts/xsp-vol-regime-gates.md
   - sources/arxiv-2610.03849-beneath-the-vix-2026-10-06.md
   - concepts/fomc-clearing-event-2027-macro-trades.md
+  - sources/arxiv-2612.21344-implied-volatility-surface-forecasting-under-ear.md
+  - concepts/earnings-event-iv-surface-shift.md
 maturity: draft
 created: 2026-08-12
-updated: 2026-10-25
+updated: 2026-12-22
 ---
 
 ## Relations

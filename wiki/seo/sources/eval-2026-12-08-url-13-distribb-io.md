@@ -3,7 +3,8 @@ title: "eval 2026-12-08 URL 13 — distribb.io (Pass, hard ban)"
 type: source
 related:
   - concepts/geo-paid-placement-networks.md
-updated: 2026-12-08
+  - sources/eval-2026-12-22-image-02-distribb-claude-backlinks.md
+updated: 2026-12-22
 read_status: skimmed
 maturity: draft
 ---

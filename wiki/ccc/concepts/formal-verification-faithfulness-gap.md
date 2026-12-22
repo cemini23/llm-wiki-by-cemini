@@ -8,7 +8,9 @@ related:
   - entities/tools/turing-agent.md
   - concepts/agent-completion-verification-gates.md
   - sources/eval-gh-v1015-url-17-nanoattention.md
-updated: 2026-12-06
+  - sources/arxiv-2612.29125-cuverflo-an-agentic-harness-for-generating-forma.md
+  - sources/eval-2026-12-22-url-10-anthropics-rattle.md
+updated: 2026-12-22
 maturity: draft
 ---
 

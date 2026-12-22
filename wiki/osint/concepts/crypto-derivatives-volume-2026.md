@@ -21,9 +21,11 @@ related:
   - concepts/k290-feeds-wave.md
   - sources/substack-rss-wublock-2026-10-07-september-mining.md
   - sources/substack-rss-wublock-2026-10-10-weekly-project-updates.md
+  - sources/substack-rss-wublock-2026-12-16-november-2026-exchange-derivatives-volume-report.md
+  - sources/substack-rss-wublock-2026-12-22-2026-november-tradfi-perpetual-futures-volume-re.md
 maturity: draft
 created: 2026-08-12
-updated: 2026-11-22
+updated: 2026-12-22
 ---
 
 ## Relations

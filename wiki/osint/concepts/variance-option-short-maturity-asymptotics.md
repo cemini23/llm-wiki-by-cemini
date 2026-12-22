@@ -4,9 +4,11 @@ type: concept
 maturity: draft
 related:
   - sources/arxiv-large-deviations-integrated-exponentials-volterra-2611.34567.md
+  - sources/arxiv-2612.33918-optimal-variance-swaps.md
+  - concepts/optimal-variance-swap-design.md
   - concepts/rough-log-normal-volatility.md
   - concepts/local-stochastic-volatility-calibration.md
-updated: 2026-11-26
+updated: 2026-12-22
 ---
 
 ## Raw Concept

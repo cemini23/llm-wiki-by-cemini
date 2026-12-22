@@ -11,11 +11,12 @@ related:
   - sources/brief-k254-k258-keystore-read-trajdebug-avaivat-ptc-2026-08-07.md
   - briefs/2026-08-07_ccc-handoff-k254-k258-ingest.md
   - briefs/2026-08-07_phase1-wire-status-closeout-k254-k258.md
+  - sources/arxiv-2612.30952-urea-read-like-a-chemist-commit-like-a-compiler.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-08-07
-updated: 2026-08-07
+updated: 2026-12-22
 ---
 
 ## Relations

@@ -31,9 +31,10 @@ related:
   - entities/patterns/convergent-detour-hijacking.md
   - sources/arxiv-convergent-detour-hijacking-cdh-2608.12273.md
   - concepts/persona-hat-claude-code-sdlc.md
+  - sources/eval-2026-12-22-url-03-demolab-deep-research.md
 maturity: draft
 created: 2026-06-04
-updated: 2026-08-15
+updated: 2026-12-22
 ---
 
 ## Relations

@@ -17,9 +17,10 @@ related:
   - concepts/decision-coupled-hierarchical-agentic-memory.md
   - sources/arxiv-ham-vln-hierarchical-agentic-memory-2607.29600.md
   - concepts/memory-poisoning-content-screening-bound.md
+  - sources/arxiv-2612.25039-lossless-is-not-a-benchmark-score-an-occurrence.md
 maturity: draft
 created: 2026-07-31
-updated: 2026-08-25
+updated: 2026-12-22
 ---
 
 ## Relations

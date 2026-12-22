@@ -7,7 +7,8 @@ related:
   - concepts/fomc-iv-surface-dynamics.md
   - concepts/capital-flows-sofr-conviction-framework.md
   - concepts/osint-newsletter-wave-2026-12-10.md
-updated: 2026-12-10
+  - sources/substack-rss-capital-flows-2026-12-17-interest-rates-and-the-dollar-where-we-are-in-th.md
+updated: 2026-12-22
 maturity: draft
 ---
 

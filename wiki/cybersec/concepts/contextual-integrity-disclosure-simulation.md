@@ -4,7 +4,8 @@ type: concept
 maturity: draft
 related:
   - sources/arxiv-contextual-integrity-generative-2611.08284.md
-updated: 2026-11-10
+  - sources/arxiv-2612.18837-distinguishing-abstraction-from-withholding-in-l.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

@@ -3,10 +3,12 @@ title: Numerical methods for American options under stochastic volatility and ju
 type: concept
 related:
   - sources/arxiv-high-order-compact-adi-imex-american-put-bates-2612.10106.md
+  - sources/arxiv-2612.19691-spectral-pricing-of-asian-options-under-tiled-lo.md
+  - sources/arxiv-2612.23744-payoff-lifted-physics-informed-deep-operator-net.md
   - concepts/fourier-block-ctmc-american-option-pricing.md
   - concepts/parisian-options-occupation-time.md
   - concepts/options-derivatives.md
-updated: 2026-12-08
+updated: 2026-12-22
 maturity: draft
 ---
 

@@ -307,9 +307,10 @@ related:
   - sources/arxiv-2610.40966-incomplete-relevance-judgments-2026-11-03.md
   - sources/arxiv-2611.03374-goal-harm-conflict-2026-11-03.md
   - sources/arxiv-2611.05272-geometry-of-ignorance-2026-11-05.md
+  - sources/newsletter-rss-tldrsec-2026-12-17-tldr-sec-358---dynamic-weird-machine-programming.md
 maturity: draft
 created: 2026-05-12
-updated: 2026-11-14
+updated: 2026-12-22
 ---
 
 ## Relations

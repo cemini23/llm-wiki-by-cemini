@@ -71,9 +71,10 @@ related:
   - sources/arxiv-2612-06318-liteca-memory-efficient-feature-caching.md
   - concepts/low-rank-adaln-feature-cache.md
   - entities/models/liteca.md
+  - sources/arxiv-2612.25139-bandit-pruning-frozen-diffusion-transformers-onc.md
 maturity: draft
 created: 2026-06-07
-updated: 2026-12-10
+updated: 2026-12-22
 ---
 
 ## Relations

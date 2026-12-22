@@ -15,9 +15,12 @@ related:
   - sources/substack-rss-capital-flows-2026-11-13-inflation-cycle-playbook-livestream-reply.md
   - sources/substack-rss-capital-flows-2026-11-23-when-is-the-bottom-in-for-equities.md
   - sources/substack-rss-wublock-2026-11-23-wublockchain-weekly-outlook-dell-earnings-spotli.md
+  - sources/substack-rss-capital-flows-2026-12-14-is-the-fed-blowing-up-the-credit-markets.md
+  - sources/substack-rss-wublock-2026-12-14-wublockchain-weekly-outlook-ecb-boe-and-boj-rate.md
+  - sources/substack-rss-wublock-2026-12-21-wublockchain-weekly-outlook-us-pce-and-gdp-take.md
 maturity: draft
 created: 2026-08-12
-updated: 2026-11-22
+updated: 2026-12-22
 ---
 
 ## Relations

@@ -6,7 +6,8 @@ related:
   - sources/arxiv-leaf-opd-unlearning-privileged-context-2611.20674.md
   - concepts/recognition-refusal-gap.md
   - concepts/refusal-and-abstention-direction-geometry.md
-updated: 2026-11-22
+  - sources/arxiv-2612.30129-depth-is-a-privacy-surface-auditing-unlearning-a.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

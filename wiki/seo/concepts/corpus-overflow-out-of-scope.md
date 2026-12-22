@@ -192,9 +192,28 @@ related:
   - sources/arxiv-2612-16984-can-coding-agents-build-search-engines.md
   - sources/arxiv-2612-17029-llm-human-agreement-aes-toefl11-meta-analysis.md
   - sources/arxiv-2612-17347-mi-mmsearch-multi-image-agentic-search.md
+  - sources/arxiv-2612.19018-harnesskg-evolving-hypergraph-memory-for-llm-con.md
+  - sources/arxiv-2612.19022-polycosci-a-recurrent-agent-harness-for-polymer.md
+  - sources/arxiv-2612.22527-evaluating-and-improving-search-relevance-in-two.md
+  - sources/arxiv-2612.22550-agentic-controller-design-from-quantitative-and.md
+  - sources/arxiv-2612.22758-would-you-notice-how-users-respond-when-a-large.md
+  - sources/arxiv-2612.24647-a-framework-for-skill-gap-detection-and-training.md
+  - sources/arxiv-2612.24822-hidden-confidence-certified-llm-judgment-via-ada.md
+  - sources/arxiv-2612.25099-cpglm-an-agentic-workflow-for-drafting-clinical.md
+  - sources/arxiv-2612.26359-beyond-blind-operators-large-language-models-as.md
+  - sources/arxiv-2612.27116-pathmark-structured-encoding-and-two-stage-list.md
+  - sources/arxiv-2612.29115-from-relevance-to-utility-yuanbao-search-for-llm.md
+  - sources/arxiv-2612.29127-artificial-intelligence-assistant-versus-manual.md
+  - sources/arxiv-2612.29217-large-language-models-tailor-political-informati.md
+  - sources/arxiv-2612.29807-confidence-coordination-adaptive-decomposition-a.md
+  - sources/arxiv-2612.30824-where-to-recompute-learning-recoverability-for-c.md
+  - sources/arxiv-2612.31030-syxplain-a-language-model-agent-system-for-inter.md
+  - sources/arxiv-2612.34201-agenticdtco-llm-guided-design-technology-co-opti.md
+  - sources/arxiv-2612.34363-co-optimizing-compute-and-network-for-fast-kv-ca.md
+  - sources/arxiv-2612.35346-agentic-ai-in-system-identification-an-extensive.md
 maturity: draft
 created: 2026-05-16
-updated: 2026-12-13
+updated: 2026-12-22
 ---
 
 ## Relations
@@ -551,3 +570,36 @@ The two papers in this batch with a real SEO edge are not here:
 | @sources/arxiv-2612-16984-can-coding-agents-build-search-engines.md | Search-Engine Bench — 47 tasks for coding agents that build and optimize search engines (arXiv 2612.16984) | Information-retrieval engineering. Measures whether an agent can build a retrieval stack. No SERP, crawl, rank or citation surface (2026-12-13) |
 | @sources/arxiv-2612-17029-llm-human-agreement-aes-toefl11-meta-analysis.md | LLM–human agreement in automated essay scoring, TOEFL11 meta-analysis (arXiv 2612.17029) | Educational measurement. Pooled QWK .572 across 12 studies. No link to search visibility (2026-12-13) |
 | @sources/arxiv-2612-17347-mi-mmsearch-multi-image-agentic-search.md | MI-MMSearch — 339-question multi-image benchmark for multimodal agentic search (arXiv 2612.17347) | Multimodal retrieval and agent evaluation. Images are evidence inputs, not ranking signals. No SEO surface (2026-12-13) |
+
+**Added 2026-12-22 — eighteen arXiv arrivals. Two have a real SEO edge (SnapIR, WebSearchActions); sixteen are overflow.**
+
+| Stub | Topic | Why out-of-scope |
+|---|---|---|
+| @sources/arxiv-2612.19018-harnesskg-evolving-hypergraph-memory-for-llm-con.md | HarnessKG — evolving hypergraph memory for LLM context engineering (arXiv 2612.19018) | LLM memory/harness optimization. No SERP, crawl, rank or citation surface (2026-12-22) |
+| @sources/arxiv-2612.19022-polycosci-a-recurrent-agent-harness-for-polymer.md | PolyCoSci — recurrent agent harness for polymer discovery with MD (arXiv 2612.19022) | Materials science and MD agent. No web search surface (2026-12-22) |
+| @sources/arxiv-2612.22527-evaluating-and-improving-search-relevance-in-two.md | Etsy human-aligned multimodal LLM relevance (arXiv 2612.22527) | E-commerce internal product-search relevance. No web SERP, crawl or citation surface (2026-12-22) |
+| @sources/arxiv-2612.22550-agentic-controller-design-from-quantitative-and.md | ACTA — agentic controller tuning from NL/quantitative feedback (arXiv 2612.22550) | Control engineering and robotics. No SEO surface (2026-12-22) |
+| @sources/arxiv-2612.22758-would-you-notice-how-users-respond-when-a-large.md | Silent LLM assistant updates and user engagement (arXiv 2612.22758) | HCI / user behavior. No search visibility or ranking surface (2026-12-22) |
+| @sources/arxiv-2612.24647-a-framework-for-skill-gap-detection-and-training.md | Skill gap detection and training recommendation (arXiv 2612.24647) | Labour-market NLP and recommender systems. No SEO surface (2026-12-22) |
+| @sources/arxiv-2612.24822-hidden-confidence-certified-llm-judgment-via-ada.md | CARS — certified LLM judgment via adaptive representation search (arXiv 2612.24822) | LLM-evaluation selective prediction. Not search visibility (2026-12-22) |
+| @sources/arxiv-2612.25099-cpglm-an-agentic-workflow-for-drafting-clinical.md | CPGLM — agentic workflow for clinical practice guideline drafting (arXiv 2612.25099) | Clinical evidence synthesis. No SEO surface (2026-12-22) |
+| @sources/arxiv-2612.26359-beyond-blind-operators-large-language-models-as.md | SEER — LLM-guided symbolic regression (arXiv 2612.26359) | Symbolic regression / evolutionary search. "Search" is expression search (2026-12-22) |
+| @sources/arxiv-2612.27116-pathmark-structured-encoding-and-two-stage-list.md | PathMark — structured encoding and two-stage decoding for multi-bit LLM watermarking (arXiv 2612.27116) | LLM watermarking and provenance. No SEO surface (2026-12-22) |
+| @sources/arxiv-2612.29115-from-relevance-to-utility-yuanbao-search-for-llm.md | Yuanbao Search — rubric-aligned retrieval, ranking, selection for LLM agents (arXiv 2612.29115) | Tencent agentic-search systems paper. Weak SEO fit; no public web-ranking surface (2026-12-22) |
+| @sources/arxiv-2612.29127-artificial-intelligence-assistant-versus-manual.md | Clinical Arena — AI guideline assistant vs manual search RCT (arXiv 2612.29127) | Clinical decision support over fixed guidelines. No web search surface (2026-12-22) |
+| @sources/arxiv-2612.29217-large-language-models-tailor-political-informati.md | LLMs tailor political information to stated and inferred beliefs (arXiv 2612.29217) | Political psychology / alignment. No SEO metric (2026-12-22) |
+| @sources/arxiv-2612.29807-confidence-coordination-adaptive-decomposition-a.md | CONCORD — adaptive decomposition and MCTS for long-horizon tasks (arXiv 2612.29807) | Long-horizon LLM decomposition. No web search surface (2026-12-22) |
+| @sources/arxiv-2612.30824-where-to-recompute-learning-recoverability-for-c.md | RAVEC — learning recoverability for compute-efficient LLM reasoning (arXiv 2612.30824) | Test-time compute allocation. No SEO surface (2026-12-22) |
+| @sources/arxiv-2612.31030-syxplain-a-language-model-agent-system-for-inter.md | Syxplain — LLM agent system for interpretable equation discovery (arXiv 2612.31030) | Symbolic regression / equation discovery. No web search surface (2026-12-22) |
+
+The two papers in this batch with a real SEO edge are not here:
+@sources/arxiv-2612.18464-snapir-capturing-web-search-over-time.md (longitudinal SERP snapshots; AIO vs organic overlap) and
+@sources/arxiv-2612.26861-websearchactions-harnessing-site-search-endpoint.md (SearchAction site-search endpoints; agent-search discovery).
+
+**Added 2026-12-22 (second batch) — three arXiv arrivals, none SEO work.**
+
+| Stub | Topic | Why out-of-scope |
+|---|---|---|
+| @sources/arxiv-2612.34201-agenticdtco-llm-guided-design-technology-co-opti.md | AgenticDTCO — LLM-guided design–technology co-optimization for cell libraries and chip design (arXiv 2612.34201) | EDA / semiconductor hardware. DTCO for standard cells and an ASAP7 MAC array. No SERP, crawl, rank or citation surface (2026-12-22) |
+| @sources/arxiv-2612.34363-co-optimizing-compute-and-network-for-fast-kv-ca.md | Handoff — co-optimizing compute and network for KV cache migration across LLM agents (arXiv 2612.34363) | LLM-serving systems (GPU/network scheduling, KV cache transfer). No web search or SEO surface (2026-12-22) |
+| @sources/arxiv-2612.35346-agentic-ai-in-system-identification-an-extensive.md | Agentic AI in system identification — ASIA benchmark study on ten nonlinear systems (arXiv 2612.35346) | Control systems / nonlinear system identification. "Search" is model-configuration search (2026-12-22) |

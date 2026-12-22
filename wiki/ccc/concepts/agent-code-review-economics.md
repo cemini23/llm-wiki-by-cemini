@@ -19,7 +19,8 @@ related:
   - concepts/ai-services-firm-model-is-platform.md
   - concepts/agent-training-data-market.md
   - sources/newsletter-rss-pragmatic-engineer-2026-12-08-whats-a-software-factory-anyway.md
-updated: 2026-12-10
+  - sources/newsletter-rss-latent-space-2026-12-17-top-5-ai-software-development-trends-of-2026.md
+updated: 2026-12-22
 maturity: draft
 ---
 

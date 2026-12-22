@@ -25,8 +25,11 @@ related:
   - sources/arxiv-unguided-automatic-jailbreaking-2612.11264.md
   - concepts/refusal-persistence-and-its-cost.md
   - concepts/unguided-redteam-vs-stagewise-detection.md
+  - sources/arxiv-2612.18672-refusal-beyond-training-depth-representation-beh.md
+  - sources/arxiv-2612.21216-covert-attenuation-and-trainable-persistence-of.md
+  - sources/arxiv-2612.26922-on-second-thought-refusal-recovery-in-looped-lan.md
 maturity: draft
-updated: 2026-12-08
+updated: 2026-12-22
 ---
 
 ## Raw Concept

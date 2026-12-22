@@ -12,9 +12,10 @@ related:
 
   - entities/companies/shop-1.md
   - entities/companies/shop-2.md
+  - sources/newsletter-rss-sparktoro-2026-12-14-dark-traffic-study-2026-google-analytics-missed.md
 maturity: draft
 created: 2026-05-07
-updated: 2026-10-01
+updated: 2026-12-22
 wire_status: wont_wire
 wire_target: Operator Google account — no Cursor harness
 ---
@@ -107,6 +108,8 @@ GA4 with default settings collects data subject to:
 - **Track phone calls beyond the click** — GA4 records that someone clicked a `tel:` link, not whether the call connected, what was discussed, or whether it became a customer. For full call tracking, use a service like CallRail or Marchex (each customer gets a unique tracking phone number that forwards to the real number, with attribution + recording)
 - **Track in-store visits** — Google has Store Visits as a Google Ads feature for some advertisers, but it's not GA4-native and most small operators don't qualify
 - **Track AI-engine citations** — no GA4 integration exists for ChatGPT / Claude / Perplexity referrals; AI-engine clicks land as `(direct) / (none)` or with a referrer that the operator hasn't categorized
+
+**Dark traffic, 2026 update (`[TENTATIVE]`).** SparkToro and Really Good Data report that Google Analytics missed the source of 1 in 5 visits, in a 2026 update to their 2023 test covering 22 platforms beyond social networks, including AI tools. The RSS capture is truncated; treat the number as a vendor claim. This adds a measurement caveat to the `(direct) / (none)` limitation above. See @sources/newsletter-rss-sparktoro-2026-12-14-dark-traffic-study-2026-google-analytics-missed.md.
 
 ## Snippets
 

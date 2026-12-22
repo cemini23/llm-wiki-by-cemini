@@ -5487,3 +5487,89 @@ One arXiv paper on AIGC-synthesized document degradations, one Klement post on C
 Updated concepts:
 
 - [crypto-regulatory-implementation-2026-12.md](concepts/crypto-regulatory-implementation-2026-12.md) — adds an Asia-Pacific section: Hong Kong tax, Malaysia policy, Korea tax tribunal, SGX event contracts.
+
+## Ingest 2026-12-22 — arXiv batch (16 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Chinese genealogy pipeline](sources/arxiv-2612.18159-an-automated-pipeline-for-building-family-trees.md) | Layout-aware OCR + LLM + tree linking; 120 books, 256,546 men, 93.9% father-son match, 89% stated parentage realized | draft |
+| [Spectral Asian options](sources/arxiv-2612.19691-spectral-pricing-of-asian-options-under-tiled-lo.md) | Tiled local vol spectral pricing; 2.3e-10 error in 3.9 s at M=192; Bermudan 3-4x to >10x faster than FD | draft |
+| [Earnings IV surface shift](sources/arxiv-2612.21344-implied-volatility-surface-forecasting-under-ear.md) | Forecasters degrade 6.0-7.9x on 1,395 earnings transitions; Event-LoRA -22%, 42x fewer trainable weights | draft |
+| [Payoff-lifted PI-DeepONet](sources/arxiv-2612.23744-payoff-lifted-physics-informed-deep-operator-net.md) | Analytical payoff lift + PI-DeepONet; max error 1.8e-9-1.2e-8 on six non-smooth benchmarks, 1.4-2.1x faster | draft |
+| [SciLineage](sources/arxiv-2612.24627-scilineage-a-structural-framework-for-survey-tim.md) | Survey timing audit and white-space prediction; 76.7% one-month papers uncited, white-space NDCG@10 0.851 | draft |
+| [Real options expiry](sources/arxiv-2612.24839-real-options-with-endogenous-technical-expiry-a.md) | Endogenous technical expiry + renewal; LPG conversion case, value EUR 2,308→6,101 over 10→20 years | draft |
+| [IV surface field theory](sources/arxiv-2612.25552-field-theory-and-intrinsic-metric-of-the-implied.md) | Five-parameter Gaussian field reproduces 11,628 correlations at 1.3% error; eigenvalue slope r^-2.3 vs r^-2.4 | draft |
+| [Variance-budget hedging](sources/arxiv-2612.26659-robust-hedging-of-variance-budget-claims-with-fi.md) | Robust superhedging for timer claims with fixed-date variance options; sampled price 1 vs continuous 1/2 | draft |
+| [Local rough vol calibration](sources/arxiv-2612.28139-calibrating-local-rough-volatility-models-a-lift.md) | Lifted optimal transport + DeepONet; anchor IV MAE 0.011/0.309 bp (3-factor), online fit 0.551-0.993 s | draft |
+| [Synchronized ES selection](sources/arxiv-2612.30107-when-shared-inputs-prevent-heavy-tails-from-slow.md) | Shared-input evaluation gives sqrt(log K/n) vs slower independent rate; medical PCS 0.144→0.831 | draft |
+| [FNUG hedging](sources/arxiv-2612.30542-fnug-factor-neutral-update-gating-for-anchored-o.md) | Anchored delta-vega hedging with factor-neutral gate; CVaR95 -16.9% ATM calls over 27 settings | draft |
+| [Aljamiado transliteration](sources/arxiv-2612.30986-automatic-transliteration-of-aljamiado-spanish-a.md) | Arabic-script Spanish → Latin; dual-input RNN 4.6-4.7% CER, below prompted Claude Opus 5.5; weak finance fit | draft |
+| [Rough Heston hedging](sources/arxiv-2612.31558-simple-dynamic-hedging-in-the-rough-heston-model.md) | Stock + one option replicates in rough Heston; classical Heston tail P&L 1.23-1.96x larger | draft |
+| [Weak-supervision segmentation](sources/arxiv-2612.32396-image-segmentation-under-weak-supervision-with-d.md) | Medieval manuscript segmentation from 27 annotated folios; mask mAP50 0.8956, mAP50-95 0.667; weak finance fit | draft |
+| [Optimal variance swaps](sources/arxiv-2612.33918-optimal-variance-swaps.md) | Nonparametric optimal variance swap; monthly long Sharpe 0.81 vs -0.41 VIX, -0.38 SVIX | draft |
+| [Bachelier SSVI](sources/arxiv-2612.34912-arbitrage-free-bachelier-ssvi-surfaces-and-their.md) | Arbitrage-free normal SSVI; butterfly bound θφ²(1+\|ρ\|)≤8; q-bSSVI RMSE 0.99/1.86 bps on EUR/GBP | draft |
+
+New concepts:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [earnings-event-iv-surface-shift](concepts/earnings-event-iv-surface-shift.md) | Earnings-driven IV-surface distribution shift and Event-LoRA transfer | draft |
+| [sci-lineage-survey-timing-audit](concepts/sci-lineage-survey-timing-audit.md) | Survey timing audit, white-space prediction, living domain genealogies | draft |
+| [real-options-technical-expiry-renewal](concepts/real-options-technical-expiry-renewal.md) | Real options where installation fixes technical expiry and renewal | draft |
+| [implied-volatility-surface-field-theory](concepts/implied-volatility-surface-field-theory.md) | Gaussian field theory and intrinsic metric of the IV surface | draft |
+| [timer-options-variance-budget-hedging](concepts/timer-options-variance-budget-hedging.md) | Robust hedging of variance-budget claims with fixed-date variance options | draft |
+| [synchronized-evaluation-expected-shortfall-selection](concepts/synchronized-evaluation-expected-shortfall-selection.md) | Shared-input evaluation speeds heavy-tail ES model selection | draft |
+| [rough-heston-dynamic-hedging](concepts/rough-heston-dynamic-hedging.md) | Stock plus one option hedges rough Heston; cost of classical Heston misspecification | draft |
+| [optimal-variance-swap-design](concepts/optimal-variance-swap-design.md) | Nonparametric convex contract design for maximal variance-swap Sharpe | draft |
+| [bachelier-ssvi-normal-sabr](concepts/bachelier-ssvi-normal-sabr.md) | Arbitrage-free Bachelier SSVI and Normal SABR mapping | draft |
+
+## Ingest 2026-12-22 — RSS batch (25 items)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Addy Osmani — testing for coding agents](sources/substack-rss-addy-osmani-2026-12-20-testing-for-coding-agents.md) | Validation loops let agents self-correct; 90% Claude Code team code claim; unit/integration/e2e/property/TLA+, Claude Code e2e workflow | draft |
+| [Capital Flows — Fed and credit markets](sources/substack-rss-capital-flows-2026-12-14-is-the-fed-blowing-up-the-credit-markets.md) | Teaser: Fed restrictive vs inflation and loose vs growth; policy rate 4.14%; S&P -9.6% from 6 Oct high; lowest-rated credit 93rd percentile since 2004 | draft |
+| [Capital Flows — rates and the dollar](sources/substack-rss-capital-flows-2026-12-17-interest-rates-and-the-dollar-where-we-are-in-th.md) | Teaser: terminal rate 4.70%, peak placed June 2027; 10y 40bp below Oct high; dollar +10.8% from January low | draft |
+| [Klement — just gambling](sources/substack-rss-klement-2026-12-15-no-matter-what-you-call-it-it-is-just-gambling.md) | Polymarket FLB: 588M trades / 2.48M accounts; longshots -6.3% equal-weighted and -19.4% size-weighted; favorites +0.3%; cross-wiki to gambling | draft |
+| [Klement — circular financing in two charts](sources/substack-rss-klement-2026-12-16-circular-financing-in-two-charts.md) | BIS/Frost: 28.7% of AI-firm investments are in AI firms; 97% chip revenue, 55% hyperscaler revenue, 61% of AI-lab spending circular | draft |
+| [Klement — Christmas Edition](sources/substack-rss-klement-2026-12-17-christmas-edition-so-this-is-what-christmas-is-f.md) | Kapitany et al. 2025: 440 UK parents, 4-9yo; Christmas rituals predict better behaviour, Santa belief does not | draft |
+| [Klement — AI sheep](sources/substack-rss-klement-2026-12-22-why-ai-models-threaten-to-make-sheep-of-us-all.md) | Teaser of Reuters column: AI increases investor herding, tech concentration | draft |
+| [Moontower — brainwashed about AI?](sources/substack-rss-moontower-2026-12-13-are-we-brainwashed-about-ai.md) | Antimemetics, Thomas Massie fire/math framing, open-weight $36 Pangram clone, premature optimization | draft |
+| [Moontower #340](sources/substack-rss-moontower-2026-12-13-moontower-340.md) | Issue hub for three 2026-12-13 posts | draft |
+| [Moontower — raising healthy capitalists](sources/substack-rss-moontower-2026-12-13-raising-healthy-capitalists.md) | "Everything Has a Price" 6-session workshop for 9-11yo; trade as positive-sum, barter and auctions | draft |
+| [Moontower — shuffling open interest](sources/substack-rss-moontower-2026-12-13-shuffling-open-interest.md) | Moonbot KWEB; OI half-fall via shared MM position; dealer gamma to net zero on ~17k strike position | draft |
+| [Moontower — doomsday altruists](sources/substack-rss-moontower-2026-12-16-doomsday-altruists.md) | Jane Street, effective altruism/rationalism, SBF, Anthropic; Cal Newport pointer | draft |
+| [Moontower — lower doesn’t mean cheaper](sources/substack-rss-moontower-2026-12-16-lower-doesnt-mean-cheaper.md) | Fixed-point fallacy: three ways a stock halves; only unchanged-growth drop gives 12% vs 8% forward return | draft |
+| [Moontower #341](sources/substack-rss-moontower-2026-12-20-moontower-341.md) | Jane Street socratic-tutor skill; 2026 reader favourites; Option Trench Bootcamp | draft |
+| [Outlier Weekly — World Coffee & Tea Atlas](sources/substack-rss-outlier-weekly-2026-12-15-two-plants-two-biochemistries-one-open-map-insid.md) | 100 expressions, 95 regions; SCA standards 102-104; taxonomy/tea processing; explicit gaps | draft |
+| [Wu Blockchain — 2019 7,000 BTC hack](sources/substack-rss-wublock-2026-12-13-exclusive-inside-binances-2019-7000-btc-hack---h.md) | Former employee: 13 Apr 2019 alert, JumpServer admin password/2FA failure, 70×100 BTC; links to $6.34B Oct 2026 incident | draft |
+| [Wu Blockchain Weekly Outlook 2026-12-14](sources/substack-rss-wublock-2026-12-14-wublockchain-weekly-outlook-ecb-boe-and-boj-rate.md) | Oracle OCI +121% / RPO $664B; PPI 6.5%; ECB/BOE/BOJ; Micron $61.5B guidance | draft |
+| [Wu Blockchain — November spot volume](sources/substack-rss-wublock-2026-12-15-november-2026-exchange-spot-volume-report-total.md) | $532.9B, -14.5% MoM; Binance $226.1B (42.4%); 1 up, 13 down | draft |
+| [Wu Blockchain — November derivatives volume](sources/substack-rss-wublock-2026-12-16-november-2026-exchange-derivatives-volume-report.md) | $3.76T, -4.3% MoM; futures/spot 7.06x; Hyperliquid +19.7%, Deribit -66.7% | draft |
+| [Wu Blockchain — November website traffic](sources/substack-rss-wublock-2026-12-17-november-2026-exchange-website-traffic-report-mo.md) | 123M visits, -17.49%; Binance first at 27.1%; OKX -71.1% | draft |
+| [Wu Blockchain weekly 2026-12-18](sources/substack-rss-wublock-2026-12-18-wublockchain-weekly-over-30b-in-btc-exits-quantu.md) | $30B BTC exits exposed-key addresses; 24 states sue CFTC; OCC/ISO/BoE/SEC rules; 410k keys; Binance PQ; Coinbase tokenized ETFs | draft |
+| [Wu Blockchain project updates 2026-12-19](sources/substack-rss-wublock-2026-12-19-weekly-project-updates-ethereum-glamsterdam-may.md) | Glamsterdam final testnet; Solana PQC Feb 2027; Uniswap fee +150%; xStocks HK 88; Nebraska; Initia $3.5M exploit | draft |
+| [Wu Blockchain Asia top 10 2026-12-20](sources/substack-rss-wublock-2026-12-20-asias-weekly-top10-crypto-news-russias-duma-exem.md) | Russia USDT VAT exemption; EU Kyrgyz ban; India no legalization; Vietnam rules; Japan tokenization; Korea; Binance 2019 | draft |
+| [Wu Blockchain Weekly Outlook 2026-12-21](sources/substack-rss-wublock-2026-12-21-wublockchain-weekly-outlook-us-pce-and-gdp-take.md) | Anthropic joins Nasdaq-100 / CoreWeave exits; core PCE 3.3%; Q3 GDP 4.3%; 25 Dec options expiry | draft |
+| [Wu Blockchain — November TradFi perps](sources/substack-rss-wublock-2026-12-22-2026-november-tradfi-perpetual-futures-volume-re.md) | $1,177.3B +55.2%; NVDA $80.2B +697.8%; stocks +68.9%, indices +170.2%; funding dispersion | draft |
+
+New concepts:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [christmas-rituals-child-behavior](concepts/christmas-rituals-child-behavior.md) | Kapitany et al. 2025: rituals, not Santa belief, link to better child behaviour | draft |
+| [open-weight-vs-closed-ai-policy](concepts/open-weight-vs-closed-ai-policy.md) | Antimemetics and Massie framing; open-weight local models vs closed labs; premature optimization | draft |
+| [experiential-financial-literacy-education](concepts/experiential-financial-literacy-education.md) | "Everything Has a Price" youth course; cooperation, barter, auctions | draft |
+| [dealer-gamma-open-interest-shuffling](concepts/dealer-gamma-open-interest-shuffling.md) | Open interest half-fall via shared market-maker position; dealer gamma to net zero | draft |
+| [effective-altruism-rationalism-trading-culture](concepts/effective-altruism-rationalism-trading-culture.md) | Jane Street, effective altruism/rationalism, SBF, Anthropic culture commentary | draft |
+| [world-coffee-tea-atlas](concepts/world-coffee-tea-atlas.md) | Coffee/tea structured atlas: counts, SCA standards, taxonomy, open gaps | draft |
+
+Updated concepts: agentic-code-quality-gates, agent-harness-verification-bottleneck, capital-flows-sofr-conviction-framework, inflation-risk-regime-2026, fomc-clearing-event-2027-macro-trades, favorite-longshot-bias, polymarket-retail-trading-discipline, ai-capex-financing-cycle-2026, ai-in-investment-research, bubble-detection-methods, stock-return-decomposition-and-p-cape, equity-fair-value-evaluation, socratic-tutor-agent-skill, agent-skills-procedural-anchoring, crypto-exchange-spot-volume, crypto-derivatives-volume-2026, crypto-venue-website-traffic, post-quantum-crypto-migration-2026, prediction-market-state-litigation-2026-11, crypto-regulatory-implementation-2026-12, asia-tokenisation-and-exchange-policy-2026-11, crypto-incident-disclosure-and-security-alliance, crypto-custody-single-point-of-failure, guruwatcher-macro-watches, tokenized-us-equities-onchain-basis-trade, perps-dex-funding-carry-strategy, entities/data-sources/binance.
+
+## Multi-Wiki Dual-Track Evaluation 2026-12-22 — 1 osint item
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [eval 2026-12-22 URL 11 — genemaps.net](sources/eval-2026-12-22-url-11-genemaps.md) | UNVERIFIED_RETRIEVAL, HARNESS NONE. Cloudflare-hosted G25 genetic-distance heatmap tool; HTML, ToS, and dataset licences not retrieved; retry with curl. | draft |
+
+

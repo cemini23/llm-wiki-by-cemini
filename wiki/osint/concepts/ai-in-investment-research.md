@@ -6,7 +6,8 @@ related:
   - sources/substack-rss-klement-2026-11-24-the-upside-of-ai-for-investment-analysis.md
   - sources/substack-rss-klement-2026-11-25-the-downside-of-ai-for-investment-analysis.md
   - concepts/ai-industry-trends-2026.md
-updated: 2026-11-25
+  - sources/substack-rss-klement-2026-12-22-why-ai-models-threaten-to-make-sheep-of-us-all.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

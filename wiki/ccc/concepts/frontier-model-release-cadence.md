@@ -21,7 +21,9 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-24-ainews-jensen-is-back-and-openai-shows-its-pretr.md
   - sources/newsletter-rss-latent-space-2026-11-25-ainews-gemini-4-neon-marks-gdms-full-return-as-a.md
   - sources/newsletter-rss-latent-space-2026-11-25-ainews-math-proofs-are-landing-faster-than-we-ca.md
-updated: 2026-11-26
+  - sources/newsletter-rss-latent-space-2026-12-22-ainews-claude-opus-56-and-sonnet-56-deliver-sota.md
+  - sources/eval-2026-12-22-url-08-opus-5-6-guide.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

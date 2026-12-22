@@ -6,6 +6,7 @@ keywords: [scope, boundary, osint-wiki, prediction-markets, routing, gambling-bo
 related:
   - concepts/bankroll-management.md
   - concepts/gambling-bot-architecture.md
+  - concepts/optimal-stopping-mean-field-games.md
   - concepts/prediction-markets-crossover.md
   - entities/bots/README.md
   - entities/platforms/kalshi.md
@@ -18,7 +19,7 @@ related:
   - sources/rss-sbc-nfl-midnite-everton-2026-10-08-09.md
 maturity: core
 created: 2026-05-31
-updated: 2026-10-25
+updated: 2026-12-22
 ---
 
 ## Relations

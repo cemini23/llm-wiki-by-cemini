@@ -12,7 +12,10 @@ related:
   - sources/arxiv-density-bridged-level-set-topology-optimization-2612.07382.md
   - sources/arxiv-intent-driven-fdm-strength-optimization-2612.14877.md
   - concepts/fdm-part-strength-prediction.md
-updated: 2026-12-12
+  - sources/arxiv-2612.30562-topology-optimized-3d-printed-metasurfaces-for-b.md
+  - sources/arxiv-2612.20825-neural-inverse-design-of-acoustic-reliefs.md
+  - concepts/printed-acoustic-diffusers.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept
@@ -65,6 +68,12 @@ Read it as a **boundary-quality** method, not a new optimizer class. It is still
 The contrast is useful. A solver-based loop answers "what shape carries this load". A surrogate loop answers "what settings make this shape carry this load". The second question is closer to a slicer, and it needs no differentiable physics. The cost moves into the measurement campaign. [TENTATIVE — one source]
 
 See @concepts/fdm-part-strength-prediction.md for the measured trade-offs and the caveats.
+
+### A fifth route — surrogate loop for wave-scatter design (2026-12-22)
+
+@sources/arxiv-2612.20825-neural-inverse-design-of-acoustic-reliefs.md replaces a BEM solver with a neural surrogate ensemble (ViT + FNO + ResNet, R² 0.975) to design 3D-printed acoustic diffusers. One panel takes about 2.5 minutes on one GPU, against 5–6 hours for the solver loop. The 200 held-out reliefs rise from 0.31 to 0.57. This is the same trade as the IntentNet route: the surrogate moves cost into dataset generation (about 200k core-hours here). [TENTATIVE — one source]
+
+@sources/arxiv-2612.30562-topology-optimized-3d-printed-metasurfaces-for-b.md is a classical density-based topology optimization in COMSOL with MMA. It designs a two-material FFF microwave absorber from PETG and PETG-ESD. The printed part reaches about 90% absorption from 8.5 to 11.5 GHz. It is a solver-in-the-loop result, not a surrogate.
 
 ### Contrast with generative design
 

@@ -12,9 +12,10 @@ related:
   - entities/materials/abs.md
   - entities/materials/asa.md
   - entities/materials/tpu.md
+  - sources/arxiv-2612.30562-topology-optimized-3d-printed-metasurfaces-for-b.md
 maturity: draft
 created: 2026-05-06
-updated: 2026-05-07
+updated: 2026-12-22
 ---
 
 ## Relations
@@ -76,6 +77,8 @@ Prusa Research famously prints the orange plastic parts of their own MK4 / MK4S 
 | **PETG HF** | Higher flow, higher HDT, requires drying | Speed-prioritized prints; HDT-critical parts |
 | **PETG Translucent** | Light-diffusing | Lamp shades, light covers |
 | **PETG-CF** | Carbon-fiber reinforced | Stiff structural parts; hardened nozzle required; AMS lite **not recommended** |
+
+**PETG-ESD.** Raise3D sells an electrostatic-discharge PETG variant. At 10 GHz its measured relative permittivity is about 12.80 − j2.80, against 2.56 − j0.04 for plain PETG. A dual-toolhead FFF metasurface printed PETG-ESD at 265 °C and plain PETG at 235 °C. The lossy variant gave a microwave absorber about 90% absorption from 8.5 to 11.5 GHz. [Source: arxiv-2612.30562-topology-optimized-3d-printed-metasurfaces-for-b.pdf p.4, p.9] [TENTATIVE — one source]
 
 ### Workflow gotchas
 

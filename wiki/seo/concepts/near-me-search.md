@@ -17,9 +17,10 @@ related:
   - sweeps/2026-09-11-daily.md
   - concepts/on-page-seo-local.md
   - concepts/reviews-reputation-management.md
+  - sources/newsletter-rss-sterling-sky-2026-12-20-does-optimizing-for-near-me-work.md
 maturity: draft
 created: 2026-05-07
-updated: 2026-09-11
+updated: 2026-12-22
 
 ---
 
@@ -104,6 +105,10 @@ For the website side, "near me" intent is captured by **service-area / location-
 ### Regional query heterogeneity (K170 thin steal) `[TENTATIVE]`
 
 @sources/arxiv-nguyen-2026-regionfed-retail-query-2609.05403-2026-09-11.md (RegionFed, retail federated learning) is not a local-pack ranking paper. It does formalize that **query vocabulary and intent differ by region** even under one brand. For multi-location operators: GSC Queries filtered by city, GBP Insights per location, and location-page copy should not assume one global "near me" winner phrase set. A homepage block that wins citation in one metro may miss in another.
+
+### Explicit "near me" / "near you" on-page text (Sterling Sky, 2026-12-20) `[TENTATIVE]`
+
+Sterling Sky says Google is not "smart" enough to rely only on GPS. The article claims that adding **"near me"** or **"near you"** to site text "drastically boosts rankings", and that **"near you"** works as well as "near me" while reading more naturally. The RSS capture stops after the second TL;DR point, so there are no test details or numbers. Record it as practitioner guidance: pair service-area copy with the explicit phrase. See @sources/newsletter-rss-sterling-sky-2026-12-20-does-optimizing-for-near-me-work.md.
 
 ### Route-context queries (emerging AI surface) `[TENTATIVE]`
 

@@ -21,9 +21,10 @@ related:
   - sources/arxiv-turn-level-best-of-n-agents-2611.06868.md
   - concepts/ai-agent-traffic-identification.md
   - sources/arxiv-capta-identifying-llms-behind-ai-agents-2611.32686.md
+  - sources/arxiv-2612.26861-websearchactions-harnessing-site-search-endpoint.md
 maturity: validated
 created: 2026-07-18
-updated: 2026-11-25
+updated: 2026-12-22
 ---
 
 ## Relations
@@ -40,6 +41,7 @@ updated: 2026-11-25
 - @concepts/process-verified-agentic-search-geo.md - search→read hop mechanics
 - @concepts/federated-daily-research-digest.md - K142 / K283 ingests
 - @sources/newsletter-rss-sparktoro-2026-08-14-zero-click.md — K237 SparkToro: owned site remains the permanent home in a zero-click era
+- @sources/arxiv-2612.26861-websearchactions-harnessing-site-search-endpoint.md — SearchAction site-search endpoints for agents: 7.9M declared, 130k validated; 64% of site results missing from site-restricted web search
 
 ## Raw Concept
 
@@ -105,6 +107,7 @@ The open agent-readiness specification (agentready.org v1.0) separates three lay
 - **Is the core commercial content reachable?** Pricing pages and service documentation, at stable URLs, in HTML.
 - **Do bot controls admit user-triggered agents?** A 403 wall is the single most expensive failure — it drives the 4.4× could-not-access hedge rate.
 - **Do structured data and entity links agree with the visible page?**
+- **Does the site declare a working site-search endpoint?** @sources/arxiv-2612.26861-websearchactions-harnessing-site-search-endpoint.md finds **7,941,993** `SearchAction` endpoints declared on **6.7M** domains, with **63.1%** of random sites returning a working endpoint. On 100 sampled sites, **64%** of a site's own top-10 results were missing from Brave search restricted to that site. An agent that can call a site's own search reaches content the general engine misses. Google removed the sitelinks search box in November 2024, so the value here is the agent-action layer, not Google SERP feature. See @concepts/schema-markup-local.md for the markup detail. `[TENTATIVE]`
 
 ### Evidence note
 

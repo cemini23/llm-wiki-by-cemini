@@ -8,11 +8,12 @@ related:
   - concepts/phase1-adopt-wire.md
   - briefs/2026-09-11_ccc-k346-k357-sip-ready.md
   - concepts/similarity-score-not-independence.md
+  - sources/arxiv-2612.26854-malicious-thoughts-compiling-malware-into-langua.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-09-11
-updated: 2026-11-10
+updated: 2026-12-22
 ---
 
 ## Relations

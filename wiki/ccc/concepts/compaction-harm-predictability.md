@@ -7,11 +7,12 @@ related:
   - sources/arxiv-compaction-harm-predictability-2610.08722.md
   - concepts/phase1-adopt-wire.md
   - briefs/2026-10-07_ccc-k431-k435-sip-ready.md
+  - sources/arxiv-2612.29384-self-induced-livelock-in-llm-agent-harnesses.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-12-22
 ---
 
 ## Relations

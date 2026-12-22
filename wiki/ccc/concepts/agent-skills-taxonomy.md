@@ -20,9 +20,10 @@ related:
   - sources/eval-v1014-url-04-ui-ux-pro-max-skill.md
   - sources/eval-v1014-url-11-socratic-tutor.md
   - sources/eval-v1014-url-12-unslop-anything.md
+  - sources/eval-2026-12-22-url-03-demolab-deep-research.md
 maturity: draft
 created: 2026-06-02
-updated: 2026-12-03
+updated: 2026-12-22
 ---
 
 ## Relations

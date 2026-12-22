@@ -34,9 +34,11 @@ related:
   - sources/substack-rss-capital-flows-2026-12-09-fomc-is-the-clearing-event-for-2027.md
   - sources/substack-rss-capital-flows-2026-12-10-new-macro-trades-after-the-clearing-event.md
   - concepts/fomc-clearing-event-2027-macro-trades.md
+  - sources/substack-rss-capital-flows-2026-12-14-is-the-fed-blowing-up-the-credit-markets.md
+  - sources/substack-rss-capital-flows-2026-12-17-interest-rates-and-the-dollar-where-we-are-in-th.md
 maturity: draft
 created: 2026-07-10
-updated: 2026-12-10
+updated: 2026-12-22
 ---
 
 ## Relations

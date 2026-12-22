@@ -16,9 +16,10 @@ related:
   - entities/tools/fp-dcf.md
   - entities/tools/value-investing-tools.md
   - concepts/macro-rotation-momentum-signals-2026-05.md
+  - sources/substack-rss-moontower-2026-12-16-lower-doesnt-mean-cheaper.md
 maturity: validated
 created: 2026-05-28
-updated: 2026-05-29
+updated: 2026-12-22
 ---
 
 ## Relations

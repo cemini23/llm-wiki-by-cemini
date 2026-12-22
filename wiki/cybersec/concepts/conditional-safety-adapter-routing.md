@@ -13,9 +13,11 @@ related:
   - concepts/decoy-hardening-open-weight-abliteration.md
   - concepts/agent-runtime-guardrails.md
   - concepts/chain-of-self-questioning-selective-abstention.md
+  - sources/arxiv-2612.34879-nullslot-open-world-modular-llms-with-hot-swappa.md
+  - concepts/prefix-frozen-adapter-routing-and-abstention.md
 maturity: draft
 created: 2026-08-25
-updated: 2026-12-06
+updated: 2026-12-22
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K301)"
 ---
@@ -44,6 +46,8 @@ Safety tuning is usually **global**: the same aligned parameters apply to harmfu
 2. **Gating scores are telemetry**: in an agentic deployment, an input-conditioned safety gate gives a per-request "how much safety intervention fired" signal — useful for drift monitoring and incident forensics, analogous to guardrail verdict logging.
 3. **Pairs with the reasoning-FT hazard (K304)**: global fine-tuning — even on harmless reasoning data — can shift safety representations; conditional routing is one mitigation direction, and any fine-tune of an aligned model should re-run safety evals.
 4. No HF weight downloads; REFERENCE only (no public code at hunt 2026-08-25).
+
+**Structural parallel with skill routing.** NullSlot routes from one adapter-free early layer and turns on a default-off posterior adapter only when a Fisher-LDA margin passes threshold; otherwise it abstains and runs the exact base model. It applies the same "gate an adapter from a hidden state on a frozen backbone" pattern to skill and policy cartridges, and adds an explicit abstain branch. [Source: arxiv-2612.34879 p.1, p.4–10]
 
 **Why this is a half-page without the defender side:** the attack-relevant reading is that refusal-based safety can be *tuned away* by anyone with fine-tuning access (see `reasoning-induced-misalignment`); the defense is to treat safety as an ongoing, measurable property of the deployed artifact, not a one-time alignment step.
 

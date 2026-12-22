@@ -8,7 +8,9 @@ related:
   - concepts/capital-cycle-theory.md
   - concepts/bubble-detection-methods.md
   - sources/substack-rss-klement-2026-12-10-identifying-bubbles-in-real-time.md
-updated: 2026-12-10
+  - sources/substack-rss-klement-2026-12-16-circular-financing-in-two-charts.md
+  - sources/substack-rss-wublock-2026-12-21-wublockchain-weekly-outlook-us-pce-and-gdp-take.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

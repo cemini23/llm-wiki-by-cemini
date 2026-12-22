@@ -11,9 +11,10 @@ related:
   - concepts/skill-misevolution.md
   - briefs/2026-08-25_ccc-k300-k309-sip-ready.md
   - sources/newsletter-rss-latent-space-2026-12-06-top-100-papers-of-2026-neurips-2026-preview-with.md
+  - sources/arxiv-2612.35428-intellect-4.md
 maturity: draft
 created: 2026-08-25
-updated: 2026-12-06
+updated: 2026-12-22
 ---
 
 ## Relations
@@ -43,3 +44,5 @@ Cost of persistence: cross-trajectory state is exactly where K292 **harness-leve
 ## Snippets
 
 > "A persistent IPython REPL follows the Recursive Language Model abstraction for programmatic context processing and test-time compute, while Continual Harness preserves histories, memories, skills, prompts, and subagent specifications across trajectories." [Source: arXiv 2608.23552 abstract]
+
+**INTELLECT-4 (2026-12-22).** A 284B-parameter MoE is post-trained inside Prime Agent as an RLM and beats DeepSeek-V4-Flash-0731 on 13 of 14 agentic benchmarks. With identical weights it reaches 71.6% on a Terminal-Bench subset in Prime Agent versus 66.7% in Claude Code and 63.0% in Pi. See `@sources/arxiv-2612.35428-intellect-4.md`.

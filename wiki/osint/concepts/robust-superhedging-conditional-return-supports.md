@@ -4,8 +4,10 @@ type: concept
 maturity: draft
 related:
   - sources/arxiv-exact-finite-superhedging-conditional-return-2612.01659.md
+  - sources/arxiv-2612.26659-robust-hedging-of-variance-budget-claims-with-fi.md
+  - concepts/timer-options-variance-budget-hedging.md
   - concepts/options-derivatives.md
-updated: 2026-12-06
+updated: 2026-12-22
 ---
 
 ## Raw Concept

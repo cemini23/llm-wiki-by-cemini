@@ -11,7 +11,8 @@ related:
   - concepts/video-try-on-anything.md
   - concepts/amodal-intrinsic-layer-decomposition.md
   - sources/arxiv-2611-37846-intrinsiclayers-amodal-intrinsic-layers.md
-updated: 2026-12-03
+  - sources/arxiv-2612.18943-qwen-image-2-1-a-general-fast-and-strong-open-im.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

@@ -13,9 +13,10 @@ related:
   - sources/arxiv-residencyrl-simulated-clinical-rl-2608.07418.md
   - sources/brief-k210-k214-traceable-euclid-acm-openforge-2026-07-24.md
   - entities/tools/residencyrl.md
+  - sources/arxiv-2612.35428-intellect-4.md
 maturity: draft
 created: 2026-07-24
-updated: 2026-08-10
+updated: 2026-12-22
 ---
 
 ## Relations

@@ -9,9 +9,10 @@ related:
   - concepts/mcp-execution-control-invariants.md
   - concepts/agent-runtime-guardrails.md
   - concepts/mcp-security-posture.md
+  - sources/arxiv-2612.21640-vic-htn-verifiable-intent-compilation-with-llms.md
 maturity: draft
 created: 2026-10-12
-updated: 2026-10-12
+updated: 2026-12-22
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-mcp-tool-control.mdc (K288 inbound)"
 ---

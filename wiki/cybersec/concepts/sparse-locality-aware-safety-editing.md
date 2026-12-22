@@ -8,8 +8,9 @@ related:
   - concepts/conditional-safety-adapter-routing.md
   - concepts/local-abliterated-llm-pentest-stack.md
   - concepts/refusal-and-abstention-direction-geometry.md
+  - sources/arxiv-2612.25035-agnosia-removing-harmful-visual-concepts-from-vl.md
 maturity: draft
-updated: 2026-12-06
+updated: 2026-12-22
 ---
 
 ## Raw Concept

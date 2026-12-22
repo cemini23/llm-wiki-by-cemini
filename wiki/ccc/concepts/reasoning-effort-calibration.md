@@ -9,7 +9,10 @@ related:
   - entities/models/claude-fable-5-2.md
   - concepts/token-economics-and-prompt-caching.md
   - concepts/decision-model-hybrid-agent-routing.md
-updated: 2026-11-14
+  - sources/newsletter-rss-latent-space-2026-12-16-ainews-gpt-63-unshreds-paper-and-shreds-minds.md
+  - sources/newsletter-rss-latent-space-2026-12-22-ainews-claude-opus-56-and-sonnet-56-deliver-sota.md
+  - sources/eval-2026-12-22-url-08-opus-5-6-guide.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

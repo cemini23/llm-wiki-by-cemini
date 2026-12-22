@@ -50,9 +50,10 @@ related:
   - sources/arxiv-2612-06318-liteca-memory-efficient-feature-caching.md
   - concepts/low-rank-adaln-feature-cache.md
   - entities/models/liteca.md
+  - sources/arxiv-2612.18943-qwen-image-2-1-a-general-fast-and-strong-open-im.md
 maturity: draft
 created: 2026-05-06
-updated: 2026-12-06
+updated: 2026-12-22
 ---
 
 ## Relations

@@ -20,9 +20,11 @@ related:
   - entities/tools/openalternative.md
   - entities/tools/oransim.md
   - entities/tools/notfair-toprank.md
+  - entities/tools/sparktoro.md
+  - sources/newsletter-rss-sparktoro-2026-12-16-sparktoros-new-ai-skills-make-competitor-analysi.md
 maturity: draft
 created: 2026-05-07
-updated: 2026-10-01
+updated: 2026-12-22
 ---
 
 ## Relations
@@ -106,6 +108,10 @@ Gap analysis produces a **prioritized punch-list**, not a wishlist. Some gaps do
 - Copying competitor content (Google duplicate-content + brand-honesty issues)
 - Burning the analysis on a one-time bonfire — competitors change quarterly; the gap analysis must too
 - Obsessing over the #1 competitor — it's usually more productive to figure out why the #4-7 competitors rank above the operator than to chase the unreachable top spot
+
+### Audience-research tools for competitor work (2026-12-16, `[TENTATIVE]`)
+
+SparkToro announced a set of **AI Skills** whose title names competitor analysis, outreach list building, and client pitches. The RSS capture is a teaser that cuts off mid-sentence, so the wiki records the announcement only. The tool is a channel and audience-research source, not a SERP or local-pack source; use it for channel hypotheses beside the SERP-derived competitor set above. See @sources/newsletter-rss-sparktoro-2026-12-16-sparktoros-new-ai-skills-make-competitor-analysi.md and @entities/tools/sparktoro.md.
 
 ## Snippets
 

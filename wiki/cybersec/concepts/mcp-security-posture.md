@@ -123,9 +123,10 @@ related:
   - entities/tools/mcptrace.md
   - sources/eval-v1015-url-05-derrors-iphone-control.md
   - sources/eval-gh-v1015-url-05-infisical-infisical.md
+  - sources/newsletter-rss-tldrsec-2026-12-17-tldr-sec-358---dynamic-weird-machine-programming.md
 maturity: validated
 created: 2026-06-05
-updated: 2026-12-06
+updated: 2026-12-22
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-mcp-tool-control.mdc"
 ---

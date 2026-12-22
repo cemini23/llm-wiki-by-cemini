@@ -25,9 +25,10 @@ related:
   - sources/arxiv-2610-02197-hiphy.md
   - concepts/rl-post-training-as-activation-steering.md
   - sources/arxiv-2611-26627-rl-post-training-activation-steering.md
+  - sources/arxiv-2612.29448-rankgpo-efficient-reward-alignment-for-video-flo.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-11-22
+updated: 2026-12-22
 ---
 
 ## Relations

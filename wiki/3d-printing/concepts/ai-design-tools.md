@@ -38,9 +38,10 @@ related:
   - sources/arxiv-geometric-texture-mesh-segmentation-2611.08897.md
   - concepts/inverse-design-am-parts.md
   - sources/arxiv-taskpart-downstream-part-decomposition-2612.11164.md
+  - concepts/watertight-mesh-reconstruction.md
 maturity: draft
 created: 2026-05-07
-updated: 2026-12-10
+updated: 2026-12-22
 ---
 
 ## Relations

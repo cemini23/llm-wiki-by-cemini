@@ -10,9 +10,10 @@ related:
   - entities/models/flux-1-dev.md
   - concepts/black-box-semantic-watermarking.md
   - sources/arxiv-2611-23208-black-box-semantic-watermark.md
+  - sources/arxiv-2612.19030-eigenmark-robust-and-undetectable-image-watermar.md
 maturity: draft
 created: 2026-06-03
-updated: 2026-11-22
+updated: 2026-12-22
 ---
 
 ## Relations

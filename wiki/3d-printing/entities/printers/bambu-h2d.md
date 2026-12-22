@@ -10,9 +10,11 @@ related:
   - entities/printers/x1c.md
   - entities/materials/tpu.md
   - sources/2026-qin-cosserat-trimmed-helicoid.md
+  - concepts/printed-acoustic-diffusers.md
+  - sources/arxiv-2612.20825-neural-inverse-design-of-acoustic-reliefs.md
 maturity: draft
 created: 2026-09-30
-updated: 2026-09-30
+updated: 2026-12-22
 wire_status: wont_wire
 wire_target: "Purchase-decision reference only; 3D-printing Phase-1 local wires off"
 ---
@@ -82,6 +84,7 @@ The 65 °C actively heated chamber is the feature that most changes the **materi
 - [@entities/printers/a1.md] remains the entry bed-slinger; the H2D is not comparable to it.
 - The heated chamber is the first Bambu feature that directly strengthens the enclosure-required argument for [@entities/materials/abs.md] / [@entities/materials/asa.md].
 - First Bambu **H2D** fabrication datapoint in the wiki: [@sources/2026-qin-cosserat-trimmed-helicoid.md].
+- Large-panel datapoint: @sources/arxiv-2612.20825-neural-inverse-design-of-acoustic-reliefs.md printed a 1 × 1 m acoustic diffuser as nine PLA tiles of about 34 × 34 cm on an H2D. Print settings are not reported.
 
 **Phase-0:** not applicable — no repo or tool. **Phase-1:** `wont_wire` (3D-printing local wires are off by policy). This page exists for the reader's purchase decision, not for a workflow wire.
 

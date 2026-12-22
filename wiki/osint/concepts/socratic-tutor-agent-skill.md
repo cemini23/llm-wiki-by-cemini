@@ -4,7 +4,8 @@ type: concept
 maturity: draft
 related:
   - sources/substack-rss-moontower-2026-11-15-moontower-336.md
-updated: 2026-11-16
+  - sources/substack-rss-moontower-2026-12-20-moontower-341.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

@@ -10,7 +10,8 @@ related:
   - sources/substack-rss-wublock-2026-11-29-asias-weekly-top10-crypto-news-japans-fsa-propos.md
   - concepts/defi-access-regulation-2026-11.md
   - sources/substack-rss-wublock-2026-12-06-asias-weekly-top10-crypto-news-south-korea-fx-ac.md
-updated: 2026-12-06
+  - sources/substack-rss-wublock-2026-12-20-asias-weekly-top10-crypto-news-russias-duma-exem.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

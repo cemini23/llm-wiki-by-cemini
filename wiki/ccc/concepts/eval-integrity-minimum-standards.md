@@ -23,7 +23,9 @@ related:
   - sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md
   - sources/arxiv-rsi-exam-hidden-input-generalization-2612.12838.md
   - concepts/sealed-hidden-input-generalization-eval.md
-updated: 2026-12-10
+  - sources/arxiv-2612.22670-rsi-audit-measuring-frontier-agents-on-auditing.md
+  - sources/eval-2026-12-22-url-09-awesome-evals.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

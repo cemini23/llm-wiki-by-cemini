@@ -1479,3 +1479,53 @@ Concepts:
 
 - [Keyframe-interpolation self-distillation](concepts/keyframe-interpolation-self-distillation.md) — Extra guidance at training time exposes physical knowledge that free generation hides. Distil it into normal inference. Cheapest physics route, and the least controllable. — `concept, video-generation, physics, self-distillation`
 - [Pixel-space programmatic image editing](concepts/pixel-space-programmatic-image-editing.md) — Exact glyphs, counts and masks belong in code, not prompt text or entangled latents. Code edits the pixels; the generator restores realism. — `concept, image-editing, code-agent, pixel-space, drift-free`
+
+## Ingest 2026-12-22 — arXiv batch (18 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Qwen-Image-2.1](sources/arxiv-2612.18943-qwen-image-2-1-a-general-fast-and-strong-open-im.md) | Open 7B foundation model unifying T2I, editing and RGBA; 6.70x speedup with prefix KV cache; Qwen-Image-Bench 60.28 | draft |
+| [Stein-Bregman Transport](sources/arxiv-2612.18959-stein-bregman-transport-a-unified-theory-of-diff.md) | Unified theory of diffusion, IMM and drifting; WBS one-step CIFAR-10 FID 18.34 at alpha = 1 | draft |
+| [EigenMark](sources/arxiv-2612.19030-eigenmark-robust-and-undetectable-image-watermar.md) | Latent-subspace image watermark; mean detection 66.6% -> 95.0% (MS-COCO) across 16 edits | draft |
+| [SURROUND](sources/arxiv-2612.22924-surround-camera-controllable-360-video-generatio.md) | Camera-controllable 360° video from sparse views; 6.8 fps streaming AR; Replica PSNR 21.87 | draft |
+| [GENMAP](sources/arxiv-2612.22925-genmap-scaling-feed-forward-3d-reconstruction-wi.md) | Feed-forward 3D reconstruction from video diffusion backbones; 30-33% lower pointmap error vs MapAnything | draft |
+| [Track Action Model (TAM)](sources/arxiv-2612.22942-track-action-model-repurposing-a-3d-point-tracke.md) | 3D point tracker repurposed as manipulation policy; 32.3% zero-shot WidowX success | draft |
+| [Sewing pattern generation](sources/arxiv-2612.24894-multi-part-sewing-pattern-generation-from-garmen.md) | Garment image to part-wise sewing pattern; IoU 0.663, part-count error 0.10 | draft |
+| [ENGRAM](sources/arxiv-2612.24945-engram-associative-recall-for-prolonged-test-tim.md) | Associative memory for recurring test-time adaptation; 26/30 wins, 27.2% CIFAR-100-C | draft |
+| [BanDiT](sources/arxiv-2612.25139-bandit-pruning-frozen-diffusion-transformers-onc.md) | Frozen DiT pruned once for any budget; 40% compute removed, FID 2.32 vs dense 2.28 | draft |
+| [CEVR](sources/arxiv-2612.27210-image-to-code-to-image-bridging-the-photorealism.md) | Photo harness for code-drawn images; KD-DINOv2 down 41-61% vs Canvas 2D | draft |
+| [Causal PDD](sources/arxiv-2612.27215-causal-parallel-decoding-distillation-for-few-st.md) | Single-stage few-step causal video distillation; VBench 85.22 at 14B; 16-53 fps streaming | draft |
+| [NoLA-VAE](sources/arxiv-2612.27231-noisy-latent-semantics-matter-pushing-the-recons.md) | Noisy semantic alignment for VAEs; image PSNR 32.83 dB, Qwen-Image-Bench 26.37 | draft |
+| [Joint Discrete Diffusion](sources/arxiv-2612.29437-joint-discrete-diffusion.md) | CRF head on frozen dLLM; 1.9x throughput at half the steps (weak domain fit) | draft |
+| [RankGPO](sources/arxiv-2612.29448-rankgpo-efficient-reward-alignment-for-video-flo.md) | Listwise ranking reward alignment for video flow models; up to 20x less compute | draft |
+| [AMoMo](sources/arxiv-2612.29449-amomo-the-future-as-a-query-for-world-motion-mod.md) | Future-attention world motion model; 13.8 cm error vs 24.7 cm; 0.352 s per prediction | draft |
+| [LoRA defender adapters](sources/arxiv-2612.30999-defending-against-a-diverse-attack-vector-with-l.md) | DPO-LoRA LLM defenders against diverse attacks; Llama DSR@8 1.000 (weak domain fit) | draft |
+| [SAE-Locked LoRA](sources/arxiv-2612.31107-sae-locked-lora-edit-specific-sparse-feature-gra.md) | Sparse-feature gradient routing for LLM knowledge edits; 91.8% after 100 edits (weak domain fit) | draft |
+| [ALP-FINEv1.0](sources/arxiv-2612.31163-alp-finev1-0-investigating-kilometre-scale-super.md) | Climate downscaling with diffusion/CFM SR; trends within 0.1 °C (weak domain fit) | draft |
+| [Stein-Bregman transport](concepts/stein-bregman-transport.md) | Concept page for the unified transport family behind diffusion, IMM and drifting | draft |
+| [Video diffusion 3D reconstruction](concepts/video-diffusion-3d-reconstruction.md) | Concept page for GENMAP-style video diffusion backbones in feed-forward 3D reconstruction | draft |
+| [Sewing pattern generation](concepts/sewing-pattern-generation.md) | Concept page for garment-image-to-sewing-pattern generation and full-scale sizing | draft |
+| [Associative memory TTA](concepts/associative-memory-test-time-adaptation.md) | Concept page for ENGRAM-style recall of earlier test-time adaptations (peripheral) | draft |
+| [Joint discrete diffusion](concepts/joint-discrete-diffusion.md) | Concept page for CRF-head joint sampling in discrete diffusion (peripheral) | draft |
+| [LoRA defender adapters](concepts/lora-defender-adapters.md) | Concept page for DPO-LoRA defenders and paired fixed/fresh attack banks (peripheral) | draft |
+| [SAE-locked LoRA](concepts/sae-locked-lora.md) | Concept page for frozen-SAE gradient routing in LoRA knowledge editing (peripheral) | draft |
+| [Climate super-resolution bias correction](concepts/climate-super-resolution-bias-correction.md) | Concept page for paired vs unpaired climate SR evaluation (peripheral) | draft |
+
+## Ingest 2026-12-22 — late arXiv batch (3 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [GenDynA](sources/arxiv-2612.35497-gendyna-generating-4d-surface-dynamics-for-stati.md) | Static textured avatar template to dynamic 4D avatar via video diffusion priors; PSNR 26.55, FVD 18.1 vs 71.5 for ExAvatar | draft |
+| [WorldFlow](sources/arxiv-2612.35523-states-before-pixels-large-scale-text-to-video-g.md) | Two-stage T2V: native V-JEPA 2.1 state generation then VAE rendering; FVD 83.57 vs 99.37 LTX-2.3; VBench semantic 83.00 | draft |
+| [TRACER](sources/arxiv-2612.35525-tracer-temporal-response-aware-calibration-for-e.md) | Post-quantization K/V calibration for causal world models; W3A8 imaging +2.43 avg (up to +5.39); W4A8 latency -30.7% | draft |
+| [Static-template 4D avatar generation](concepts/static-template-4d-avatar-generation.md) | Concept page for avatar creation from a static template with video diffusion priors (peripheral) | draft |
+| [Representation-space video generation](concepts/representation-space-video-generation.md) | Concept page for world-state-first video generation in native V-JEPA representation space | draft |
+| [Quantized causal world models](concepts/quantized-causal-world-models.md) | Concept page for K/V calibration in quantized causal video world models | draft |
+
+## Multi-Wiki Dual-Track Evaluation 2026-12-22 — 1 image-gen item
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [eval 2026-12-22 URL 14 — doorlessai/explainer-video](sources/eval-2026-12-22-url-14-doorlessai-explainer-video.md) | Watch, HARNESS NONE. Agent Skill plus Node.js/Three.js renderer, 132 animation templates, 1080p MP4; MIT via third party; unresolved QAI finding on scripts/quick-render.sh. | draft |
+
+

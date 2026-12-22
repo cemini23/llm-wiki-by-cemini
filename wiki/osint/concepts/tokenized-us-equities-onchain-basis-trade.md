@@ -11,9 +11,10 @@ related:
   - sources/substack-rss-wublock-2026-11-28-weekly-project-updates-layerzero-launches-mainne.md
   - sources/substack-rss-wublock-2026-11-27-wublockchain-weekly-uk-plans-to-bar-cex-executed.md
   - sources/substack-rss-wublock-2026-12-02-yi-he-binances-biggest-threat-always-comes-from.md
+  - sources/substack-rss-wublock-2026-12-19-weekly-project-updates-ethereum-glamsterdam-may.md
 maturity: draft
 created: 2026-05-26
-updated: 2026-12-03
+updated: 2026-12-22
 ---
 
 ## Relations

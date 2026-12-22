@@ -18,9 +18,10 @@ related:
   - concepts/retail-pm-edge-myth-debunk.md
   - concepts/market-informedness-market-making.md
   - sources/trading-posts-compilation-8-2026-06-09.md
+  - sources/substack-rss-klement-2026-12-15-no-matter-what-you-call-it-it-is-just-gambling.md
 maturity: draft
 created: 2026-05-22
-updated: 2026-06-09
+updated: 2026-12-22
 clusters: [polymarket, risk]
 ---
 

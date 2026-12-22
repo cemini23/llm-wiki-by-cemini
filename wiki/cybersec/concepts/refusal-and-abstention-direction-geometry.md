@@ -19,7 +19,12 @@ related:
   - sources/arxiv-suspicion-of-user-outlasts-refusal-2612.07331.md
   - sources/arxiv-q-filtered-decoding-2612.11172.md
   - sources/arxiv-shiftshield-lvlm-jailbreak-detection-2612.07106.md
-updated: 2026-12-08
+  - sources/arxiv-2612.18672-refusal-beyond-training-depth-representation-beh.md
+  - sources/arxiv-2612.26922-on-second-thought-refusal-recovery-in-looped-lan.md
+  - sources/arxiv-2612.30129-depth-is-a-privacy-surface-auditing-unlearning-a.md
+  - sources/arxiv-2612.35476-when-the-model-holds-the-scalpel-breaking-and-lo.md
+  - concepts/weight-space-programming-alignment-tampering.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept
@@ -43,6 +48,8 @@ The early picture was one residual-stream direction that mediates refusal. Ablat
 3. Cross-cause steering means a test that suppresses knowledge abstention can also lower value refusal. Report the cause you tested.
 
 The abliterated-model comparison from tl;dr sec #354 fits here. It found 26% fewer source findings and no exploit-development gain. A lab that treats a refusal vector as a capability lever should not expect an exploit gain from it.
+
+**Orthogonal peeling under an interactive editor.** An external Weight-Space Programmer peels four nearly orthogonal refusal subspaces in sequence on RL-hardened Qwen3-4B-SafeRL. Each step puts 92–95% of edit energy into new directions (|cos| ≤ 0.013). A 1D ablation stalls at +0.0 to +2.1 pp, while the interactive editor adds +41.9 ± 5.9 pp HarmBench across three seeds. [Source: arxiv-2612.35476 p.5, p.7]
 
 [Source: arxiv-2611.20405-refusal-register-is-causally-steerable-decomposi.pdf, arxiv-2611.20441-abstention-direction-in-large-language-models-me.pdf]
 

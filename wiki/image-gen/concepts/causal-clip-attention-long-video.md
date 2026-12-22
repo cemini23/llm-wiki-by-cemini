@@ -18,13 +18,15 @@ related:
   - concepts/video-representation-regularization.md
   - sources/arxiv-2607-27036-video-repr-regularization.md
   - sources/arxiv-2611.03602-reviso-video-captioning-attention-2026-11-03.md
+  - concepts/quantized-causal-world-models.md
+  - sources/arxiv-2612.35525-tracer-temporal-response-aware-calibration-for-e.md
 title: Causal clip attention for long video generation
 type: concept
 tags: [concept, video-generation, long-horizon, autoregressive, attention, kv-cache]
 keywords: [causal clip attention, hybrid attention, error accumulation, attribute drift, T-RFlow, video extension, KV cache]
 maturity: draft
 created: 2026-06-24
-updated: 2026-07-31
+updated: 2026-12-22
 ---
 
 

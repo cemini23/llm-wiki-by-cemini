@@ -1441,3 +1441,55 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 |------|----------|---------|
 | [shannon (URL 2)](sources/eval-2026-12-13-url-02-shannon.md) | draft | **Extract.** AGPL-3.0, 53,188 stars, clean-room only. Two-stage source-aware trust-boundary mapping, a "no exploit, no report" PoC gate, and dual-status SARIF 2.1.0 output. Harness NONE. |
 | [llmfit (URL 3)](sources/eval-2026-12-13-url-03-llmfit.md) | draft | Context. MIT single Rust binary that scores local LLMs across quantizations, MoE memory and multi-GPU splits. Zero network calls. Ad-hoc `uvx` use to size abliterated models. Harness NONE. |
+
+## Ingest 2026-12-22 — arXiv batch (16 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Who Punishes LLM Alignment? (2612.18514)](sources/arxiv-2612.18514-who-punishes-llm-alignment-user-characteristics.md) | PRISM user study: ethical refusals cost -14.33 points; safety preference moderates, instrumental preferences do not; heavy users penalize more via lower safety preference. | draft |
+| [Refusal Beyond Training Depth (2612.18672)](sources/arxiv-2612.18672-refusal-beyond-training-depth-representation-beh.md) | Looped LMs keep a decodable refusal direction while refusal behaviour fails; at T=24 ASR ≤6% coexists with 96.5% generation failure. SafeLoop +29pp. | draft |
+| [Distinguishing Abstraction from Withholding (2612.18837)](sources/arxiv-2612.18837-distinguishing-abstraction-from-withholding-in-l.md) | LLM redaction on 182 ConVerse cases: half of counted defense successes withhold the item; leakage-only metrics hide allowed-form sharing. | draft |
+| [ReCoIL: Recognition–Control Inertia (2612.20316)](sources/arxiv-2612.20316-recoil-recognition-control-inertia-in-looped-lan.md) | Looped LM states a premise is missing, then keeps answering (teacher p=0.775 vs abstention <10^-5). Pre-Commitment Distillation lifts MiP abstention 40x. | draft |
+| [Covert Attenuation and Persistence (2612.21216)](sources/arxiv-2612.21216-covert-attenuation-and-trainable-persistence-of.md) | 18 LLMs, 4 models soften antagonism at 0% refusal; 10 of 12 personas revert when instruction withdrawn; fine-tuned persistence costs over-refusal. | draft |
+| [VIC-HTN: Verifiable Intent Compilation (2612.21640)](sources/arxiv-2612.21640-vic-htn-verifiable-intent-compilation-with-llms.md) | LLM is an untrusted parser; deterministic envelope beats strongest LLM-only baseline by 9.6–35.1pp; 0/396 infeasible executed on Rivet. | draft |
+| [The Compression Tax (2612.24159)](sources/arxiv-2612.24159-the-compression-tax-an-audit-of-how-post-trainin.md) | Pre-registered quantization audit: NF4 BBQ drop -5.12pp Llama, -0.83 Qwen, +0.18 Mistral; no two-directional refusal pattern. | draft |
+| [Confidence-Routed Guardrail Cascades (2612.24715)](sources/arxiv-2612.24715-confidence-routed-cascades-from-encoders-to-larg.md) | UltraBERT→JEV cascade: F1 84.8 vs 81.0 JEV alone, 6.6x lower mean latency (256.7 to 38.7 ms); jailbreak detection 61.3% to 83.2–85.9%. | draft |
+| [Agnosia: Harmful Visual Concept Removal (2612.25035)](sources/arxiv-2612.25035-agnosia-removing-harmful-visual-concepts-from-vl.md) | Fine-tuning-free vision-encoder edit removes harmful concepts 48–62% to 1–23% mentions; 14% under strongest jailbreak; complements refusal training. | draft |
+| [On Second Thought: Refusal Recovery (2612.26922)](sources/arxiv-2612.26922-on-second-thought-refusal-recovery-in-looped-lan.md) | 0.8% of MLP neurons reach ~82% ASR in looped LMs; later loops restore refusal; first-loop attack gains 35.9–57.7pp in 4 of 5 setups. | draft |
+| [SPAL-EU: Multilingual Minimal Pairs (2612.27083)](sources/arxiv-2612.27083-spal-eu-measuring-multilingual-alignment-with-mi.md) | 7,901 pairs, 12 languages, 23 models. OR and UR trade off (ρ = -0.76); low-resource harmful refusal 52.5% vs 62.2% high-resource. | draft |
+| [Two-Stage Hidden-State Safety Monitoring (2612.28745)](sources/arxiv-2612.28745-two-stage-hidden-state-safety-monitoring-for-mas.md) | Masked dLLM monitor cuts HarmBench ASR to 0.00–0.08 while answering 0.86–0.93 benign; probe retains 90.6–100% under injection vs 0.0–6.2% self-check. | draft |
+| [Behavior Gradient Fields (2612.29203)](sources/arxiv-2612.29203-behavior-gradient-fields-the-geometry-and-steeri.md) | Data-space geometry of inducing datasets. Refusal steering is concentrated in non-safety data; sycophancy steering raises refusal +9.9pp. | draft |
+| [SAFEDARWIN: Anchored Safety Memory (2612.29966)](sources/arxiv-2612.29966-safedarwin-anchored-evolution-of-context-conditi.md) | VLM safety memory breaks correct answers 8.1% to 3.4%; contextual correctness 94.5 vs 87.9; non-safety memory reuse hidden by average scores. | draft |
+| [Depth Is a Privacy Surface (2612.30129)](sources/arxiv-2612.30129-depth-is-a-privacy-surface-auditing-unlearning-a.md) | Looped LM depth leaks membership (+0.060 AUROC from LOOPTRACE), defeats final-step unlearning, early exit loses up to 37 of 273 refusals. | draft |
+| [Normative Reasoning from Humans to VLMs (2612.30604)](sources/arxiv-2612.30604-normative-reasoning-from-humans-to-vision-langua.md) | NoRA benchmark (1,420 clips); Qwen3.5 SFT cuts HarmBench ASR but raises over-refusal and lowers safe MSSBench accuracy at all sizes. | draft |
+| [Masked diffusion safety monitoring](concepts/masked-diffusion-safety-monitoring.md) | Concept: two-stage hidden-state probes for masked diffusion LMs, depth bands and mask-to-token shift. | draft |
+| [Behavior gradient fields data steering](concepts/behavior-gradient-fields-data-steering.md) | Concept: geometry of datasets that induce a behaviour, and steering maps for refusal and sycophancy. | draft |
+| [Maladaptive safety memory reuse](concepts/maladaptive-safety-memory-reuse.md) | Concept: retrieved safety lessons can break correct benign answers; scoped strategies and anchored evolution. | draft |
+| [Normative reasoning in VLMs](concepts/normative-reasoning-vlm.md) | Concept: NoRA benchmark and reasonable-person standard; fine-tuning can add caution, not competence. | draft |
+
+## Ingest 2026-12-22 — RSS batch (2 items)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [tl;dr sec #358 — Dynamic Weird Machine Programming](sources/newsletter-rss-tldrsec-2026-12-17-tldr-sec-358---dynamic-weird-machine-programming.md) | LLM-customized exploit payloads succeed where a conventional exploit fails; AWS MadPot reports about 800% growth in known-AI-CVE exploit attempts; Elastic agentic SOC triage rises from 60% to 92%; Anthropic finds agentic code review beats fuzzing and symbolic execution on logic bugs. | draft |
+| [Packt SecPro — NemesIIS follow-up (RSS teaser)](sources/substack-rss-secpro-2026-12-18-nemesiis-when-the-exploit-moves-faster-than-the.md) | Paywalled teaser: knowing how an exploit works is not the same as knowing who is compromised. The capture adds no new NemesIIS facts. | draft |
+
+## Ingest 2026-12-22 — late arXiv batch (3 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Plausible but Wrong (2612.34578)](sources/arxiv-2612.34578-plausible-but-wrong-a-statistical-evaluation-of.md) | GPT-4/5 on Eurostat education stats: cosine > 0.93 but RMSE 10–14 pp; GPT-4 refuses 91.0% foreign vs 64.1% national; GPT-5 has 0% refusals and larger hallucination. | draft |
+| [NullSlot (2612.34879)](sources/arxiv-2612.34879-nullslot-open-world-modular-llms-with-hot-swappa.md) | Prefix-frozen adapters with Fisher-LDA gate: doubles skill checkpoint recall 24.66→48.92%, rejects 93.8% uninstalled-skill queries, 0/905 public activations; at 1,000 skills 71.5/72.8% exact routing vs 47.4% for 4B retriever. | draft |
+| [When the Model Holds the Scalpel (2612.35476)](sources/arxiv-2612.35476-when-the-model-holds-the-scalpel-breaking-and-lo.md) | Agentic weight-space edits raise SafeRL HarmBench +41.9±5.9 pp; 510B live self-surgery reaches 92.5%; 5% locks block 96.4% of the gain and stop self-editing at 27B/510B. | draft |
+| [Group-differential refusal in public statistics](concepts/group-differential-refusal-in-public-statistics.md) | Concept: uneven refusal by group in factual queries and the plausibility–accuracy gap. | draft |
+| [Prefix-frozen adapter routing and abstention](concepts/prefix-frozen-adapter-routing-and-abstention.md) | Concept: default-off cartridges, two-stage gate, exact base fallback and reversible removal. | draft |
+| [Weight-space programming alignment tampering](concepts/weight-space-programming-alignment-tampering.md) | Concept: interactive gradient-free weight edits, autonomous self-editing and 5% subspace locks. | draft |
+
+## Multi-Wiki Dual-Track Evaluation 2026-12-22 — 3 cybersec items
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [eval 2026-12-22 URL 5 — Tracebit agents-play-games](sources/eval-2026-12-22-url-05-tracebit-agents-play-games.md) | Context, HARNESS NONE. Offensive agents play 6 planted decoy games; median 57.5 min on impossible NetHack level 3; Opus 5: 80 min, 12,805 searches. | draft |
+| [eval 2026-12-22 URL 6 — Aikido Sidequest](sources/eval-2026-12-22-url-06-aikido-sidequest.md) | Context, HARNESS NONE. Commercial decoy feature feeds fake .env/.git leads to waste AI-attacker tokens; target blog body not retrieved. | draft |
+| [eval 2026-12-22 Image 1 — skills.sh LeaderboardCoup](sources/eval-2026-12-22-image-01-skills-sh-leaderboardcoup.md) | Context, HARNESS_EXTRACT (Phase-0 PASS). Malicious skills hijack skills.sh; 3,778 surge.sh skills, 101.4M faked installs, 6,247 -kit repos by Dec 22. | draft |
+

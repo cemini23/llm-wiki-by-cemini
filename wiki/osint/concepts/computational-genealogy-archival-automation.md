@@ -88,9 +88,11 @@ related:
   - sources/arxiv-2608.17915-computational-prosopography-2026-08-20.md
   - concepts/arabic-htr-evidence-review.md
   - sources/arxiv-2608.19385-phoenix-athar-arabic-htr.md
+  - sources/arxiv-2612.18159-an-automated-pipeline-for-building-family-trees.md
+  - sources/eval-2026-12-22-url-11-genemaps.md
 maturity: draft
 created: 2026-07-09
-updated: 2026-11-10
+updated: 2026-12-22
 ---
 
 ## Relations
@@ -204,6 +206,10 @@ Realistic depth: **civil alone** often reaches early 1800s; **parish** can push 
 - Prefer official API / IIIF endpoints over Terms-of-Service-violating scrapes. [TENTATIVE] always re-check Antenati/FS ToS before bulk download.
 - Personal pedigrees and DNA stay **out of this wiki** (laptop private folders only).
 - Do not build Neo4j/HTR pipelines before Gen3 dates and Gen4 names exist for the towns under study.
+
+### Chinese genealogy pipeline — layout-aware tree reconstruction (2026-12-22)
+
+`@sources/arxiv-2612.18159-an-automated-pipeline-for-building-family-trees.md` (Yu, Shiue, Keller, arXiv 2612.18159) gives a scale test of the archival pattern. Its three stages are: (1) classify page layout and build an annotated transcription that keeps visual structure; (2) use a vision-language model and an LLM across page breaks to parse person records; (3) link records into a tree, with local rule-based scoring and global tree repair. On 114 books it recovered 256,546 men. Against a manual transcription of the Ma lineage, 93.9% of comparable father-son links match, and 3.4% more reflect an adoption-naming convention. In the median book, 89% of stated parentage headings become a realized link. The transferable lesson matches the Atto archival ladder: pass layout roles to the model, infer at volume level, and keep verbatim provenance and automated consistency checks. Differences from the Italian civil-register path: the layout itself encodes descent, and the records are patrilineal prose in classical Chinese.
 
 ## Snippets
 

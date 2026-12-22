@@ -33,9 +33,10 @@ related:
   - sources/arxiv-marc-v1-clinical-multi-agent-2608.13476.md
   - concepts/headless-claude-code-controlled-eval-lane.md
   - concepts/schema-free-cli-tool-eval.md
+  - sources/arxiv-2612.18501-openphysics-bench-measuring-autonomous-ai-resear.md
 maturity: draft
 created: 2026-07-22
-updated: 2026-12-10
+updated: 2026-12-22
 
 ---
 

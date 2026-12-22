@@ -5,8 +5,10 @@ maturity: draft
 related:
   - sources/arxiv-text-line-segmentation-generalization-2611.24726.md
   - sources/arxiv-dataset-distillation-htr-2611.21054.md
+  - sources/arxiv-2612.32396-image-segmentation-under-weak-supervision-with-d.md
+  - sources/arxiv-2612.30986-automatic-transliteration-of-aljamiado-spanish-a.md
   - concepts/gpuology-genealogy-agent-kit.md
-updated: 2026-11-22
+updated: 2026-12-22
 ---
 
 ## Raw Concept
@@ -29,3 +31,7 @@ Built from arXiv 2611.24726 (text-line segmentation, 2026-11-18) and arXiv 2611.
 **The practical recipe.** Keep a small curated set of real labelled lines per collection. Fine-tune the segmenter and recogniser on it. Measure with CER. Do not spend effort synthesising a distilled training set for HTR.
 
 **Caveat.** Both results are from 2026 preprints. The CER ranges are the authors' own benchmarks, not an independent comparison. Tag performance claims `[TENTATIVE]` until a second source confirms them.
+
+**Weak-supervision augmentation (2026-12-22).** `@sources/arxiv-2612.32396-image-segmentation-under-weak-supervision-with-d.md` (Martos, Celisse, Lamassé, arXiv 2612.32396) starts from 27 annotated folios across 22 images and uses three-phase informed data augmentation on a YOLO instance segmenter. On medieval legal manuscripts it reaches detection mAP50 0.9679 / mAP50-95 0.8938 and mask mAP50 0.89555 / mAP50-95 0.667, with good scores on large layout classes and weak scores on small rare marks. This is a layout-segmentation cousin of text-line HTR, not a transcription method.
+
+**Aljamiado transliteration (2026-12-22).** `@sources/arxiv-2612.30986-automatic-transliteration-of-aljamiado-spanish-a.md` covers the post-recognition step: a dual-input byte-level model reaches 4.6-4.7% CER on 823 lines of Arabic-script Spanish, beating a rule-based draft alone and prompted Claude Opus 5.5 (6.2% diacritic-sensitive CER).

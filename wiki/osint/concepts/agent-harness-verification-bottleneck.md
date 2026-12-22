@@ -28,9 +28,10 @@ related:
   - sources/arxiv-2610.10498-embodiedrsi-2026-10-08.md
   - sources/arxiv-2610.13485-proactive-agentic-orchestration-2026-10-12.md
   - sources/arxiv-theophyseval-2610.16733-2026-10-16.md
+  - sources/substack-rss-addy-osmani-2026-12-20-testing-for-coding-agents.md
 maturity: draft
 created: 2026-08-12
-updated: 2026-10-25
+updated: 2026-12-22
 ---
 
 ## Relations

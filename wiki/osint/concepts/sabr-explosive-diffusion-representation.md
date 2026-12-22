@@ -4,8 +4,10 @@ type: concept
 maturity: draft
 related:
   - sources/arxiv-explicit-distributional-representation-sabr-2611.40813.md
+  - sources/arxiv-2612.34912-arbitrage-free-bachelier-ssvi-surfaces-and-their.md
+  - concepts/bachelier-ssvi-normal-sabr.md
   - concepts/options-derivatives.md
-updated: 2026-12-06
+updated: 2026-12-22
 ---
 
 ## Raw Concept

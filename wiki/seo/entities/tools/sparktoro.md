@@ -6,7 +6,10 @@ related:
   - sources/newsletter-rss-sparktoro-2026-11-25-the-best-damn-fashion-gift-guide-2026.md
   - concepts/share-of-influence-channel-measurement.md
   - concepts/ai-assistant-usage-buyer-journey-share.md
-updated: 2026-11-25
+  - concepts/competitor-analysis-local.md
+  - sources/newsletter-rss-sparktoro-2026-12-14-dark-traffic-study-2026-google-analytics-missed.md
+  - sources/newsletter-rss-sparktoro-2026-12-16-sparktoros-new-ai-skills-make-competitor-analysi.md
+updated: 2026-12-22
 maturity: draft
 ---
 
@@ -23,6 +26,8 @@ SparkToro is an audience-research product, founded by Rand Fishkin. It reports w
 - **Audience profiles.** A list of sources an audience follows, built from a clickstream panel.
 - **Share of Influence** (added 2026-11-24). Ranks channels by their contribution to a buyer journey, split across Awareness, Interest, Consideration, and Conversion. See @concepts/share-of-influence-channel-measurement.md.
 - **Prompt and behaviour studies.** Occasional public research, such as the ChatGPT prompt study in @concepts/ai-assistant-usage-buyer-journey-share.md.
+- **AI Skills** (announced 2026-12-16, RSS teaser only). The title names competitor analysis, outreach list building, and client pitches. The capture is truncated before any detail. `[TENTATIVE]` See @sources/newsletter-rss-sparktoro-2026-12-16-sparktoros-new-ai-skills-make-competitor-analysi.md.
+- **Dark Traffic Study 2026** (2026-12-14, RSS teaser only). A SparkToro and Really Good Data update to the 2023 test, covering 22 platforms beyond social networks including AI tools; the title claims Google Analytics missed the source of 1 in 5 visits. Capture truncated. `[TENTATIVE]` See @sources/newsletter-rss-sparktoro-2026-12-14-dark-traffic-study-2026-google-analytics-missed.md.
 
 **Data basis.** A clickstream panel, layered with crawled data from YouTube, Reddit, social platforms, Google keyword volume, AI prompts, and podcasts. All outputs are modelled estimates, not direct measurements.
 

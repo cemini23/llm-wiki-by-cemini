@@ -6,7 +6,9 @@ related:
   - concepts/world-models-video-generation.md
   - concepts/camera-controlled-video-generation.md
   - entities/models/wan-2-2.md
-updated: 2026-11-22
+  - sources/arxiv-2612.22942-track-action-model-repurposing-a-3d-point-tracke.md
+  - sources/arxiv-2612.29449-amomo-the-future-as-a-query-for-world-motion-mod.md
+updated: 2026-12-22
 maturity: draft
 ---
 

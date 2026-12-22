@@ -40,9 +40,10 @@ related:
   - sources/arxiv-constable-2026-pulsar-late-interaction-visual-rag-2608.28572-2026-08-31.md
   - sweeps/2026-08-07-daily.md
   - sweeps/2026-08-31-daily.md
+  - sources/eval-2026-12-22-url-16-lucasferraz-topical-map-seo-geo.md
 maturity: draft
 created: 2026-06-05
-updated: 2026-08-31
+updated: 2026-12-22
 ---
 
 ## Relations

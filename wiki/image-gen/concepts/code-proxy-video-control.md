@@ -12,9 +12,11 @@ related:
   - concepts/knowledge-graph-structured-video-control.md
   - entities/models/code-plans-diffusion-renders.md
   - sources/arxiv-2612-13678-program2video-visual-programs-dsl.md
+  - sources/arxiv-2612.27210-image-to-code-to-image-bridging-the-photorealism.md
+  - sources/eval-2026-12-22-url-14-doorlessai-explainer-video.md
 maturity: draft
 created: 2026-12-08
-updated: 2026-12-13
+updated: 2026-12-22
 ---
 
 ## Raw Concept

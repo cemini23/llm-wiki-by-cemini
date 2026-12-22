@@ -16,9 +16,10 @@ related:
   - concepts/coordination-cost-invariant.md
   - concepts/coding-agent-over-edit-necessity.md
   - sources/arxiv-coding-agents-over-edit-2611.34875.md
+  - sources/newsletter-rss-latent-space-2026-12-17-top-5-ai-software-development-trends-of-2026.md
 maturity: draft
 created: 2026-10-07
-updated: 2026-11-26
+updated: 2026-12-22
 ---
 
 ## Relations

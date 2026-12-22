@@ -88,9 +88,18 @@ related:
   - sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md
   - concepts/pm-federal-state-jurisdiction-2026-12.md
   - sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md
+  - sources/substack-rss-event-horizon-2026-12-14-episode-45-prediction-markets-in-congress-with-s.md
+  - sources/substack-rss-event-horizon-2026-12-15-a-rough-monday-for-prediction-markets-ends-with.md
+  - sources/substack-rss-event-horizon-2026-12-16-kalshi-fights-on-two-fronts-new-scotus-petitions.md
+  - sources/substack-rss-event-horizon-2026-12-17-cftc-faces-a-potential-headache-from-new-senate.md
+  - sources/substack-rss-event-horizon-2026-12-18-ready-or-not-prediction-market-legislation-is-co.md
+  - sources/substack-rss-event-horizon-2026-12-21-episode-46-prediction-market-trader-caleb-davies.md
+  - sources/substack-rss-event-horizon-2026-12-22-congress-to-prediction-markets-no-betting-on-dea.md
+  - concepts/pm-nyc-council-marketing-hearing-2026-12.md
+  - concepts/pm-death-bets-act-2026-12.md
 maturity: draft
 created: 2026-05-31
-updated: 2026-12-12
+updated: 2026-12-22
 ---
 
 ## Relations
@@ -134,6 +143,16 @@ Kalshi lists **event contracts** (sports, economics, weather, politics). Retail 
 - A Kalshi market priced a weekend government shutdown at about 10%.
 
 Source: `@sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md`. All figures are TickerTracker data relayed by the newsletter.
+
+### December 2026 — state suits, injunctions, DEATH BETS Act [TENTATIVE]
+
+- **2026-12-11.** Nebraska AG Mike Hilgers sued Kalshi in Lancaster County District Court. A Michigan contempt motion settled: Kalshi paid **$150,000** (effective 2026-12-11); the injunction remains while **Nessel v. KalshiEX** continues.
+- **2026-12-15.** Kalshi filed certiorari petitions asking SCOTUS to vacate and remand Sixth and Ninth Circuit losses. California AG Rob Bonta sought a preliminary injunction.
+- **2026-12-16.** The Massachusetts SJC found Kalshi's sports contracts violate state sports-betting law; the case returned to Superior Court.
+- **2026-12-18/21.** A proposed class action claims Kalshi's clearinghouse sold unregistered securities (stock-index and earnings binaries). Kalshi self-certified a "Sports Combo Credit Program" through 2027-06-01.
+- **2026-12-21.** The House passed the **DEATH BETS Act**; the newsletter notes Kalshi's Khamenei-ouster market came close to its banned categories. See `@concepts/pm-death-bets-act-2026-12.md`.
+- **NYC Council.** Kalshi's Head of Enforcement testified under oath on 2026-12-14. See `@concepts/pm-nyc-council-marketing-hearing-2026-12.md`.
+- **Volume.** Seven-day trailing volume was **$31.2bn** for the week ending 2026-12-20 (TickerTracker).
 
 ### World Cup 2026
 

@@ -9,10 +9,13 @@ related:
   - "@osint-wiki/concepts/agentic-context-management.md"
   - concepts/visual-token-routing.md
   - sources/arxiv-visual-token-routing-2611.06854.md
+  - sources/arxiv-2612.18323-colorgui-technical-report-a-robust-real-device-m.md
+  - sources/arxiv-2612.27067-molmoweb2-advancing-open-visual-web-agents-with.md
+  - sources/newsletter-rss-latent-space-2026-12-15-ainews-openais-skydive-makes-for-10x-26x-faster.md
 maturity: draft
 read_status: read
 created: 2026-10-16
-updated: 2026-11-10
+updated: 2026-12-22
 ---
 
 ## Relations

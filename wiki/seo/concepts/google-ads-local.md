@@ -7,10 +7,11 @@ related:
   - concepts/on-page-seo-local.md
   - concepts/barbershop-marketing-fundamentals.md
   - concepts/promotional-campaigns-barbershop.md
+  - sources/newsletter-rss-sterling-sky-2026-12-14-do-emotional-images-get-more-clicks-in-google-se.md
 
 maturity: draft
 created: 2026-05-08
-updated: 2026-05-08
+updated: 2026-12-22
 
 ---
 
@@ -88,6 +89,10 @@ Allocate 5-10% of monthly gross revenue to marketing; Google Ads should be ~40% 
 - Ignoring negative keywords (wasting budget on "barber school" or "barber jobs")
 - No call tracking — can't tell which keywords drive phone bookings
 - Letting ads run 24/7 when shop is closed
+
+### Ad image testing (Sterling Sky, 2026-12-14) `[TENTATIVE]`
+
+Sterling Sky ran an image test across **five Google Search Ads accounts**. It compared the images already in use with "emotional" or attention-grabbing images. The RSS capture cuts before the result, so the wiki records the setup only and no winner or lift. See @sources/newsletter-rss-sterling-sky-2026-12-14-do-emotional-images-get-more-clicks-in-google-se.md.
 
 ### Integration with GBP
 

@@ -11,9 +11,11 @@ related:
   - concepts/federated-daily-research-digest.md
   - concepts/cemini-wiki-ingest-workflow.md
   - concepts/finacumen-financial-experience-memory.md
+  - sources/arxiv-2612.24627-scilineage-a-structural-framework-for-survey-tim.md
+  - concepts/sci-lineage-survey-timing-audit.md
 maturity: draft
 created: 2026-06-02
-updated: 2026-06-17
+updated: 2026-12-22
 cross-wiki-source: "@ccc-wiki/concepts/autosci-memory-centric-research-agents.md"
 ---
 

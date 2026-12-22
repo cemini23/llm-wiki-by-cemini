@@ -687,3 +687,59 @@ Fourth consecutive SEO inbox batch without a genuine SEO paper.
 Updated concepts:
 
 - [concepts/corpus-overflow-out-of-scope.md](concepts/corpus-overflow-out-of-scope.md) — adds all three with a dated reason row.
+
+## Ingest 2026-12-22 — arXiv batch (18 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [SnapIR — web search over time](sources/arxiv-2612.18464-snapir-capturing-web-search-over-time.md) | Longitudinal SERP snapshot toolkit; AIO overlap with organic 0.16–0.23; AIO prevalence 95.3% static vs 18.4% dynamic | draft |
+| [HarnessKG — evolving hypergraph memory](sources/arxiv-2612.19018-harnesskg-evolving-hypergraph-memory-for-llm-con.md) | LLM external-memory hypergraph evolution; 29.3 to 54.0% accuracy. No SEO link | draft |
+| [PolyCoSci — polymer discovery harness](sources/arxiv-2612.19022-polycosci-a-recurrent-agent-harness-for-polymer.md) | LLM + MD polymer discovery; 4 targets in 27 and 30 evaluations. No SEO link | draft |
+| [Etsy multimodal relevance](sources/arxiv-2612.22527-evaluating-and-improving-search-relevance-in-two.md) | Human-aligned multimodal LLM relevance at Etsy; +0.45% GMS, irrelevant listings −7.2% US. Weak SEO fit | draft |
+| [ACTA — agentic controller design](sources/arxiv-2612.22550-agentic-controller-design-from-quantitative-and.md) | Coding agent tunes controllers from NL/quantitative feedback. No SEO link | draft |
+| [Would You Notice? — silent LLM updates](sources/arxiv-2612.22758-would-you-notice-how-users-respond-when-a-large.md) | 866,527 conversations; answers change (AUC 0.70–0.88), engagement does not. No SEO link | draft |
+| [Skill gap detection and training recommendation](sources/arxiv-2612.24647-a-framework-for-skill-gap-detection-and-training.md) | ESCO disambiguated LLM skill extraction and training ranking. No SEO link | draft |
+| [CARS — certified LLM judgment](sources/arxiv-2612.24822-hidden-confidence-certified-llm-judgment-via-ada.md) | Hidden-state audit certifies 40.7% of unaudited LLM grades. Weak SEO fit | draft |
+| [CPGLM — clinical guideline drafting](sources/arxiv-2612.25099-cpglm-an-agentic-workflow-for-drafting-clinical.md) | Agentic clinical guideline drafting; 100% EtD consistency, 28.2% MID. No SEO link | draft |
+| [SEER — LLM-guided symbolic regression](sources/arxiv-2612.26359-beyond-blind-operators-large-language-models-as.md) | Lightweight LLM in GP every fourth generation; expression generation helps most. No SEO link | draft |
+| [WebSearchActions — site search endpoints](sources/arxiv-2612.26861-websearchactions-harnessing-site-search-endpoint.md) | SearchAction markup registry: 7.9M declared endpoints, 130k validated; 64% of site results missing from web search. Real SEO edge | draft |
+| [PathMark — multi-bit LLM watermarking](sources/arxiv-2612.27116-pathmark-structured-encoding-and-two-stage-list.md) | Trellis encoding + two-stage decoding; +37.20 pp recovery after paraphrasing. No SEO link | draft |
+| [Yuanbao Search for LLM agents](sources/arxiv-2612.29115-from-relevance-to-utility-yuanbao-search-for-llm.md) | Tencent rubric-aligned retrieval/ranking/selection; +11.30% answer quality. Weak SEO fit | draft |
+| [Clinical Arena — AI vs manual guideline search](sources/arxiv-2612.29127-artificial-intelligence-assistant-versus-manual.md) | RCT: 156 doctors; 121s vs 158s; 58% vs 46% fully correct. No SEO link | draft |
+| [LLMs tailor political information](sources/arxiv-2612.29217-large-language-models-tailor-political-informati.md) | Six LLMs tailor facts to stated and inferred beliefs; 37 pp lean gap. No SEO link | draft |
+| [CONCORD — confidence coordination](sources/arxiv-2612.29807-confidence-coordination-adaptive-decomposition-a.md) | Adaptive decomposition + MCTS for long-horizon tasks; 2x horizon at same budget. No SEO link | draft |
+| [RAVEC — where to recompute](sources/arxiv-2612.30824-where-to-recompute-learning-recoverability-for-c.md) | Recoverability-aware test-time compute; +1.34 accuracy, −20.8% MATH-500 compute. No SEO link | draft |
+| [Syxplain — interpretable equation discovery](sources/arxiv-2612.31030-syxplain-a-language-model-agent-system-for-inter.md) | Open-source LLM + PySR/SINDy equation discovery; MCP tool. No SEO link | draft |
+
+Updated concepts: retrieval-vs-citation-visibility-geo, geo-visibility-measurement, schema-markup-local, agent-ready-website-local-bm, corpus-overflow-out-of-scope.
+
+## Ingest 2026-12-22 — RSS batch + 3 arXiv papers (8 items)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [SparkToro — Dark Traffic Study 2026](sources/newsletter-rss-sparktoro-2026-12-14-dark-traffic-study-2026-google-analytics-missed.md) | GA missed source of 1 in 5 visits (title); 22 platforms incl. AI tools. Truncated teaser; measurement caveat `[TENTATIVE]` | draft |
+| [SparkToro — New AI Skills](sources/newsletter-rss-sparktoro-2026-12-16-sparktoros-new-ai-skills-make-competitor-analysi.md) | AI Skills for competitor analysis, outreach lists, client pitches. Truncated teaser; tooling only | draft |
+| [Sterling Sky — "Emotional" images in Search Ads](sources/newsletter-rss-sterling-sky-2026-12-14-do-emotional-images-get-more-clicks-in-google-se.md) | Ad-image test across 5 Google Search Ads accounts. Truncated teaser; result not visible | draft |
+| [Sterling Sky — GBP Agency Dashboard](sources/newsletter-rss-sterling-sky-2026-12-15-google-business-profile-agency-dashboard-how-to.md) | Agency dashboard: domain-based email, access steps, user groups. Truncated teaser | draft |
+| [Sterling Sky — Does optimizing for "near me" work?](sources/newsletter-rss-sterling-sky-2026-12-20-does-optimizing-for-near-me-work.md) | Claims explicit "near me" / "near you" site text boosts rankings; "near you" reads better. Truncated teaser | draft |
+| [AgenticDTCO — LLM-guided DTCO](sources/arxiv-2612.34201-agenticdtco-llm-guided-design-technology-co-opti.md) | LLM controller for chip design–technology co-optimization; 30 evals near 90-eval HV, 71.4% less time. No SEO link (EDA) | draft |
+| [Handoff — KV cache migration](sources/arxiv-2612.34363-co-optimizing-compute-and-network-for-fast-kv-ca.md) | KV cache migration across LLM agents; TTFT −51.2 to −86.7% at 100 Gbps, ≤2.1% task-score loss. No SEO link (systems) | draft |
+| [ASIA — agentic AI in system identification](sources/arxiv-2612.35346-agentic-ai-in-system-identification-an-extensive.md) | LLM agent on 10 nonlinear system-ID benchmarks; competitive on 9 of 10. No SEO link (control systems) | draft |
+
+No new concepts. Updated concepts: share-of-influence-channel-measurement, competitor-analysis-local, google-ads-local, google-business-profile, near-me-search, llm-as-closed-loop-controller, corpus-overflow-out-of-scope. Updated entities: tools/sparktoro, tools/google-analytics-4.
+
+## Multi-Wiki Dual-Track Evaluation 2026-12-22 — 9 SEO items
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [getviralseo.com backlink-bot](sources/eval-2026-12-22-url-02-viralseo-backlink-bot.md) | Pass (Dead End). $496/mo agency funnel; automated 700+ directory submissions and guest-post pitching; link-spam risk; CLOUD_LOCK_REJECT | draft |
+| [seo.party](sources/eval-2026-12-22-url-04-seo-party.md) | UNVERIFIED_RETRIEVAL. No primary page retrieved; no 404/410/DNS confirmed; retry `curl -I -L https://seo.party/` | draft |
+| [Google Search Status incident AXrqxXXdtSjj3672ux7X](sources/eval-2026-12-22-url-12-google-search-status-incident.md) | **Extract.** December 2026 core update; Dec 2–18 rollout, 14-day late disclosure; Phase-0 PASS on `incidents.json`; `begin` is pre-announcement, not rollout start | draft |
+| [seo-stuff.com/ai-seo](sources/eval-2026-12-22-url-13-seo-stuff-ai-seo.md) | UNVERIFIED_RETRIEVAL. No primary content; BUDGET_DECISION_REQUIRED; retry `curl -I -L https://www.seo-stuff.com/ai-seo` | draft |
+| [LinkedIn — Jake Ward 2027 predictions](sources/eval-2026-12-22-url-15-linkedin-jake-ward-2027-predictions.md) | UNVERIFIED_RETRIEVAL. LinkedIn gates automated fetch; retrieve in browser | draft |
+| [LucasFerrazSEO/topical-map-seo-geo](sources/eval-2026-12-22-url-16-lucasferraz-topical-map-seo-geo.md) | UNVERIFIED_RETRIEVAL (Priority #1). Author profile only; repo licence and tree unverified | draft |
+| [drivenly/geo-toolkit](sources/eval-2026-12-22-url-17-drivenly-geo-toolkit.md) | UNVERIFIED_RETRIEVAL (Priority #1). Agency domain only; repo metadata unverified | draft |
+| [LucasFerrazSEO/seo-geo-templates](sources/eval-2026-12-22-url-18-lucasferraz-seo-geo-templates.md) | UNVERIFIED_RETRIEVAL (Priority #1). Author profile only; do not copy sibling repo metadata | draft |
+| [Image 2 — @borjafat Distribb Claude backlinks](sources/eval-2026-12-22-image-02-distribb-claude-backlinks.md) | Context. Distribb plugin rejected (cloud SaaS, link exchange, OAuth write scope); manual broken-link and listicle PR notes kept; claims unverified | draft |
+
+New concepts: google-search-status-incident-overlay, seo-eval-retrieval-queue. Updated concepts: geo-paid-placement-networks, citation-building, generative-engine-optimization, content-strategy-local, adaptive-rag-internal-linking-geo, geo-visibility-measurement, schema-markup-local. Updated entities: tools/google-search-console. Updated source: eval-2026-12-08-url-13-distribb-io. seo-pulse upgrade queue: Item 7 added.

@@ -59,9 +59,11 @@ related:
   - concepts/ai-productivity-fiscal-debt.md
   - concepts/k290-feeds-wave.md
   - sources/substack-rss-capital-flows-2026-10-11-sovereign-debt-volatility.md
+  - sources/substack-rss-wublock-2026-12-14-wublockchain-weekly-outlook-ecb-boe-and-boj-rate.md
+  - sources/substack-rss-wublock-2026-12-21-wublockchain-weekly-outlook-us-pce-and-gdp-take.md
 maturity: draft
 created: 2026-08-12
-updated: 2026-10-25
+updated: 2026-12-22
 ---
 
 ## Relations

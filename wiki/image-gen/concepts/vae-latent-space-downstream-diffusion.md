@@ -23,9 +23,12 @@ related:
   - sources/arxiv-2612-06314-scaletok-latent-token-budgets.md
   - concepts/latent-token-budget-allocation.md
   - entities/models/scaletok.md
+  - sources/arxiv-2612.27231-noisy-latent-semantics-matter-pushing-the-recons.md
+  - sources/arxiv-2612.35523-states-before-pixels-large-scale-text-to-video-g.md
+  - concepts/representation-space-video-generation.md
 maturity: draft
 created: 2026-06-24
-updated: 2026-12-06
+updated: 2026-12-22
 ---
 
 ## Relations

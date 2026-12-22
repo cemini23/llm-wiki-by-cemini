@@ -23,10 +23,12 @@ related:
   - concepts/agent-ready-website-local-bm.md
   - entities/tools/geo-optimizer-skill.md
   - sources/eval-v1015-url-15-seomator-seo-audit.md
+  - sources/arxiv-2612.26861-websearchactions-harnessing-site-search-endpoint.md
+  - sources/eval-2026-12-22-url-18-lucasferraz-seo-geo-templates.md
 
 maturity: validated
 created: 2026-05-07
-updated: 2026-12-06
+updated: 2026-12-22
 
 ---
 
@@ -50,6 +52,7 @@ updated: 2026-12-06
 - @concepts/canonical-business-facts-geo.md — GBP + schema sync playbook
 - @concepts/agent-ready-website-local-bm.md — K142 machine-readable structure for agents
 - @sources/google-search-central-2026-ai-optimization-guide.md — first-party AI optimization (do not treat schema as AI hack)
+- @sources/arxiv-2612.26861-websearchactions-harnessing-site-search-endpoint.md — SearchAction markup as an agent-search endpoint registry (7.9M declared, 130k validated)
 
 ## Raw Concept
 
@@ -78,9 +81,20 @@ Schema.org is the shared vocabulary for structured data on the web — a way to 
 | `Service` | Each service-detail page (or as `hasOfferCatalog` on the LocalBusiness) | Defines what's offered + price; AI-engine-friendly for "haircut prices [city]" type queries |
 | `FAQPage` | Any page with FAQ content | Surfaces in SERP as expandable accordion; preferentially cited by AI engines per Aggarwal 2024 |
 | `BreadcrumbList` | Every page (auto-generated) | Site navigation in SERP; helps Google understand site structure |
-| `WebSite` + `SearchAction` | Homepage only | Enables sitelinks search box in SERP |
+| `WebSite` + `SearchAction` | Homepage only | Google's sitelinks search box was removed in Nov 2024. The markup remains a machine-readable site-search endpoint for AI agents (see below) |
 | `Person` | Per-barber bio pages (if any) | E-E-A-T signal; AI engines name the barber when answering "who's the best fade specialist in [city]" |
 | `Review` / `aggregateRating` | ONLY if displaying real on-page reviews | Surfaces star count in SERP — but **never fake these**; structured-data spam violation gets manual penalty |
+
+### SearchAction as an agent-search endpoint (2026)
+
+Google used `WebSite` + `SearchAction` markup for its sitelinks search box and **removed that feature in November 2024**. The markup remains on the web, and @sources/arxiv-2612.26861-websearchactions-harnessing-site-search-endpoint.md (Dinzinger et al., University of Passau, arXiv 2612.26861) treats it as a registry of site-search endpoints for LLM agents:
+
+- **7,941,993 declared endpoints** on **6,713,767 domains** in the 2024 Web Data Commons release; a validated core of **130,484** sites with a working, annotated endpoint.
+- **63.1%** of random sites and **53.3%** of popular sites have a working declared endpoint.
+- On average **64%** of a site's own top-10 search results are missing from Brave search restricted to that site — site search reaches content the web index does not surface.
+- An LLM reranker selects the right site at **nDCG@10 0.669** vs **0.276** for BM25.
+
+**Operator read:** do not re-add `SearchAction` for Google sitelinks. Add it as a cheap **agent-action surface** next to `LocalBusiness`/`Service` schema: a working search URL template that an agent can call without scraping or guessing. Validate that the endpoint returns HTTP 200 and obeys robots.txt. `[TENTATIVE]` — only 1.6% of declared sites are validated; no direct ranking lift is measured.
 
 ### The full BarberShop JSON-LD template
 

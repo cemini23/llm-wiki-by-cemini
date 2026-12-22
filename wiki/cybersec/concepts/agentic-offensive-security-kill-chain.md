@@ -32,9 +32,10 @@ related:
   - entities/tools/cyber-chaos-monkey.md
   - entities/tools/offsec-harness-index.md
   - sources/newsletter-rss-tldrsec-2026-12-10-tldr-sec-357---mitigeddon-patching-playbook-samp.md
+  - sources/newsletter-rss-tldrsec-2026-12-17-tldr-sec-358---dynamic-weird-machine-programming.md
 maturity: draft
 created: 2026-06-25
-updated: 2026-12-12
+updated: 2026-12-22
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-containment.mdc"
 ---

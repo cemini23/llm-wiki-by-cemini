@@ -5,7 +5,9 @@ related:
   - sources/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md
   - sources/substack-rss-wublock-2026-12-13-asias-weekly-top10-crypto-news-malaysia-launches.md
   - concepts/defi-access-regulation-2026-11.md
-updated: 2026-12-13
+  - sources/substack-rss-wublock-2026-12-18-wublockchain-weekly-over-30b-in-btc-exits-quantu.md
+  - sources/substack-rss-wublock-2026-12-20-asias-weekly-top10-crypto-news-russias-duma-exem.md
+updated: 2026-12-22
 maturity: draft
 ---
 

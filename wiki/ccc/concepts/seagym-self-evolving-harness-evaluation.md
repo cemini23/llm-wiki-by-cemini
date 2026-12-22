@@ -19,9 +19,11 @@ related:
   - concepts/evaluation-first-rubric-induction.md
   - concepts/vague-goal-self-evolution.md
   - sources/arxiv-autoscirub-rubric-induction-2608.31076.md
+  - sources/arxiv-2612.18769-rsi-compass-an-extensible-framework-for-evaluati.md
+  - sources/arxiv-2612.25122-roborsibench-benchmarking-recursive-self-improve.md
 maturity: draft
 created: 2026-06-17
-updated: 2026-09-01
+updated: 2026-12-22
 ---
 
 ## Relations

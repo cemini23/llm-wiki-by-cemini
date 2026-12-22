@@ -1966,3 +1966,91 @@ Track B: 1 HARNESS_PILOT, 2 HARNESS_WATCH. Track A: Context on every item. Two P
 | [mex (URL 15)](sources/eval-2026-12-13-url-15-mex.md) | draft | Context + **HARNESS_EXTRACT**. MIT, 1,810 stars. Refuse the Node CLI (default-on telemetry, ~3% usage, Node >=22.17). Extract only the deterministic 1-bounce Stop-hook second look plus code-anchored rule staleness |
 | [agx (URL 17)](sources/eval-2026-12-13-url-17-agx.md) | draft | Context. Was UNVERIFIED_RETRIEVAL; resolves as MIT, 240 stars, created 2026-12-12. Gemini quota bridge; one day old is a maturity blocker regardless of stars |
 | [awesome-free-ai-apis (URL 20)](sources/eval-2026-12-13-url-20-awesome-free-ai-apis.md) | draft | Context. Was UNVERIFIED_RETRIEVAL; resolves as NOASSERTION, 2,684 stars, created 2026-12-10. A curated link list, not software; no code to adopt |
+
+## Ingest 2026-12-22 — arXiv batch (28 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [ColorGUI](sources/arxiv-2612.18323-colorgui-technical-report-a-robust-real-device-m.md) | Mobile GUI agent on 27B backbone; 76.7% internal, 86.32% MobileWorld; SOPs +4.85 pp; async memory compression cuts latency 28.4-50.2%. | draft |
+| [OpenPhysics-Bench](sources/arxiv-2612.18501-openphysics-bench-measuring-autonomous-ai-resear.md) | 50 physics tasks (41 open); agents beat reference on 30/41; 35 new results; 20 model-harness configurations. | draft |
+| [Thinker-RSI](sources/arxiv-2612.18668-thinker-rsi-a-self-improving-agentic-harness-for.md) | Humanoid robot harness; dual-loop Harness RSI + Policy RSI; reference wrist error 34.79 to 0.01 cm; RoboColiseum +4.40 pp. | draft |
+| [RSI-Compass](sources/arxiv-2612.18769-rsi-compass-an-extensible-framework-for-evaluati.md) | Tiered SI/RSI eval; 10 tasks, 5 families; 10/10 Tier-1 cells positive; structural search vs advisory skill trade-off. | draft |
+| [RSI-Audit](sources/arxiv-2612.22670-rsi-audit-measuring-frontier-agents-on-auditing.md) | 40 SWE environments, 26 models audit unfair tests; best 57.5% Pass@1 at $111; 15% always-empty baseline. | draft |
+| [Bayesian-RUA](sources/arxiv-2612.22791-bayesian-rua-posterior-guided-epistemic-control.md) | Epistemic control for robot-use agents; 27B-RL Hard-Drift 45.8% to 79.2% (+33.3 pp); 1,992 paired episodes. | draft |
+| [PreferTripPlan](sources/arxiv-2612.22794-prefertripplan-benchmarking-preference-aware-pla.md) | 8 preference structures in travel planning; best 20.9% to 31.1% with agentic repair; trivial satisfaction inflated 35-48 pp. | draft |
+| [AtomHarness](sources/arxiv-2612.22959-atomharness-atomic-level-harnessing-for-efficien.md) | Atomic actions, LLM only on failure; frozen π0.5 44.0% to 92.0% LIBERO-PRO; 1/7 calls and ~80x fewer tokens. | draft |
+| [CNC STEP-NC harness](sources/arxiv-2612.24264-an-llm-agent-harness-for-plan-execution-question.md) | Harness links STEP-NC plan and execution; 97.5% vs 27.1% baseline on 1,245 questions; unit normalisation essential. | draft |
+| [CertMem](sources/arxiv-2612.24625-certmem-towards-reliable-long-term-memory-for-ll.md) | Certain-answer memory; 4.1-6.8% wrong vs 19.0-51.3%; 2-46x fewer tokens; database semantics over LLM judgment. | draft |
+| [Lossless Is Not a Benchmark Score](sources/arxiv-2612.25039-lossless-is-not-a-benchmark-score-an-occurrence.md) | LCM-X occurrence contract and storage audit; audit FAIL on 3+2 pairs; leaderboard rows tested raw retrieval, not LCM. | draft |
+| [AnchorOpt](sources/arxiv-2612.25069-anchoropt-structured-runtime-optimization-in-age.md) | Boundary-conditioned runtime harness optimization; +20.3 pp Gemma 4 12B BFCL; 5/6 TRAIN+DEV wins; composes with GEPA. | draft |
+| [RoboRSIBench](sources/arxiv-2612.25122-roborsibench-benchmarking-recursive-self-improve.md) | Embodied RSI benchmark, 30 tasks, 6,000-step practice then exam; DAG transfer +5.3 pp; negative transfer. | draft |
+| [Malicious Thoughts](sources/arxiv-2612.26854-malicious-thoughts-compiling-malware-into-langua.md) | Compile FST into model weights without training; 99.5-100% fetch, 86.5-99.5% execute; living off the harness. | draft |
+| [MolmoWeb2](sources/arxiv-2612.27067-molmoweb2-advancing-open-visual-web-agents-with.md) | Open web agents 2B-27B; 75.3% Online-Mind2Web; RL cuts loops 3.7x; safety refusal 61.9% to 95.5%. | draft |
+| [BrainTRACE v2](sources/arxiv-2612.27086-braintrace-v2-benchmarking-vision-language-model.md) | Brain MRI benchmark and BrainReader harness (18 tools, 25 skills); +21-26 points; 3D access alone no gain. | draft |
+| [Object-side Representation Engineering](sources/arxiv-2612.27167-object-side-representation-engineering-social-re.md) | ORepE extracts 170 social trait directions; causal steering of trust, code review and collusion. | draft |
+| [PCBUnit](sources/arxiv-2612.27211-unit-tests-for-circuit-boards-closing-the-feedba.md) | Circuit-board unit tests from datasheets; 2.8x parts, 25x verdicts, 0.1% vs 82% risk, 42/45 violations real. | draft |
+| [CuVerFlo](sources/arxiv-2612.29125-cuverflo-an-agentic-harness-for-generating-forma.md) | Verified Rust CUDA kernels with Verus + kfloat/klaunch; Opus 30/30, Sol 28/30 within 10 verifier calls. | draft |
+| [TriLoupe](sources/arxiv-2612.29210-triloupe-a-self-evolving-multimodal-reasoning-ag.md) | Self-evolving taxonomy agent; 48.34 to 71.52 (image), 62.81 to 93.70 (DNA); unseen drop 67.60% to 24.47%. | draft |
+| [Negotiation-Based Attacks](sources/arxiv-2612.29325-negotiation-based-attacks-on-language-model-agen.md) | CI-CHALLENGE 1,600+ tasks; 1 to 16 turns utility 76% to 88%, ASR 10% to 40%; quarter leak at <4 pp cost. | draft |
+| [Self-Induced Livelock](sources/arxiv-2612.29384-self-induced-livelock-in-llm-agent-harnesses.md) | Compaction livelock; 60/62 predictions; six harnesses; governor stops 48/48 loops, 86.8-99.8% fewer tokens. | draft |
+| [Measurement Is Not Enough](sources/arxiv-2612.29395-measurement-is-not-enough-causal-verification-of.md) | Causal SCM analysis of loyalty/care verification; observations alone insufficient; harness/world knowledge needed. | draft |
+| [Agentic Proofreading](sources/arxiv-2612.30657-agentic-proofreading-for-live-cell-microscopy-tr.md) | Cell-tracking repair harness; 647 cases, 881 targets; Agent-DPO 72.2% target removal, 58.9% clean; 30% fewer calls. | draft |
+| [UREA](sources/arxiv-2612.30952-urea-read-like-a-chemist-commit-like-a-compiler.md) | Compilable chemistry extraction workspace; 89.73 F1 vs 62.53 direct reading; count reconciliation catches truncation. | draft |
+| [PrimePCB](sources/arxiv-2612.31262-primepcb-can-autonomous-agents-achieve-physical.md) | PCB physical design closure benchmark; 16 systems, 17.2% trial success; post-DRC cliff 44.1%; false-green 74.7%. | draft |
+| [Decentralized Agent Swarms](sources/arxiv-2612.31265-decentralized-agent-swarms-how-do-agents-communi.md) | Swarms up to 8 agents; peers verify <9%, build on winning version ≤21%; ownership and stop rules cut tokens ≥33%. | draft |
+| [AuroRUA](sources/arxiv-2612.31345-aurorua-training-vlms-into-open-source-robot-use.md) | Robot-use VLM trained in simulation with ReF2T; 80.9% LIBERO-PRO, 53.8% ManiSkill3; 5-50x faster. | draft |
+| [Preference-aware long-horizon planning](concepts/preference-aware-long-horizon-planning.md) | New concept from PreferTripPlan: structured preferences, verifier feedback and agentic repair. | draft |
+| [Scientific image analysis agent harness](concepts/scientific-image-analysis-agent-harness.md) | New concept from BrainTRACE v2 and Agentic Proofreading: domain tools and accept/reject gates. | draft |
+| [Object-side representation engineering](concepts/object-side-representation-engineering.md) | New concept from ORepE: entity-bound social representations that causally shape behavior. | draft |
+| [PCB agent design verification](concepts/pcb-agent-design-verification.md) | New concept from PCBUnit and PrimePCB: external oracles, error bands and false-green checks. | draft |
+| [Agent-to-agent negotiation privacy](concepts/agent-to-agent-negotiation-privacy.md) | New concept from Negotiation-Based Attacks: contextual integrity in multi-turn agent conversation. | draft |
+
+## Ingest 2026-12-22 — RSS batch (16 items)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Skydive realtime computer use](sources/newsletter-rss-latent-space-2026-12-15-ainews-openais-skydive-makes-for-10x-26x-faster.md) | Skydive streams desktop video and voice; 17x/26x faster clicks, OSWorld 11 to 2 min; DeepSeek V4.1-Flash-1214 parallel tool calls 47 to 22 min. | draft |
+| [Harbor agent evals](sources/newsletter-rss-latent-space-2026-12-15-how-harbor-became-the-standard-for-ai-agent-eval.md) | Terminal-Bench/Harbor episode; Manifest $60M seed; Harbor >600T tokens/week; one high-quality eval task $3K-$10K. | draft |
+| [GPT-6.3 Unshreds](sources/newsletter-rss-latent-space-2026-12-16-ainews-gpt-63-unshreds-paper-and-shreds-minds.md) | Astra reassembles shredded documents in 20 min; effort settings swing 29 pts; harness spread 30 pts on 197 tasks; DeepSeek 1214 evals. | draft |
+| [GPU for biology teaser](sources/newsletter-rss-latent-space-2026-12-17-a-gpu-for-biology-adrian-veres-sam-sinai-dyno-th.md) | Dyno Therapeutics podcast teaser: save an experiment; lab as GPU; lab-to-patient alignment; no numbers. | draft |
+| [Gemini Titanium](sources/newsletter-rss-latent-space-2026-12-17-ainews-gemini-titanium-frontier-bluered-team-cyb.md) | Cyber model with Wiz; ExploitBench PLUS 63.5% vs 7.7%; CWE-Bench 77.1%; 140 Chromium bugs. | draft |
+| [How LangChain runs agents](sources/newsletter-rss-latent-space-2026-12-17-how-langchain-runs-its-own-ai-agents-harrison-ch.md) | Open SWE becomes Robin; one generalist vs three specialists; memory vs skills; LangSmith Engine. | draft |
+| [Top 5 AI dev trends 2026](sources/newsletter-rss-latent-space-2026-12-17-top-5-ai-software-development-trends-of-2026.md) | Dim factories; agent PRs wait 17.6h; 88,700 CVEs; weekly spend tripled $37 to $115; SaaSpocalypse. | draft |
+| [Claude Conjectures](sources/newsletter-rss-latent-space-2026-12-18-ainews-claude-conjectures-up-to-100m-to-test-hyp.md) | 2.3M leads to 270 conjectures; Model 7 vs 100 Opus 5.5; $120K cash + $100K credits grants. | draft |
+| [Dark factories / Atlassian](sources/newsletter-rss-latent-space-2026-12-18-dark-factories-are-total-bullshit-atlassian-ceo.md) | Pairing vs delegation; Teamwork Graph 250B+ objects; context selection is hard engineering. | draft |
+| [Databricks Unity Ontology](sources/newsletter-rss-latent-space-2026-12-18-the-battle-for-the-context-layer-why-databricks.md) | Open-sourced context layer; OntoRank; $4B at $236B; any agent via MCP. | draft |
+| [Live Duplex AI](sources/newsletter-rss-latent-space-2026-12-19-ainews-live-duplex-ai-from-openai-google-and-thi.md) | GPT-Live-1.2 video; 8 frames/15s delegation; compaction at 90% of 128K; per-hour voice costs; Helium, Glimmer 1.5. | draft |
+| [YC reinvents for AI](sources/newsletter-rss-latent-space-2026-12-21-how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator.md) | 4M lines in 9 months; Office Hours Simulator on GLM; 0 to $2M ARR in a batch; duplicate short capture noted. | draft |
+| [Claude Opus 5.6 / Sonnet 5.6](sources/newsletter-rss-latent-space-2026-12-22-ainews-claude-opus-56-and-sonnet-56-deliver-sota.md) | Opus 5.6 #1 AA 65; low 59 at $1.42/task; RSI refusals; #DeClaude backlash. | draft |
+| [Story of Exact](sources/newsletter-rss-pragmatic-engineer-2026-12-15-one-dev-a-new-language-three-months-the-story-of.md) | Contract language; 5,600 commits in Nov; ~2,000 LLP docs; SwiftUI/UIKit-class benchmarks. | draft |
+| [Angie Jones on agents](sources/newsletter-rss-pragmatic-engineer-2026-12-16-building-ai-agents-with-angie-jones.md) | Block 95% adoption, flat velocity; maturity model; Goose/MCP; AAIF 300+ members. | draft |
+| [The Pulse: Outlook outage teaser](sources/newsletter-rss-pragmatic-engineer-2026-12-17-the-pulse-why-did-outlook-email-go-down-for-24-h.md) | Teaser only; Pragmatic Summit Feb 10 speakers; no outage analysis. | draft |
+| [AI for science experiment selection](concepts/ai-for-science-experiment-selection.md) | New concept from Dyno teaser: saving experiments, learning from misses, lab-to-patient alignment. | draft |
+| [AI cyber-defense model evaluation](concepts/ai-cyber-defense-model-evaluation.md) | New concept from Gemini Titanium: seven task axes from discovery to red teaming. | draft |
+| [AI-generated scientific conjectures](concepts/ai-generated-scientific-conjectures.md) | New concept from Claude Conjectures: lead funnel, rederivation, grant-funded verification. | draft |
+| [Enterprise context layer ontology](concepts/enterprise-context-layer-ontology.md) | New concept from Databricks and Atlassian: ontology, ranking and context selection. | draft |
+| [Post-training open-model specialization](concepts/post-training-open-model-specialization.md) | New concept from YC: open models plus narrow post-training. | draft |
+| [Agent-first language design](concepts/agent-first-language-design.md) | New concept from Exact: compiler errors, literal specs and whole-stack control. | draft |
+
+## Ingest 2026-12-22 — late arXiv batch (5 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [LiveRUA](sources/arxiv-2612.34811-liverua-towards-real-time-physically-interactive.md) | Asynchronous three-loop live robot-use agents; 0.0% FPR, 54.2% shift / 55.8% goal-switch, 90/90 real interrupts. | draft |
+| [INTELLECT-4](sources/arxiv-2612.35428-intellect-4.md) | 284B MoE post-trained in Prime Agent RLM; beats DeepSeek-V4-Flash on 13/14 suites; 71.6% vs 66.7% harness. | draft |
+| [DexWLA](sources/arxiv-2612.35449-dexwla-scaling-embodied-foundation-models-for-ag.md) | Two-level dexterous VLA; 32k-h scaling gain 2.4× for hands; 65% zero-shot; 92.1% vs 55.6% recovery. | draft |
+| [Multi-Agent Negotiation](sources/arxiv-2612.35473-multi-agent-negotiation-disentangling-role-based.md) | Role framing vs incentives; Gemini-3 Flash 80-98% agreement; Qwen3 8B 24% to 2%; scratchpad sentiment bias. | draft |
+| [LLM Agents Beat Commercial EDA](sources/arxiv-2612.35488-llm-agents-can-beat-commercial-eda-tool-from-scr.md) | Agent builds EDA tool from scratch; 14/14 PPA wins, 0 DRC; 1.81× RSI speedup; ISPD 2026 12/12. | draft |
+| [Role framing bias in LLM negotiation](concepts/role-framing-bias-llm-negotiation.md) | New concept from Multi-Agent Negotiation: role-label priors and process-signal bias detection. | draft |
+| [LLM agent EDA tool development](concepts/llm-agent-eda-tool-development.md) | New concept from EDA from scratch: external PPA verification, RSI scaffold, open-weight transfer. | draft |
+
+## Multi-Wiki Dual-Track Evaluation 2026-12-22 — 6 CCC items
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [speedshop/agent-plane](sources/eval-2026-12-22-url-01-agent-plane.md) | UNVERIFIED_RETRIEVAL, HARNESS_WATCH. Licence and stars NOT FOUND; ~2 GiB control plane, 64–128 MiB per VM; 2 open issues. | draft |
+| [demolab deep-research SKILL.md](sources/eval-2026-12-22-url-03-demolab-deep-research.md) | Context, HARNESS_EXTRACT. Apache-2.0, 8,295 stars, pushed 2026-12-21, only SKILL.md; 5-step research protocol; Phase-0 PASS. | draft |
+| [alexjamesgodfrey/sbxctl](sources/eval-2026-12-22-url-07-sbxctl.md) | UNVERIFIED_RETRIEVAL, HARNESS_WATCH. Cloud-first sleepable sandboxes; GitHub metadata NOT FOUND. | draft |
+| [claude.dev Opus 5.6 guide](sources/eval-2026-12-22-url-08-opus-5-6-guide.md) | Context, HARNESS_WATCH. Opus/Sonnet 5.6 specs, 30-day retention/ZDR gate, 5 breaking API changes; post unretrieved. | draft |
+| [benchflow-ai/awesome-evals](sources/eval-2026-12-22-url-09-awesome-evals.md) | Context, HARNESS_WATCH. 1,388 stars; 540+ links, 143 notes; reading catalog not a linter. | draft |
+| [anthropics/rattle](sources/eval-2026-12-22-url-10-anthropics-rattle.md) | Context, HARNESS_NONE. 30,149 stars; unmaintained formal-verification preview; 32 GiB RAM, 4–6 h bootstrap. | draft |

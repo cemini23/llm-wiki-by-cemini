@@ -3,10 +3,11 @@ title: Parisian options and the occupation-time state variable
 type: concept
 related:
   - sources/arxiv-spectral-parisian-options-piecewise-local-vol-2612.09863.md
+  - sources/arxiv-2612.19691-spectral-pricing-of-asian-options-under-tiled-lo.md
   - concepts/american-option-pide-numerical-methods.md
   - concepts/fourier-block-ctmc-american-option-pricing.md
   - concepts/options-derivatives.md
-updated: 2026-12-08
+updated: 2026-12-22
 maturity: draft
 ---
 
@@ -48,6 +49,10 @@ The design rule is general. **When a payoff needs a new state variable, look for
 ### Limits
 
 Piecewise-constant local volatility is a modelling convenience. Real surfaces are continuous. The paper is a pricing building block, not a production pricer, and the wiki holds no measured benchmark for Parisian contracts.
+
+### Extension: arithmetic Asian options (2026-12-22)
+
+`@sources/arxiv-2612.19691-spectral-pricing-of-asian-options-under-tiled-lo.md` (Itkin and Muravey, arXiv 2612.19691) reuses the same construction for arithmetic Asian options. The running integral of price replaces the corridor indicator in the additive functional, and the Fourier transform propagates bucket by bucket in the tiled-local-volatility eigenbasis. European and double knock-out claims use a cosine expansion; Bermudan claims add a cosine basis in the running integral without time stepping inside a bucket. Against a Gaussian benchmark, the spectral method reaches 2.3e-10 error in 3.9 s at M = 192, against 83 s for a finite-difference error of 4.6e-4. With monthly exercise it is 3-4x faster than FD at moderate grid accuracy and more than 10x faster at fine grid accuracy. This confirms the design rule above: a transform removes the extra state dimension instead of a grid axis.
 
 ## Snippets
 

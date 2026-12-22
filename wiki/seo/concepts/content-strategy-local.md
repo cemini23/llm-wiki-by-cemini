@@ -33,9 +33,10 @@ related:
   - sources/google-search-central-2026-ai-optimization-guide.md
   - concepts/scaled-thin-ai-content-risk.md
   - sources/newsletter-rss-sterling-sky-2026-11-22-the-dangers-of-thin-and-scaled-ai-content.md
+  - sources/eval-2026-12-22-url-16-lucasferraz-topical-map-seo-geo.md
 maturity: draft
 created: 2026-05-07
-updated: 2026-11-25
+updated: 2026-12-22
 ---
 
 ## Relations

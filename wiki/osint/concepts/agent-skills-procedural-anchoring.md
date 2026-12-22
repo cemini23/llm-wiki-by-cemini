@@ -9,9 +9,10 @@ related:
   - concepts/skill-misevolution.md
   - sources/arxiv-2608.12851-skill-misevolution-2026-08-14.md
   - entities/tools/addyosmani-agent-skills.md
+  - sources/substack-rss-moontower-2026-12-20-moontower-341.md
 maturity: draft
 created: 2026-08-17
-updated: 2026-08-17
+updated: 2026-12-22
 ---
 
 ## Relations

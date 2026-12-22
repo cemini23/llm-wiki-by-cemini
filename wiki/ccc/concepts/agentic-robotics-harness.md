@@ -20,7 +20,11 @@ related:
   - sources/arxiv-guava-modality-onboarding-2612.10961.md
   - concepts/modality-onboarding-harness.md
   - sources/arxiv-2612.17071-driveverse-agentic-driving-world-model.md
-updated: 2026-12-12
+  - sources/arxiv-2612.18668-thinker-rsi-a-self-improving-agentic-harness-for.md
+  - sources/arxiv-2612.22959-atomharness-atomic-level-harnessing-for-efficien.md
+  - sources/arxiv-2612.34811-liverua-towards-real-time-physically-interactive.md
+  - sources/arxiv-2612.35449-dexwla-scaling-embodied-foundation-models-for-ag.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept
@@ -59,6 +63,12 @@ Cemini has no robot. The value is the control experiment design. Hold the execut
 **Coordination failure in full duplex (ELLSA-Bench).** Closed-loop simulated benchmark, 160 tasks across four families, with humans modelled on speech, gesture and lip movement. Two baselines: a streaming end-to-end model and Robo-Harness, an asynchronous agent frame. Current models perceive, speak and act, but fail to coordinate the three when a new cue arrives mid-behaviour. See `@sources/arxiv-ellsa-bench-omnimodal-human-robot-interaction-2612.11226.md`.
 
 **Demonstration data (Multiply Labs, industrial).** Not an agent harness. It is the clearest statement of the data trade-off in this batch: instrument the expert with a joystick and you change the behaviour you meant to learn; use a camera and capture less. Their answer is to hand-code most of the cell and learn the last 5–10% from 5–10 demonstrations. Recorded here because the same trade appears when collecting agent traces. No claim that it transfers. See `@sources/newsletter-rss-latent-space-2026-12-07-robotics-for-personal-cell-therapy-with-batch-si.md`.
+
+### Two more, 2026-12-22
+
+**Three-loop live robot-use harness (LiveRUA).** A frozen planner is paired with a 2 Hz LoRA monitor and a 20–30 Hz preemption harness. It holds 0.0% FPR, reaches 54.2% shift and 55.8% goal-switch success with a 27B planner, and transfers zero-shot to 90 real-arm trials with 90/90 interrupts and 0/90 false stops. See `@sources/arxiv-2612.34811-liverua-towards-real-time-physically-interactive.md`.
+
+**Two-level dexterous harness (DexWLA).** A general VLM plans and steers a 25 Hz embodied controller through prompts and a critic. It reaches 65% zero-shot real-world success, 69.17% on six contact-rich tasks, and 92.1% versus 55.6% on disturbed puzzle trials. See `@sources/arxiv-2612.35449-dexwla-scaling-embodied-foundation-models-for-ag.md`.
 
 ## Snippets
 

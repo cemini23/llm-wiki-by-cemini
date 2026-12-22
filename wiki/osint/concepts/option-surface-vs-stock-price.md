@@ -8,7 +8,11 @@ related:
   - sources/substack-rss-moontower-2026-11-25-happy-thanksgiving.md
   - sources/substack-rss-moontower-2026-11-29-vol-affects-the-strike-not-the-payoff.md
   - concepts/vertical-spread-1sd-payout-invariance.md
-updated: 2026-12-03
+  - sources/arxiv-2612.21344-implied-volatility-surface-forecasting-under-ear.md
+  - sources/arxiv-2612.25552-field-theory-and-intrinsic-metric-of-the-implied.md
+  - concepts/earnings-event-iv-surface-shift.md
+  - concepts/implied-volatility-surface-field-theory.md
+updated: 2026-12-22
 ---
 ## Raw Concept
 

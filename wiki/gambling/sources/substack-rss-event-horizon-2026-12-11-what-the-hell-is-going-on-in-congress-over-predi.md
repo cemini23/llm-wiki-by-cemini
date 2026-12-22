@@ -6,7 +6,8 @@ related:
   - entities/platforms/kalshi.md
   - entities/platforms/polymarket.md
   - sources/substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a.md
-updated: 2026-12-12
+  - sources/substack-rss-event-horizon-2026-12-14-episode-45-prediction-markets-in-congress-with-s.md
+updated: 2026-12-22
 read_status: read
 maturity: draft
 location: cemini-egress-fi:/opt/cemini-bulk/research/gambling/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md

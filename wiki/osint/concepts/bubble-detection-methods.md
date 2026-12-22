@@ -5,7 +5,8 @@ related:
   - sources/substack-rss-klement-2026-12-10-identifying-bubbles-in-real-time.md
   - concepts/ai-capex-financing-cycle-2026.md
   - concepts/osint-newsletter-wave-2026-12-10.md
-updated: 2026-12-10
+  - sources/substack-rss-klement-2026-12-22-why-ai-models-threaten-to-make-sheep-of-us-all.md
+updated: 2026-12-22
 maturity: draft
 ---
 

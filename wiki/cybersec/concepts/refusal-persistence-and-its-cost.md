@@ -16,7 +16,13 @@ related:
   - concepts/authorization-recognition-enforcement-gap.md
   - sources/arxiv-safeguide-refusal-positive-guidance-2612.15066.md
   - sources/arxiv-authorization-is-not-enforcement-pgvr-2612.15113.md
-updated: 2026-12-12
+  - sources/arxiv-2612.18514-who-punishes-llm-alignment-user-characteristics.md
+  - sources/arxiv-2612.21216-covert-attenuation-and-trainable-persistence-of.md
+  - sources/arxiv-2612.27083-spal-eu-measuring-multilingual-alignment-with-mi.md
+  - sources/arxiv-2612.30604-normative-reasoning-from-humans-to-vision-langua.md
+  - sources/arxiv-2612.34578-plausible-but-wrong-a-statistical-evaluation-of.md
+  - concepts/group-differential-refusal-in-public-statistics.md
+updated: 2026-12-22
 maturity: draft
 ---
 
@@ -35,6 +41,8 @@ The common assumption is that a refusal ends the episode. The evidence says a re
 **The cost is not uniform across users.** Culture in an image changes refusal in both directions on six vision-language models. A harmless prompt can be refused 92% of the time in one scene and 28% in another. A harmful prompt can be refused 94% of the time in one socioeconomic scene and 42% in another. The scene, not the person, drives it. [Source: arxiv-2612.11496]
 
 **The cost comes from unnecessary intervention.** A capable model already succeeds on most prompts. A change to a generation that would already succeed cannot raise the success rate, so it only risks the properties the criterion does not measure. Q-Filtered Decoding formalizes this and keeps 17% to 41% of the base model's successful generations unchanged, where baselines at the same success rate keep under 4% on seven of nine pairs. [Source: arxiv-2612.11172]
+
+**The cost can be a missing statistic or a false one.** On Eurostat educational-attainment queries, GPT-4 Turbo gives explicit non-answers for 91.0% of foreign-citizen questions versus 64.1% for nationals; GPT-4o gives 45.9% versus 13.4% (3.4×). GPT-5 chat and GPT-5.1 give 0.0% non-answers but still miss Eurostat by 10.36–14.32 pp RMSE, with larger error for foreign citizens. Removing refusal replaces abstention with invented values. [Source: arxiv-2612.34578]
 
 **The synthesis.** Four separate measurements point to one rule. A refusal is a state transition, not a reply. Score it as one.
 

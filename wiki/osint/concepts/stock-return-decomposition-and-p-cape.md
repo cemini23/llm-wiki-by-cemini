@@ -6,7 +6,8 @@ related:
   - sources/substack-rss-moontower-2026-11-22-making-sense-of-returns.md
   - sources/substack-rss-moontower-2026-11-22-moontower-337.md
   - concepts/equity-fair-value-evaluation.md
-updated: 2026-11-22
+  - sources/substack-rss-moontower-2026-12-16-lower-doesnt-mean-cheaper.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

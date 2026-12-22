@@ -10,7 +10,9 @@ related:
   - sources/substack-rss-wublock-2026-12-05-weekly-project-updates-solana-sets-quantum-resis.md
   - sources/substack-rss-wublock-2026-12-11-wublockchain-weekly-anthropicopenai-uncover-ecc.md
   - sources/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md
-updated: 2026-12-12
+  - sources/substack-rss-wublock-2026-12-18-wublockchain-weekly-over-30b-in-btc-exits-quantu.md
+  - sources/substack-rss-wublock-2026-12-19-weekly-project-updates-ethereum-glamsterdam-may.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

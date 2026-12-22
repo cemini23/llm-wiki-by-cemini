@@ -6,7 +6,8 @@ related:
   - entities/tools/sparktoro.md
   - concepts/ai-assistant-usage-buyer-journey-share.md
   - concepts/search-query-data-supply.md
-updated: 2026-11-25
+  - sources/newsletter-rss-sparktoro-2026-12-14-dark-traffic-study-2026-google-analytics-missed.md
+updated: 2026-12-22
 maturity: draft
 ---
 
@@ -38,6 +39,8 @@ This page answers one question: what does SparkToro's Share of Influence measure
 **How to use it for a local business.** Two safe uses. First, as a hypothesis list: which channels might carry a customer before they choose a shop. Second, as a comparison between two audiences, such as two trade segments. Do not use it to plan GEO, local-pack, or citation work. It does not measure citations, rankings, or AI visibility. For those, see @concepts/ai-assistant-usage-buyer-journey-share.md and @concepts/search-query-data-supply.md.
 
 **What is missing.** No panel size, no country list, no formula, no validation. Mark any use as an estimate.
+
+**Dark traffic, 2026 update (2026-12-14, `[TENTATIVE]`).** SparkToro and Really Good Data published a 2026 update to their 2023 dark-traffic test. The RSS teaser says the study now covers **22 platforms beyond social networks**, including publishing platforms and AI tools, and the title says Google Analytics missed the source of **1 in 5 visits**. The capture is truncated before the method or any result, so record the claim only. It matters here as an attribution caveat: channel counts from analytics can miss sources. It does not measure citations, rankings, or AI visibility. See @sources/newsletter-rss-sparktoro-2026-12-14-dark-traffic-study-2026-google-analytics-missed.md.
 
 ## Snippets
 

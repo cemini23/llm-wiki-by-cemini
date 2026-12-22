@@ -31,7 +31,8 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-25-ainews-math-proofs-are-landing-faster-than-we-ca.md
   - concepts/coding-data-market.md
   - sources/newsletter-rss-latent-space-2026-11-27-inside-the-ai-training-data-market-gabe-greenber.md
-updated: 2026-11-29
+  - sources/newsletter-rss-latent-space-2026-12-15-how-harbor-became-the-standard-for-ai-agent-eval.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

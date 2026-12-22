@@ -8,7 +8,10 @@ related:
   - concepts/stochastic-calculus-foundations.md
   - concepts/variance-option-short-maturity-asymptotics.md
   - sources/arxiv-large-deviations-integrated-exponentials-volterra-2611.34567.md
-updated: 2026-11-26
+  - sources/arxiv-2612.28139-calibrating-local-rough-volatility-models-a-lift.md
+  - sources/arxiv-2612.31558-simple-dynamic-hedging-in-the-rough-heston-model.md
+  - concepts/rough-heston-dynamic-hedging.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept

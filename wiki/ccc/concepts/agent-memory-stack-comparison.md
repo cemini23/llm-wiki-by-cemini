@@ -45,9 +45,11 @@ related:
   - sources/arxiv-automem-metamemory-cognitive-skill-2607.01224.md
   - concepts/repeated-correction-mining.md
   - sources/eval-2026-12-13-url-09-deja-vu.md
+  - sources/arxiv-2612.24625-certmem-towards-reliable-long-term-memory-for-ll.md
+  - sources/newsletter-rss-latent-space-2026-12-17-how-langchain-runs-its-own-ai-agents-harrison-ch.md
 maturity: draft
 created: 2026-05-27
-updated: 2026-12-13
+updated: 2026-12-22
 cross-wiki-source: "@osint-wiki/sources/trading-posts-compilation-25-2026-05-27.md"
 ---
 

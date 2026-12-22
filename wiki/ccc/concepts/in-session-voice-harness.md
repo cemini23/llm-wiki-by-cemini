@@ -5,7 +5,8 @@ related:
   - sources/arxiv-amphionlive-full-duplex-voice-2612.13684.md
   - concepts/cross-process-plugin-agent-harness.md
   - concepts/voice-vs-keyboard-agent-input-robustness.md
-updated: 2026-12-10
+  - sources/newsletter-rss-latent-space-2026-12-19-ainews-live-duplex-ai-from-openai-google-and-thi.md
+updated: 2026-12-22
 maturity: draft
 ---
 

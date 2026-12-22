@@ -12,9 +12,10 @@ related:
   - sources/arxiv-2609-24934-culturally-responsive-llm-benchmark-audit.md
   - concepts/translation-finetune-forgetting-mt-instruction-audit.md
   - sources/arxiv-2609-28395-translation-finetune-forgetting-mt-instruction.md
+  - sources/arxiv-2612.27083-spal-eu-measuring-multilingual-alignment-with-mi.md
 maturity: draft
 created: 2026-08-12
-updated: 2026-10-09
+updated: 2026-12-22
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-lab-redteam.mdc (K272)"
 ---

@@ -48,10 +48,11 @@ related:
   - sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md
   - concepts/gbp-cover-photo.md
   - sources/newsletter-rss-sterling-sky-2026-12-09-what-you-need-to-know-about-chatgpt-business-pro.md
+  - sources/newsletter-rss-sterling-sky-2026-12-15-google-business-profile-agency-dashboard-how-to.md
 
 maturity: draft
 created: 2026-05-07
-updated: 2026-12-12
+updated: 2026-12-22
 
 ---
 
@@ -163,6 +164,8 @@ Each shop must have its own GBP listing with its own NAP, its own photos, and it
 **Review reporting (K-new, 2026-11-26).** A shop can report a review that breaks Google's policy, such as a competitor attack or a review from a person who never visited. The report flow is per review in Maps: three-dot menu, report, pick the reason, submit. The "Business Redressal Complaint Form" does **not** cover reviews. A report is a signal, not a decision, and removals can come in waves. Full policy list and channels are at @concepts/google-review-reporting.md [Source: @sources/newsletter-rss-sterling-sky-2026-11-24-how-to-report-a-business-for-fake-google-reviews.md] `[TENTATIVE]`.
 
 **Cover photo (K-new, 2026-11-29).** The cover photo is the image a listing shows at the top, and Google may use it in the 3-pack. The owner changes it in three steps: open the Business Profile, click the current Cover photo or Logo, then choose a photo. The article's image spec is 1332 x 750 px, must survive a square crop, subject in the top half, and an exterior close-up. Google may still swap in a recent upload or skip a logo. The source claims only a **display** effect ("increase the chances"), **not** a ranking effect, and gives examples rather than a controlled test. Full path and caveats at @concepts/gbp-cover-photo.md [Source: @sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md] `[TENTATIVE]`.
+
+**Agency Dashboard (2026-12-15, `[TENTATIVE]`).** The GBP Agency Dashboard is the centralized surface for an agency to manage multiple listings. The RSS TL;DR says agencies need a **domain-based email**, must follow specific steps to request or receive listing access, and can use **user groups** to assign employees to locations or business groups. The capture cuts off at the stated drawback. For a multi-shop operator, the access path and location-scoped user groups are the useful parts. See @sources/newsletter-rss-sterling-sky-2026-12-15-google-business-profile-agency-dashboard-how-to.md.
 
 ## Snippets
 

@@ -14,7 +14,8 @@ related:
   - concepts/variance-option-short-maturity-asymptotics.md
   - sources/arxiv-large-deviations-integrated-exponentials-volterra-2611.34567.md
   - concepts/merton-garman-path-integral-pricing.md
-updated: 2026-12-08
+  - sources/arxiv-2612.28139-calibrating-local-rough-volatility-models-a-lift.md
+updated: 2026-12-22
 ---
 
 ## Raw Concept
@@ -32,6 +33,8 @@ The practical method. Iterate: simulate with the current leverage factor, regres
 Why compactness matters. The factor can be refined directly against option quotes. In the paper's test, holding a two-factor Bergomi calibration from four weeks earlier, five iterations with 63 and 143 coefficients reproduced the surface within a few basis points across quoted strikes — the smaller one except in the left wing. A few regularised Gauss-Newton steps then put 87% and 95% of liquid quotes inside their bid-ask intervals.
 
 The transferable idea is the split: a small global object fitted by iteration, then a local quote-level correction. It avoids re-fitting the stochastic-volatility parameters on every recalibration.
+
+**Local rough volatility lift (2026-12-22).** `@sources/arxiv-2612.28139-calibrating-local-rough-volatility-models-a-lift.md` (Cheng, Cheng, Liu, arXiv 2612.28139) calibrates LSV with rough Heston as the reference. A finite-factor Markovian lift gives a semimartingale optimal-transport problem with option prices as constraints and deviation from the reference as cost; the dual HJB has an explicit spot-variance feedback. A physics-informed DeepONet learns the dual family offline, so recalibration uses the learned pricing map. On model-generated quotes, anchor IV MAE is 0.011/0.309 basis points for the 3-factor model and 0.024/1.066 bp for the 5-factor model; shifted-target recovered-model IV MAEs rise to 60-136 bp. Single-start online fit averages 0.551 s for local Heston and 0.993 s for local lifted Heston. The authors note that small surrogate error does not guarantee recovered-price accuracy.
 
 [OPEN QUESTION 2026-11-16] Existence and uniqueness of the underlying equation are open in general; the method is validated numerically, not proved.
 

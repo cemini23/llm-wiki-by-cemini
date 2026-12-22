@@ -8,7 +8,8 @@ related:
   - concepts/generative-ai-era-deepfake-landscape.md
   - sources/arxiv-2605-29809-cert-las-t2i-mov.md
   - entities/models/flux.md
-updated: 2026-11-22
+  - sources/arxiv-2612.19030-eigenmark-robust-and-undetectable-image-watermar.md
+updated: 2026-12-22
 maturity: draft
 ---
 

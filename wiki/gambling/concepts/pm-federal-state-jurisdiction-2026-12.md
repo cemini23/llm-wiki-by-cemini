@@ -10,10 +10,19 @@ related:
   - sources/substack-event-horizon-kalshi-scotus-brief-2026-12-08.md
   - sources/substack-rss-event-horizon-2026-12-09-conflicting-defense-bill-texts-raise-questions-a.md
   - sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md
+  - sources/substack-rss-event-horizon-2026-12-14-episode-45-prediction-markets-in-congress-with-s.md
+  - sources/substack-rss-event-horizon-2026-12-15-a-rough-monday-for-prediction-markets-ends-with.md
+  - sources/substack-rss-event-horizon-2026-12-16-kalshi-fights-on-two-fronts-new-scotus-petitions.md
+  - sources/substack-rss-event-horizon-2026-12-17-cftc-faces-a-potential-headache-from-new-senate.md
+  - sources/substack-rss-event-horizon-2026-12-18-ready-or-not-prediction-market-legislation-is-co.md
+  - sources/substack-rss-event-horizon-2026-12-21-episode-46-prediction-market-trader-caleb-davies.md
+  - sources/substack-rss-event-horizon-2026-12-22-congress-to-prediction-markets-no-betting-on-dea.md
+  - concepts/pm-nyc-council-marketing-hearing-2026-12.md
+  - concepts/pm-death-bets-act-2026-12.md
   - concepts/pm-hedging-cost-and-liquidity.md
 maturity: draft
 created: 2026-12-08
-updated: 2026-12-12
+updated: 2026-12-22
 ---
 
 ## Raw Concept
@@ -60,6 +69,23 @@ On **2026-12-10** the dispute widened, but it still produced no law:
 **No chamber has passed a reconciled NDAA.** The definition remains in the Senate text and out of the House text, and its survival is unknown on 2026-12-12. `[NEEDS VERIFICATION 2026-12-12]` A named senator's stated intent is not a vote, and a denied report is not evidence. [Source: @sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-on-in-congress-over-predi.md]
 
 **State track in the same window.** Michigan Senate Bill 1252, introduced by Senator Jeff Irwin with seven co-sponsors, would define and tax prediction-market event contracts as sports betting. It is introduced, not passed.
+
+### The 2026-12-14 to 2026-12-16 wave — 24-state suit, Massachusetts, SCOTUS petitions
+
+- **2026-12-14.** A bipartisan coalition of **24 state attorneys general** sued the CFTC in federal court in Ohio. The suit asks the court to declare the new rule unlawful and block enforcement. Prior steps: July 2026 (43 AGs) and 2026-11-18 (43 AGs) comment letters. Half the AGs are from each party. [Source: @sources/substack-rss-event-horizon-2026-12-15-a-rough-monday-for-prediction-markets-ends-with.md]
+- **2026-12-14.** The **Massachusetts Supreme Judicial Court** found Kalshi's sports contracts violate state sports-betting laws; the case returned to Superior Court, which had issued an injunction. A ban appears likely. [Source: @sources/substack-rss-event-horizon-2026-12-15-a-rough-monday-for-prediction-markets-ends-with.md]
+- **2026-12-11.** Two Nevada Democrats, Rep. Dina Titus and Rep. Steven Horsford, filed separate Congressional Review Act resolutions against the CFTC rule (91 Fed. Reg. 80646, 2026-12-09). [Source: @sources/substack-rss-event-horizon-2026-12-14-episode-45-prediction-markets-in-congress-with-s.md]
+- **2026-12-15.** Kalshi filed certiorari petitions asking SCOTUS to vacate and remand the **Sixth and Ninth Circuit** losses in light of the new CFTC rule. Kalshi opposes New Jersey's parallel petition, saying lower courts should first weigh the new regulations. California AG Rob Bonta moved for a preliminary injunction against KalshiEX. The newsletter reports the NDAA definition "seems dead, for now." [Source: @sources/substack-rss-event-horizon-2026-12-16-kalshi-fights-on-two-fronts-new-scotus-petitions.md]
+- **2026-12-11 to 12-16.** Nebraska AG Mike Hilgers sued Kalshi (Lancaster County), then OG.com and Underdog; OG.com and Underdog filed federal suits against Hilgers on 2026-12-14. A Michigan settlement resolves the contempt motion; **Nessel v. KalshiEX** continues. [Sources: @sources/substack-rss-event-horizon-2026-12-15-a-rough-monday-for-prediction-markets-ends-with.md, @sources/substack-rss-event-horizon-2026-12-16-kalshi-fights-on-two-fronts-new-scotus-petitions.md, @sources/substack-rss-event-horizon-2026-12-17-cftc-faces-a-potential-headache-from-new-senate.md]
+
+### The 2026-12-17 to 2026-12-22 wave — DEATH BETS Act and new commissioners
+
+- **2026-12-17.** Incoming Sen. **Sherrod Brown** will chair the Senate Agriculture Committee, which oversees the CFTC. Reps. Alexandria Ocasio-Cortez and Riley Moore introduced the **No Betting on Patients Act** (clinical trials and FDA actions). The CFTC granted DCM status to **Matchbook US** (RSBIX LLC). [Sources: @sources/substack-rss-event-horizon-2026-12-17-cftc-faces-a-potential-headache-from-new-senate.md, @sources/substack-rss-event-horizon-2026-12-18-ready-or-not-prediction-market-legislation-is-co.md]
+- **2026-12-18.** Event Horizon forecasts state and federal legislation in 2027; New Jersey filed its SCOTUS reply. [Source: @sources/substack-rss-event-horizon-2026-12-18-ready-or-not-prediction-market-legislation-is-co.md]
+- **2026-12-19/21.** Van Dyke convicted of wire fraud and acquitted on classified-info counts; New Jersey and Crypto.com reply briefs urge SCOTUS review now. The Senate confirmed CFTC commissioners Matthew Rowland and Nathan Anonick and SEC commissioners Kristin Johnson and Steven Levine. [Source: @sources/substack-rss-event-horizon-2026-12-21-episode-46-prediction-market-trader-caleb-davies.md]
+- **2026-12-21/22.** The House passed the **DEATH BETS Act** by voice vote; it awaits President Trump's signature. See `@concepts/pm-death-bets-act-2026-12.md`. California sued DraftKings over DFS and Pick6; Polymarket US backed Kalshi in the Eighth Circuit; Circa Sports exited Illinois. [Source: @sources/substack-rss-event-horizon-2026-12-22-congress-to-prediction-markets-no-betting-on-dea.md]
+
+**No Supreme Court ruling exists on 2026-12-22.** No reconciled NDAA is enacted. The DEATH BETS Act awaits signature. `[NEEDS VERIFICATION 2026-12-22]`
 
 ## Snippets
 

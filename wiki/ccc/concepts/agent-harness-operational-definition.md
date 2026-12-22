@@ -31,9 +31,10 @@ related:
   - concepts/modality-onboarding-harness.md
   - sources/arxiv-harnessnet-neural-feedback-control-2612.12582.md
   - sources/newsletter-rss-latent-space-2026-12-10-ainews-the-race-for-the-personal-superintelligen.md
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-16-building-ai-agents-with-angie-jones.md
 maturity: draft
 created: 2026-06-10
-updated: 2026-12-10
+updated: 2026-12-22
 ---
 
 ## Relations
