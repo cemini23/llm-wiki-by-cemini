@@ -52,7 +52,7 @@ Context; Harness verdict HARNESS_EXTRACT; Brief action MERGE_INTO_HARNESS_ROLLUP
 
 **Limits and open items.**
 
-- `[NEEDS VERIFICATION 2026-12-22]` Confirm that the local workstation scan finds zero surge.sh, -kit or `@tsconfig/strictest/index.js` artifacts.
+- `[CONFIRMED]` Local workstation scan on macOS (2026-12-22): zero IOC hits for surge.sh, dxgibudget, icmhost or hydratePresetGrammar across `~/.agents`, `~/.claude` (session transcripts excluded), `~/.cursor`, `~/.codex` and `~/Projects` outside the wiki incident records, and zero `node_modules/@tsconfig/strictest/index.js` matches. The Windows `%LOCALAPPDATA%\Microsoft\Windows\ICM` path is N/A on macOS.
 - CLAIMED (unverified) in the screenshot: #1–#3,237, 186K, 1,259 Safe, Issue #3088, 2MB padding, `status: ok`, and Kilo as a runtime.
 
 ## Snippets

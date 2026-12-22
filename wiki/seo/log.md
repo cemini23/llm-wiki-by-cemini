@@ -2628,3 +2628,10 @@ Read-only Gate #4 and Gate #6 audit of `seo-audit.zip`. Unzipped to a temporary 
 - **Backlinks:** geo-paid-placement-networks, citation-building, generative-engine-optimization, content-strategy-local, adaptive-rag-internal-linking-geo, geo-visibility-measurement, schema-markup-local, entities/tools/google-search-console, sources/eval-2026-12-08-url-13-distribb-io (all `updated: 2026-12-22`).
 - **seo-pulse queue:** `/Users/claudiobarone/Projects/seo-pulse/briefs/seo-pulse-upgrade-queue.md` — Item 7 added (Google Search Status incident overlay, Extract, OPEN — Phase-0 PASS), Last updated 2026-12-22.
 - **Index** — 2026-12-22 "Multi-Wiki Dual-Track Evaluation 2026-12-22 — 9 SEO items" section rows. Routing: wiki-only; no distribution.
+
+## [2026-12-22] retry | Batch 2 Retry Queue - 9 GitHub repos and Google status record
+
+- **Google Search Status.** `https://status.search.google.com/incidents.json` (HTTP 200) confirms `fU879N8NogSGvAqh2dqp`, "January 2027 core update", preannounced, `begin` 2026-12-16T18:00:00Z. Already ingested into `seo:pulse` (`ranking_incidents`, status `preannounced`, last checked 2026-12-22T14:47:14Z).
+- **GitHub repositories.** All 9 are live, have 0 stars, and were pushed in the same minute on 2026-12-22 (13:51 to 13:52 UTC). 8 grade SKIP / SUPERSEDED: drivenly/geo-toolkit (MIT), LucasFerrazSEO/topical-map-seo-geo (Other), LucasFerrazSEO/seo-geo-templates (Other: CC BY 4.0 per description), LucasFerrazSEO/citability-lint (MIT), LucasFerrazSEO/chunk-boundary-lint (MIT), LucasFerrazSEO/jsonld-graph-check (MIT), LucasFerrazSEO/faq-schema-parity-check (MIT), LucasFerrazSEO/ai-crawler-log-parser (MIT). 1 grades EXTRACT-CONCEPT: LucasFerrazSEO/snippet-pixel-measure (MIT, 0 stars); seo-pulse already has the native pixel-width check in `aeo_hygiene.py`, so no 0-star dependency is added.
+- **Updated:** `concepts/seo-eval-retrieval-queue.md` (Batch 2 retry results table).
+- **seo-pulse queue:** `/Users/claudiobarone/Projects/seo-pulse/briefs/seo-pulse-upgrade-queue.md` - Item 8 added (snippet-pixel-measure, EXTRACT-CONCEPT) and Batch 2 results recorded.
