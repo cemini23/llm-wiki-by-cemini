@@ -21,9 +21,10 @@ related:
   - entities/tools/pykirigami.md
   - sources/2026-jang-monorigami-sla-origami-pneumatic.md
   - sources/2026-huang-mfps-monolithic-force-proprioception.md
+  - sources/arxiv-2612.42515-shape-morphing-mechanisms-with-freeform-plates.md
 maturity: draft
 created: 2026-05-23
-updated: 2026-09-30
+updated: 2026-12-30
 ---
 
 ## Relations
@@ -50,6 +51,11 @@ Shape-changing **products** (kinetic lamps, morphing toys, soft grippers, wearab
 | **SLA origami pneumatics (MONORIGAMI)** | @sources/2026-jang-monorigami-sla-origami-pneumatic.md | **SLA** (Form 3) + vacuum | Flexible 80A resin; thickness-tier facets/creases | **REFERENCE** — monolithic multi-DoF modules; **not FFF** |
 | **SLA + SMA + inductive sense** | @sources/2026-lee-fluxlab-sma-sla.md | **SLA** (Form 4B) + post-assembly | Silicone 40A resin + Nitinol spring | **Not FDM**—skip for FFF-only readers |
 | **DIW NAT-LCE** | @sources/2026-li-lce-nat-diw-hybrid-cooling.md | Custom **DIW** + UV | Oligomer inks | **Background only**—specialty soft-matter lab |
+| **Rigid plate morphers** | @sources/arxiv-2612.42515-shape-morphing-mechanisms-with-freeform-plates.md | **UV-curable resin** (Lite SPSS600) + Chicago screw pins | Rigid freeform plates, one plate per layer | **Not FDM** — 1-DOF linkage; four prototypes printed, validated by eye only |
+
+### Plate morphers — rigid linkage, not material morphing (2026-12-30)
+
+@sources/arxiv-2612.42515-shape-morphing-mechanisms-with-freeform-plates.md takes a different route from the rest of this page. Nothing bends. Each link is a freeform 2D plate, stacked in its own layer, and the silhouette of the stack at each crank angle shows a target shape. A differential-evolution inverse design plus a vision-language model designs morphers from a text prompt. For "mushroom → car → boot", the silhouette error falls from 3.42% (four-bar) to 1.00% (eight-bar) as design time rises from 36 to 87 min. Four resin prototypes move between their target shapes. The paper gives no layer height, tolerance, force or cycle-life data, so it is a design-method reference, not an FFF process result. [TENTATIVE — one source]
 
 ### Programming via Printing (PvP) — the FDM-native path
 

@@ -20,7 +20,9 @@ related:
   - concepts/agent-training-data-market.md
   - sources/newsletter-rss-pragmatic-engineer-2026-12-08-whats-a-software-factory-anyway.md
   - sources/newsletter-rss-latent-space-2026-12-17-top-5-ai-software-development-trends-of-2026.md
-updated: 2026-12-22
+  - sources/newsletter-rss-latent-space-2026-12-24-the-death-of-human-code-review-greptile-ceo-daks.md
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-23-the-pragmatic-engineer-in-2026.md
+updated: 2026-12-30
 maturity: draft
 ---
 

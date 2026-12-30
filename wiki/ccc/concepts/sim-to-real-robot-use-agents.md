@@ -8,7 +8,8 @@ related:
   - sources/arxiv-2612.22791-bayesian-rua-posterior-guided-epistemic-control.md
   - sources/arxiv-2612.31345-aurorua-training-vlms-into-open-source-robot-use.md
   - sources/arxiv-2612.34811-liverua-towards-real-time-physically-interactive.md
-updated: 2026-12-22
+  - sources/arxiv-2612.41437-rua-r1-scaling-reinforcement-learning-across-het.md
+updated: 2026-12-30
 ---
 
 ## Raw Concept

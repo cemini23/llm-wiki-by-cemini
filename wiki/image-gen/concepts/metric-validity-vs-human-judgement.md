@@ -9,9 +9,11 @@ related:
   - concepts/asr-roundtrip-tts-eval-limits.md
   - concepts/reconstruction-based-t2v-benchmarking.md
   - concepts/federated-daily-research-digest.md
+  - sources/arxiv-2612.41416-videogear-do-video-generation-and-editing-models.md
+  - concepts/vision-encoder-quality-cue-transmission.md
 maturity: draft
 created: 2026-10-12
-updated: 2026-10-12
+updated: 2026-12-30
 ---
 
 ## Relations

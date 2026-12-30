@@ -17,9 +17,10 @@ related:
   - concepts/probe-internal-recognition-sandbagging-audit.md
   - concepts/llm-explanation-necessary-sufficient-audit.md
   - concepts/deep-noir-steering-discovery-chronometry.md
+  - sources/arxiv-2612.39218-does-reasoning-really-make-llms-safer-a-capabili.md
 maturity: draft
 created: 2026-08-26
-updated: 2026-10-09
+updated: 2026-12-30
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-agent-audit.mdc (K308)"
 ---
@@ -49,6 +50,8 @@ Visible CoT can improve answers **and** give humans a surface to scrutinize. K30
 4. **Closed models** — when chain text is hidden, rely on **external verification** (tool receipts, state diffs), not answer confidence.
 
 Authorized lab framing for medical models; methodology applies to security copilots and agent audit panels.
+
+**Structured reasoning is not a safety control (2026-12-30).** The reasoning-safety scaling study freezes one structured trace and reuses it across Best-of-N candidates. It separates reasoning control from response realization. Effects depend on scale and family: ST-BoN harms 0.8B–2B Qwen3.5 models, is transitional at 4B, and becomes safer at 9B–27B; Gemma-4 gains are weaker. Visible reasoning drift is associated with harm, but regenerating from the last safety-consistent prefix leaves harm and attack success high. Token-level signals predict drift weakly. For audit practice: treat a safety trace as a claim to verify, not proof of the final action. [Source: arxiv-2612.39218-does-reasoning-really-make-llms-safer-a-capabili p.1–2, p.8–9]
 
 ## Snippets
 

@@ -12,7 +12,9 @@ related:
   - sources/substack-rss-wublock-2026-12-12-weekly-project-updates-ondo-founders-death-spark.md
   - sources/substack-rss-wublock-2026-12-18-wublockchain-weekly-over-30b-in-btc-exits-quantu.md
   - sources/substack-rss-wublock-2026-12-19-weekly-project-updates-ethereum-glamsterdam-may.md
-updated: 2026-12-22
+  - sources/substack-rss-wublock-2026-12-25-wublockchain-weekly-us-finalizes-state-stablecoi.md
+  - sources/substack-rss-wublock-2026-12-26-weekly-project-updates-ethereum-picks-pq-orbit-u.md
+updated: 2026-12-30
 ---
 
 ## Raw Concept

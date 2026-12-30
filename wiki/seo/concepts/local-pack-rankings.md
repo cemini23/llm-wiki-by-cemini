@@ -31,9 +31,11 @@ related:
   - concepts/gbp-business-hours.md
   - sources/newsletter-rss-sterling-sky-2026-11-25-how-to-change-a-google-business-profile-cover-ph.md
   - concepts/gbp-cover-photo.md
+  - sources/newsletter-rss-sterling-sky-2026-12-22-how-to-get-a-place-label-on-google-maps.md
+  - concepts/google-maps-place-labels.md
 maturity: draft
 created: 2026-05-07
-updated: 2026-11-29
+updated: 2026-12-30
 ---
 
 ## Relations

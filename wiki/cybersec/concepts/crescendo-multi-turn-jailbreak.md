@@ -44,9 +44,10 @@ related:
   - sources/arxiv-2608-05108-piminer-prompt-injection-redteam.md
   - sources/arxiv-2610.40627-shallowdefend-harnessing-shallow-safety-alignmen-2026-11-01.md
   - concepts/deferred-semantic-commitment.md
+  - sources/arxiv-2612.36128-ck-red-red-teaming-voice-agents-with-spoken-mult.md
 maturity: validated
 created: 2026-05-13
-updated: 2026-11-22
+updated: 2026-12-30
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-lab-redteam.mdc"
 ---
@@ -113,6 +114,8 @@ Real adversarial users of deployed LLMs converse multi-turn. They don't send one
 ### Authorized use
 
 Same floor as @concepts/llm-adversarial-fuzzing.md. Crescendo is dual-use; test only LLMs you own or have explicit authorization to test.
+
+**Voice-agent extension (2026-12-30).** CK-Red applies Crescendo with turn erasure over speech to twelve production voice agents. Every turn opens a new session with the kept history and the newest spoken line. Refused turns and their database changes are erased. Across 1,507 attacks, every agent broke 7 to 16 of 32 goals; 142 of 384 agent–goal pairs (37%) were full breaks. Leaks dominate: data leakage 97% and privacy 85%, against 8% for fabrication and bias. One attack per goal finds only 57% of the breaks found within five attacks. The top agent still cancelled a $5,228 booking without the required user id. The paper recommends policy checks in the tools, not only in the model. [Source: arxiv-2612.36128-ck-red-red-teaming-voice-agents-with-spoken-mult p.1, p.4–8]
 
 ## Snippets
 

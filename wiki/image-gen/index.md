@@ -1528,4 +1528,34 @@ Concepts:
 |------|---------|----------|
 | [eval 2026-12-22 URL 14 — doorlessai/explainer-video](sources/eval-2026-12-22-url-14-doorlessai-explainer-video.md) | Watch, HARNESS NONE. Agent Skill plus Node.js/Three.js renderer, 132 animation templates, 1080p MP4; MIT via third party; unresolved QAI finding on scripts/quick-render.sh. | draft |
 
+## Ingest 2026-12-30 — arXiv batch (15 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Camsistency](sources/arxiv-2612.37715-camsistency-consistent-multi-trajectory-video-re.md) | Training-free cross-view attention routing for consistent multi-trajectory re-rendering; matched pixels up to 2.8x; 4D PSNR +4.2 dB | draft |
+| [Demographic bias in T2I](sources/arxiv-2612.37735-demographic-bias-in-text-to-image-generation-a-c.md) | Four-model audit of 84,000 images; female share 6.9-15.7%; prompt debiasing raises it to 41.5-50.8%, MAD -81-98% | draft |
+| [VOVR](sources/arxiv-2612.37737-vovr-effective-vision-only-video-restoration.md) | Vision-only one-step video restoration; RealVSR PSNR 19.06->20.29; user study 56.7% | draft |
+| [WorldVerse](sources/arxiv-2612.39578-worldverse-any-views-to-compose-one-world-to-tra.md) | Video-diffusion world model with RankRoPE for any view layouts; Orbia 77.41 (first open-source), WorldExam PSNR 26.69 | draft |
+| [Quality cue transmission](sources/arxiv-2612.39597-on-the-transmission-of-image-quality-cues-in-vis.md) | Quality cues in vision encoders; block-18 CLIP readout 0.754 SRCC; residual protection 0.744 SRCC at 75.85% zero-shot | draft |
+| [SolarWM-Lite](sources/arxiv-2612.39765-solarwm-lite-less-is-more-for-interactive-world.md) | 67k clips and 4k steps cut FVD 23%; WBench 82.7; Orbia 81.41; 24.4 FPS at 768p | draft |
+| [CDLM-Solver](sources/arxiv-2612.41338-cdlm-solver-continuous-diffusion-language-models.md) | Training-free CDLM sampler; 1024 tokens in 16 NFEs, 45x faster, Gen-PPL -33-57% (weak domain fit) | draft |
+| [DaCapo](sources/arxiv-2612.41409-dacapo-unified-real-time-character-replacement-f.md) | Mask-free minute-scale character replacement; 27.3 FPS at 768p; PSNR 21.89-21.72 over 60 s | draft |
+| [VideoGEAR](sources/arxiv-2612.41416-videogear-do-video-generation-and-editing-models.md) | Six-law instruction benchmark; 10.8% human pass rate; judge kappa 0.65 vs 0.29 | draft |
+| [DGA](sources/arxiv-2612.45238-reinforcement-learning-for-diffusion-llms-via-en.md) | Energy-based Gibbs RL for diffusion LLMs; Sudoku 91.6%, Countdown 76.6%; 7.4 h training (weak domain fit) | draft |
+| [FastRSI](sources/arxiv-2612.45300-fastrsi-technical-report-fast-non-intrusive-recu.md) | Inference-engine RSI; 2.26x trial rate; LLM speedups 1.59-3.89x; Wan2.2 1.46x (partial fit) | draft |
+| [LexA](sources/arxiv-2612.45385-lexa-scaling-language-model-adaptation-beyond-gp.md) | CPU-backed lexical adapters; bank 4K->128K raises QA 26.65->88.76%; WikiDYK 33.63% (weak domain fit) | draft |
+| [PixelWorld](sources/arxiv-2612.47147-pixelworld-physically-consistent-video-generatio.md) | LLM pixel programming; Physics-IQ 60.46, Last Exam 73.54, PhyGenBench 0.833, PCVE 0.788 | draft |
+| [Discrete noise levels](sources/arxiv-2612.47148-which-noise-levels-matter-in-diffusion-on-discre.md) | Log-Sobolev bounds on which noise levels matter in discrete diffusion (theory; weak domain fit) | draft |
+| [GenFusion360](sources/arxiv-2612.47188-imagine-a-world-with-an-evolving-panoramic-memor.md) | Evolving panoramic memory for 3D scene generation; PSNR +2.4 dB; update WS-PSNR 14.29->18.53 | draft |
+| [T2I demographic bias auditing](concepts/t2i-demographic-bias-auditing.md) | Concept page for cross-model occupational demographic bias auditing and debiasing | draft |
+| [Vision-only video restoration](concepts/vision-only-video-restoration.md) | Concept page for VOVR vision-only video restoration | draft |
+| [Vision-encoder quality cue transmission](concepts/vision-encoder-quality-cue-transmission.md) | Concept page for how quality cues reach vision-encoder outputs | draft |
+| [Continuous diffusion LM sampling](concepts/continuous-diffusion-language-model-sampling.md) | Concept page for CDLM-Solver few-step sampling (peripheral) | draft |
+| [Video character replacement](concepts/video-character-replacement.md) | Concept page for minute-scale mask-free character replacement (DaCapo) | draft |
+| [Diffusion-LLM Gibbs alignment](concepts/diffusion-llm-gibbs-alignment.md) | Concept page for energy-based RL for diffusion LLMs (peripheral) | draft |
+| [Inference-engine RSI](concepts/inference-engine-recursive-self-improvement.md) | Concept page for FastRSI closed-loop serving-engine optimization | draft |
+| [CPU-backed lexical adapters](concepts/cpu-backed-lexical-adapters.md) | Concept page for LexA CPU-resident lexical adaptation (peripheral) | draft |
+| [Pixel programming](concepts/pixel-programming-video-generation.md) | Concept page for PixelWorld LLM pixel programming | draft |
+| [Discrete diffusion noise schedule theory](concepts/discrete-diffusion-noise-schedule-theory.md) | Concept page for log-Sobolev noise-level bounds in discrete diffusion (peripheral) | draft |
+
 

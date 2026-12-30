@@ -7,7 +7,8 @@ related:
   - concepts/subagent-orchestration.md
   - concepts/timeout-cascade-cost-aware-routing.md
   - concepts/decision-model-hybrid-agent-routing.md
-updated: 2026-11-25
+  - sources/arxiv-2612.46468-agentic-iot-benchmarking-through-end-to-end-eval.md
+updated: 2026-12-30
 maturity: draft
 ---
 

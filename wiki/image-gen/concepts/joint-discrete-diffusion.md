@@ -3,7 +3,9 @@ title: Joint discrete diffusion with a CRF head (JoDD)
 type: concept
 related:
   - sources/arxiv-2612.29437-joint-discrete-diffusion.md
-updated: 2026-12-22
+  - concepts/continuous-diffusion-language-model-sampling.md
+  - concepts/discrete-diffusion-noise-schedule-theory.md
+updated: 2026-12-30
 maturity: draft
 ---
 

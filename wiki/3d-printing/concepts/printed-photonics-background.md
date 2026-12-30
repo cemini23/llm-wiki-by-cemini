@@ -19,9 +19,10 @@ related:
   - sources/arxiv-hybrid-holographic-acoustic-tweezers-2612.05345.md
   - sources/arxiv-3d-printing-crystalline-silicon-nanostructures-2612.05706.md
   - sources/arxiv-2612.30562-topology-optimized-3d-printed-metasurfaces-for-b.md
+  - sources/arxiv-2612.39871-analog-dispersion-engineering-in-thz-links-using.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Relations
@@ -63,6 +64,10 @@ None of the three changes the store-ops verdict above: near zero. [TENTATIVE —
 ### FFF microwave absorber from commodity PETG (2026-12-22)
 
 @sources/arxiv-2612.30562-topology-optimized-3d-printed-metasurfaces-for-b.md is a stronger FFF counterexample to the near-zero verdict. It prints a non-grounded microwave absorber on a dual-toolhead Prusa XL from two commercial filaments, PETG and PETG-ESD. Measured absorption is about 90% or higher from 8.5 to 11.5 GHz. It needs no custom composite filament and no metal backing. This is still lab RF hardware, not store stock. [TENTATIVE — one source]
+
+### 3D-printed THz serpentine waveguides (2026-12-30)
+
+@sources/arxiv-2612.39871-analog-dispersion-engineering-in-thz-links-using.md sets the group-velocity dispersion of terahertz pulses by the bend radius of a parallel-plate waveguide. The guides are printed in resin on an SLA printer (Asiga Freeform PRO2, 50 µm XY) and coated with silver by mirror deposition. Measured THz time-domain signals show positive dispersion over 221–300 GHz at R = 0.1 mm and near-zero dispersion at 257 GHz at R = 0.35 mm. This is an optics and communications result, not an FDM result. It adds one more SLA-plus-plating item to this page. The paper reports no resin, layer height, or plating thickness. [TENTATIVE — one source]
 
 ## Snippets
 

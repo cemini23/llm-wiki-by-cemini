@@ -49,10 +49,12 @@ related:
   - concepts/gbp-cover-photo.md
   - sources/newsletter-rss-sterling-sky-2026-12-09-what-you-need-to-know-about-chatgpt-business-pro.md
   - sources/newsletter-rss-sterling-sky-2026-12-15-google-business-profile-agency-dashboard-how-to.md
+  - concepts/google-maps-place-labels.md
+  - sources/newsletter-rss-sterling-sky-2026-12-22-how-to-get-a-place-label-on-google-maps.md
 
 maturity: draft
 created: 2026-05-07
-updated: 2026-12-22
+updated: 2026-12-30
 
 ---
 

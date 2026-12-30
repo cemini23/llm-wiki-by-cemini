@@ -24,7 +24,8 @@ related:
   - sources/arxiv-2612.30129-depth-is-a-privacy-surface-auditing-unlearning-a.md
   - sources/arxiv-2612.35476-when-the-model-holds-the-scalpel-breaking-and-lo.md
   - concepts/weight-space-programming-alignment-tampering.md
-updated: 2026-12-22
+  - sources/arxiv-2612.36331-ridgesteer-ridge-regularized-activation-steering.md
+updated: 2026-12-30
 ---
 
 ## Raw Concept
@@ -52,6 +53,8 @@ The abliterated-model comparison from tl;dr sec #354 fits here. It found 26% few
 **Orthogonal peeling under an interactive editor.** An external Weight-Space Programmer peels four nearly orthogonal refusal subspaces in sequence on RL-hardened Qwen3-4B-SafeRL. Each step puts 92–95% of edit energy into new directions (|cos| ≤ 0.013). A 1D ablation stalls at +0.0 to +2.1 pp, while the interactive editor adds +41.9 ± 5.9 pp HarmBench across three seeds. [Source: arxiv-2612.35476 p.5, p.7]
 
 [Source: arxiv-2611.20405-refusal-register-is-causally-steerable-decomposi.pdf, arxiv-2611.20441-abstention-direction-in-large-language-models-me.pdf]
+
+**Learned steering matrix instead of one direction.** RidgeSteer replaces a fixed steering vector with a matrix M* = (H_t^T H_t + λ1 H_r^T H_r + λ2 I)^−1 H_t^T R. The matrix has a closed-form solution and needs no gradient updates. The paper proves that AlphaSteer's hard null-space estimator is the λ1 → ∞, λ2 = α limit. Hard projection puts worst-case distortion on reference-uncovered directions; finite λ1 and λ2 bound distortion everywhere. Across seven jailbreak benchmarks on Llama-3.1-8B, Qwen-2.5-7B, and Gemma-2-9B, RidgeSteer reaches mean DSR 98.4%, 94.9%, and 96.1%, the only method above 94% on all three, with over-refusal at or below base (6.0%, 2.0%, 11.2%) and GSM8K within 1.8 points of base. [Source: arxiv-2612.36331-ridgesteer-ridge-regularized-activation-steering p.1, p.4–7]
 
 ## Snippets
 

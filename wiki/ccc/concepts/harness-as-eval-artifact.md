@@ -38,11 +38,12 @@ related:
   - concepts/backward-compatible-migration-benchmark.md
   - concepts/private-test-set-leaderboard.md
   - sources/newsletter-rss-latent-space-2026-12-15-how-harbor-became-the-standard-for-ai-agent-eval.md
+  - sources/arxiv-2612.39727-a-harness-for-evaluating-coding-agents-that-buil.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-09-02
-updated: 2026-12-22
+updated: 2026-12-30
 
 ---
 

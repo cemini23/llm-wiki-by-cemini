@@ -61,9 +61,10 @@ related:
   - sources/substack-rss-capital-flows-2026-10-11-sovereign-debt-volatility.md
   - sources/substack-rss-wublock-2026-12-14-wublockchain-weekly-outlook-ecb-boe-and-boj-rate.md
   - sources/substack-rss-wublock-2026-12-21-wublockchain-weekly-outlook-us-pce-and-gdp-take.md
+  - sources/substack-rss-wublock-2026-12-28-wublockchain-weekly-outlook-fed-minutes-reveal-r.md
 maturity: draft
 created: 2026-08-12
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Relations

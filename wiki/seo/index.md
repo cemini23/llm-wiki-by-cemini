@@ -743,3 +743,37 @@ No new concepts. Updated concepts: share-of-influence-channel-measurement, compe
 | [Image 2 — @borjafat Distribb Claude backlinks](sources/eval-2026-12-22-image-02-distribb-claude-backlinks.md) | Context. Distribb plugin rejected (cloud SaaS, link exchange, OAuth write scope); manual broken-link and listicle PR notes kept; claims unverified | draft |
 
 New concepts: google-search-status-incident-overlay, seo-eval-retrieval-queue. Updated concepts: geo-paid-placement-networks, citation-building, generative-engine-optimization, content-strategy-local, adaptive-rag-internal-linking-geo, geo-visibility-measurement, schema-markup-local. Updated entities: tools/google-search-console. Updated source: eval-2026-12-08-url-13-distribb-io. seo-pulse upgrade queue: Item 7 added.
+
+## Ingest 2026-12-30 — arXiv batch (15 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [BONUS — neural universal search](sources/arxiv-2612.37003-bias-optimal-neural-universal-search-with-large.md) | LLM program search; HumanEval 97.6–99.4%, SciCode 59.0%. Weak fit; program-search paper (cs.AI) | draft |
+| [MCTS-EPPL — evolutionary preference learning](sources/arxiv-2612.37335-evolutionary-potential-aware-iterative-preferenc.md) | MCTS + DPO heuristic design; best in 8 of 9 ACO settings. Weak fit; optimization paper | draft |
+| [FocalRL — focal credit assignment](sources/arxiv-2612.37570-focal-credit-assignment-for-ultra-long-horizon-a.md) | Agent RL local repair; BrowseComp 57.9% (9B). Weak fit; RL/agent-training paper | draft |
+| [Search-ASR — speech agents that search](sources/arxiv-2612.38649-search-asr-training-speech-agents-to-search-for.md) | Web search inside ASR; WER −53.1%, CER −25.5%. Weak fit; ASR paper (cs.CL) | draft |
+| [EvoHGS — LLM-evolved VRP solver](sources/arxiv-2612.39417-co-evolving-large-language-model-with-vehicle-ro.md) | LLM + HGS operator evolution; −0.11 to −0.21% gap at n=100. No SEO link (OR) | draft |
+| [Session Master Kit — long-lived agent loop](sources/arxiv-2612.39690-session-master-kit-running-a-long-lived-autonomo.md) | 1,409/1,498 tasks done; context 380k to 185k tokens. No SEO link (agent harness) | draft |
+| [GraphRAG without a graph database](sources/arxiv-2612.40121-graphrag-without-a-graph-database-dual-index-tri.md) | Dual-index triplets: recall@10 +9.1pp, answer accuracy +4.6pp. Real SEO edge (retrieval architecture) | draft |
+| [AVLECSUMM — lecture summaries](sources/arxiv-2612.40574-do-video-llms-write-good-lecture-summaries-measu.md) | 1,038 Qs / 395 lectures; single-pass keeps 34.1% vs 72.4% with video. Weak fit (video-LLM) | draft |
+| [MO-GEPA — multi-objective prompt search](sources/arxiv-2612.41428-mo-gepa-pareto-aware-multi-objective-search-in-r.md) | Pareto prompt optimization; beats baselines in 5/6 settings, 36% smaller archive. Weak fit (prompt optimization) | draft |
+| [CoRe-Search — homogenization trap](sources/arxiv-2612.44885-when-confidence-short-circuits-exploration-break.md) | Tree search against confident collapse; BlocksWorld 35.3% on Llama-3.1-8B. No SEO link (test-time scaling) | draft |
+| [Same Text, Different Cache](sources/arxiv-2612.44916-same-text-different-cache-characterizing-kv-cach.md) | KV cache drop changes next action ≥83.7% less; restore up to 12.7× faster. No SEO link (serving systems) | draft |
+| [SimProgrammer — human behavior simulation](sources/arxiv-2612.45002-simprogrammer-simulating-human-behaviors-with-ll.md) | LLM-generated behavioral programs; 9 of 15 metrics rank first. No SEO link | draft |
+| [MedRule — rule-based medical imaging](sources/arxiv-2612.45907-medrule-rethinking-rule-based-medical-image-anal.md) | LLM-designed classical predictors; AUROC 0.882 melanoma, 0.770 chest CT. No SEO link | draft |
+| [NSR — neural-to-symbolic web content extraction](sources/arxiv-2612.46084-neural-to-symbolic-web-content-extraction-at-bil.md) | Layout-cluster symbolic decoders; WebMainBench 0.9137 F1; 60 vs 1,205.6 GPU-days on 5B pages. Real SEO edge (technical SEO) | draft |
+| [Step-Opt++ — evolutionary data synthesis](sources/arxiv-2612.46786-step-opt-evolutionary-data-synthesis-and-solver.md) | OR modeling with solver-verified learning; 81.76% vs 70.24% avg. No SEO link (OR) | draft |
+| [Web main-content extraction for search](concepts/web-main-content-extraction-for-search.md) | New concept: stage-0 extraction and its effect on indexing, retrieval, and AI citation | draft |
+
+New concept: web-main-content-extraction-for-search. Updated concepts: corpus-overflow-out-of-scope, retrieval-vs-citation-visibility-geo, passage-evidence-screening-geo.
+
+## Ingest 2026-12-30 — RSS batch (2 items)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Sterling Sky — Value of a single link](sources/newsletter-rss-sterling-sky-2026-12-22-how-to-calculate-the-value-of-a-single-link-and.md) | DA is not proof of a good link; check ranking pages, index status, link type, anchor text. Truncated teaser | draft |
+| [Sterling Sky — Place labels on Google Maps](sources/newsletter-rss-sterling-sky-2026-12-22-how-to-get-a-place-label-on-google-maps.md) | Study: more labelled listings had websites; no-zoom labels avg 6,455 reviews. Truncated teaser | draft |
+| [Backlink value evaluation](concepts/backlink-value-evaluation.md) | New concept: page-level and link-level checks for one earned link | draft |
+| [Google Maps place labels](concepts/google-maps-place-labels.md) | New concept: business-name labels on the Google Maps surface; website + review correlation | draft |
+
+New concepts: backlink-value-evaluation, google-maps-place-labels. Updated concepts: citation-building, local-seo-foundations, local-pack-rankings, google-business-profile, reviews-reputation-management.

@@ -40,9 +40,11 @@ related:
   - sources/newsletter-rss-sterling-sky-2026-11-22-google-business-profile-verification-9-easy-step.md
   - sources/eval-2026-12-22-url-02-viralseo-backlink-bot.md
   - sources/eval-2026-12-22-image-02-distribb-claude-backlinks.md
+  - sources/newsletter-rss-sterling-sky-2026-12-22-how-to-calculate-the-value-of-a-single-link-and.md
+  - concepts/backlink-value-evaluation.md
 maturity: validated
 created: 2026-05-07
-updated: 2026-12-22
+updated: 2026-12-30
 
 ---
 

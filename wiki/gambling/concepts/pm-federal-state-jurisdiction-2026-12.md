@@ -20,9 +20,14 @@ related:
   - concepts/pm-nyc-council-marketing-hearing-2026-12.md
   - concepts/pm-death-bets-act-2026-12.md
   - concepts/pm-hedging-cost-and-liquidity.md
+  - sources/substack-rss-event-horizon-2026-12-23-scotus-to-consider-prediction-markets-petitions.md
+  - sources/substack-rss-event-horizon-2026-12-28-why-did-kalshi-make-a-bad-story-worse.md
+  - sources/substack-rss-event-horizon-2026-12-29-episode-47-the-top-five-prediction-market-storie.md
+  - sources/substack-rss-event-horizon-2026-12-30-betting-on-cuba-and-the-dichotomy-of-polymarketc.md
+  - concepts/pm-cuba-strike-markets-polymarket-international-2026-12.md
 maturity: draft
 created: 2026-12-08
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Raw Concept
@@ -86,6 +91,15 @@ On **2026-12-10** the dispute widened, but it still produced no law:
 - **2026-12-21/22.** The House passed the **DEATH BETS Act** by voice vote; it awaits President Trump's signature. See `@concepts/pm-death-bets-act-2026-12.md`. California sued DraftKings over DFS and Pick6; Polymarket US backed Kalshi in the Eighth Circuit; Circa Sports exited Illinois. [Source: @sources/substack-rss-event-horizon-2026-12-22-congress-to-prediction-markets-no-betting-on-dea.md]
 
 **No Supreme Court ruling exists on 2026-12-22.** No reconciled NDAA is enacted. The DEATH BETS Act awaits signature. `[NEEDS VERIFICATION 2026-12-22]`
+
+### The 2026-12-23 to 2026-12-30 wave — SCOTUS Jan. 8 conference, CFTC sues California, DEATH BETS Act signed
+
+- **2026-12-23.** SCOTUS will consider three prediction-market petitions at its **Jan. 8** conference: **New Jersey v. Kalshi** (Third Circuit), **Robinhood v. Nevada**, and **Crypto.com v. Nevada** (Ninth Circuit). A denial would likely show on Jan. 11; a grant could come after the Jan. 15 conference, with spring argument and an early-summer ruling. A Solicitor General invitation would likely push argument to the next term. Kalshi asks SCOTUS to send the cases back to the appellate courts. The CFTC sued **California** on Monday (2026-12-21) to block a state-court order against Kalshi's sports event contracts; California is the **13th state** the CFTC has sued. AG Rob Bonta joined a 41-state amicus brief in the Seventh Circuit defending state jurisdiction. [Source: @sources/substack-rss-event-horizon-2026-12-23-scotus-to-consider-prediction-markets-petitions.md]
+- **2026-12-28.** A federal judge allowed **Minnesota** to seek Kalshi and Polymarket US contract records on whether event contracts are federally regulated swaps, while rejecting most broader discovery requests. [Source: @sources/substack-rss-event-horizon-2026-12-28-why-did-kalshi-make-a-bad-story-worse.md]
+- **2026-12-29.** Kalshi filed a notice that lets its **Ninth Circuit** petition be considered on **Jan. 15**, a week after the Jan. 8 conference. Connecticut's Department of Consumer Protection denied Kalshi and Novig requests for the identities of people on the voluntary self-exclusion list. Two new CFTC commissioners (Anonick, Rowland) were confirmed. [Source: @sources/substack-rss-event-horizon-2026-12-29-episode-47-the-top-five-prediction-market-storie.md]
+- **2026-12-30.** The **DEATH BETS Act** was signed into law by President Trump "on Tuesday night" (2026-12-29); it amends the CEA and does not reach Polymarket's international site. Kalshi filed its reply brief to SCOTUS in the Ninth Circuit case. Kalshi lost its bid to dismiss Massachusetts marketing claims (order dated 2026-12-22). A New York federal judge temporarily blocked single-stock perpetual futures on Kalshi, Coinbase, and Bitnomial, putting the CFTC's Nov. 3 approval on hold pending the CFTC's appeal. [Source: @sources/substack-rss-event-horizon-2026-12-30-betting-on-cuba-and-the-dichotomy-of-polymarketc.md]
+
+**No Supreme Court ruling exists on 2026-12-30.** The cert conference is set for 2027-01-08. `[NEEDS VERIFICATION 2026-12-30]`
 
 ## Snippets
 

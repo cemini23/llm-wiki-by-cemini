@@ -19,9 +19,12 @@ related:
   - concepts/query-fanout-audit-geo.md
   - sources/arxiv-query-fanout-external-audit-2612.03698.md
   - sources/arxiv-2612.18464-snapir-capturing-web-search-over-time.md
+  - sources/arxiv-2612.40121-graphrag-without-a-graph-database-dual-index-tri.md
+  - sources/arxiv-2612.46084-neural-to-symbolic-web-content-extraction-at-bil.md
+  - concepts/web-main-content-extraction-for-search.md
 maturity: validated
 created: 2026-10-14
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Relations
@@ -98,6 +101,15 @@ The split stays two-stage. The first stage now has a named first move: the fan-o
 - **Trigger rates split by topic type.** AIOs appear in **95.3%** of static-topic SERPs but only **18.4%** of dynamic-topic SERPs.
 
 **Operator rule:** measure AIO citation visibility as its own series, not as a by-product of organic rank tracking. A single snapshot understates both the set difference and the churn. `[TENTATIVE]` — 30 topics, snapshot days 0–21, Google UK via SerpApi.
+
+### Two earlier gates: extraction form and index structure (2026-12-30)
+
+Two papers from the 2026-12-30 batch show that the retrieval stage has upstream design choices.
+
+- **Index form changes what is retrieved.** @sources/arxiv-2612.40121-graphrag-without-a-graph-database-dual-index-tri.md (LG Uplus, arXiv 2612.40121) stores LLM-extracted triplets in a second index of the same hybrid engine. Recall@10 rises **+9.1pp** on a 762-query gold set, and answer accuracy **+4.6pp** across four GPT-5.1 runs. Inlining the same triplets into document bodies lowers retrieval below the text-only baseline. A token-matched control is mixed (−0.69pp on ESCI). No graph database is used. This says the retrieved set depends on how evidence is stored and indexed, not only on page text. `[TENTATIVE]`.
+- **Main-content extraction is stage 0.** @sources/arxiv-2612.46084-neural-to-symbolic-web-content-extraction-at-bil.md (Alibaba Qwen, arXiv 2612.46084) clusters pages by layout and compiles one CPU-runnable decoder per cluster. It reaches **0.9137** F1 on WebMainBench in cluster mode and **60 GPU-days vs 1,205.6** for a neural extractor on 5B pages. Content that is not extracted cannot be retrieved or cited. See @concepts/web-main-content-extraction-for-search.md.
+
+**Operator rule:** the retrieval-side lever is not only content relevance. Evidence must survive extraction and sit in a structure the retriever can separate.
 
 ### Open question
 

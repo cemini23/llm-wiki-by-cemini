@@ -7,7 +7,8 @@ related:
   - concepts/expert-data-rl-environments.md
   - concepts/benchmark-maintenance-debt.md
   - concepts/coding-agent-over-edit-necessity.md
-updated: 2026-11-29
+  - sources/newsletter-rss-latent-space-2026-12-23-ainews-the-100m-market-for-your-companys-data.md
+updated: 2026-12-30
 maturity: draft
 ---
 

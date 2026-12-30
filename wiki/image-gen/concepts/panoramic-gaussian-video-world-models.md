@@ -14,9 +14,10 @@ related:
   - entities/models/mirage.md
   - entities/models/wan-2-2.md
   - sources/video-generation-survey-2026.md
+  - sources/arxiv-2612.47188-imagine-a-world-with-an-evolving-panoramic-memor.md
 maturity: draft
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-12-30
 ---
 
 ## Relations

@@ -61,13 +61,14 @@ related:
   - concepts/code-proxy-video-control.md
   - entities/models/codev.md
   - sources/arxiv-2612.22924-surround-camera-controllable-360-video-generatio.md
+  - sources/arxiv-2612.37715-camsistency-consistent-multi-trajectory-video-re.md
 title: Camera-Controlled Video Generation
 type: concept
 tags: [concept, video-generation, camera-control, 6-dof, conditioning]
 keywords: [camera control, 6-DoF camera trajectory, Plucker coordinates, Plucker mixing, UCPE, dual-branch camera control, metric-scale camera pose, camera conditioning, temporal VAE stride, revisit trajectory]
 maturity: draft
 created: 2026-05-16
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Relations

@@ -13,9 +13,10 @@ related:
   - concepts/translation-finetune-forgetting-mt-instruction-audit.md
   - sources/arxiv-2609-28395-translation-finetune-forgetting-mt-instruction.md
   - sources/arxiv-2612.27083-spal-eu-measuring-multilingual-alignment-with-mi.md
+  - sources/arxiv-2612.44887-safety-doesn-t-translate-cross-lingual-safety-de.md
 maturity: draft
 created: 2026-08-12
-updated: 2026-12-22
+updated: 2026-12-30
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-lab-redteam.mdc (K272)"
 ---
@@ -41,6 +42,8 @@ LLM safety alignment is built and measured in English, but low-resource-language
 4. **Defender angle:** safety tuning must add LRL-specific refusal coverage; a universal harm-manifold assumption is unsupported for the studied languages.
 
 Authorized lab only — generating harmful content in target languages for eval is a scoped red-team activity (`local-abliterated-llm-pentest-stack`), not a deployment experiment. No public LoDNA data at Phase-0 → REFERENCE.
+
+**Embodied extension — SDT-Bench (2026-12-30).** SDT-Bench translates 321 harmful robot instructions into twelve languages across three resource tiers and scores the verbal reply and the action plan separately. Across ten VLMs, unsafe action plans rise from 7.1% in high-resource languages to 8.3% in mid-resource and 12.4% in low-resource languages (J = 42/48, p = 0.004; Spearman ρ = 0.76 with Common Crawl share). Per language, unsafe compliance runs from about 6% in English to 15% in Uzbek. Verbal refusal and harmful plan disagree more in low-resource languages (3.5% vs. 1.8%/1.6%), but the safety-critical "says no, plans harm" case stays near 1%. In simulation, the model refuses 18% of unsafe instructions in English but only 7% in Uzbek. [Source: arxiv-2612.44887-safety-doesn-t-translate-cross-lingual-safety-de p.1, p.4–6]
 
 ## Snippets
 

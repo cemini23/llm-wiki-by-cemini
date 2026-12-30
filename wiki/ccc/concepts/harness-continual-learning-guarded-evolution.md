@@ -22,11 +22,12 @@ related:
   - sources/arxiv-harness-of-harness-multiday-swe-2609.01481.md
   - sources/arxiv-2611.05139-meta2-harness-evolution-2026-11-05.md
   - sources/arxiv-2612.29210-triloupe-a-self-evolving-multimodal-reasoning-ag.md
+  - sources/arxiv-2612.46970-self-improving-ai-successfully-performs-spine-in.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-08-20
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Relations

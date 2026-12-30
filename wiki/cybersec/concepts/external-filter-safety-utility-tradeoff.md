@@ -13,7 +13,8 @@ related:
   - sources/arxiv-culture-dependent-refusal-disparities-2612.11496.md
   - sources/arxiv-safeguide-refusal-positive-guidance-2612.15066.md
   - sources/arxiv-2612.24715-confidence-routed-cascades-from-encoders-to-larg.md
-updated: 2026-12-22
+  - sources/arxiv-2612.36593-one-model-two-roles-integrating-input-moderation.md
+updated: 2026-12-30
 ---
 
 ## Raw Concept
@@ -55,6 +56,8 @@ The input gate removes almost all harmful answers and multiplies benign refusals
 This is the concrete instance of the measurement discipline in `@concepts/guardrail-construct-validity-agent-eval.md`: an invalid protocol produces a policy claim that does not hold. It also extends `@concepts/low-asr-is-not-refusal.md`, because a blocked prompt and a refused answer are different outcomes, and the guardrail decides which one you count. The decision-model framing matches `@concepts/calibrated-decision-models-pentest-harness-jev.md`, which uses Jev as a calibrated gate at pentest decision points.
 
 Confidence: the in-sample numbers are `[TENTATIVE]` — one target model, one guard version, one dataset set. The held-out result is a single 40% split.
+
+**Put the guard inside the assistant.** One Model, Two Roles fine-tunes Qwen3-1.7B to write a six-token `<safety> safe | unsafe </safety>` tag before its normal reply. It compares this against a classification head and tag-only fine-tuning from the same base model. On the Aegis 2.0 test set the tagged model reaches F1 0.853 and AUROC 0.920 against 0.865–0.871 and 0.932–0.938. F1 is non-inferior at a three-point margin, with recall 1.7–2.7 points lower. On XSTest it flags 29% of safe prompts against 42–44% for the dedicated classifiers. IFEval is unchanged (0.665 vs. 0.664); GSM8K drops 1.3 points. The model is not trained to refuse; the application must act on the tag. [Source: arxiv-2612.36593-one-model-two-roles-integrating-input-moderation p.1, p.10–12]
 
 ## Snippets
 

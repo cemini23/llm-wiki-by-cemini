@@ -11,9 +11,10 @@ related:
   - concepts/cage-1-enterprise-agent-governance-eval.md
   - sources/brief-k221-k229-mcp-harness-security-ingest-2026-07-30.md
   - concepts/state-located-harness-edit-testing.md
+  - sources/arxiv-2612.39754-helpful-to-the-user-harmless-to-others-a-live-se.md
 maturity: draft
 created: 2026-07-30
-updated: 2026-12-12
+updated: 2026-12-30
 ---
 
 ## Relations

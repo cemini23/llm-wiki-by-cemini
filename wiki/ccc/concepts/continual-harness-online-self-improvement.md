@@ -59,9 +59,10 @@ related:
   - sources/arxiv-macaron-v1-continual-learning-2608.09819.md
   - concepts/harness-repair-skill-consolidation.md
   - sources/arxiv-roboevo2-harness-policy-co-evolution-2611.34675.md
+  - sources/arxiv-2612.46397-continual-self-improvement-for-personal-agents.md
 maturity: draft
 created: 2026-05-27
-updated: 2026-11-29
+updated: 2026-12-30
 cross-wiki-source: "@osint-wiki/concepts/continual-harness-online-self-improvement.md"
 ---
 

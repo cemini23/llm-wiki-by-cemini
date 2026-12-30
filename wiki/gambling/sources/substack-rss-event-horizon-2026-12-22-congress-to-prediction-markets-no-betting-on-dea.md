@@ -8,7 +8,8 @@ related:
   - entities/platforms/kalshi.md
   - entities/platforms/polymarket.md
   - sources/substack-rss-event-horizon-2026-12-21-episode-46-prediction-market-trader-caleb-davies.md
-updated: 2026-12-22
+  - sources/substack-rss-event-horizon-2026-12-23-scotus-to-consider-prediction-markets-petitions.md
+updated: 2026-12-30
 read_status: read
 maturity: draft
 location: cemini-egress-fi:/opt/cemini-bulk/research/gambling/substack-rss-event-horizon-2026-12-22-congress-to-prediction-markets-no-betting-on-dea.md

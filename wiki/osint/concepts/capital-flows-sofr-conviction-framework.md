@@ -36,9 +36,13 @@ related:
   - concepts/fomc-clearing-event-2027-macro-trades.md
   - sources/substack-rss-capital-flows-2026-12-14-is-the-fed-blowing-up-the-credit-markets.md
   - sources/substack-rss-capital-flows-2026-12-17-interest-rates-and-the-dollar-where-we-are-in-th.md
+  - sources/substack-rss-capital-flows-2026-12-29-2027-macro-alpha-trades-part-1.md
+  - sources/substack-rss-capital-flows-2026-12-29-2027-macro-alpha-trades-part-2---the-dollar-is-d.md
+  - sources/substack-rss-capital-flows-2026-12-30-2027-macro-alpha-trades-part-3---equities-at-ris.md
+  - concepts/2027-macro-alpha-trades-thesis.md
 maturity: draft
 created: 2026-07-10
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Relations

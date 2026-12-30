@@ -5,7 +5,7 @@ tags: [concept, world-model, video-generation, interactive, action-controllable,
 keywords: [world model, world simulator, interactive video generation, action-controllable, camera-controllable, minute-scale, autoregressive rollout, explorable environment, LingBot-World, HY-WorldPlay, scene identity preservation, dual-branch camera control, hybrid linear attention]
 maturity: draft
 created: 2026-05-16
-updated: 2026-12-22
+updated: 2026-12-30
 related:
   - concepts/quantized-causal-world-models.md
   - sources/arxiv-2612.35525-tracer-temporal-response-aware-calibration-for-e.md
@@ -223,6 +223,7 @@ related:
   - sources/arxiv-2610-12459-worldguide.md
   - concepts/latent-action-learning-video-dit.md
   - sources/arxiv-2611-26617-one-prior-two-dynamics-latent-action.md
+  - sources/arxiv-2612.39765-solarwm-lite-less-is-more-for-interactive-world.md
 
 ---
 

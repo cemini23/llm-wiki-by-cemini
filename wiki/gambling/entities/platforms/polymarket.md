@@ -82,9 +82,14 @@ related:
   - concepts/pm-nyc-council-marketing-hearing-2026-12.md
   - concepts/pm-death-bets-act-2026-12.md
   - concepts/pm-van-dyke-insider-trading-2026-12.md
+  - concepts/pm-cuba-strike-markets-polymarket-international-2026-12.md
+  - sources/substack-rss-event-horizon-2026-12-23-scotus-to-consider-prediction-markets-petitions.md
+  - sources/substack-rss-event-horizon-2026-12-28-why-did-kalshi-make-a-bad-story-worse.md
+  - sources/substack-rss-event-horizon-2026-12-29-episode-47-the-top-five-prediction-market-storie.md
+  - sources/substack-rss-event-horizon-2026-12-30-betting-on-cuba-and-the-dichotomy-of-polymarketc.md
 maturity: draft
 created: 2026-05-31
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Relations
@@ -176,6 +181,14 @@ Polymarket public push for **European acceptance** of prediction markets (SBC Ne
 - **2026-12-18.** Sportico: advertising review, staff changes including CMO ouster; investors reportedly want Coplan to show more maturity. A NYC landlord faces up to $215k in penalties over a Polymarket billboard at 174 Bowery (2026-12-21).
 - **2026-12-22.** The House passed the **DEATH BETS Act**; whether bets continue on Polymarket's international exchange is open. See `@concepts/pm-death-bets-act-2026-12.md`.
 - **Volume.** Seven-day trailing volume was **$4.24bn** for the week ending 2026-12-20 (TickerTracker).
+
+### December 2026 — Cuba strike markets and the Polymarket.com vs Polymarket US split [TENTATIVE]
+
+- **2026-12-23.** Polymarket banned former California congressional candidate **Jeff Frese** (R) after he bet **$309.04** on himself to win his race (3,689.57 contracts, Oct. 18-19).
+- **2026-12-28.** An Air Force reservist was charged in Tel Aviv Magistrate's Court with using classified information about the Iran war to net **$52,000** on Polymarket.
+- **2026-12-29.** WSJ/BetInt: at least **61 newly created accounts** on **Polymarket.com** (the international site, not Polymarket US) placed well-timed bets on a U.S. strike on Cuba; 43 placed their first bet within an hour of opening. The DEATH BETS Act does not reach the offshore site. Polymarket US: new certification for heating degree days (weather). See `@concepts/pm-cuba-strike-markets-polymarket-international-2026-12.md`.
+- **2026-12-30.** Polymarket.com's Cuba strike market resolved **"yes"** for before the end of the year; WSJ, Reuters, NPR, and NBC reported. NPR: Polymarket, DOJ, and the CFTC declined to comment on whether there are active investigations. The newsletter says the U.S.-regulated company pointed to war markets it cannot list itself. Polymarket US: Great Lakes ice cover, ocean wave heights certifications. Polymarket and Propr partnered on funded trading challenges.
+- **Volume.** Polymarket US seven-day trailing volume: **$4.25bn** (to 12-21), **$4.43bn** (to 12-26), **$4.27bn** (to 12-27), **$4.3bn** (12-30 issue).
 
 ### Ohio cease-and-desist (K182, 2026-10-06) [CONFIRMED]
 

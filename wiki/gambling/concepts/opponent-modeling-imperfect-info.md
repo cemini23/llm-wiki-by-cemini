@@ -84,9 +84,10 @@ related:
   - sources/brief-k130-rlcard-offline-baseline-adopt-2026-06-26.md
   - sources/research-k122-poker-paper-landscape-2026-06-19.md
   - concepts/card-games-imperfect-information.md
+  - sources/arxiv-2612.39450-fpdou-mastering-doudizhu-with-fictitious-play.md
 maturity: draft
 created: 2026-06-03
-updated: 2026-11-14
+updated: 2026-12-30
 ---
 
 ## Relations
@@ -231,6 +232,10 @@ Shelf posture, same as K157 / K167. The object is a learning rule in an abstract
 ### FP tie-breaking (K171) [REFERENCE]
 
 @sources/arxiv-2609.18848-fp-tie-breaking-first-price-auctions-2026-09-17.md: standard uniform tie splits can yield **limit cycles** in minimal first-price auction FP; **zero payoff on ties** restores Nash convergence (ε of original game). Tie-breaking is game definition, not UI polish — audit before trusting FP/MAFP regression gates. **`BenHey/FP4FPA` unlicensed.**
+
+### GWFP self-play shelf — FPDou (2026-12)
+
+@sources/arxiv-2612.39450-fpdou-mastering-doudizhu-with-fictitious-play.md: FPDou applies **Generalized Weakened Fictitious Play (GWFP)** to DouDizhu. It treats the two Peasants as one zero-sum player, adds an L2 regularization for the perfect-training / imperfect-execution gap, and alternates on-/off-policy training so the learning side faces a fixed opponent. Result: 0.520 WP / 0.100 ADP vs PerfectDou (Table 2, p.6). **Weak fit** — no poker or betting model; shelf item for the FP/game-solving lane only. Do not import DouDizhu win rates into an arena bot.
 
 ### Play-adequacy / inference coverage (K158) [TENTATIVE]
 

@@ -11,7 +11,8 @@ related:
   - sources/substack-rss-wublock-2026-12-04-wublockchain-weekly-ai-break-risk-triggers-bitco.md
   - sources/substack-rss-wublock-2026-12-18-wublockchain-weekly-over-30b-in-btc-exits-quantu.md
   - sources/substack-rss-wublock-2026-12-19-weekly-project-updates-ethereum-glamsterdam-may.md
-updated: 2026-12-22
+  - sources/substack-rss-wublock-2026-12-25-wublockchain-weekly-us-finalizes-state-stablecoi.md
+updated: 2026-12-30
 ---
 
 ## Raw Concept

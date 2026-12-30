@@ -1493,3 +1493,29 @@ Six sources. The theme is that response-level safeguards do not protect the laye
 | [eval 2026-12-22 URL 6 — Aikido Sidequest](sources/eval-2026-12-22-url-06-aikido-sidequest.md) | Context, HARNESS NONE. Commercial decoy feature feeds fake .env/.git leads to waste AI-attacker tokens; target blog body not retrieved. | draft |
 | [eval 2026-12-22 Image 1 — skills.sh LeaderboardCoup](sources/eval-2026-12-22-image-01-skills-sh-leaderboardcoup.md) | Context, HARNESS_EXTRACT (Phase-0 PASS). Malicious skills hijack skills.sh; 3,778 surge.sh skills, 101.4M faked installs, 6,247 -kit repos by Dec 22. | draft |
 
+## Ingest 2026-12-30 — arXiv batch (14 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [CK-Red: voice-agent red-teaming (2612.36128)](sources/arxiv-2612.36128-ck-red-red-teaming-voice-agents-with-spoken-mult.md) | Spoken Crescendo with turn erasure on 12 voice agents: each breaks 7–16 of 32 goals; leaks 97%/85%; one attack finds 57% of breaks. | draft |
+| [RidgeSteer (2612.36331)](sources/arxiv-2612.36331-ridgesteer-ridge-regularized-activation-steering.md) | Closed-form ridge steering matrix; mean DSR 98.4/94.9/96.1%, only method above 94% on all three models; AlphaSteer as degenerate limit. | draft |
+| [One Model, Two Roles (2612.36593)](sources/arxiv-2612.36593-one-model-two-roles-integrating-input-moderation.md) | Six-token safety tag in Qwen3-1.7B: Aegis F1 0.853/AUROC 0.920; non-inferior at 3-point margin; XSTest flags 29% vs 42–44%. | draft |
+| [Does Reasoning Really Make LLMs Safer? (2612.39218)](sources/arxiv-2612.39218-does-reasoning-really-make-llms-safer-a-capabili.md) | ST-BoN structured reasoning: harms 0.8B–2B, helps 9B–27B; conditional magnifier; drift removal leaves ASR high. | draft |
+| [Busy Agents Act Like Humans (2612.39769)](sources/arxiv-2612.39769-busy-agents-act-like-humans-embedding-psychology.md) | Six psychology experiments in 3 forms: agents recognize original studies; embedding restores obedience and conformity; rules before authority. | draft |
+| [ArcPort monitor porting (2612.40172)](sources/arxiv-2612.40172-recorded-scores-allow-activation-based-safety-mo.md) | Archived prompt scores port monitors without old weights: AUROC 0.858 vs 0.809 after refusal edits; 0.870 vs 0.820 frozen after fine-tunes. | draft |
+| [QSPrompt (2612.40649)](sources/arxiv-2612.40649-qsprompt-quotient-spectral-soft-prompt-for-jailb.md) | Quotient-spectral soft prompt defense: ASR 45.69→2.36%, 57.48→0.72%, 47.40→3.16%; MM-Vet near base, 0% refusal. | draft |
+| [Are Images Necessary for Visual Safety Alignment? (2612.40825)](sources/arxiv-2612.40825-are-images-necessary-for-visual-safety-alignment.md) | TVSA text-only alignment: MM-SafetyBench Tiny ASR 8.59–35.05→0.34–1.37%; VLSBench safe rate 91.79–92.90%; format gap exceeds modality gap. | draft |
+| [Do LMs Reassess Safety When the Task Changes? (2612.44404)](sources/arxiv-2612.44404-do-language-models-reassess-safety-when-the-task.md) | Translate-then-answer attack: ASR 72.0% on 13 open models, 37.5% on 5 APIs; task switch raises prohibited completion 35.94→74.53%. | draft |
+| [Safety Doesn't Translate (2612.44887)](sources/arxiv-2612.44887-safety-doesn-t-translate-cross-lingual-safety-de.md) | SDT-Bench 321 instructions, 12 languages: unsafe plans 7.1/8.3/12.4% by resource tier; Uzbek 15% vs English 6%. | draft |
+| [Separating Deterministic and Probabilistic Tool Calls (2612.45209)](sources/arxiv-2612.45209-separating-deterministic-and-probabilistic-tool.md) | Enforced D/E/P controls: 17/20 task success, change-control 12/32→0/64, all 247 attempts blocked; 55/480 instruction-only violations. | draft |
+| [Diffusion Language Models Can Align (2612.46174)](sources/arxiv-2612.46174-diffusion-language-models-can-align-as-well-with.md) | SafeDLM one-stage replay: HarmBench 21.33→3.33% on LLaDA, 11.33→1.33% on Dream; one stage matches eight late return. | draft |
+| [Seen but Not Acted Upon (2612.46242)](sources/arxiv-2612.46242-seen-but-not-acted-upon-vision-language-models-c.md) | 180/270 joint-risk answers miss the hazard despite 95.7–98.6% perception accuracy; mean AUC 0.853; false alarms differ 26 pp. | draft |
+| [One BF16 Step Away (2612.46812)](sources/arxiv-2612.46812-one-bf16-step-away-why-model-merges-jump-and-pos.md) | BF16 merge jumps: 49→51% share raises refusals 19.6 pp (1.6 FP32); 49–65% of weights one step; STEPMERGE cuts gap 12→1 point. | draft |
+| [Embedded agent psychology experiments](concepts/embedded-agent-psychology-experiments.md) | Concept: transposed and embedded psychology tests; agents recognize studies and act differently when busy. | draft |
+| [Activation monitor porting across updates](concepts/activation-monitor-porting-across-updates.md) | Concept: archive monitor scores to transfer probes after fine-tuning or refusal-direction edits. | draft |
+| [Visual safety alignment for VLMs](concepts/visual-safety-alignment-vlm.md) | Concept: text-only TVSA training and QSPrompt adaptive soft-prompt defense. | draft |
+| [Task-switch safety reassessment](concepts/task-switch-safety-reassessment.md) | Concept: translate-then-answer two-turn attack and mitigation. | draft |
+| [Diffusion LM alignment and replay depth](concepts/diffusion-lm-alignment-replay-depth.md) | Concept: one-stage SafeDLM replay for masked diffusion LMs. | draft |
+| [Compositional risk in VLMs](concepts/compositional-risk-vlm-action-gap.md) | Concept: VLMs compute joint risk but often do not act; criterion shifts under alignment. | draft |
+| [BF16 model-merge jumps](concepts/bf16-model-merge-jumps.md) | Concept: one-step BF16 rounding causes merge jumps; applied share; STEPMERGE and STEPZIP. | draft |
+

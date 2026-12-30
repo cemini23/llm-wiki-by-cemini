@@ -7,7 +7,9 @@ related:
   - concepts/defi-access-regulation-2026-11.md
   - sources/substack-rss-wublock-2026-12-18-wublockchain-weekly-over-30b-in-btc-exits-quantu.md
   - sources/substack-rss-wublock-2026-12-20-asias-weekly-top10-crypto-news-russias-duma-exem.md
-updated: 2026-12-22
+  - sources/substack-rss-wublock-2026-12-25-wublockchain-weekly-us-finalizes-state-stablecoi.md
+  - sources/substack-rss-wublock-2026-12-27-asias-weekly-top10-crypto-news-russia-exempts-us.md
+updated: 2026-12-30
 maturity: draft
 ---
 

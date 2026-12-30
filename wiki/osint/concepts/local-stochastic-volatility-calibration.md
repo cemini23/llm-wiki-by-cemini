@@ -15,7 +15,8 @@ related:
   - sources/arxiv-large-deviations-integrated-exponentials-volterra-2611.34567.md
   - concepts/merton-garman-path-integral-pricing.md
   - sources/arxiv-2612.28139-calibrating-local-rough-volatility-models-a-lift.md
-updated: 2026-12-22
+  - concepts/neural-de-americanisation.md
+updated: 2026-12-30
 ---
 
 ## Raw Concept

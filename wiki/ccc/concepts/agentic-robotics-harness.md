@@ -24,7 +24,8 @@ related:
   - sources/arxiv-2612.22959-atomharness-atomic-level-harnessing-for-efficien.md
   - sources/arxiv-2612.34811-liverua-towards-real-time-physically-interactive.md
   - sources/arxiv-2612.35449-dexwla-scaling-embodied-foundation-models-for-ag.md
-updated: 2026-12-22
+  - sources/arxiv-2612.45193-ora-a-controlled-study-of-scaffolding-and-action.md
+updated: 2026-12-30
 ---
 
 ## Raw Concept

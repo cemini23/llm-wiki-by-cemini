@@ -5572,4 +5572,47 @@ Updated concepts: agentic-code-quality-gates, agent-harness-verification-bottlen
 |------|---------|----------|
 | [eval 2026-12-22 URL 11 — genemaps.net](sources/eval-2026-12-22-url-11-genemaps.md) | UNVERIFIED_RETRIEVAL, HARNESS NONE. Cloudflare-hosted G25 genetic-distance heatmap tool; HTML, ToS, and dataset licences not retrieved; retry with curl. | draft |
 
+## Ingest 2026-12-30 — arXiv batch (5 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Robust stochastic volatility model](sources/arxiv-2612.36323-what-is-a-robust-stochastic-volatility-model-mea.md) | Sepp & Rakhmonov: only quadratic-drift lognormal volatility closed under all 3 kernel types; C ≥ β; lowest RMSE on 24/38 surfaces | draft |
+| [Neural de-Americanisation](sources/arxiv-2612.37692-neural-de-americanisation-for-implied-volatility.md) | Volformer: 99.1% vs 98.3% inside bid-ask; near-the-money Puts >3m 98.0% vs 85.8% | draft |
+| [Augsburger Zechzettel dataset](sources/arxiv-2612.38585-the-augsburger-zechzettel-dataset-evaluating-han.md) | 471 images / 3,259 lines; TrOCR CER 0.0669 → 0.2711; ECE 0.0342 vs Kraken 0.2387 | draft |
+| [Inthanon OCR](sources/arxiv-2612.39360-inthanon-ocr-thai-document-and-handwriting-recog.md) | 853M Thai VLM: 69.02 vs 63.00 (Typhoon 2B); handwriting 56.61 vs 52.35; page parsing no clear gain | draft |
+| [Word–line consistency](sources/arxiv-2612.43198-word-and-line-consistency-in-handwriting-recogni.md) | Qwen3-VL altered-vs-standard gap 42.6/31.9 pp; span gap 34.9/39.0 pp; Helium −0.3 | draft |
+| [neural-de-americanisation](concepts/neural-de-americanisation.md) | Amortised Bayesian de-Americanisation with a transformer trained on synthetic option chains | draft |
+| [thai-document-ocr-vlm](concepts/thai-document-ocr-vlm.md) | Sub-1B vision-language parser for Thai documents, handwriting and marked regions | draft |
+| [htr-spelling-preservation-consistency](concepts/htr-spelling-preservation-consistency.md) | Word-vs-line transcription disagreement and spelling normalisation in VLMs | draft |
+
+Updated concepts: rough-log-normal-volatility, htr-domain-adaptation.
+
+## Ingest 2026-12-30 — RSS batch (12 items)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Addy Osmani — hand Claude Code bigger work](sources/substack-rss-addy-osmani-2026-12-27-how-to-hand-claude-code-bigger-work.md) | 12 tips: self-verification, rules after two corrections, fresh subagent, Stop hook, cloud jobs, scheduled chores | draft |
+| [Capital Flows 2027 Part 1 — rates](sources/substack-rss-capital-flows-2026-12-29-2027-macro-alpha-trades-part-1.md) | Tails compress; 2y real rate highest since Jan 2009; credit melt-up low probability; 9 of 11 sectors up | draft |
+| [Capital Flows 2027 Part 2 — dollar](sources/substack-rss-capital-flows-2026-12-29-2027-macro-alpha-trades-part-2---the-dollar-is-d.md) | Dollar up ~5% after 2y yield peaked Sep 28; rallying against every major currency | draft |
+| [Capital Flows 2027 Part 3 — equities](sources/substack-rss-capital-flows-2026-12-30-2027-macro-alpha-trades-part-3---equities-at-ris.md) | Index not the market; S&P -3% quarter vs tech -14%; index -12% Oct 6-Dec 15 while average stock -2% | draft |
+| [Wu Blockchain — IOSG bear-market talk](sources/substack-rss-wublock-2026-12-23-iosg-talk-betting-on-the-frontier-why-the-best-c.md) | Four-year cycle bottom scenarios; revenue over narrative; stablecoins, prediction markets, AI x crypto, onchain trading | draft |
+| [Wu Blockchain — Chainalysis interview](sources/substack-rss-wublock-2026-12-24-interview-with-chainalysis-on-chain-crime-is-bec.md) | Illicit inflows ≥$154B in 2025 (+162%); $28T stablecoin volume; 84% of illicit volume; hacks $3.4B | draft |
+| [Wu Blockchain weekly 2026-12-25](sources/substack-rss-wublock-2026-12-25-wublockchain-weekly-us-finalizes-state-stablecoi.md) | Treasury GENIUS state rule; IRS staking withholding; CFTC sues California; Anthropic crypto-notes repo | draft |
+| [Wu Blockchain project updates 2026-12-26](sources/substack-rss-wublock-2026-12-26-weekly-project-updates-ethereum-picks-pq-orbit-u.md) | Ethereum PQ-Orbit; Aptos SLH-DSA; BSC Hooke; Arbitrum ARB return; Eclipse and Notional shutdown | draft |
+| [Wu Blockchain Asia top 10 2026-12-27](sources/substack-rss-wublock-2026-12-27-asias-weekly-top10-crypto-news-russia-exempts-us.md) | Russia USDT VAT exemption; HK SFC withdrawal controls; Japan derivatives tax; Korea AML; Bitmax sells BTC | draft |
+| [Wu Blockchain Weekly Outlook 2026-12-28](sources/substack-rss-wublock-2026-12-28-wublockchain-weekly-outlook-fed-minutes-reveal-r.md) | $183B Treasury auctions; Fed minutes with core PCE 3.4%; China PMI; initial claims 181k | draft |
+| [Wu Blockchain — Coinbase $86M hack](sources/substack-rss-wublock-2026-12-29-coinbase-loses-80-million-in-hack-how-did-the-mo.md) | Deposit processing bug; ~$86.4M corporate funds; 72.7M USDC in 34 minutes; Bybit froze ~604k USDC | draft |
+| [Wu Blockchain — MakerDAO founder fortune](sources/substack-rss-wublock-2026-12-30-from-english-teacher-in-china-to-defi-mogul-how.md) | Rune sells 3.227B SKY for ~$103M at ~35% discount; ~77M USDS debt; stUSDS utilisation 99.25% | draft |
+
+New concepts:
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [2027-macro-alpha-trades-thesis](concepts/2027-macro-alpha-trades-thesis.md) | Capital Flows three-part 2027 frame: tails compress, rotation over index return, rates/FX/index | draft |
+| [crypto-bear-market-investing-thesis-2026](concepts/crypto-bear-market-investing-thesis-2026.md) | IOSG bear-market thesis: four-year cycle, revenue over narrative, four revenue areas | draft |
+| [crypto-crime-professionalization-2026](concepts/crypto-crime-professionalization-2026.md) | Chainalysis: $154B illicit inflows, stablecoin payments, AI arms race, post-audit monitoring | draft |
+| [defi-founder-leverage-liquidity-risk-2026](concepts/defi-founder-leverage-liquidity-risk-2026.md) | MakerDAO/Sky founder leverage, SKY sale discount, stUSDS borrower concentration | draft |
+
+Updated concepts: agentic-code-quality-gates, agent-harness-verification-bottleneck, claude-code-skills-md-workflow, capital-flows-sofr-conviction-framework, crypto-vc-funding-cycle-2026, crypto-incident-disclosure-and-security-alliance, post-quantum-crypto-migration-2026, crypto-regulatory-implementation-2026-12, prediction-market-state-litigation-2026-11, asia-tokenisation-and-exchange-policy-2026-11, guruwatcher-macro-watches, inflation-risk-regime-2026, crypto-custody-single-point-of-failure.
+
 

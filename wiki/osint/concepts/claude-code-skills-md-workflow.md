@@ -21,9 +21,10 @@ related:
   - entities/tools/mattpocock-skills.md
   - sources/x-clayul-ivan-nardini-claude-gcp-2026-08-13.md
   - concepts/persona-hat-claude-code-sdlc.md
+  - sources/substack-rss-addy-osmani-2026-12-27-how-to-hand-claude-code-bigger-work.md
 maturity: draft
 created: 2026-05-28
-updated: 2026-08-15
+updated: 2026-12-30
 ---
 
 ## Relations

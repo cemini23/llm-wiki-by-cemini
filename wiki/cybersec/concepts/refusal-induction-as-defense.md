@@ -9,7 +9,8 @@ related:
   - concepts/refusal-persistence-and-its-cost.md
   - concepts/unguided-redteam-vs-stagewise-detection.md
   - sources/arxiv-suspicion-of-user-outlasts-refusal-2612.07331.md
-updated: 2026-12-08
+  - sources/arxiv-2612.36331-ridgesteer-ridge-regularized-activation-steering.md
+updated: 2026-12-30
 ---
 
 ## Raw Concept
@@ -37,6 +38,8 @@ The case is camera glasses against an exam paper. A device ban addresses possess
 **General reading.** Refusal induction is a legitimate defensive direction, and it inherits the recognition-refusal gap. It works only where the defender can reach the model's input and the model has not been tuned to comply with that input. Both are open questions.
 
 [Source: arxiv-2611.26033-seoyun-refusal-inducing-exam-documents-for-ai-gl.pdf]
+
+**Steering toward refusal as a measured defense (2026-12-30).** RidgeSteer gives a closed-form steering matrix that is the regularized generalization of AlphaSteer's null-space projection. On Llama-3.1-8B, Qwen-2.5-7B, and Gemma-2-9B it raises mean defense success rate to 98.4%, 94.9%, and 96.1% across seven jailbreak benchmarks, the only method above 94% on every model. Over-refusal stays at or below the base model (6.0%, 2.0%, 11.2%). This is a refusal-raising defense, not a refusal-induction-in-the-wild study; it adds measured steering numbers to the framework-only page. [Source: arxiv-2612.36331-ridgesteer-ridge-regularized-activation-steering p.1, p.6–7]
 
 ## Snippets
 

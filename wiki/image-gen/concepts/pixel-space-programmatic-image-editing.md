@@ -8,8 +8,9 @@ related:
   - concepts/test-time-scaling-visual-generation.md
   - concepts/causal-multi-turn-image-editing.md
   - sources/arxiv-2612.27210-image-to-code-to-image-bridging-the-photorealism.md
+  - concepts/pixel-programming-video-generation.md
 maturity: draft
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Raw Concept

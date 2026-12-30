@@ -7,9 +7,10 @@ related:
   - sources/substack-rss-event-horizon-2026-12-10-hedging-on-the-mlb-lockout-makes-sense-but-is-it.md
   - concepts/pm-federal-state-jurisdiction-2026-12.md
   - entities/platforms/kalshi.md
+  - concepts/pm-kalshi-hedging-map-bloomberg-2026-12.md
 maturity: draft
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-30
 ---
 
 ## Raw Concept

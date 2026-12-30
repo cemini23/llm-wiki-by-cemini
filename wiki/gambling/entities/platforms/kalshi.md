@@ -97,9 +97,15 @@ related:
   - sources/substack-rss-event-horizon-2026-12-22-congress-to-prediction-markets-no-betting-on-dea.md
   - concepts/pm-nyc-council-marketing-hearing-2026-12.md
   - concepts/pm-death-bets-act-2026-12.md
+  - concepts/pm-cuba-strike-markets-polymarket-international-2026-12.md
+  - concepts/pm-kalshi-hedging-map-bloomberg-2026-12.md
+  - sources/substack-rss-event-horizon-2026-12-23-scotus-to-consider-prediction-markets-petitions.md
+  - sources/substack-rss-event-horizon-2026-12-28-why-did-kalshi-make-a-bad-story-worse.md
+  - sources/substack-rss-event-horizon-2026-12-29-episode-47-the-top-five-prediction-market-storie.md
+  - sources/substack-rss-event-horizon-2026-12-30-betting-on-cuba-and-the-dichotomy-of-polymarketc.md
 maturity: draft
 created: 2026-05-31
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Relations
@@ -153,6 +159,13 @@ Source: `@sources/substack-rss-event-horizon-2026-12-11-what-the-hell-is-going-o
 - **2026-12-21.** The House passed the **DEATH BETS Act**; the newsletter notes Kalshi's Khamenei-ouster market came close to its banned categories. See `@concepts/pm-death-bets-act-2026-12.md`.
 - **NYC Council.** Kalshi's Head of Enforcement testified under oath on 2026-12-14. See `@concepts/pm-nyc-council-marketing-hearing-2026-12.md`.
 - **Volume.** Seven-day trailing volume was **$31.2bn** for the week ending 2026-12-20 (TickerTracker).
+
+### December 2026 — SCOTUS conference, hedging map, single-stock perps (2026-12-23 to 12-30) [TENTATIVE]
+
+- **2026-12-23.** SCOTUS will consider New Jersey's cert petition (Third Circuit, where Kalshi won) at a conference on 2027-01-08; Kalshi asks SCOTUS to send the cases back to the appellate courts. The CFTC sued California (13th state sued) to block a state-court order against Kalshi's sports event contracts. bet365 filed US trademark applications for bet365Predict and Predict365 covering event-contract trading. Volume: Mon 12-21 $3.99bn (parlays 69.2%); 7-day to 12-21 $31.3bn.
+- **2026-12-28.** Bloomberg Businessweek reported Kalshi's public hedging-business map fell from 325 entries in mid-December to 27 at publication after businesses said they never hedged; Kalshi cited a database coding mistake. Executives' attacks on the story backfired. See `@concepts/pm-kalshi-hedging-map-bloomberg-2026-12.md`. A Kalshi pre-IPO perpetual implied a **$36.3bn** valuation, 44% below a $65bn listing reference (thin market). A federal judge allowed Minnesota to seek Kalshi and Polymarket US contract records on whether event contracts are swaps. Volume: Sat 12-26 $5.06bn (parlays 77.5%); 7-day to 12-26 $31.16bn.
+- **2026-12-29.** Kalshi's Ninth Circuit petition is set for the 2027-01-15 conference. Connecticut's DCP denied Kalshi and Novig requests for self-exclusion-list identities. New CFTC certifications: Kalshi earnings release dates for 40 companies. A Buffalo Grove man sued Kalshi after losing $83k, claiming a Kalshi affiliate bet against users. Volume: Sun 12-27 $6.08bn (parlays 79.2%); 7-day to 12-27 $30.67bn.
+- **2026-12-30.** The DEATH BETS Act was signed into law on 2026-12-29. Kalshi filed its SCOTUS reply brief in the Ninth Circuit case. A Massachusetts judge denied Kalshi's motion to dismiss deceptive-marketing claims (2026-12-22 order). A New York federal judge blocked single-stock perpetual futures on Kalshi, Coinbase, and Bitnomial, putting the CFTC's Nov. 3 approval on hold pending appeal. WSJ reported market makers "blacklist" successful bettors and big traders get free fast data feeds; Kalshi denied a structural advantage. Kalshi is preparing a European launch and courting France's AMF. Volume: Mon 12-28 $3.2bn (parlays 66.6%); 7-day to 12-26 $29.9bn. See `@concepts/pm-cuba-strike-markets-polymarket-international-2026-12.md`.
 
 ### World Cup 2026
 

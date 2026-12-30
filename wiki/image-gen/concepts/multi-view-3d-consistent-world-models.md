@@ -18,9 +18,10 @@ related:
   - concepts/reconstruction-based-t2v-benchmarking.md
   - entities/benchmarks/geot2v-bench.md
   - sources/arxiv-2610-06687-chronoworld.md
+  - sources/arxiv-2612.39578-worldverse-any-views-to-compose-one-world-to-tra.md
 maturity: draft
 created: 2026-06-22
-updated: 2026-06-24
+updated: 2026-12-30
 ---
 
 ## Relations

@@ -14,9 +14,10 @@ related:
   - sources/2024-rotoo-canine-head-phantom-vet.md
   - sources/2026-kashef-multi-vine-working-channel.md
   - sources/arxiv-ct-image-noise-phantom-2611.07357.md
+  - sources/arxiv-2612.36004-iris-texture-inpainting-and-synthesis-for-the-de.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-11-10
+updated: 2026-12-30
 ---
 
 ## Relations
@@ -35,6 +36,9 @@ Ingest pass 12 — creative, educational, and adjacent-modality uses of 3D print
 | 3D printed guitar (PLA) | Yes | @sources/2025-tran-3d-printed-acoustic-guitars.md — Prusa MK4 segmented classical guitar; treble strings ~3 Hz off, bass FFT shows octave-doubled partials |
 | Food printing | Extrusion variant | TastePrint + kitchen study — not Orca-Flashforge polymer |
 | Vet radiotherapy phantom | Polyjet | @sources/2024-rotoo-canine-head-phantom-vet.md — medical AM contrast |
+| Ocular prosthesis iris design | PolyJet | @sources/arxiv-2612.36004-iris-texture-inpainting-and-synthesis-for-the-de.md — CNN inpainting of iris colour (0.61M params, FID 100.1) and colour-to-topography synthesis (about 2–3 PolyJet voxels of error); no print settings |
+
+**Medical design-stage note (2026-12-30):** the artificial-eye paper is a design-stage result, not a process result. It fills incomplete iris photos and invents the missing iris relief from colour. The paper assumes PolyJet multi-material printing, names a typical voxel of 42–18 µm, and reports the print as the low-pass filter that hides the residual error. It gives no printer model, resin or layer height for the printed examples. [TENTATIVE — one source]
 
 **Most accessible to novices after week 2:** **TAMP lithographs** (no CAD — ImageJ + Maker Lab). Guitar is multi-week tolerance/assembly project with sustained-load caveats (PLA creep at tuning head).
 

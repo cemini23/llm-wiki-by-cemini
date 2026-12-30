@@ -37,10 +37,11 @@ related:
   - sources/searchengineland-2026-google-llm-patent-entity-characterization-480625.md
   - sources/newsletter-rss-sterling-sky-2026-11-24-how-to-report-a-business-for-fake-google-reviews.md
   - concepts/google-review-reporting.md
+  - sources/newsletter-rss-sterling-sky-2026-12-22-how-to-get-a-place-label-on-google-maps.md
 
 maturity: draft
 created: 2026-05-07
-updated: 2026-11-26
+updated: 2026-12-30
 
 ---
 

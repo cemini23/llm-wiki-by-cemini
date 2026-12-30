@@ -325,3 +325,14 @@ Sources are ingested research material (PDFs, articles, GitHub READMEs, YouTube 
 |------|---------|----------|
 | [Architecting water into silicon and silica](sources/arxiv-2612.35275-architecting-water-into-silicon-and-silica.md) | LPBF Al–Si precursor, dealloying, etching and oxidation give a five-level porous silicon/silica monolith; water crosses 3 cm in 9 min against 12 h for Vycor; interface wets about 80× faster | draft |
 | [Hierarchical vascularized silicon and silica](concepts/hierarchical-vascular-silicon-silica.md) | Five-level hierarchy H0–H4; printed topology sets filling time, nanopores set suction and area | draft |
+
+## Ingest 2026-12-30 — arXiv batch (5 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [Iris texture inpainting and synthesis](sources/arxiv-2612.36004-iris-texture-inpainting-and-synthesis-for-the-de.md) | CNN iris colour inpainting (0.61M params, LPIPS 0.117, FID 100.1 vs 25.78M-param baseline) and colour-to-topography synthesis (470k params, about 2–3 PolyJet voxels error) for 3D-printed artificial eyes; no print settings | draft |
+| [3D-printed curved serpentine THz waveguides](sources/arxiv-2612.39871-analog-dispersion-engineering-in-thz-links-using.md) | Curvature sets GVD in SLA-printed, silver-coated parallel-plate waveguides; positive dispersion 221–300 GHz at R = 0.1 mm, near-zero at 257 GHz at R = 0.35 mm; Asiga Freeform PRO2, 50 µm XY | draft |
+| [Shape-morphing mechanisms with freeform plates](sources/arxiv-2612.42515-shape-morphing-mechanisms-with-freeform-plates.md) | Plate morphers: 1-DOF stacked freeform plates whose silhouette forms 2D shapes; silhouette error 3.42% → 1.00% from four-bar to eight-bar; four UV-resin prototypes; no print parameters | draft |
+| [Rapid prediction of lattice stiffness, strength and failure](sources/arxiv-2612.43677-rapid-prediction-of-stiffness-strength-and-failu.md) | Bar-element FEA plus limit analysis for octet-truss lattices: 6–7 orders of magnitude cheaper than ANSYS (2.662 s vs 1716.82 CPU-h at 5×5×5); PETG on a Bambu P1S with full print settings; 5×5×5 strength errors 5.9–12.6% | draft |
+| [Residual-stress shielding in brittle fracture](sources/arxiv-2612.43973-residual-stress-shielding-in-brittle-fracture-a.md) | Phase-field fracture plus diffuse virtual crack extension gives shielding index S (S < 0 shields, S > 0 anti-shields); weld case peaks 16.178 → 17.167 kN; no AM specimen, very weak domain fit | draft |
+| [Residual-stress shielding](concepts/residual-stress-shielding.md) | Shielding index S from configurational phase-field fracture; background only, no AM content | draft |

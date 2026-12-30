@@ -8,7 +8,8 @@ related:
   - concepts/fourier-block-ctmc-american-option-pricing.md
   - concepts/parisian-options-occupation-time.md
   - concepts/options-derivatives.md
-updated: 2026-12-22
+  - concepts/neural-de-americanisation.md
+updated: 2026-12-30
 maturity: draft
 ---
 

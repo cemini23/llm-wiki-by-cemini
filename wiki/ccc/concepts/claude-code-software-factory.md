@@ -27,9 +27,11 @@ related:
   - sources/newsletter-rss-latent-space-2026-11-25-the-revolution-vs-the-renaissance-thariq-shihipa.md
   - concepts/coordination-cost-invariant.md
   - sources/newsletter-rss-pragmatic-engineer-2026-12-08-whats-a-software-factory-anyway.md
+  - sources/newsletter-rss-pragmatic-engineer-2026-12-22-the-pragmatic-engineer-essay-challenge-category.md
+  - sources/newsletter-rss-latent-space-2026-12-30-ainews-ai-engineer-europe-the-major-themes-of-20.md
 maturity: draft
 created: 2026-05-26
-updated: 2026-12-10
+updated: 2026-12-30
 cross-wiki-source: "@osint-wiki/sources/trading-posts-compilation-38-2026-05-26.md"
 ---
 

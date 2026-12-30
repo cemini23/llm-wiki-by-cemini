@@ -661,3 +661,20 @@ New concepts: [pm-nyc-council-marketing-hearing-2026-12](concepts/pm-nyc-council
 | [Learning mean-field games of optimal stopping](sources/arxiv-2612.32501-learning-mean-field-games-of-optimal-stopping-vi.md) | Dianetti, Dumitrescu, Ferrari, Xu. Entropy-regularized stopping MFG; L/λ contraction; AC and direct-boundary learning; FP O(n^-1) exploitability. Weak fit, no betting model | draft |
 
 New concept: [optimal-stopping-mean-field-games](concepts/optimal-stopping-mean-field-games.md) — weak-fit shelf page for the paper and the two prior MFG shelf items.
+
+## Ingest 2026-12-30 — arXiv paper (1 item)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [FPDou: Mastering DouDizhu with Fictitious Play](sources/arxiv-2612.39450-fpdou-mastering-doudizhu-with-fictitious-play.md) | GWFP-grounded self-play for DouDizhu; 4.5 MB CNN, 0.520 WP / 0.100 ADP vs PerfectDou, first of 452 Botzone bots. Weak fit, non-wagering card game | draft |
+
+## Ingest 2026-12-30 — Event Horizon RSS batch (4 items)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [SCOTUS to consider prediction markets petitions on Jan. 8](sources/substack-rss-event-horizon-2026-12-23-scotus-to-consider-prediction-markets-petitions.md) | SCOTUS conference on Jan. 8 for NJ/Robinhood/Crypto.com petitions; CFTC sues California (13th state); bet365 trademark filings | draft |
+| [Why did Kalshi make a bad story worse?](sources/substack-rss-event-horizon-2026-12-28-why-did-kalshi-make-a-bad-story-worse.md) | Bloomberg hedging-map story: Kalshi cut 325 listed businesses to 27; its response backfired; pre-IPO perps; Minnesota discovery | draft |
+| [Episode 47: the top five prediction market stories of 2026](sources/substack-rss-event-horizon-2026-12-29-episode-47-the-top-five-prediction-market-storie.md) | Year-end top five; 61 new Polymarket accounts bet on a Cuba strike; SCOTUS Jan. 8 and Jan. 15; CT self-exclusion denied | draft |
+| [Betting on Cuba and the Polymarket.com vs Polymarket US dichotomy](sources/substack-rss-event-horizon-2026-12-30-betting-on-cuba-and-the-dichotomy-of-polymarketc.md) | DEATH BETS Act signed 2026-12-29; it does not reach Polymarket.com; Selig profile; WSJ Kalshi blacklisting; single-stock perps blocked | draft |
+
+New concepts: [pm-cuba-strike-markets-polymarket-international-2026-12](concepts/pm-cuba-strike-markets-polymarket-international-2026-12.md), [pm-kalshi-hedging-map-bloomberg-2026-12](concepts/pm-kalshi-hedging-map-bloomberg-2026-12.md).

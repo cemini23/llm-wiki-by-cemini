@@ -6,7 +6,8 @@ related:
   - concepts/cross-process-plugin-agent-harness.md
   - concepts/voice-vs-keyboard-agent-input-robustness.md
   - sources/newsletter-rss-latent-space-2026-12-19-ainews-live-duplex-ai-from-openai-google-and-thi.md
-updated: 2026-12-22
+  - sources/newsletter-rss-latent-space-2026-12-29-the-future-of-computing-is-a-conversation-kwindl.md
+updated: 2026-12-30
 maturity: draft
 ---
 

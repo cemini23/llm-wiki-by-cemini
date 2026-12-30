@@ -5,8 +5,9 @@ tags: [persona-consistency, i2v, identity-inheritance, video-workflow, clip-visi
 keywords: [i2v, image-to-video, identity-inheritance, master-image, clip-vision-encoder, raw-pixel-initialization, pulid-anchor, airt-machine, seedance, kling, wan, hunyuan, persona-consistency]
 maturity: draft
 created: 2026-05-07
-updated: 2026-09-19
+updated: 2026-12-30
 related:
+  - concepts/video-character-replacement.md
   - concepts/2026-05-13_gracia-ai-volumetric-video.md
   - concepts/autoregressive-video-foresight-training.md
   - concepts/entity-centric-cinematic-video-conditioning.md

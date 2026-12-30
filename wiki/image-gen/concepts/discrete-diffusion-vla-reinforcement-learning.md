@@ -5,9 +5,10 @@ tags: [concept, robotics, vla, reinforcement-learning, peripheral]
 keywords: [dVLA-RL, denoising trajectory RL, discrete diffusion actions, embodied AI, MDP]
 related:
   - sources/arxiv-2606-23623-dvla-rl-discrete-diffusion-vla.md
+  - concepts/diffusion-llm-gibbs-alignment.md
 maturity: draft
 created: 2026-06-25
-updated: 2026-06-25
+updated: 2026-12-30
 ---
 
 ## Relations

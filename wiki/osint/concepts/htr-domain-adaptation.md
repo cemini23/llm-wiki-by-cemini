@@ -5,7 +5,9 @@ maturity: draft
 related:
   - sources/arxiv-domain-adaptation-htr-2611.17952.md
   - sources/arxiv-dra-htr-2611.18143.md
-updated: 2026-11-16
+  - sources/arxiv-2612.38585-the-augsburger-zechzettel-dataset-evaluating-han.md
+  - concepts/htr-spelling-preservation-consistency.md
+updated: 2026-12-30
 ---
 
 ## Raw Concept
@@ -27,6 +29,8 @@ A second stage is worth separating: post-OCR correction with a language model ad
 Cost note. The adaptation compute is a training cost, not an inference cost.
 
 [TENTATIVE] Both figures come from the papers' own abstracts. The underlying experiments were not reproduced here.
+
+**Cross-collection transfer on the Augsburger Zechzettel (2026-12-30).** `@sources/arxiv-2612.38585-the-augsburger-zechzettel-dataset-evaluating-han.md` gives 471 images and 3,259 aligned lines from 16th-century German slips. A TrOCR model trained on historical German manuscripts has corpus-level CER 0.0669 on its in-domain test set and 0.2711 on the Zechzettel (more than fourfold). The off-the-shelf Kraken baseline reaches CER 0.2827 with weaker confidence calibration: ECE 0.2387 vs 0.0342 for TrOCR. Confidence tracks visual difficulty (hard-to-read ΔCER +0.1483, ΔConf −0.0323), but drops for nonstandard linguistic forms and person or location names without a matching rise in error. [TENTATIVE] Author-reported on one target collection.
 
 ## Snippets
 

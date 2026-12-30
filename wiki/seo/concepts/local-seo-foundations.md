@@ -37,9 +37,10 @@ related:
   - sources/newsletter-rss-sterling-sky-2026-11-22-google-business-profile-verification-9-easy-step.md
   - concepts/scaled-thin-ai-content-risk.md
   - sources/newsletter-rss-sterling-sky-2026-11-22-the-dangers-of-thin-and-scaled-ai-content.md
+  - concepts/backlink-value-evaluation.md
 maturity: draft
 created: 2026-05-07
-updated: 2026-11-25
+updated: 2026-12-30
 ---
 
 ## Relations

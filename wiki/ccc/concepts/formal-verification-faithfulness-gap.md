@@ -10,7 +10,8 @@ related:
   - sources/eval-gh-v1015-url-17-nanoattention.md
   - sources/arxiv-2612.29125-cuverflo-an-agentic-harness-for-generating-forma.md
   - sources/eval-2026-12-22-url-10-anthropics-rattle.md
-updated: 2026-12-22
+  - sources/arxiv-2612.44904-directing-an-ai-agent-to-verify-deployed-c-a-cas.md
+updated: 2026-12-30
 maturity: draft
 ---
 

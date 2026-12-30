@@ -211,9 +211,22 @@ related:
   - sources/arxiv-2612.34201-agenticdtco-llm-guided-design-technology-co-opti.md
   - sources/arxiv-2612.34363-co-optimizing-compute-and-network-for-fast-kv-ca.md
   - sources/arxiv-2612.35346-agentic-ai-in-system-identification-an-extensive.md
+  - sources/arxiv-2612.37003-bias-optimal-neural-universal-search-with-large.md
+  - sources/arxiv-2612.37335-evolutionary-potential-aware-iterative-preferenc.md
+  - sources/arxiv-2612.37570-focal-credit-assignment-for-ultra-long-horizon-a.md
+  - sources/arxiv-2612.38649-search-asr-training-speech-agents-to-search-for.md
+  - sources/arxiv-2612.39417-co-evolving-large-language-model-with-vehicle-ro.md
+  - sources/arxiv-2612.39690-session-master-kit-running-a-long-lived-autonomo.md
+  - sources/arxiv-2612.40574-do-video-llms-write-good-lecture-summaries-measu.md
+  - sources/arxiv-2612.41428-mo-gepa-pareto-aware-multi-objective-search-in-r.md
+  - sources/arxiv-2612.44885-when-confidence-short-circuits-exploration-break.md
+  - sources/arxiv-2612.44916-same-text-different-cache-characterizing-kv-cach.md
+  - sources/arxiv-2612.45002-simprogrammer-simulating-human-behaviors-with-ll.md
+  - sources/arxiv-2612.45907-medrule-rethinking-rule-based-medical-image-anal.md
+  - sources/arxiv-2612.46786-step-opt-evolutionary-data-synthesis-and-solver.md
 maturity: draft
 created: 2026-05-16
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Relations
@@ -603,3 +616,25 @@ The two papers in this batch with a real SEO edge are not here:
 | @sources/arxiv-2612.34201-agenticdtco-llm-guided-design-technology-co-opti.md | AgenticDTCO — LLM-guided design–technology co-optimization for cell libraries and chip design (arXiv 2612.34201) | EDA / semiconductor hardware. DTCO for standard cells and an ASAP7 MAC array. No SERP, crawl, rank or citation surface (2026-12-22) |
 | @sources/arxiv-2612.34363-co-optimizing-compute-and-network-for-fast-kv-ca.md | Handoff — co-optimizing compute and network for KV cache migration across LLM agents (arXiv 2612.34363) | LLM-serving systems (GPU/network scheduling, KV cache transfer). No web search or SEO surface (2026-12-22) |
 | @sources/arxiv-2612.35346-agentic-ai-in-system-identification-an-extensive.md | Agentic AI in system identification — ASIA benchmark study on ten nonlinear systems (arXiv 2612.35346) | Control systems / nonlinear system identification. "Search" is model-configuration search (2026-12-22) |
+
+**Added 2026-12-30 — fifteen arXiv arrivals. Two have a real SEO edge (GraphRAG dual-index retrieval; NSR web content extraction); thirteen are overflow.**
+
+| Stub | Topic | Why out-of-scope |
+|---|---|---|
+| @sources/arxiv-2612.37003-bias-optimal-neural-universal-search-with-large.md | BONUS — bias-optimal neural universal search over LLM-written programs (arXiv 2612.37003) | LLM program search / test-time compute. "Search" is program search; no web-search surface (2026-12-30) |
+| @sources/arxiv-2612.37335-evolutionary-potential-aware-iterative-preferenc.md | MCTS-EPPL — evolutionary-potential-aware preference learning for heuristic design (arXiv 2612.37335) | Combinatorial optimization / DPO. No SERP, crawl, rank or citation surface (2026-12-30) |
+| @sources/arxiv-2612.37570-focal-credit-assignment-for-ultra-long-horizon-a.md | FocalRL — local action-repair credit assignment for long-horizon agent RL (arXiv 2612.37570) | Agent RL training, weak SEO fit. Trains deep-research search agents; not a ranking or citation study (2026-12-30) |
+| @sources/arxiv-2612.38649-search-asr-training-speech-agents-to-search-for.md | Search-ASR — speech agents that search the web for entity-aware ASR (arXiv 2612.38649) | Speech recognition. Web search is a tool inside an ASR pipeline (2026-12-30) |
+| @sources/arxiv-2612.39417-co-evolving-large-language-model-with-vehicle-ro.md | EvoHGS — LLM-evolved hybrid genetic search for vehicle routing (arXiv 2612.39417) | Operations research / VRP. No SEO surface (2026-12-30) |
+| @sources/arxiv-2612.39690-session-master-kit-running-a-long-lived-autonomo.md | Session Master Kit — long-lived autonomous coding-agent loop (arXiv 2612.39690) | Agent harness / context management. CCC-wiki primary, not SEO (2026-12-30) |
+| @sources/arxiv-2612.40574-do-video-llms-write-good-lecture-summaries-measu.md | AVLECSUMM — what video-LLM lecture summaries keep of speech and screen (arXiv 2612.40574) | Video summarization benchmark. Search indexing is only indirect motivation (2026-12-30) |
+| @sources/arxiv-2612.41428-mo-gepa-pareto-aware-multi-objective-search-in-r.md | MO-GEPA — Pareto-aware multi-objective reflective prompt optimization (arXiv 2612.41428) | Automated prompt optimization. No web-search surface (2026-12-30) |
+| @sources/arxiv-2612.44885-when-confidence-short-circuits-exploration-break.md | CoRe-Search — tree search against confident mode collapse in test-time scaling (arXiv 2612.44885) | LLM reasoning / test-time compute. "Tree search" is reasoning search (2026-12-30) |
+| @sources/arxiv-2612.44916-same-text-different-cache-characterizing-kv-cach.md | Same Text, Different Cache — KV cache interventions in LLM agents (arXiv 2612.44916) | LLM-serving systems / KV cache. CCC-wiki primary (2026-12-30) |
+| @sources/arxiv-2612.45002-simprogrammer-simulating-human-behaviors-with-ll.md | SimProgrammer — LLM-generated programs that simulate human behavior (arXiv 2612.45002) | Behavioral simulation. No SEO surface (2026-12-30) |
+| @sources/arxiv-2612.45907-medrule-rethinking-rule-based-medical-image-anal.md | MedRule — LLM agents designing classical medical image predictors (arXiv 2612.45907) | Medical imaging. No SEO surface (2026-12-30) |
+| @sources/arxiv-2612.46786-step-opt-evolutionary-data-synthesis-and-solver.md | Step-Opt++ — evolutionary data synthesis and solver-verified learning for optimization modeling (arXiv 2612.46786) | Operations research / OR modeling. No SEO surface (2026-12-30) |
+
+The two papers in this batch with a real SEO edge are not here:
+@sources/arxiv-2612.40121-graphrag-without-a-graph-database-dual-index-tri.md (dual-index triplet retrieval for RAG; retrieval-stage evidence) and
+@sources/arxiv-2612.46084-neural-to-symbolic-web-content-extraction-at-bil.md (main-content extraction at billion scale; technical SEO / AI-retrieval edge).

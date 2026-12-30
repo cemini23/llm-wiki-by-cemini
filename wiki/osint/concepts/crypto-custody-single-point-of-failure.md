@@ -13,7 +13,8 @@ related:
   - sources/substack-rss-wublock-2026-11-25-binance-co-ceos-address-634b-hack-fake-job-inter.md
   - entities/data-sources/binance.md
   - sources/substack-rss-wublock-2026-12-13-exclusive-inside-binances-2019-7000-btc-hack---h.md
-updated: 2026-12-22
+  - sources/substack-rss-wublock-2026-12-29-coinbase-loses-80-million-in-hack-how-did-the-mo.md
+updated: 2026-12-30
 ---
 
 ## Raw Concept

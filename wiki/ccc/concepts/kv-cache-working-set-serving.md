@@ -11,11 +11,12 @@ related:
   - sources/eval-gh-v1015-url-04-omlx.md
   - sources/arxiv-ruacc-3d-chip-and-harness-co-design-2612.11103.md
   - sources/newsletter-rss-latent-space-2026-12-08-ainews-top-100-papers-of-2026-and-neurips-2026-f.md
+  - sources/arxiv-2612.47059-bifocal-decoupled-near-private-and-far-shared-kv.md
 maturity: draft
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-phase1-policy-wires.mdc"
 created: 2026-09-24
-updated: 2026-12-08
+updated: 2026-12-30
 ---
 
 ## Relations

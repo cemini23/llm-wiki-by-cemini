@@ -11,9 +11,10 @@ related:
   - sources/substack-rss-event-horizon-2026-12-17-cftc-faces-a-potential-headache-from-new-senate.md
   - sources/substack-rss-event-horizon-2026-12-18-ready-or-not-prediction-market-legislation-is-co.md
   - sources/substack-rss-event-horizon-2026-12-21-episode-46-prediction-market-trader-caleb-davies.md
+  - sources/substack-rss-event-horizon-2026-12-28-why-did-kalshi-make-a-bad-story-worse.md
 maturity: draft
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Raw Concept
@@ -29,6 +30,8 @@ The question this page answers: **what did the Van Dyke prosecution establish ab
 **The verdict.** The jury returned a mixed verdict Friday (reported 2026-12-21): **convicted of wire fraud**, **acquitted** of misusing classified information for personal gain and three other charges. Prosecutors won **no count under the Commodity Exchange Act**. One juror told Reuters the acquittals came down to **venue**. Van Dyke faces up to 20 years at sentencing. `[TENTATIVE]`
 
 **Why it matters.** The newsletter says the result weakens the claim that prediction-market insider trading is clearly illegal, and raises a question for the CFTC about a regulated exchange operating next to an international exchange. Whether sentencing deters insider trading is open. `[OPEN QUESTION 2026-12-22]`
+
+**Aftermath (2026-12-28).** Politico reported the trial left more questions than answers. Former federal prosecutor **Neama Rahmani** said he expected Van Dyke to be a "bellwether" case on whether jurors saw prediction-market bets as commodities or gambling, but with the jury's apparent focus on venue, "now I don't know if this trial taught us anything." The same issue reports a separate case: an **Air Force reservist** charged in Tel Aviv Magistrate's Court with fraud and breach of trust for using classified information about the Iran war to net **$52,000** on Polymarket. [Source: @sources/substack-rss-event-horizon-2026-12-28-why-did-kalshi-make-a-bad-story-worse.md]
 
 ## Snippets
 

@@ -6,7 +6,8 @@ related:
   - sources/substack-rss-wublock-2026-12-09-kbw-and-token2049-recap-is-the-real-action-outsi.md
   - concepts/venture-capital-random-benchmark.md
   - concepts/osint-newsletter-wave-2026-12-10.md
-updated: 2026-12-10
+  - sources/substack-rss-wublock-2026-12-23-iosg-talk-betting-on-the-frontier-why-the-best-c.md
+updated: 2026-12-30
 maturity: draft
 ---
 

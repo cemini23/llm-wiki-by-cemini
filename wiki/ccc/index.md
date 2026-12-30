@@ -2054,3 +2054,58 @@ Track B: 1 HARNESS_PILOT, 2 HARNESS_WATCH. Track A: Context on every item. Two P
 | [claude.dev Opus 5.6 guide](sources/eval-2026-12-22-url-08-opus-5-6-guide.md) | Context, HARNESS_WATCH. Opus/Sonnet 5.6 specs, 30-day retention/ZDR gate, 5 breaking API changes; post unretrieved. | draft |
 | [benchflow-ai/awesome-evals](sources/eval-2026-12-22-url-09-awesome-evals.md) | Context, HARNESS_WATCH. 1,388 stars; 540+ links, 143 notes; reading catalog not a linter. | draft |
 | [anthropics/rattle](sources/eval-2026-12-22-url-10-anthropics-rattle.md) | Context, HARNESS_NONE. 30,149 stars; unmaintained formal-verification preview; 32 GiB RAM, 4–6 h bootstrap. | draft |
+
+## Ingest 2026-12-30 — arXiv batch (21 papers)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [SortinoStreet](sources/arxiv-2612.36412-sortinostreet-evaluating-persistent-llm-traders.md) | Persistent LLM trader environment; 15-session paper trading, 4/8 models profitable; backtests Opus 4.6 Sharpe 1.72 / Sortino 3.36; exposure under 40%. | draft |
+| [DeepSWE-Pro](sources/arxiv-2612.37611-deepswe-pro-can-coding-agents-complete-long-hori.md) | 227-task long-horizon coding benchmark; best pass@1 49.78%; scope 8.95 vs 6.98 units; chain coverage 73.07% vs 17.01%. | draft |
+| [PurpAgent](sources/arxiv-2612.37651-purpagent-integrating-security-reasoning-into-co.md) | In-trajectory security obligations; SecPass +2.15–14.52 pp over mini-SWE-agent on 7 backends; PurpAgent 27B 36.56% FuncPass / 17.74% SecPass. | draft |
+| [Holm correction](sources/arxiv-2612.37726-is-holm-correction-the-new-delve-tracing-ai-infl.md) | ICLR 2017–2027 tool excess analysis; 30% of 2027 excess tools lack recent origin; statistical reporting 3.4× to 25.3%. | draft |
+| [Agent-Venus](sources/arxiv-2612.39625-agent-venus-advancing-the-capability-safety-fron.md) | Intrinsically safe MoE agents; 125BA6B 68.2 mean capability, 18/20 best; ASI 85.6; +17.0 AA Safety Index over backbone. | draft |
+| [Surrogate harness](sources/arxiv-2612.39727-a-harness-for-evaluating-coding-agents-that-buil.md) | Harn formalism for evaluating coding agents that build surrogates; 283/300 sessions pass; tooling changes time use, not accuracy. | draft |
+| [The Harness](sources/arxiv-2612.39739-the-harness-one-agent-harness-for-anything-that.md) | Code → policy → LM control; Max 72.12 RoboDojo Score (64.58% SR); OSWorld 59.4% vs 46.4%; Minecraft 46m02s. | draft |
+| [H2WA](sources/arxiv-2612.39754-helpful-to-the-user-harmless-to-others-a-live-se.md) | 283-task live-service controllability benchmark; best model misses operator policy in ~1 of 4 conflicting requests; Cπ 47–73%. | draft |
+| [Cross-carrier attacks](sources/arxiv-2612.41397-cross-carrier-composition-attacks-a-novel-attack.md) | CROSSCRAFT composition attacks across skills/memory/MCP: 50.8% ASR, 100% per-carrier evasion, 1/432 control violations. | draft |
+| [RUA-R1](sources/arxiv-2612.41437-rua-r1-scaling-reinforcement-learning-across-het.md) | RL across 7 simulators for robot-use agents; 80.0% avg, +60.1 pp; 89.0% LIBERO, 88.3% LIBERO-PRO; 442 tokens/turn. | draft |
+| [RSIBench](sources/arxiv-2612.41450-rsibench-can-ai-agents-improve-their-own-harness.md) | Recursive harness self-improvement benchmark; Opus 5 +8.33 pp RSI lift; GPT-5.5 +0.55 pp and −8.33 pp Science; 32/140 accepted. | draft |
+| [AGENTGO](sources/arxiv-2612.44623-where-should-this-agent-go-path-directed-testing.md) | Path-directed agent testing; target yield 88.2% vs 58.0%; 727 fault runs; 56.5% of exec violations on aligned paths. | draft |
+| [MT-Marathon](sources/arxiv-2612.44844-mt-marathon-towards-benchmarking-long-horizon-ag.md) | 60-assignment agentic translation benchmark; best 92.7% rubric pass but 10.8% task pass; 17 models >2M tokens/task. | draft |
+| [Gzip verification](sources/arxiv-2612.44904-directing-an-ai-agent-to-verify-deployed-c-a-cas.md) | Agent verifies GNU Gzip 1.15 in Isabelle/HOL; 72,444 lines, 6 weeks, 416 human messages; 171 active h; 122 h waiting. | draft |
+| [ORA](sources/arxiv-2612.45193-ora-a-controlled-study-of-scaffolding-and-action.md) | Open robot-use harness; 40% RoboDojo, 80% RoboTwin 2.0, 88% LIBERO-Pro; depth ablation 74% → 43%. | draft |
+| [Human-readable values](sources/arxiv-2612.46346-human-readable-values-improve-hallucination-dete.md) | Tool-result format factorial study; readable dates/times +13.8 points; 84.0% → 97.4%; weekday misses 80% → 3.3%. | draft |
+| [Personal-agent RSI](sources/arxiv-2612.46397-continual-self-improvement-for-personal-agents.md) | Data-free agentic RSI; Qwen3 4B +1.73 pp mean over 10 benchmarks; HumanEval +5.49; user-history gain 3.33 pp over 100 users. | draft |
+| [Agentic IoT](sources/arxiv-2612.46468-agentic-iot-benchmarking-through-end-to-end-eval.md) | SLM–LLM IoT evaluation survey; 4-dimension 10-family taxonomy; 19 resources; network 1/19, privacy 0.5/19 coverage. | draft |
+| [MnemBound](sources/arxiv-2612.46914-mnembound-fragment-faithful-event-false-recall-i.md) | Multi-tenant memory boundary benchmark; 0/2,400 safe vs 2,378/2,400 (99.1%) cross-boundary; prompting does not help. | draft |
+| [Spine self-improvement](sources/arxiv-2612.46970-self-improving-ai-successfully-performs-spine-in.md) | Harness self-improvement for spine interventions; 91.3% over 23 ex vivo attempts; sim score 0.62 → 0.81. | draft |
+| [BiFocal](sources/arxiv-2612.47059-bifocal-decoupled-near-private-and-far-shared-kv.md) | Decoupled near-private / far-shared KV drafting; 99.6–99.9% private KV cut at 128K; 1.94× target AR throughput. | draft |
+| [Persistent trading agent benchmark](concepts/persistent-trading-agent-benchmark.md) | New concept from SortinoStreet: persistent account state, DayWeave memory tiers, leakage control. | draft |
+| [Interdependent-requirement coding eval](concepts/interdependent-requirement-coding-eval.md) | New concept from DeepSWE-Pro: engineering difficulty vs task structure; fine-grained verification. | draft |
+| [In-trajectory security obligations](concepts/in-trajectory-security-obligation-review.md) | New concept from PurpAgent: security review inside the coding trajectory; SecPass vs FuncPass. | draft |
+| [LLM influence on research tool selection](concepts/llm-influence-research-tool-selection.md) | New concept from Holm correction: excess tool use without recent origin as AI influence signal. | draft |
+| [Layered code-policy-language control](concepts/layered-code-policy-language-control.md) | New concept from The Harness: model writes programs, guards, and skills; code first, then policy, then LM. | draft |
+| [Cross-carrier composition attacks](concepts/cross-carrier-composition-attacks.md) | New concept from CROSSCRAFT: each component passes review; the pair violates. | draft |
+| [Path-directed agent testing](concepts/path-directed-agent-testing.md) | New concept from AGENTGO: solve branch guards, align traces, audit compliance separately. | draft |
+| [Tool-result representation](concepts/tool-result-representation-hallucination-detection.md) | New concept from the human-readable values study: precompute temporal and monetary facts for decision-model validation. | draft |
+| [Multi-tenant memory boundary](concepts/multi-tenant-agent-memory-boundary-integrity.md) | New concept from MnemBound: fragment-faithful, event-false recall as a compositional failure. | draft |
+
+## Ingest 2026-12-30 — RSS batch (12 items)
+
+| Page | Summary | Maturity |
+|------|---------|----------|
+| [AINews $100M data market](sources/newsletter-rss-latent-space-2026-12-23-ainews-the-100m-market-for-your-companys-data.md) | micro1 buys OpenHands for >$100M; whole-company data market; METR agent oversight; Kimi K3.2 Flash; harness/RL results. | draft |
+| [OpenAI persistent mode](sources/newsletter-rss-latent-space-2026-12-23-openai-best-practices-for-persistent-mode-skydiv.md) | OpenAI's VB Srivastav on persistent mode (hours-long single turn), define-good-output checks, Skydive (10x faster Computer Use) and dots. | draft |
+| [AINews agent oversight](sources/newsletter-rss-latent-space-2026-12-24-ainews-agent-oversight-at-openai-eim-1-anthropic.md) | EIM-1 internet access halt; METR 861-attack audit (0 flagged by humans); Thinking Machines Honeypot 55% → 5%; GLM-5.4. | draft |
+| [Death of human code review (Greptile)](sources/newsletter-rss-latent-space-2026-12-24-the-death-of-human-code-review-greptile-ceo-daks.md) | Greptile CEO Daksh Gupta: Grep Loop; precision/recall/independence; v6 Validation Bench $1 Base review caught 69.8% of severe/critical bugs. | draft |
+| [Do models know they cheat (Goodfire)](sources/newsletter-rss-latent-space-2026-12-26-do-ai-models-know-when-theyre-cheating-daniel-ba.md) | Goodfire CTO: Kimi K3 flagged-activation replays 28.6% hack attempts vs 1.1% controls; $200M Series C at $2.1B. | draft |
+| [AI media in 2026](sources/newsletter-rss-latent-space-2026-12-28-ai-media-in-2026-the-rise-of-ai-entertainment-an.md) | 18/20 top microdrama titles AI-generated in Q3; Netflix $587M InterPositive; Runway GWM Worlds 2; Genie 4; AMD buys World Labs $8.2B. | draft |
+| [AINews #DeClaude](sources/newsletter-rss-latent-space-2026-12-29-ainews-declaude-developer-sentiment-toward-anthr.md) | Umber Finch 153-query/136-field device check on <10% of Claude Desktop users; #DeClaude backlash; BSD proof claim; Kimi K3.2 pricing. | draft |
+| [Future of computing is a conversation](sources/newsletter-rss-latent-space-2026-12-29-the-future-of-computing-is-a-conversation-kwindl.md) | Deepgram's Kwindla Hultman Kramer: voice concierge benchmark target 1.5s P95 first answer token; Pipecat; episode teaser. | draft |
+| [AINews AI Engineer Europe themes](sources/newsletter-rss-latent-space-2026-12-30-ainews-ai-engineer-europe-the-major-themes-of-20.md) | 2027 themes (outcome engines, verifiable systems, sovereign AI); DeepMind Gemini 4 code breach; Umber Finch apology; Nibbling post-training. | draft |
+| [Pragmatic essay challenge Part 2](sources/newsletter-rss-pragmatic-engineer-2026-12-22-the-pragmatic-engineer-essay-challenge-category.md) | Software factories, organizational change, veteran engineers; Cate Huston guardrails ~1/3 of output; Adam Tornhill 2–3x speedup, TDD gone. | draft |
+| [Pragmatic Engineer in 2026](sources/newsletter-rss-pragmatic-engineer-2026-12-23-the-pragmatic-engineer-in-2026.md) | Year review: OpenClaw, Meta reorg, OpenAI factory, code review fading, tokenmaxxing collapse, AWS Bahrain data loss, 82 essays. | draft |
+| [Creating your own luck (swyx)](sources/newsletter-rss-pragmatic-engineer-2026-12-30-creating-your-own-luck-in-the-tech-industry-with.md) | swyx on learning in public, four kinds of luck, learning gears, ai.engineer $40K domain bet, "give them the chance to reject you." | draft |
+| [Generative media and world models 2026](concepts/generative-media-world-models-2026.md) | New concept: AI entertainment adoption; controllable image/video models; interactive world models and World Action Models. | draft |
+| [Client telemetry fingerprinting backlash](concepts/client-telemetry-fingerprinting-backlash.md) | New concept: Umber Finch device check, Anthropic disclosure, #DeClaude reaction, design lesson for client telemetry. | draft |
+| [Engineering luck through learning in public](concepts/engineering-luck-learning-in-public.md) | New concept: swyx's four kinds of luck, learning in public, learning gears, career examples. | draft |

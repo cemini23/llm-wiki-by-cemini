@@ -127,9 +127,10 @@ related:
   - entities/tools/ramp-ai-infra.md
   - sources/newsletter-rss-latent-space-2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-fro.md
   - sources/newsletter-rss-latent-space-2026-12-01-how-google-deepmind-post-trains-gemini-4-melvin.md
+  - sources/newsletter-rss-latent-space-2026-12-23-openai-best-practices-for-persistent-mode-skydiv.md
 maturity: draft
 created: 2026-05-27
-updated: 2026-12-12
+updated: 2026-12-30
 cross-wiki-source: "@osint-wiki/sources/trading-posts-compilation-25-2026-05-27.md"
 ---
 

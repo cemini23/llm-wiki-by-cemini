@@ -7,7 +7,10 @@ related:
   - sources/newsletter-rss-latent-space-2026-12-05-ainews-anthropic-joins-openai-and-mai-to-shows-i.md
   - concepts/context-specific-guardrail-policy.md
   - concepts/declarative-agent-control-plane.md
-updated: 2026-12-06
+  - sources/newsletter-rss-latent-space-2026-12-23-ainews-the-100m-market-for-your-companys-data.md
+  - sources/newsletter-rss-latent-space-2026-12-24-ainews-agent-oversight-at-openai-eim-1-anthropic.md
+  - sources/newsletter-rss-latent-space-2026-12-26-do-ai-models-know-when-theyre-cheating-daniel-ba.md
+updated: 2026-12-30
 maturity: draft
 ---
 

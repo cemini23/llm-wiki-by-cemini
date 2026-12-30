@@ -9,9 +9,10 @@ related:
   - concepts/generative-engine-optimization.md
   - concepts/on-page-seo-local.md
   - concepts/rubric-evidence-grading.md
+  - sources/arxiv-2612.40121-graphrag-without-a-graph-database-dual-index-tri.md
 maturity: draft
 created: 2026-11-10
-updated: 2026-12-06
+updated: 2026-12-30
 ---
 
 ## Raw Concept
@@ -46,6 +47,10 @@ The design detail that matters for content work is why the first stage reads a *
 @concepts/retrieval-vs-citation-visibility-geo.md separates retrieval visibility from citation visibility. This page sits inside the retrieval half: it explains one reason a retrieved page never becomes a cited page. @concepts/on-page-seo-local.md carries the writing rules for the passage itself.
 
 Two further pages bracket this one. @concepts/query-fanout-audit-geo.md covers the step before retrieval, where the engine writes the query the passage must match. @concepts/rubric-evidence-grading.md covers the scoring side: how a grader applies a rule set and an evidence bundle to a page.
+
+### Delivery form decides whether structured evidence survives retrieval (2026-12-30)
+
+@sources/arxiv-2612.40121-graphrag-without-a-graph-database-dual-index-tri.md adds a concrete delivery result. On a 26K-document Korean customer-support corpus, LLM-extracted triplets that were inlined into document bodies lowered retrieval below the text-only baseline. The same triplets in a separate index of the same hybrid engine raised recall@10 by **+9.1pp** on a 762-query gold set and answer accuracy by **+4.6pp** across four GPT-5.1 runs. The authors report that a token-matched control gains on four of five corpora and loses on ESCI (−0.69pp). `[TENTATIVE]` — offline study, gain size not yet explained.
 
 ## Snippets
 

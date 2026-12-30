@@ -11,7 +11,8 @@ related:
   - sources/arxiv-2612.28139-calibrating-local-rough-volatility-models-a-lift.md
   - sources/arxiv-2612.31558-simple-dynamic-hedging-in-the-rough-heston-model.md
   - concepts/rough-heston-dynamic-hedging.md
-updated: 2026-12-22
+  - sources/arxiv-2612.36323-what-is-a-robust-stochastic-volatility-model-mea.md
+updated: 2026-12-30
 ---
 
 ## Raw Concept
@@ -36,5 +37,7 @@ From Sepp and Rakhmonov, "Rough log-normal stochastic volatility with quadratic 
 **Microstructure story.** Appendix C maps the model to order flow: signed volatility impacts arrive at a rate proportional to variance, generating multiplicative noise, and a small state-dependent bias in the trade sign generates the quadratic drift. The authors present this as an interpretation, not an estimate.
 
 **Read.** Use this page as the reference for a rough-volatility model that stays arbitrage-free. The calibration numbers are the checkable part. The Bitcoin result is the useful data point for crypto options.
+
+**Markov companion (2026-12-30).** `@sources/arxiv-2612.36323-what-is-a-robust-stochastic-volatility-model-mea.md` (Sepp and Rakhmonov, arXiv 2612.36323) applies the same quadratic-drift lognormal volatility model to one-factor Markov diffusions. Among seven one-factor stochastic-volatility specifications, only quadratic LogSV is closed under proportional, deterministic and inverse Girsanov kernels. The discounted asset is a true martingale if and only if `C ≥ β`, matching the `κ2 >= β` condition above. On 38 option surfaces of four asset classes, quadratic LogSV has the lowest RMSE on 24 surfaces among the six specifications with a positive state. A spectral semi-analytic method prices all seven specifications within 10.87×10⁻⁴ volatility points of independent references.
 
 [OPEN QUESTION 2026-11-25] Necessity of the martingale condition for the singular fractional kernel remains open. Strict positivity of the fractional volatility is a conjecture.

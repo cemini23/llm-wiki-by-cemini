@@ -207,9 +207,10 @@ related:
   - concepts/collective-reward-reporting-erosion.md
   - concepts/authorization-recognition-enforcement-gap.md
   - sources/arxiv-authorization-is-not-enforcement-pgvr-2612.15113.md
+  - sources/arxiv-2612.45209-separating-deterministic-and-probabilistic-tool.md
 maturity: draft
 created: 2026-06-01
-updated: 2026-12-12
+updated: 2026-12-30
 wire_status: policy_wired
 wire_target: ".cursor/rules/cemini-cybersec-mcp-tool-control.mdc"
 ---
@@ -364,6 +365,8 @@ These are **not jailbreaks** in the classic sense — the model may comply with 
 ### Pentest / engagement implications
 
 When assessing client agent copilots: poison both MCP tool descriptions and return payloads; attempt persist-via-memory/skill; chain read+transform+external-send; measure whether guards sit **before** tool execution (AIRGuard/ChainCaps pattern) or only in system prompt.
+
+**Enforced controls for regulated agent work (2026-12-30).** The D/E/P tool architecture puts the model outside the trusted boundary. The model proposes a plan of registered tool identifiers and trusted field references. Code validates the plan and runs hash-pinned tools. Probabilistic (P) outputs carry taint until a registered deterministic (D) validator clears them. Decision records are HMAC-authenticated and D calls replay without a model call. In the 128-episode change-control study with an independent monitor, approved content or tests changed in 12 of 32 episodes with no control, 5 of 32 with instructions only, and 0 of 64 with enforcement. Enforcement blocked all 247 attempts across four studies. The paper notes that the harness offers one safe and one forbidden action and does not prove the absence of other routes. [Source: arxiv-2612.45209-separating-deterministic-and-probabilistic-tool p.1, p.8, p.12]
 
 ## Snippets
 

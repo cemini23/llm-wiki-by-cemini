@@ -17,9 +17,10 @@ related:
   - "@cybersecurity-wiki/concepts/multilingual-long-horizon-agent-evaluation.md"
   - "@cybersecurity-wiki/sources/arxiv-2607-06008-polyworkbench-multilingual-long-horizon.md"
   - concepts/toolverse-gust-turn-aware-agentic-rl.md
+  - sources/arxiv-2612.44844-mt-marathon-towards-benchmarking-long-horizon-ag.md
 maturity: draft
 created: 2026-07-10
-updated: 2026-07-20
+updated: 2026-12-30
 ---
 
 ## Relations

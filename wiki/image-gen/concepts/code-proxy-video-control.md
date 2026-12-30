@@ -14,9 +14,10 @@ related:
   - sources/arxiv-2612-13678-program2video-visual-programs-dsl.md
   - sources/arxiv-2612.27210-image-to-code-to-image-bridging-the-photorealism.md
   - sources/eval-2026-12-22-url-14-doorlessai-explainer-video.md
+  - concepts/pixel-programming-video-generation.md
 maturity: draft
 created: 2026-12-08
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ## Raw Concept
